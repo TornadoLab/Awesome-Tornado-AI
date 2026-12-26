@@ -1,6 +1,6 @@
 # Evaluation, uncertainty & reviews
 
-评估、不确定性与综述 · 117 records · snapshot 2026-12-26
+评估、不确定性与综述 · 128 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -16,9 +16,9 @@ Reviews deep-learning approaches across four severe-convective hazards and discu
 - **Method / input:** Deep-learning review / Literature on rainstorms, hail, thunderstorm wind and tornadoes.
 - **Target & horizon:** Survey of severe-convective forecasting methods.
 - **Reading caution:** Evidence for one hazard cannot be used as validation for another. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.3389/feart.2026.1787965) · [Evidence](https://api.crossref.org/works/10.3389%2Ffeart.2026.1787965)
+[DOI](https://doi.org/10.3389/feart.2026.1787965) · [Open PDF](https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1787965/pdf) · [Evidence](https://api.crossref.org/works/10.3389%2Ffeart.2026.1787965)
 
 Code availability: not verified in this snapshot.
 
@@ -91,7 +91,7 @@ Tests whether global machine-learning weather models recover the mesoscale envir
 - **Reading caution:** The targets are environmental parameters. Event detection, false alarms and calibrated tornado probabilities require distinct evaluations. Evaluation scripts are also archived at Zenodo. The global models have their own distribution terms.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2611.31564) · [Code](https://github.com/Mixtures-0218/Examine-ML-based-Models-Tornadic-Environment-Prediction-Performance) · [Evidence](https://doi.org/10.5281/zenodo.24481471)
+[Primary source](https://arxiv.org/abs/2611.31564) · [Code](https://github.com/Mixtures-0218/Examine-ML-based-Models-Tornadic-Environment-Prediction-Performance) · [Open PDF](https://arxiv.org/pdf/2611.31564) · [Evidence](https://doi.org/10.5281/zenodo.24481471) · [Evidence](https://doi.org/10.5281/zenodo.24481472)
 
 Code availability: author-linked release above.
 
@@ -133,7 +133,7 @@ Examines how the formal tornado emergency designation has been used over a decad
 - **Reading caution:** An emergency designation is a warning category and must be distinguished from an EF damage rating. Contains tornado emergency analysis data and an example plotting notebook.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/bams-d-25-0245.1) · [arXiv](https://arxiv.org/abs/2510.25011) · [Code](https://github.com/EWolffWX/BAMS_TORE) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-25-0245.1)
+[DOI](https://doi.org/10.1175/bams-d-25-0245.1) · [arXiv](https://arxiv.org/abs/2510.25011) · [Code](https://github.com/EWolffWX/BAMS_TORE) · [Open PDF](https://arxiv.org/pdf/2510.25011) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-25-0245.1)
 
 Code availability: author-linked release above.
 
@@ -199,9 +199,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Richard Rotunno; Paul M. Markowski · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-25-0086.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-25-0086.1)
+[DOI](https://doi.org/10.1175/jas-d-25-0086.1) · [Code](https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6473) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-25-0086.1) · [Evidence](https://doi.org/10.26208/ratg-7m82)
 
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Penn State Data Commons deposit with simulated supercell output and axisymmetric analysis code.
 
 ---
 
@@ -210,7 +210,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Kiki Kiki; Yonny Koesmaryono; Rahmat Hidayat; Donaldi Sukma Permana; Perdinan Perdinan; Abdullah Ali · *TELKOMNIKA (Telecommunication Computing Electronics and Control)* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.12928/telkomnika.v24i1.27451) · [Evidence](https://api.crossref.org/works/10.12928%2Ftelkomnika.v24i1.27451)
+[DOI](https://doi.org/10.12928/telkomnika.v24i1.27451) · [Open PDF](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/download/27451/12199) · [Evidence](https://api.crossref.org/works/10.12928%2Ftelkomnika.v24i1.27451)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -252,7 +252,7 @@ Code availability: not verified in this snapshot.
 
 Junko IKEUCHI; Yasuo OKUDA · *Journal of Wind Engineering* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5359/jwe.50.48) · [Evidence](https://api.crossref.org/works/10.5359%2Fjwe.50.48)
+[DOI](https://doi.org/10.5359/jwe.50.48) · [Open PDF](https://www.jstage.jst.go.jp/article/jwe/50/4/50_48/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjwe.50.48)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -274,9 +274,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Tyler Fricker; Todd A. Murphy; Isaiah Montgomery; Chad Entremont; Carly Kovacik; Aaron Davis; Logan Poole · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jamc-d-24-0184.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-24-0184.1)
+[DOI](https://doi.org/10.1175/jamc-d-24-0184.1) · [Research materials](https://github.com/tfricker/KULM-Tornado-Climatology) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-24-0184.1)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The paper points here for figure code. The public tree contained a README and .gitignore only at review.
 
 ---
 
@@ -324,6 +324,26 @@ Crossref + OpenAlex metadata. Study design, results and code execution remain un
 
 ---
 
+<a id="ref-997d193b67dd"></a>
+### 2024 · KAJIAN LITERATUR SAINS TERHADAP SISTEM PENDETEKSI DINI TORNADO ATAU TORNADO EARLY DETECTION SYSTEM
+
+Norma Yunita Firdaus; Ahmad Fauzi Hendratmoko; Wafiq Maula Azizah; Azhar Azhar · *Kohesi: Jurnal Sains dan Teknologi* · **journal** · `direct` · `annotated`
+
+Surveys radar approaches and the role of public weather services in alerting communities. This review supplies background for detection system design.
+
+这篇印尼语综述梳理雷达识别龙卷和气象部门发布预警的做法，适合了解早期检测系统的组成。
+
+- **Method / input:** Literature review / Published studies and books on detection and early warning.
+- **Target & horizon:** Radar detection and the delivery of tornado warnings.
+- **Reading caution:** The supplied DOI did not resolve at review. Follow the linked journal or bibliographic record. Indexed identifier: 10.3785/kohesi.v3i4.3230.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[Primary source](https://jurnalcib.com/index.php/kohesi/article/view/3230) · [Open PDF](https://jurnalcib.com/index.php/kohesi/article/download/3230/3038) · [Evidence](https://openalex.org/W7218695052)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-6c45c03b06a8"></a>
 **2024 · Polarimetric radar observations of the Jersey tornadic supercell on 1–2 November 2023**
 
@@ -358,9 +378,9 @@ An accessible bridge for meteorologists entering deep learning.
 - **Method / input:** Tutorial / Meteorological examples.
 - **Target & horizon:** Neural-network and deep-learning education.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/WAF-D-22-0187.1) · [arXiv](https://arxiv.org/abs/2211.00147) · [Evidence](https://arxiv.org/html/2401.16437v1)
+[DOI](https://doi.org/10.1175/WAF-D-22-0187.1) · [arXiv](https://arxiv.org/abs/2211.00147) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52813/noaa_52813_DS1.pdf) · [Evidence](https://arxiv.org/html/2401.16437v1)
 
 Code availability: not verified in this snapshot.
 
@@ -378,9 +398,9 @@ A broad map for locating tornado research inside convective-weather machine lear
 - **Method / input:** Review / Convective-weather ML literature.
 - **Target & horizon:** Survey; tornado, hail, wind and lightning.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/52401) · [DOI](https://doi.org/10.1175/AIES-D-22-0077.1)
+[Primary source](https://repository.library.noaa.gov/view/noaa/52401) · [DOI](https://doi.org/10.1175/AIES-D-22-0077.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52401/noaa_52401_DS1.pdf)
 
 Code availability: not verified in this snapshot.
 
@@ -391,7 +411,7 @@ Code availability: not verified in this snapshot.
 
 Josué U. Chamberlain; Matthew D. Flournoy; Makenzie J. Krocak; Harold E. Brooks; Alexandra K. Anderson-Frey · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-22-0142.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0142.1)
+[DOI](https://doi.org/10.1175/waf-d-22-0142.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/50535/noaa_50535_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0142.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -420,9 +440,9 @@ Measures usefulness to forecasters rather than treating offline model scores as 
 - **Method / input:** Human-in-the-loop evaluation / Forecaster experiments and radar guidance.
 - **Target & horizon:** Operational usefulness and forecaster evaluation.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/54565) · [DOI](https://doi.org/10.1175/WAF-D-23-0042.1)
+[Primary source](https://repository.library.noaa.gov/view/noaa/54565) · [DOI](https://doi.org/10.1175/WAF-D-23-0042.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/51174/noaa_51174_DS1.pdf)
 
 Code availability: not verified in this snapshot.
 
@@ -433,7 +453,7 @@ Code availability: not verified in this snapshot.
 
 Leland M. MacDonald; Christopher J. Nowotarski · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-22-0117.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0117.1)
+[DOI](https://doi.org/10.1175/waf-d-22-0117.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60378/noaa_60378_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0117.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -503,6 +523,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-27db54f6de40"></a>
+**2021 · Compared to What? Establishing Environmental Baselines for Tornado Warning Skill**
+
+Alexandra K. Anderson-Frey; Harold Brooks · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-19-0310.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-19-0310.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-111c4c35e10b"></a>
 **2021 · Examining sub-daily tornado warning performance and associated environmental characteristics**
 
@@ -519,7 +550,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Dereka L. Carroll-Smith; Logan C. Dawson; Robert J. Trapp · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v14i2.72) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v14i2.72)
+[DOI](https://doi.org/10.55599/ejssm.v14i2.72) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/72/71) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v14i2.72)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -541,7 +572,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Michael M. French; Darrel M. Kingfield · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-21-0087.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0087.1)
+[DOI](https://doi.org/10.1175/waf-d-21-0087.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53178/noaa_53178_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0087.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -552,7 +583,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Roger Edwards · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v7i6.42) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v7i6.42)
+[DOI](https://doi.org/10.55599/ejssm.v7i6.42) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/42/41) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v7i6.42)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -585,7 +616,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Kelsey N. Ellis; Daniel Burow; Kelly N. Gassert; Lisa Reyes Mason; Megan S. Porter · *Annals of the American Association of Geographers* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1080/24694452.2019.1670042) · [Evidence](https://api.crossref.org/works/10.1080%2F24694452.2019.1670042)
+[DOI](https://doi.org/10.1080/24694452.2019.1670042) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55431/noaa_55431_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1080%2F24694452.2019.1670042)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -675,6 +706,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-cff4f3f0b90b"></a>
+**2019 · Reanalysis: Reflections on Finley’s Tornado Research, a Century Later**
+
+Author not identified in available metadata · *Bulletin of the American Meteorological Society · vol. 100 · no. 4 · pp. 565–566* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams_1004_565-566_reanalysis1) · [Evidence](https://www.jstor.org/stable/27026681) · [Evidence](https://openalex.org/W4248494643)
+
+No reliable author byline in the available metadata. A retrospective with excerpts from earlier BAMS articles. Use the original works for historical attribution.
+
+---
+
 <a id="ref-e52e7b24b205"></a>
 **2018 · An empirical assessment of impact based tornado warnings on shelter in place decisions**
 
@@ -717,6 +759,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-deddaa7ebcc2"></a>
+### 2018 · Verification of the Forecasted Development of Tornadoes with 30-Minute Tornado Warning Lead Times
+
+Matthew D. Gunn · *Iowa State University* · **thesis** · `direct` · `annotated`
+
+Studies the relationship between warning duration, storm type and verification. The analysis includes warnings without a reported tornado.
+
+结合风暴类型和雷达观测，分析预警持续时间、是否有龙卷报告与预警提前量之间的关系，同时纳入未获实况证实的预警。
+
+- **Method / input:** Warning verification by storm type / Verified and unverified warnings and radar observations.
+- **Target & horizon:** Lead time for anticipated tornado development.
+- **Reading caution:** Student research archived by the institution.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.31274/cc-20240624-1586) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/cf2e66eb-a68f-493c-9786-64979cfe7cde/content) · [Evidence](https://dr.lib.iastate.edu/handle/20.500.12876/55842)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="yao2018simulation"></a>
 ### 2018 · 龙卷数值模拟研究进展
 
@@ -749,9 +811,9 @@ Evaluates track-estimation products with public-safety officials, linking radar 
 - **Method / input:** Public-safety user evaluation / Weather radar.
 - **Target & horizon:** Usefulness of radar-based tornado-track products.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/48402) · [DOI](https://doi.org/10.1175/WAF-D-17-0031.1)
+[Primary source](https://repository.library.noaa.gov/view/noaa/48402) · [DOI](https://doi.org/10.1175/WAF-D-17-0031.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48402/noaa_48402_DS1.pdf)
 
 Code availability: not verified in this snapshot.
 
@@ -801,6 +863,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-d0a66e756c72"></a>
+### 2017 · Potential Regional Bias in Radar Detected Tornadogenesis
+
+Zachary M. Swenson · *Iowa State University* · **thesis** · `direct` · `annotated`
+
+Tests whether the hook-echo differential reflectivity signal reported in the central Plains also distinguishes storms elsewhere.
+
+检验美国中部平原提出的钩状回波差分反射率信号能否在其他区域区分产龙卷与未产龙卷的超级单体。
+
+- **Method / input:** Regional comparison of radar signatures / Differential reflectivity in supercell hook echoes.
+- **Target & horizon:** Regional stability of a proposed precursor.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.31274/mteor_stheses-180813-35) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/96368d41-7f55-4b07-9d78-4ffe6ae43774/content) · [Evidence](https://dr.lib.iastate.edu/entities/publication/1a86786c-cd09-4837-9257-58d612dc0c1a)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-8fcfcde276fb"></a>
 **2017 · Radar Observations of Tornado-Warned Convection Associated with Tropical Cyclones over Florida**
 
@@ -820,6 +902,26 @@ Boon Leng Cheong; David J. Bodine; Caleb J. Fulton; Sebastian M. Torres; Takashi
 [DOI](https://doi.org/10.1109/tgrs.2017.2655363) · [Evidence](https://api.crossref.org/works/10.1109%2Ftgrs.2017.2655363)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-dc060509cc26"></a>
+### 2017 · Thermodynamic, kinematic, and radar parameters of isolated tornadoes with and without NWS warning
+
+Van Buren, Patricia, (Patricia F.) · *MOspace Institutional Repository (University of Missouri)* · **thesis** · `direct` · `annotated`
+
+Compares atmospheric and radar measures in isolated tornado cases with and without a warning, including comparisons to nearby cells. The 30 minutes identify a sampling offset.
+
+比较有预警和无预警的孤立龙卷个例，提取生成时及此前 30 分钟的环境和雷达变量，并与邻近单体对照。这里的 30 分钟是取样时差。
+
+- **Method / input:** Paired statistical comparisons of radar cells / US tornado records from 2004 to 2015, environmental profiles and 35 dBZ cell identification.
+- **Target & horizon:** Differences between warned and unwarned isolated tornadoes at genesis and 30 minutes earlier.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified. The full thesis is linked separately from the repository abstract.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.32469/10355/62095) · [Open PDF](https://mospace.umsystem.edu/bitstreams/42eb86d6-0962-4ae2-ac7b-d42371cb49b1/download) · [Evidence](https://hdl.handle.net/10355/62095) · [Evidence](https://mospace.umsystem.edu/bitstreams/05725684-544f-4e3c-925d-c4a902fd2aea/download) · [Evidence](https://mospace.umsystem.edu/items/13c7f311-0063-42cf-88b4-953798cd56b2)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1002,7 +1104,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 T. LEFORT · *MAUSAM* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.54302/mausam.v64i3.733) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v64i3.733)
+[DOI](https://doi.org/10.54302/mausam.v64i3.733) · [Open PDF](https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/733/629) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v64i3.733)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1027,6 +1129,17 @@ David J. Bodine; Matthew R. Kumjian; Robert D. Palmer; Pamela L. Heinselman; Ale
 [DOI](https://doi.org/10.1175/waf-d-11-00158.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-11-00158.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-1630f1f5b606"></a>
+**2013 · Tornado Probability of Detection and Lead Time as a Function of Convective Mode and Environmental Parameters**
+
+Jerald A. Brotzge; Steven E. Nelson; Richard L. Thompson; Bryan T. Smith · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-12-00119.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-12-00119.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1116,6 +1229,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-ff34e47b1675"></a>
+### 2010 · Verification of pre-convective environments in WRF 3-km forecasts using sounding data from the Verification of the Origins of Rotation in Tornadoes Experiment (VORTEX 2)
+
+Graylen Boone; David Dowell; Kevin Manning; Joanne Dunnebecke · *UCAR / NCAR OpenSky* · **report** · `direct` · `annotated`
+
+Checks model soundings against observed profiles before storms initiated. Environmental error can be evaluated separately from tornado occurrence.
+
+用 VORTEX2 外场探空与雷达资料检验 3 公里网格 WRF 的对流前环境预报，区分环境场误差和龙卷是否发生的预报误差。
+
+- **Method / input:** Model verification against field observations / 3 km WRF forecasts, soundings and radar from VORTEX2 in 2010.
+- **Target & horizon:** Accuracy of the forecast environment before convection.
+- **Reading caution:** Student research archived by the institution.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.5065/t28h-ra24) · [Evidence](https://opensky.ucar.edu/islandora/object/manuscripts:618) · [Evidence](https://openalex.org/W2612589545)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-550ce4ebdfa2"></a>
 **2009 · An Example of the Use of Mobile, Doppler Radar Data for Tornado Verification**
 
@@ -1187,7 +1320,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Wen-Chau Lee; Joshua Wurman · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas3489.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas3489.1)
+[DOI](https://doi.org/10.1175/jas3489.1) · [Open PDF](https://zenodo.org/records/1234581/files/article.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas3489.1) · [Evidence](https://zenodo.org/records/1234581)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1428,6 +1561,39 @@ John J. Murphy · *Bulletin of the American Meteorological Society* · `journal`
 [DOI](https://doi.org/10.1175/1520-0477-16.11.252) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-16.11.252)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8c520d4ba195"></a>
+**1903 · NOT A TORNADO ON MAY 26**
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 31 · no. 5 · p. 235* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B235c%3Anatom%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4253346548)
+
+No reliable author byline in the available metadata.
+
+---
+
+<a id="ref-043809436fd6"></a>
+**1899 · A NEWSPAPER TORNADO FAKE**
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 8 · pp. 360–361* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B360b%3Aantf%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4235786003)
+
+No reliable author byline in the available metadata.
+
+---
+
+<a id="ref-4d6a4239726d"></a>
+**1899 · LOCAL WINDS THAT ARE NOT TORNADOES**
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 7 · pp. 312–313* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B312%3Alwtant%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4233919467)
+
+No reliable author byline in the available metadata.
 
 ---
 

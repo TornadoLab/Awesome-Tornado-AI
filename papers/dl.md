@@ -1,6 +1,6 @@
 # Deep tornado detection & prediction
 
-深度学习检测与发生预测 · 23 records · snapshot 2026-12-26
+深度学习检测与发生预测 · 25 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -149,7 +149,7 @@ A hybrid sequence-model entry whose temporal protocol deserves careful reading.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1177/18724981251331366) · [arXiv](https://arxiv.org/abs/2408.02751) · [Evidence](https://api.crossref.org/works/10.1177%2F18724981251331366)
+[DOI](https://doi.org/10.1177/18724981251331366) · [arXiv](https://arxiv.org/abs/2408.02751) · [Open PDF](https://arxiv.org/pdf/2408.02751) · [Evidence](https://api.crossref.org/works/10.1177%2F18724981251331366)
 
 Code availability: not verified in this snapshot.
 
@@ -262,7 +262,7 @@ Generates alternative forecast fields from a deterministic model and feeds them 
 - **Reading caution:** Scores depend on the report definition and the forecast window. Check tornado results separately. The research repository covers the ensemble and severe-weather postprocessing study.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/aies-d-23-0094.1) · [arXiv](https://arxiv.org/abs/2310.06045) · [Code](https://github.com/yingkaisha/AIES_23_0094) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0094.1)
+[DOI](https://doi.org/10.1175/aies-d-23-0094.1) · [arXiv](https://arxiv.org/abs/2310.06045) · [Code](https://github.com/yingkaisha/AIES_23_0094) · [Open PDF](https://arxiv.org/pdf/2310.06045) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0094.1)
 
 Code availability: author-linked release above.
 
@@ -304,7 +304,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Kenichi KUSUNOKI; Naoki ISHITSU; Toru ADACHI; Osamu SUZUKI; Ken-ichiro ARAI; Chusei FUJIWARA; Hiroto SUZUKI · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5359/jawe.47.218) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.47.218)
+[DOI](https://doi.org/10.5359/jawe.47.218) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe/47/3/47_218/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.47.218)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -326,7 +326,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Transactions on Computational Science and Computational Intelligence* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/978-3-030-71704-9_25) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-71704-9_25)
+[DOI](https://doi.org/10.1007/978-3-030-71704-9_25) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-71704-9_25) · [Evidence](https://doi.org/10.13016/m2gglo-btj5) · [Evidence](https://userpages.umbc.edu/~gobbert/papers/Barajas_ICDATA2020_Appendices.pdf)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -343,10 +343,30 @@ A key multiscale deep-learning reference combining storm structure and environme
 
 - **Method / input:** Convolutional neural networks / 3D radar and environmental soundings.
 - **Target & horizon:** Next-hour tornado prediction.
-- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. Author-linked storm-centered library listed with the paper on the dissertation page. Exact paper configuration and trained weights were not verified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/60124) · [DOI](https://doi.org/10.1175/MWR-D-19-0372.1)
+[Primary source](https://repository.library.noaa.gov/view/noaa/60124) · [DOI](https://doi.org/10.1175/MWR-D-19-0372.1) · [Code](https://github.com/thunderhoser/GewitterGefahr) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60124/noaa_60124_DS1.pdf) · [Evidence](https://mcgovern-fagg.org/idea_html/theses/lagerquist_phd/index.html)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-2c70a52f4978"></a>
+### 2020 · Parallel Hyperparameter Tuning of Accuracy for Deep Learning based Tornado Predictions
+
+Jonathan N. Basalyga · *University of Maryland, Baltimore County* · **thesis** · `direct` · `annotated`
+
+The thesis varies training batch size and GPU count to study how parallel training choices affect classification accuracy.
+
+这篇毕业论文改变批大小和 GPU 数量，考察并行训练配置对卷积网络龙卷分类准确率的影响。
+
+- **Method / input:** Parallel convolutional network training / Tornado classification data and GPU training runs.
+- **Target & horizon:** Sensitivity of classifier accuracy to training configuration.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.13016/m2eu9l-tokn) · [Open PDF](https://hpcf-files.umbc.edu/research/papers/Basalyga_SeniorThesis2020.pdf) · [Evidence](https://openalex.org/W3045714066)
 
 Code availability: not verified in this snapshot.
 
@@ -363,11 +383,31 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-caec26409c39"></a>
+### 2018 · Deep learning for real-time storm-based tornado prediction
+
+Ryan A. Lagerquist; Cameron R. Homeyer; Amy McGovern; Corey K. Potvin; Thea Sandmael; Travis M. Smith · *AMS 29th Conference on Severe Local Storms* · **conference** · `direct` · `annotated`
+
+The conference abstract describes linking tornado reports to tracked cells and combining radar volumes with environmental soundings. The hour defines the target window.
+
+这篇会议摘要把龙卷报告与追踪到的风暴单体配对，融合雷达体扫与模式探空，估计单体未来一小时内产龙卷的概率。一小时是预测窗口，实际预警提前量需另行检验。
+
+- **Method / input:** Storm-centered convolutional neural network / Tracked radar reflectivity, available azimuthal shear, model soundings and Storm Events reports.
+- **Target & horizon:** Probability that a tracked storm produces a tornado within the next hour.
+- **Reading caution:** The meeting abstract sets a one-hour target window. The later journal study and its software have a separate record.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.13140/rg.2.2.32285.15848) · [Evidence](https://ams.confex.com/ams/29SLS/webprogram/Paper348817.html) · [Evidence](https://openalex.org/W2942065335)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-3c8575044fee"></a>
 **2016 · A Study of Tornado Prediction Using Deep Belief Network**
 
 Susumu SHIRAYAMA; Ryo SHIBATA · *The Proceedings of The Computational Mechanics Conference* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1299/jsmecmd.2016.29.4_213) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmecmd.2016.29.4_213)
+[DOI](https://doi.org/10.1299/jsmecmd.2016.29.4_213) · [Open PDF](https://www.jstage.jst.go.jp/article/jsmecmd/2016.29/0/2016.29_4_213/_pdf) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmecmd.2016.29.4_213)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.

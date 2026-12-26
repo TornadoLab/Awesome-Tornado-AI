@@ -55,7 +55,7 @@ def main() -> None:
     if args.url and not safe_url(args.url):
         parser.error('--url must be an HTTPS URL without embedded credentials')
     args.output.mkdir(parents=True, exist_ok=True)
-    papers, _, _, routes = load()
+    papers, _, config, routes = load()
     total = len(papers)
     checks, errors, failed_requests = [], [], []
 
@@ -216,6 +216,39 @@ def main() -> None:
                 assert page.locator('.paper-card').count() == 1
             record('DOI, arXiv identifier and GitHub path resolve to single records')
             page.locator('#clear-filters').click()
+            page.locator('#recent-only').check()
+            expected_new = [p for p in papers if p.get('added_in') == config['edition']]
+            assert expected_new and page.locator('#result-count').inner_text().startswith(f'{len(expected_new)} ')
+            page.locator('#pdf-only').check()
+            with_pdf = [p for p in expected_new if p.get('open_pdf_url')]
+            page.reload()
+            page.wait_for_selector('.paper-card')
+            assert page.locator('#pdf-only').is_checked() and page.locator('#recent-only').is_checked()
+            assert page.evaluate("[...document.querySelectorAll('.paper-card')].every(e=>[...e.querySelectorAll('.paper-links a')].some(a=>a.getAttribute('href')===TORNADO_CATALOG.papers.find(p=>p.id===e.dataset.id).open_pdf_url))")
+            assert with_pdf and page.locator('#result-count').inner_text().startswith(f'{len(with_pdf)} ')
+            page.locator('#papers [data-open]').first.click()
+            assert page.locator('#paper-dialog a').filter(has_text='Open PDF').count()==1
+            page.locator('#close-dialog').click()
+            page.locator('#clear-filters').click()
+            assert not page.locator('#pdf-only').is_checked() and not page.locator('#recent-only').is_checked()
+            record('Edition and PDF filters intersect, restore on reload and reset')
+            page.locator('#search').fill('10.3878/j.issn.1006-9585.2014.14127')
+            assert page.locator('.paper-card').count()==1
+            page.locator('#search').fill('10.13016/m2gglo-btj5')
+            assert page.locator('.paper-card').count()==1
+            assert page.locator('.paper-card').get_attribute('data-id')=='ref-553de903cc66'
+            page.locator('#search').fill('10.1175/1520-0493(1909)37[112b:tim]2.0.co;2')
+            assert 'Byline unavailable' in page.locator('.paper-author').first.inner_text()
+            page.locator('#papers [data-open]').first.click()
+            assert 'Author not identified' in page.locator('.dialog-authors').inner_text()
+            assert 'author =' not in page.locator('.bib-box').text_content()
+            page.locator('#close-dialog').click()
+            page.locator('#search').fill('malcolmmaas/tornadoarchive-pub')
+            page.locator('#papers [data-open]').first.click()
+            assert page.locator('#paper-dialog a').filter(has_text='Research materials').count()==1
+            page.locator('#close-dialog').click()
+            page.locator('#clear-filters').click()
+            record('Companion DOI search, missing byline rendering and separate research materials')
             page.locator('#code-only').check()
             assert page.locator('.paper-card').count() > 0
             assert page.evaluate("[...document.querySelectorAll('.paper-card')].every(e=>!!TORNADO_CATALOG.papers.find(p=>p.id===e.dataset.id).code_url)")
@@ -330,7 +363,15 @@ def main() -> None:
             bp = blocked.new_page()
             observe(bp)
             bp.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw new DOMException('Blocked','SecurityError')}})")
-            bp.goto(origin, wait_until='networkidle')
+            bp.goto(origin + '#collection?recent=1', wait_until='networkidle')
+            assert bp.locator('#recent-only').is_checked()
+            assert bp.locator('#result-count').inner_text().startswith(f'{len(expected_new)} ')
+            assert abs(bp.locator('#collection').evaluate('e=>e.getBoundingClientRect().top')) < 75
+            destinations = bp.locator('.edition-links a').evaluate_all('links=>links.map(a=>a.href)')
+            for suffix in ['papers/NEW_PAPERS.csv', f"data/curation/{config['curation_prefix']}-screen.csv", 'papers/CODE_INDEX.md']:
+                assert any(url.endswith('/'+suffix) for url in destinations)
+            bp.locator('#clear-filters').click()
+            record('Fresh edition link opens at the filtered atlas with current CSV and code destinations')
             bp.locator('#search').fill('AgentCaster')
             bp.locator('#papers [data-save="agentcaster2025"]').click()
             bp.locator('#saved-toggle').click()

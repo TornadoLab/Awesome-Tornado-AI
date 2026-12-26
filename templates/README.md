@@ -6,7 +6,7 @@
 
 > **{{COUNT}} source-linked records · {{CATEGORY_COUNT}} directions · {{START_YEAR}}–{{END_YEAR}} · checked {{DATE}}**
 >
-> **{{ANNOTATED_COUNT}} annotated entries · {{BIBLIOGRAPHIC_COUNT}} bibliography-only entries · {{CODE_COUNT}} verified code links.** {{DIRECT_COUNT}} tornado-specific records, {{CONTEXT_COUNT}} severe-storm/operational-context records and {{TRANSFER_COUNT}} transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
+> **{{ANNOTATED_COUNT}} annotated entries · {{BIBLIOGRAPHIC_COUNT}} bibliography-only entries · {{CODE_COUNT}} entries with code links.** {{DIRECT_COUNT}} tornado-specific records, {{CONTEXT_COUNT}} severe-storm/operational-context records and {{TRANSFER_COUNT}} transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
 
 ## Enter the observatory
 
@@ -23,9 +23,13 @@ The site is published on **GitHub Pages**, with HTTPS enforced, from the `main` 
 
 The vortex rotates, sways and carries drifting particles. The site has a pause/play control and pauses artwork when offscreen. Reduced-motion visitors start with paused artwork and can choose **Play tornado**. The SVG banner also contains animation; hosts that suppress SVG motion show its static fallback.
 
-**December update** · {{ADDED_COUNT}} records added to the September set of 930. The search covered Crossref, OpenAlex, arXiv, DataCite and journal archives. {{GITHUB_COUNT}} papers link to GitHub repositories. [Coverage and limits](guides/COLLECTION_LOG.md) · [Screening decisions](data/curation/2026-12-26-screen.csv)
+**Edition {{EDITION}}** · All 1,742 deferred candidates have decisions. We added [{{ADDED_COUNT}} entries]({{WEBSITE_URL}}#collection?recent=1) and retired two unrelated items from the previous {{PREVIOUS_COUNT}}. [New entries (CSV)](papers/NEW_PAPERS.csv) · [Decisions and reasons](data/curation/{{CURATION_PREFIX}}-screen.csv) · [Coverage and limits](guides/COLLECTION_LOG.md)
 
-**Start with the new papers** · Compare [NOAA's TDA parameter study](papers/radar.md#mccrone2026tda) with [random forests for China's radar network](papers/ml.md#zeng2023tdarf). Explore [MRMS and EF rating groups](papers/rating.md#cui2026mrms) and [Tornado4D laboratory vortex reconstruction](papers/sensing.md#zhu2026tornado4d). A [case study of Pangu, FengWu and FuXi](papers/evaluation.md#luo2026env) evaluates 24–168 h forecasts of environmental parameters. Those horizons should not be interpreted as warning lead times for individual tornadoes.
+Across the collection, [{{PDF_COUNT}} entries link to open PDFs]({{WEBSITE_URL}}#collection?pdf=1) including preprints. Of the [{{CODE_COUNT}} entries with code]({{WEBSITE_URL}}#collection?code=1), {{GITHUB_COUNT}} point to {{GITHUB_REPOS}} distinct GitHub repositories. [{{NEW_CODE_COUNT}} newly matched releases (CSV)](papers/NEW_CODE_LINKS.csv) cover new and previous entries. [Related materials](papers/CODE_INDEX.md) are listed separately for {{MATERIALS_COUNT}} entries.
+
+**From this update** · Start with [radar signatures in two typhoons](papers/radar.md#ref-8c74a92f7874) and [wind measurements in 73 tornadoes](papers/rating.md#ref-a6503c678f78). Compare [high-resolution ensemble forecasts for Tsukuba](papers/forecast.md#ref-1132aff6d48e) with [machine learning using environmental soundings](papers/ml.md#ref-e5858abe368e). See [how emergency managers interpret tornado watch probabilities](papers/social.md#ref-de83c9914468).
+
+**Related reading** · Compare [NOAA's TDA parameter study](papers/radar.md#mccrone2026tda) with [random forests for China's radar network](papers/ml.md#zeng2023tdarf). Explore [MRMS and EF rating groups](papers/rating.md#cui2026mrms) and [Tornado4D laboratory vortex reconstruction](papers/sensing.md#zhu2026tornado4d). A [case study of Pangu, FengWu and FuXi](papers/evaluation.md#luo2026env) evaluates 24–168 h forecasts of environmental parameters. Those horizons should not be interpreted as warning lead times for individual tornadoes.
 
 Try [early observations](papers/foundations.md#perkins1786), [NOAA’s revised detection tests](papers/radar.md#mccrone2026tda), [probabilistic guidance](papers/ml.md#hottinger2026storm), [EF classification](papers/rating.md#cui2026mrms) and [3D + time reconstruction](papers/sensing.md#zhu2026tornado4d). The website also searches DOI strings, arXiv identifiers and GitHub paths.
 

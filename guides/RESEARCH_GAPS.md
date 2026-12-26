@@ -4,11 +4,12 @@ The 2026-12-26 collection spans 15 directions, including early observations, phy
 
 | Priority | Remaining work | Completion evidence |
 |---|---|---|
-| P0 | Read and annotate the 3,572 bibliography-only entries | Source-backed method/input/target/limitations notes; upgrade `record_type` only when completed. |
+| P0 | Read and annotate the 4,500 bibliography-only entries | Source-backed method/input/target/limitations notes; upgrade `record_type` only when completed. |
 | P0 | Expand beyond capped retrieval | Extend capped secondary queries and review the 4,250 OpenAlex records lacking a DOI for stable institutional links. Keep dated decisions. |
 | P0 | Chinese-language and other national literature | Search original journals plus CNKI/Wanfang and institutional collections where accessible; retain original titles and resolve English/Chinese duplicate versions. |
 | P0 | Books, theses, conference proceedings and reports | Expand beyond the selected chapters, theses and NOAA reports. Verify editions and check for related journal versions. |
-| P0 | Review the 1,742 deferred and 75 withheld identifiers | Start with the 81 still deferred from September. Check source genre, author identity and version history against the [ledger](../data/curation/2026-12-26-screen.csv). |
+| P0 | Review the 75 separately withheld identifiers | Keep the [original ledger](../data/curation/2026-12-26-screen.csv) intact. The [follow-up decisions](../data/curation/2026-12-26-r2-screen.csv) resolve all 1,742 deferred identifiers, including the 81 carried from September. |
+| P0 | Check missing bylines and unavailable destinations | Compare original scans and issue contents for 193 additions lacking a confirmed byline. Recheck the DOI and NIST exceptions in the [manifest](../data/curation/2026-12-26-r2-search.json). |
 | P0 | Continue code discovery | Check each relevant paper's code/data statement and authors' project pages; distinguish complete training releases, inference tools and third-party implementations. |
 | P1 | Audit early authorship and duplicate versions | Resolve the 1884 Science author initial and similarly titled historical items; inspect the related 2014/2015 fire-vortex presentations. |
 | P1 | Balance storm families and countries | Track supercell, QLCS, landspout, waterspout and tropical-cyclone cases by region; do not infer generalization from category membership. |

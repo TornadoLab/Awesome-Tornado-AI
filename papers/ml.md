@@ -1,8 +1,19 @@
 # Statistical & classical ML
 
-统计学习与传统机器学习 · 47 records · snapshot 2026-12-26
+统计学习与传统机器学习 · 55 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-7c34f1fa8952"></a>
+**2026 · Prediction of Supercell Storms and Tornadoes using Machine Learning**
+
+Christopher Belanger · *ResearchGate* · `preprint` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.13140/rg.2.2.21033.02401) · [Evidence](https://openalex.org/W7250215798)
+
+Repository manuscript. No peer-reviewed edition verified. The repository attribution may represent a poster, abstract or working paper.
+
+---
 
 <a id="hottinger2026storm"></a>
 ### 2026 · Storm: A Spatiotemporally Robust Machine Learning Framework for Multi Lead Probabilistic Tornado Forecasting
@@ -49,7 +60,7 @@ Code availability: author-linked release above.
 
 Zhuoshi Li; Nicoleta Cristea; Partha Sarkar; Dorothy Reed · *Frontiers in Built Environment* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3389/fbuil.2026.1971791) · [Evidence](https://api.crossref.org/works/10.3389%2Ffbuil.2026.1971791)
+[DOI](https://doi.org/10.3389/fbuil.2026.1971791) · [Open PDF](https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2026.1971791/pdf) · [Evidence](https://api.crossref.org/works/10.3389%2Ffbuil.2026.1971791)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -174,6 +185,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-a9ffb7659e35"></a>
+### 2023 · Student Research Abstract: Unsupervised Key Term Extraction of Tornado Narratives from NOAA Storm Events Database
+
+Emma Louise McDaniel · *Proceedings of the 38th ACM/SIGAPP Symposium on Applied Computing · pp. 653–656* · **conference** · `direct` · `annotated`
+
+Groups sentences by meaning and selects terms that distinguish each group. The student abstract describes a way to recover impact details from narrative reports.
+
+将 NOAA 风暴事件库的龙卷叙述转成句向量，按语义聚类后提取关键词，用于查找结构化损失字段遗漏的影响信息。
+
+- **Method / input:** Sentence embeddings, clustering and TF–IDF / NOAA Storm Events tornado narratives.
+- **Target & horizon:** Extracting impact terms from event reports.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1145/3555776.3577211)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="sandmael2023"></a>
 ### 2023 · The Tornado Probability Algorithm: A Probabilistic Machine Learning Tornadic Circulation Detection Algorithm
 
@@ -186,9 +217,9 @@ A direct probabilistic tornado-circulation detector, distinct from long-lead env
 - **Method / input:** Random forest / Single-radar circulation features.
 - **Target & horizon:** Tornadic circulation probability.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/48189) · [DOI](https://doi.org/10.1175/WAF-D-22-0123.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0123.1)
+[Primary source](https://repository.library.noaa.gov/view/noaa/48189) · [DOI](https://doi.org/10.1175/WAF-D-22-0123.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48189/noaa_48189_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0123.1)
 
 Code availability: not verified in this snapshot.
 
@@ -268,7 +299,7 @@ Explores whether widely collected meteorological inputs carry useful information
 - **Reading caution:** Check sampling, time splits and probability calibration. A maximum reported probability is not an accuracy score. The authors provide code linked to their multi-day study.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2208.05855) · [Code](https://github.com/davide-coccomini/Predicting-Tornadoes-days-ahead-with-Machine-Learning)
+[Primary source](https://arxiv.org/abs/2208.05855) · [Code](https://github.com/davide-coccomini/Predicting-Tornadoes-days-ahead-with-Machine-Learning) · [Open PDF](https://arxiv.org/pdf/2208.05855)
 
 Code availability: author-linked release above.
 
@@ -294,14 +325,25 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-42ef1c4a9f4b"></a>
+**2021 · Machine Learning with Feature Importance Analysis for Tornado Prediction from Environmental Sounding Data**
+
+Brice Coffer; Michaela Kubacki; Yixin Wen; Ting Zhang; Carlos A. Barajas; Matthias K. Gobbert · *PAMM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/pamm.202000112) · [Evidence](https://api.crossref.org/works/10.1002%2Fpamm.202000112)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-921a6a7c01b0"></a>
 **2020 · An Artificially Intelligent System for the Automated Issuance of Tornado Warnings in Simulated Convective Storms**
 
 Dylan Steinkruger; Paul Markowski; George Young · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-19-0249.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0249.1)
+[DOI](https://doi.org/10.1175/waf-d-19-0249.1) · [Code](https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0249.1) · [Evidence](https://doi.org/10.26208/my3d-x576)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. Penn State Data Commons deposit of CM1 simulations and Python scripts for automated warnings on simulated storms.
 
 ---
 
@@ -310,9 +352,29 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Fuad Aleskerov; Sergey Demin; Michael B. Richman; Sergey Shvydun; Theodore B. Trafalis; Vyacheslav Yakuba · *International Journal of Information Technology & Decision Making* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1142/s0219622020500261) · [arXiv](https://arxiv.org/abs/1806.05857) · [Evidence](https://api.crossref.org/works/10.1142%2Fs0219622020500261)
+[DOI](https://doi.org/10.1142/s0219622020500261) · [arXiv](https://arxiv.org/abs/1806.05857) · [Open PDF](https://arxiv.org/pdf/1806.05857) · [Evidence](https://api.crossref.org/works/10.1142%2Fs0219622020500261)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-e5858abe368e"></a>
+### 2020 · Using Machine Learning Techniques for Supercell Tornado Prediction with Environmental Sounding Data
+
+Brice Coffer; Michaela Kubacki; Yixin Wen; Ting Zhang; Carlos A. Barajas; Matthias K. Gobbert · *University of Maryland, Baltimore County* · **report** · `direct` · `annotated`
+
+Tests whether profiles sampled before storm formation can help identify environments conducive to tornadoes. The report compares two model families on the same forecasting question.
+
+用风暴形成前的环境探空资料比较随机森林和卷积神经网络，考察能否提前判断超级单体的龙卷潜势。
+
+- **Method / input:** Random forests and convolutional neural networks / Environmental soundings.
+- **Target & horizon:** Pre-storm assessment of supercell tornado potential.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.13016/m2izgp-yw55) · [Open PDF](https://userpages.umbc.edu/~gobbert/papers/CT2020Team8.pdf) · [Evidence](https://openalex.org/W3045538543)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -321,7 +383,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Junghwa Choi; Scott Robinson; Romit Maulik; Wesley Wehde · *Natural Hazards* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s11069-020-04029-1) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-020-04029-1)
+[DOI](https://doi.org/10.1007/s11069-020-04029-1) · [Open PDF](https://www.osti.gov/servlets/purl/1658916) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-020-04029-1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -332,7 +394,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Benny Benyamin Nasution; Rahmat Widia Sembiring; Muhammad Syahruddin; Nursiah Mustari; Abdul Rahman Dalimunthe; Nisfan Bahri; Bertha br Ginting; Zulkifli Lubis · *IFIP Advances in Information and Communication Technology* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/978-3-030-18293-9_5) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-18293-9_5)
+[DOI](https://doi.org/10.1007/978-3-030-18293-9_5) · [Open PDF](https://inria.hal.science/hal-02280323v1/file/467711_1_En_5_Chapter.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-18293-9_5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -365,9 +427,29 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Amy McGovern; Corey Potvin; Rodger A. Brown · *Large-Scale Machine Learning in the Earth Sciences* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.4324/9781315371740-6) · [Evidence](https://api.crossref.org/works/10.4324%2F9781315371740-6)
+[DOI](https://doi.org/10.4324/9781315371740-6) · [Evidence](https://api.crossref.org/works/10.4324%2F9781315371740-6) · [Evidence](https://doi.org/10.1201/9781315371740-7)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cbc1af5ce80d"></a>
+### 2016 · Data Mining Tornadogenesis Precursors
+
+Greg Foss; Amy McGovern; Corey Potvin; Greg Abram; Anne Bowen; Neena Hulkoti; Arnav Kaul · *Eurographics* · **conference** · `direct` · `annotated`
+
+Uses three-dimensional views of updrafts, downdrafts, cold pools and vorticity to define storm features for data mining.
+
+借助三维可视化观察模拟超级单体的上升气流、下沉气流、冷池和强涡度区，为挖掘龙卷生成前兆定义风暴特征。
+
+- **Method / input:** 3D visualization and storm-object extraction / Simulated supercell flow fields.
+- **Target & horizon:** Candidate precursors to tornadogenesis.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.2312/pgv.20161186) · [Open PDF](https://diglib.eg.org/bitstreams/556acc60-6d4a-4d7e-9f77-39760ddd2f2e/download) · [Evidence](https://diglib.eg.org/items/eef8ea41-d11d-49ac-879d-280e3e5c7ed7) · [Evidence](https://diglib.eg.org/handle/10.2312/pgv20161186) · [Evidence](https://openalex.org/W2411851644)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -382,12 +464,32 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-442e5dba2008"></a>
+### 2016 · Time series forecasting and data mining of tornadoes in the United States
+
+Chirag Subramanian · *Digital Repository Service (Northeastern University)* · **thesis** · `direct` · `annotated`
+
+The thesis separates Oklahoma time-series forecasts from statistical modeling of property losses across the United States.
+
+分别研究俄克拉何马州的龙卷月尺度时间序列预测与全美龙卷财产损失的多变量建模。
+
+- **Method / input:** Time-series forecasting and multivariate analysis / Historical tornado occurrence, path and loss records.
+- **Target & horizon:** Monthly tornado characteristics and property losses.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified. The author project describes the thesis objectives. Only the README was visible at review.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.17760/d20239505) · [Research materials](https://github.com/DataScientist248/Master-s-Thesis---Time-Series-Forecasting-and-Data-Mining-of-Tornadoes)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-969e0e9a1a59"></a>
 **2016 · Tornadoes and related damage costs: statistical modelling with a semi-Markov approach**
 
 Guglielmo D’Amico; Raimondo Manca; Chiara Corini; Filippo Petroni; Flavio Prattico · *Geomatics, Natural Hazards and Risk* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1080/19475705.2015.1124462) · [arXiv](https://arxiv.org/abs/1503.05127) · [Evidence](https://api.crossref.org/works/10.1080%2F19475705.2015.1124462)
+[DOI](https://doi.org/10.1080/19475705.2015.1124462) · [arXiv](https://arxiv.org/abs/1503.05127) · [Open PDF](https://arxiv.org/pdf/1503.05127) · [Evidence](https://api.crossref.org/works/10.1080%2F19475705.2015.1124462)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -550,6 +652,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-0d3f695bc085"></a>
+**2006 · Detection of Tornados Using an Incremental Revised Support Vector Machine with Filters**
+
+Hyung-Jin Son; Theodore B. Trafalis · *Lecture Notes in Computer Science* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/11758532_67) · [Evidence](https://api.crossref.org/works/10.1007%2F11758532_67)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-d3eae624e704"></a>
 **2006 · Learning networks for tornado detection**
 
@@ -624,6 +737,26 @@ Theodore B. Trafalis; Huseyin Ince; Michael B. Richman · *Lecture Notes in Comp
 [DOI](https://doi.org/10.1007/3-540-44864-0_30) · [Evidence](https://api.crossref.org/works/10.1007%2F3-540-44864-0_30)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1661ccc72eb4"></a>
+### 2000 · A Neural Network for Tornado Diagnosis: Managing Local Minima
+
+Caren Marzban · *Neural Computing & Applications · vol. 9 · no. 2 · pp. 133–141* · **journal** · `direct` · `annotated`
+
+Examines how the choice of a local minimum during network training affects architecture selection and probability estimates for tornadic circulations.
+
+用多层感知机区分产龙卷与未产龙卷的环流，讨论训练中的局部极小值如何影响模型选择和概率评估。
+
+- **Method / input:** Multilayer perceptron with bootstrap model assessment / Storm circulation attributes.
+- **Target & horizon:** Tornadic versus nontornadic circulation diagnosis.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1007/s005210070024) · [Open PDF](https://faculty.washington.edu/marzban/tda.pdf)
+
+Code availability: not verified in this snapshot.
 
 ---
 

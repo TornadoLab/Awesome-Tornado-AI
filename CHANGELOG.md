@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 — 2026-12-26
+
+- Screened all [1,742 deferred identifiers](data/curation/2026-12-26-r2-screen.csv). Added [1,021 records](papers/NEW_PAPERS.csv), linked 63 versions and 34 companion items, and recorded 624 exclusions. Retired two earlier homonyms and updated 664 records, including 91 category corrections. The catalog now holds 4,792 records.
+- Added 91 bilingual annotations and 711 public PDF links. Added [39 paper and code links](papers/NEW_CODE_LINKS.csv) and separate materials links. The [index](papers/CODE_INDEX.md) describes each release and distinguishes 73 GitHub paper links from 68 unique repositories.
+- Added shareable filters for the latest additions and open PDFs. Improved search for alternate identifiers, missing-author display, title disambiguation, exports and older category links.
+- Added regression checks for the [screening manifest](data/curation/2026-12-26-r2-search.json), new CSV downloads and reference links. The original screening ledger remains available for comparison.
+
 ## 0.3.0 — 2026-12-26
 
 - Added 2,843 records and updated 27 existing records, preserving all 930 previous IDs. The 3,773 entries span 1786–2026, with 201 annotated and 3,572 bibliographic entries. Included 17 theses and two additional NOAA technical reports.

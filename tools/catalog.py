@@ -6,7 +6,7 @@ import json
 import re
 from datetime import date
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = {'journal', 'conference', 'preprint', 'report', 'chapter', 'thesis'}
@@ -38,6 +38,20 @@ def doi_url(doi: str) -> str:
     """Keep legacy AMS DOI punctuation from breaking Markdown/HTML links."""
     return 'https://doi.org/' + quote(doi, safe='/')
 
+def distinct_publications(left: dict, right: dict) -> bool:
+    """Same title requires an explicit review plus independent citation evidence."""
+    if not (left['doi'] and right['doi'] and left['doi'].casefold() != right['doi'].casefold()):
+        return False
+    if not (left.get('title_disambiguation') and right.get('title_disambiguation')):
+        return False
+    if left['year'] != right['year'] or normalized_title(left['venue']) != normalized_title(right['venue']):
+        return True
+    for key in ('authors', 'citation_locator'):
+        a, b = left.get(key), right.get(key)
+        if a and b and normalized_title(str(a)) != normalized_title(str(b)):
+            return True
+    return False
+
 def validate(papers: list[dict], categories: list[dict], config: dict,
              routes: list[dict]) -> list[str]:
     errors: list[str] = []
@@ -51,7 +65,8 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
             errors.append('Invalid category ID')
     if len(cat_ids) != len(categories):
         errors.append('Duplicate category ID')
-    seen: dict[str, set] = {k: set() for k in ['id','doi','arxiv','title']}
+    seen: dict[str, set] = {k: set() for k in ['id','doi','arxiv']}
+    by_title: dict[str, list[dict]] = {}
     for index, p in enumerate(papers):
         name = str(p.get('id', f'row {index}'))
         missing = REQUIRED - p.keys()
@@ -68,13 +83,28 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
             errors.append(f'{name}: invalid record type')
         if p['category'] not in cat_ids:
             errors.append(f'{name}: unknown category')
-        if not isinstance(p['authors'], list) or not p['authors'] or not all(isinstance(a,str) and a.strip() for a in p['authors']):
+        if not isinstance(p['authors'], list) or not all(isinstance(a,str) and a.strip() for a in p['authors']):
             errors.append(f'{name}: authors must be non-empty strings')
+        elif not p['authors'] and (p['authors_complete'] is not False or not p['doi']):
+            errors.append(f'{name}: missing byline requires DOI and incomplete author flag')
         if type(p['authors_complete']) is not bool:
             errors.append(f'{name}: authors_complete must be boolean')
         for field in ['title','venue','method','inputs','target_and_horizon','summary','summary_zh','region','caveat']:
             if not isinstance(p[field], str) or not p[field].strip():
                 errors.append(f'{name}: empty/invalid {field}')
+        for field in ('citation_locator', 'title_disambiguation'):
+            if field in p and (not isinstance(p[field], str) or not p[field].strip()):
+                errors.append(f'{name}: invalid {field}')
+        if 'added_in' in p and not re.fullmatch(r'\d+\.\d+\.\d+', str(p['added_in'])):
+            errors.append(f'{name}: invalid edition')
+        for field in ('open_pdf_url', 'materials_url'):
+            if field in p and (not safe_url(p[field]) or not isinstance(p['sources'], list) or p[field] not in p['sources']):
+                errors.append(f'{name}: {field} requires an HTTPS source')
+        for field in ('url', 'code_url'):
+            if p.get(field) and (not isinstance(p['sources'], list) or p[field] not in p['sources']):
+                errors.append(f'{name}: {field} must be in the evidence sources')
+        if p.get('materials_url') and p['materials_url'] == p['code_url']:
+            errors.append(f'{name}: separate materials from code')
         for field in ['url','code_url']:
             if (field == 'url' or p[field] is not None) and not safe_url(p[field]):
                 errors.append(f'{name}: unsafe/invalid {field}')
@@ -98,8 +128,13 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
                 errors.append(f'{name}: invalid checked_on')
             if v.get('reproduced') != (v.get('level')=='reproduced'):
                 errors.append(f'{name}: inconsistent reproduction claim')
+        title_key = normalized_title(p['title'])
+        for other in by_title.setdefault(title_key, []):
+            if not distinct_publications(other, p):
+                errors.append(f"{name}: duplicate title with {other['id']}")
+        by_title[title_key].append(p)
         for key in seen:
-            value=normalized_title(p[key]) if key=='title' else (p[key].casefold() if isinstance(p[key],str) else p[key])
+            value = p[key].casefold() if isinstance(p[key], str) else p[key]
             if value:
                 if value in seen[key]:
                     errors.append(f'{name}: duplicate {key}: {value}')
@@ -122,7 +157,16 @@ def bib_escape(value: str) -> str:
 
 def bibtex(p: dict) -> str:
     kind={'journal':'article','conference':'inproceedings','report':'techreport','chapter':'incollection'}.get(p['publication_status'],'misc')
-    fields={'title':bib_escape(p['title']), 'author':' and '.join(bib_escape(a) for a in p['authors'])+(' and others' if not p['authors_complete'] else ''),'year':str(p['year'])}
+    fields={'title':bib_escape(p['title'])}
+    if p['authors']:
+        fields['author']=' and '.join(bib_escape(a) for a in p['authors'])+(' and others' if not p['authors_complete'] else '')
+    fields['year']=str(p['year'])
+    if p.get('citation_locator'):
+        for item in p['citation_locator'].split(' · '):
+            label, _, value = item.partition(' ')
+            key = {'vol.':'volume', 'no.':'number', 'p.':'pages', 'pp.':'pages'}.get(label)
+            if key and value:
+                fields[key] = bib_escape(value.replace('–', '--'))
     venue_key={'journal':'journal','conference':'booktitle','chapter':'booktitle','report':'institution'}.get(p['publication_status'],'howpublished')
     # Degree level is not always deposited. Avoid inferring a PhD.
     fields[venue_key]=bib_escape(('Thesis, ' if p['publication_status']=='thesis' else '') + p['venue'])
@@ -130,17 +174,19 @@ def bibtex(p: dict) -> str:
     fields['url']=p['url']
     if p['arxiv'] and p['publication_status']=='preprint':
         fields.update({'archivePrefix':'arXiv','eprint':p['arxiv']})
-    if not p['authors_complete']:
+    if not p['authors']:
+        fields['note']='Author not identified in available metadata. Check the original byline before citing'
+    elif not p['authors_complete']:
         fields['note']='Partial author metadata; verify the full author list at the primary source before manuscript submission'
     return '@'+kind+'{'+p['id']+',\n'+',\n'.join(f'  {k} = {{{v}}}' for k,v in fields.items())+'\n}\n'
 
 def csv_text(papers: list[dict]) -> str:
     buf=io.StringIO(newline='')
-    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on']
+    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat']
     out=csv.DictWriter(buf,fieldnames=fields,lineterminator='\n');out.writeheader()
     for p in papers:
         row={k:p.get(k,'') for k in fields}
-        row['authors']='; '.join(p['authors'])+(' et al. [incomplete metadata]' if not p['authors_complete'] else '')
+        row['authors']='; '.join(p['authors'])+(' et al. [incomplete metadata]' if p['authors'] and not p['authors_complete'] else '')
         row['checked_on']=p['verification']['checked_on']
         for k,v in row.items():
             if isinstance(v,str) and v.startswith(('=','+','-','@')):row[k]="'"+v
@@ -149,8 +195,10 @@ def csv_text(papers: list[dict]) -> str:
 
 def filter_papers(papers: list[dict], query: str = '', category: str = '', scope: str = '') -> list[dict]:
     tokens=query.casefold().split()
-    fields=['title','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id','doi','arxiv','url','code_url']
+    fields=['title','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id','doi','arxiv','url','code_url','citation_locator','caveat','sources']
     def matches(p):
-        text=' '.join(' '.join(p[k]) if isinstance(p[k],list) else str(p[k] or '') for k in fields).casefold()
+        values = [p.get(k) for k in fields]
+        text=' '.join(' '.join(v) if isinstance(v,list) else str(v or '') for v in values).casefold()
+        text += ' ' + unquote(text).casefold()
         return all(t in text for t in tokens) and (not category or p['category']==category) and (not scope or p['scope']==scope)
     return [p for p in papers if matches(p)]

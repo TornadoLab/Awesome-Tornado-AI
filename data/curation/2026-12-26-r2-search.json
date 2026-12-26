@@ -1,0 +1,3436 @@
+{
+  "edition": "0.4.0",
+  "snapshot": "2026-12-26",
+  "previous_snapshot": "2026-12-26",
+  "previous_edition": "0.3.0",
+  "previous_count": 3773,
+  "added": 1021,
+  "records": 4792,
+  "updated_ids": [
+    "brooks2014",
+    "kuster2017",
+    "diaz2018",
+    "lagerquist2020",
+    "cintineo2020",
+    "flora2021",
+    "wurman2021",
+    "mcgovern2023",
+    "sandmael2023",
+    "sandmael2023hwt",
+    "hill2023",
+    "weatherqa2024",
+    "cintineo2024",
+    "zhou2024",
+    "tornet2025",
+    "agentcaster2025",
+    "radarqa2025",
+    "flora2026",
+    "erickson2026",
+    "umeike2026",
+    "luszczak2026",
+    "capuli2026",
+    "weatherr12026",
+    "climax2023",
+    "weatherbench2020",
+    "weatherbench22024",
+    "chase2023",
+    "maas2024",
+    "perils2024",
+    "graphcast2023",
+    "aurora2025",
+    "hrrrcast2026",
+    "fujita1981",
+    "coffer2019",
+    "doswell2009",
+    "diffenbaugh2013",
+    "bedard2005",
+    "elbing2019",
+    "liu2026review",
+    "honerkamp2020",
+    "tornadonet2026",
+    "shakya2026",
+    "farahkhah2026",
+    "kieu2026",
+    "robinson2026haste",
+    "capecchi2026",
+    "braik2026",
+    "bor2026",
+    "chen2026xwod",
+    "bradshaw2026",
+    "capuli2026climate",
+    "ref-c57326cc08ff",
+    "ref-89604d7c532d",
+    "ref-c3eac4984381",
+    "ref-ffee61c9de29",
+    "ref-e9201d27a21a",
+    "ref-5c7ddc519201",
+    "ref-7ebeb7f0ea27",
+    "ref-3bd75d995529",
+    "ref-9b57cdbe4df3",
+    "ref-937ed3e1b8ab",
+    "ref-f0a9247e9ca0",
+    "ref-c77c9d6057e8",
+    "ref-79ea4a2ad277",
+    "ref-627e876b6a27",
+    "ref-931c648c0767",
+    "ref-ea36d6dfda12",
+    "ref-3fd2281ffc0d",
+    "ref-f5385fdc6218",
+    "ref-f3ee90b2b499",
+    "ref-669f4069f3b8",
+    "ref-00b11125f828",
+    "ref-4f8df90ba073",
+    "ref-8d423febc97a",
+    "ref-23c04c632a1b",
+    "ref-c1f8b4344663",
+    "ref-b7182d682706",
+    "ref-a89442cd1ec6",
+    "ref-5fbe83e66ed5",
+    "ref-7a71d5d86013",
+    "ref-d7940b350d64",
+    "ref-464dd8cf296e",
+    "ref-6ca83cb3fdd3",
+    "ref-99832b5875e8",
+    "ref-08ddc3ac3b56",
+    "ref-27369dca5906",
+    "ref-cdd458966241",
+    "ref-be8b402b0091",
+    "ref-3c8575044fee",
+    "ref-65d214971a40",
+    "ref-00fe3ca1ce41",
+    "ref-679edfe55cdb",
+    "ref-ece8ce2054bc",
+    "ref-ad11fb649fe4",
+    "ref-7929fab5d9e8",
+    "ref-18f4b1e89eb6",
+    "ref-f58a3784d89c",
+    "ref-62829a5f3afd",
+    "ref-8546168afb9c",
+    "ref-7c3390ade7ac",
+    "ref-36312528e975",
+    "ref-05cc34c25466",
+    "ref-6ca961344152",
+    "ref-adbb7d2a4550",
+    "ref-3a2e888ec222",
+    "ref-86fa9cf04b45",
+    "ref-1d13e71a2a8c",
+    "ref-d59b3b55d478",
+    "ref-d568a73650e4",
+    "ref-fdd46d8c8cf4",
+    "ref-3254c393ffdb",
+    "ref-0a12f485c336",
+    "ref-9880eb714368",
+    "ref-f90a58503c81",
+    "ref-34e61d3bf8e9",
+    "ref-c51153aba71b",
+    "ref-02c23425b260",
+    "ref-a59c261e2cd4",
+    "ref-764a33cd8180",
+    "ref-e894b3407b1f",
+    "ref-0b2da7265264",
+    "ref-c0947ee849c3",
+    "ref-e77f91cbfda5",
+    "ref-cc2de2d085bf",
+    "ref-5d9a7433c794",
+    "ref-4adfdcda5957",
+    "ref-8e862ccc6db0",
+    "ref-4d0e464baf79",
+    "ref-3baf12dcb522",
+    "ref-ae1c968ab45e",
+    "ref-ec6850b85b80",
+    "ref-85c1d71a8353",
+    "ref-23b6362f7ba2",
+    "ref-156a5ff7f9d0",
+    "ref-65764eddd12a",
+    "ref-a66e1196a88f",
+    "ref-9f4dd9803405",
+    "ref-d6b194c9148a",
+    "ref-dc6bb5fbcaca",
+    "ref-4d06b6be2f37",
+    "ref-aa20570f16f3",
+    "ref-5a87b7a1a3a0",
+    "ref-aed5162ec87f",
+    "ref-8edfaf27a0cc",
+    "ref-3c6abcad6370",
+    "ref-dcc8213be420",
+    "ref-68d1ca0f7c2b",
+    "ref-8f86257cb835",
+    "ref-0527cfd7f39b",
+    "ref-664899e773e5",
+    "ref-df136cd923af",
+    "ref-00fe6657549b",
+    "ref-10c7b48a7af2",
+    "ref-09b553d923fa",
+    "ref-47dc69fa2af7",
+    "ref-c912793810a9",
+    "ref-f952818d0a4a",
+    "ref-85444d1bce81",
+    "ref-67e2bf85a5cd",
+    "ref-8e6170a88e83",
+    "ref-2217bb8f9f59",
+    "ref-cea5bd4798f6",
+    "ref-f42e0b1cb28a",
+    "ref-d3968cc9df50",
+    "ref-07ab9f5aac06",
+    "ref-a45f27c89ac4",
+    "ref-b8bd0ce0d219",
+    "ref-82e9330ea851",
+    "ref-488d1ea34a87",
+    "ref-aa5f7d9595dd",
+    "ref-73ab924fdba8",
+    "perkins1786",
+    "ref-fc905fe2337a",
+    "ref-51f008eca285",
+    "ref-3d4b82b8942d",
+    "ref-1dcbb3f5fec8",
+    "ref-5a4dd21edd4f",
+    "ref-a37ceb98f671",
+    "ref-7f8463aa48f8",
+    "ref-bed3b0214205",
+    "ref-ad316dbc5a55",
+    "ref-dc541f254efd",
+    "ref-5363069e6997",
+    "ref-100a58ee1afe",
+    "ref-58c6c239eb19",
+    "ref-14bf9406a9c7",
+    "ref-3cfc00305abe",
+    "ref-ca59e26f63a5",
+    "ref-24b97927deb9",
+    "ref-15cff7bd0f0f",
+    "ref-ad42577eee9a",
+    "ref-6323bd148117",
+    "ref-06c559b20f91",
+    "ref-c72ee2c877b4",
+    "ref-600d8548c65f",
+    "ref-084ff1b84084",
+    "ref-b709ecdffaf9",
+    "ref-db78573c8d30",
+    "ref-c9e838eadf8d",
+    "ref-60088f64df82",
+    "ref-402205ee12b1",
+    "ref-0d3f695bc085",
+    "ref-7f0604856723",
+    "ref-522d5a97e6b7",
+    "ref-26d2c2c37a8b",
+    "ref-b6b3a07baecb",
+    "ref-cd22d8f0bf02",
+    "ref-f926fa4143cf",
+    "ref-495e8f1d6ff5",
+    "ref-176ce2c59840",
+    "ref-6e0a0ef15cee",
+    "ref-3c97a4168f85",
+    "ref-67c9575200fb",
+    "ref-a09acb1e39d3",
+    "ref-f49f60bbd2ab",
+    "ref-bd3a7b9170e5",
+    "ref-4ce01cba9690",
+    "ref-fcb04f3ba728",
+    "ref-62132b7aeb0c",
+    "ref-5f1a5bd4b8c8",
+    "ref-316e5583f3b4",
+    "ref-135602acc505",
+    "ref-c6602afb9ab1",
+    "ref-2147d4a65984",
+    "ref-41cd93a3cfbe",
+    "ref-b08474fe0c48",
+    "ref-ee7f09c38f74",
+    "ref-8f75920fd83a",
+    "ref-02b16cb2d3dc",
+    "ref-1d316f99fb06",
+    "ref-6a7588eed08a",
+    "ref-1618f8712fe2",
+    "ref-52df40c57666",
+    "ref-24b9660eff50",
+    "ref-b1ac7cac8372",
+    "ref-a5a34ea7eac2",
+    "ref-65d47674c6ff",
+    "ref-7140447c372a",
+    "ref-27e9e96b8a3c",
+    "ref-a4d8464afb16",
+    "ref-efcee5268c0a",
+    "ref-821a6cc7a700",
+    "ref-3ffe91804784",
+    "ref-3f2667e660ad",
+    "ref-3092f9139be8",
+    "ref-68539e4c01e0",
+    "ref-2157cb578d0d",
+    "ref-cda022f6bca6",
+    "ref-b2d66f3f8862",
+    "ref-86f6133bb5c8",
+    "ref-e698bd534981",
+    "ref-92f11c73331c",
+    "ref-4e1e22ee4b61",
+    "ref-fb9c632e7143",
+    "ref-9100d4f73733",
+    "ref-3e2c36396752",
+    "ref-f35ec429661a",
+    "ref-dd2938069abf",
+    "ref-8a5bfcf437ae",
+    "ref-826b20211e3a",
+    "ref-f70264eeeaaf",
+    "ref-1d9166e41cea",
+    "ref-c019a01d10c9",
+    "ref-d6a5a1f0824f",
+    "ref-b9889047745e",
+    "ref-face2b20b946",
+    "ref-62cd2678a2d0",
+    "ref-6ef64a7648ba",
+    "ref-d477b15ce33e",
+    "ref-8faf914c2271",
+    "ref-2d9285b172cb",
+    "ref-2773f38e0cda",
+    "ref-5ea34c40ba77",
+    "ref-85c0b20b6330",
+    "ref-a5ddda0be679",
+    "ref-cdef7dacb1b3",
+    "ref-87dbe72b19cc",
+    "ref-f062c14a250d",
+    "ref-12280c8e8e0d",
+    "ref-5b8c2b3da628",
+    "ref-d9d0539da960",
+    "ref-2cc7001b61f7",
+    "ref-24e3bbf9d592",
+    "ref-ce0718fc6391",
+    "ref-7c9e066a9461",
+    "ref-beabc5e63446",
+    "ref-74a74a729ae9",
+    "ref-1630f1f5b606",
+    "ref-aa89c7f2e92d",
+    "ref-bfa82ff6b63e",
+    "ref-8a4684b5cb58",
+    "ref-04897360ba53",
+    "ref-aa8f771fa5a5",
+    "ref-ddb6f7090892",
+    "ref-824aaf8a23f4",
+    "ref-2396061d186a",
+    "ref-0ae92754b0c6",
+    "ref-aace830ae966",
+    "ref-70404be7e935",
+    "ref-4cb8bcca6403",
+    "ref-0bcc1d3f299f",
+    "ref-599ba22efeb7",
+    "ref-e6d52178de0b",
+    "ref-7f478afa5dc0",
+    "ref-93fc108362dc",
+    "ref-75c3652b728b",
+    "ref-8d455ae006ef",
+    "ref-4f93ed24808b",
+    "ref-1daa2af807df",
+    "ref-af26d5bb9065",
+    "ref-62898fd489ac",
+    "ref-e09f28921a8d",
+    "ref-2d0c181794e4",
+    "ref-9bdf644e3763",
+    "ref-3742d54049db",
+    "ref-fa145e8556bf",
+    "ref-1d1ef7a3b4f3",
+    "ref-0b10d02c9eb5",
+    "ref-e223da22364d",
+    "ref-b8f9c0cbe1b3",
+    "ref-9b7d6f29c895",
+    "ref-374c410e8e32",
+    "ref-6519c9638c68",
+    "ref-ef09ba60498a",
+    "ref-2a762d8a7126",
+    "ref-9f91977d335e",
+    "ref-55cb78cdc139",
+    "ref-9aa074c3ecba",
+    "ref-bbabb5366d20",
+    "ref-7f9703d6f912",
+    "ref-4f147dc22eaf",
+    "ref-f606c587072c",
+    "ref-6d251b023388",
+    "ref-457df54b6004",
+    "ref-04861174d47b",
+    "ref-5f5a5ac18ae1",
+    "ref-969e0e9a1a59",
+    "ref-81a263721743",
+    "ref-262f2e9c6d7e",
+    "ref-68af937d4737",
+    "ref-0176a68d81f1",
+    "ref-91bd8e22e610",
+    "ref-1d64e3e374bf",
+    "ref-1482367b4144",
+    "ref-61aca84d22fd",
+    "ref-360dfe1f698a",
+    "ref-bb45ef69fa19",
+    "ref-d0aa87f693e2",
+    "ref-d3df9d1c643b",
+    "ref-a719576ebc7a",
+    "ref-7146efce7532",
+    "ref-967ce36efdf6",
+    "ref-11e226b85e70",
+    "ref-4e099b8aa5ba",
+    "ref-77eddba5881a",
+    "ref-635ca5995f70",
+    "ref-5432634ee24c",
+    "ref-fe2e15825813",
+    "ref-4a33115a413d",
+    "ref-1b26f7877e1b",
+    "ref-15579edf20ba",
+    "ref-52f30b76c9cc",
+    "ref-0c51ac0a7b01",
+    "ref-c51bdbf254db",
+    "ref-fbd3d96ec0ce",
+    "ref-cfb246c72277",
+    "ref-a942856cf727",
+    "ref-b3931132545a",
+    "ref-9f39ef4b31f9",
+    "ref-d3583a2ed598",
+    "ref-5a76f84c8a10",
+    "ref-67761abd86ce",
+    "ref-42ac53f00f9d",
+    "ref-c65ceb45dadb",
+    "ref-12a8d4962aa3",
+    "ref-39ff874d050c",
+    "ref-1aaf2b971c51",
+    "ref-90758cd95955",
+    "ref-b37738816e2e",
+    "ref-3d7e67967c7c",
+    "ref-e2e0c3f7fdc5",
+    "ref-b41eca6a9f01",
+    "ref-ff62ea406744",
+    "ref-578a412e6759",
+    "ref-8d3e392eff87",
+    "ref-5cbcdbaca6ac",
+    "ref-786e437751cb",
+    "ref-d2594dba4091",
+    "ref-b087bf74adc0",
+    "ref-cc25efc1a209",
+    "ref-7ba0437f033f",
+    "ref-d9b2a0bc5a46",
+    "ref-5b43617e000d",
+    "ref-78a0caf5e725",
+    "ref-e610e717f068",
+    "ref-e7aae3c63484",
+    "ref-b52fd68d97b2",
+    "ref-b54e33cd168a",
+    "ref-70bc96b79ecc",
+    "ref-e0cd324e00ab",
+    "ref-a1f713218f3c",
+    "ref-d75b3e897db3",
+    "ref-6bc2a825d61a",
+    "ref-5204c9487f83",
+    "ref-f9b65b056261",
+    "ref-27cb53edbd76",
+    "ref-921a6a7c01b0",
+    "ref-4a07ac4a0794",
+    "ref-ac59b75246c8",
+    "ref-4f9e7dc914f5",
+    "ref-7eada5add0f9",
+    "ref-c656d5eda164",
+    "ref-0175ef316b4d",
+    "ref-33760415870d",
+    "ref-3a95042b6348",
+    "ref-b08b258d42fd",
+    "ref-2b37a7f3d5da",
+    "ref-1fd3aabf85d6",
+    "ref-8f691bb1ea3b",
+    "ref-bccf80fc855f",
+    "ref-3911dc8a1f9b",
+    "ref-e489a9b76e4c",
+    "ref-5673a2ae903a",
+    "ref-9dd824dd57fc",
+    "ref-ad7a0d7da255",
+    "ref-d72874ee5ff6",
+    "ref-4e81b08954b7",
+    "ref-94b4fff1f3a5",
+    "ref-a1a8a16fd1bf",
+    "ref-96460126bb2c",
+    "ref-fc926ecf99b1",
+    "ref-ee36ef1a3e2e",
+    "ref-c3acf371b71a",
+    "ref-8d3b45016e9d",
+    "ref-3916b1ce64c3",
+    "ref-cac6a8b1f329",
+    "ref-4868439fd3fc",
+    "ref-cafe1f48837a",
+    "ref-45ece6a7ff26",
+    "ref-4b53560ff4ed",
+    "ref-4680b42d8788",
+    "ref-5bfa7868063f",
+    "ref-27db54f6de40",
+    "ref-35e5731e6802",
+    "ref-11772017473e",
+    "ref-b0d6ba08450c",
+    "ref-5306049a0062",
+    "ref-b9c0c7d765eb",
+    "ref-0e1cf4d1a953",
+    "ref-0dac7ce33d66",
+    "ref-15675cc2cb15",
+    "ref-67b1e0e610ab",
+    "ref-3c0507f309c7",
+    "ref-1b89b8b35c0f",
+    "ref-899da989f462",
+    "ref-4a2cfbe3a497",
+    "ref-dbdd83f90c1b",
+    "ref-c6bc214b794f",
+    "ref-9e824e6c27b8",
+    "ref-99ef50c9ff0c",
+    "ref-f2ec3ad8b684",
+    "ref-4d3a50ac1c25",
+    "ref-42ef1c4a9f4b",
+    "ref-d80b6475362a",
+    "ref-fc6fb292a7a7",
+    "ref-db57480e86cf",
+    "ref-2e503f14c04f",
+    "ref-ee02ce41ac8f",
+    "ref-55af2eaadd14",
+    "ref-9bcb46e6453f",
+    "ref-1c5dcf5d6c7d",
+    "ref-34427a57356a",
+    "ref-ebccca460161",
+    "ref-8737cc2e59f3",
+    "ref-67bd81319388",
+    "ref-26b5a736674f",
+    "ref-ca99e1f0b916",
+    "ref-2e6f22a3dfd9",
+    "ref-7acedd81004f",
+    "ref-2172bdb4f21d",
+    "ref-553de903cc66",
+    "ref-e8a9cd71aa3e",
+    "ref-6e4df3fbb02d",
+    "ref-8f5cfd3800cc",
+    "ref-474ee3957fe2",
+    "ref-c32a99f34be6",
+    "ref-a027db14639a",
+    "ref-827807366e25",
+    "ref-b93baa7d33ff",
+    "ref-fc55473ac68e",
+    "ref-1e04001b4467",
+    "ref-411cb41c6674",
+    "ref-bf4bbdfa7298",
+    "ref-5a3d9263c939",
+    "ref-57c91dada9b3",
+    "ref-87c0edbc25d1",
+    "ref-fca88ad3b286",
+    "ref-acde7ed131b8",
+    "ref-3d31e76d025f",
+    "ref-91b71a537039",
+    "ref-9a53e3a7da57",
+    "ref-0e4cedd76e9f",
+    "ref-cf636862b253",
+    "ref-8ac5c6647407",
+    "ref-a746dee77361",
+    "ref-ae253f6af027",
+    "ref-fd3b51e1b7e4",
+    "ref-1409596372e6",
+    "ref-952d6336e2ab",
+    "ref-38c4da1363ba",
+    "ref-3da1cbb45741",
+    "ref-a7b39a9bed0d",
+    "ref-9186a5376618",
+    "ref-cd7d43b20c57",
+    "ref-eefa90da783c",
+    "ref-55004e79a5df",
+    "ref-6859ac82cb1f",
+    "ref-9a9fbef5adff",
+    "ref-311195963307",
+    "ref-d4e1a55fcd68",
+    "ref-329c421e2be3",
+    "ref-f8061c7fd364",
+    "ref-c25344656f4b",
+    "ref-1fe0b38b8bd4",
+    "ref-f630188737d9",
+    "ref-be356a2e5950",
+    "ref-4b58d8d06fd0",
+    "bi2023pangu",
+    "ref-7d7a3d7c18a4",
+    "ref-a6b1f113c7a2",
+    "ref-6209fe752401",
+    "ref-04bf569446bd",
+    "ref-8f38a55d062f",
+    "ref-4206df2f7f66",
+    "ref-4687f962e81b",
+    "ref-eec1ca07428f",
+    "ref-901824d2f01c",
+    "ref-169eb7d9162d",
+    "ref-65fbcf66d72e",
+    "ref-0888a13cda57",
+    "ref-3658c63d979d",
+    "ref-06a2e0cae55e",
+    "ref-37efd7ed5936",
+    "ref-f645caca5b51",
+    "ref-c9d97e6d2bb1",
+    "ref-c8d7251dea3d",
+    "ref-0dc2d1885cdd",
+    "ref-57cf158c1cd6",
+    "ref-f6f34aad3fb5",
+    "ref-73b41cf07af6",
+    "zittel2023tda",
+    "ref-79514bf020ca",
+    "ref-776ff733c417",
+    "ref-d3e30f1c17f6",
+    "ref-733f5862ffe3",
+    "ref-6f2dc7eddb80",
+    "ref-546ee1f47bcb",
+    "ref-4f2a12e5a1be",
+    "ref-b628bc5b5fe5",
+    "ref-feddb4b476d8",
+    "ref-c2269b7fca34",
+    "ref-2b84df4632b6",
+    "ref-9d6d7af57059",
+    "ref-f9464f0d7074",
+    "ref-4af2c4200d6c",
+    "ref-23d5526a3dc4",
+    "ref-13298243d8ee",
+    "ref-49e5502e5f24",
+    "ref-a71afd7dc3b1",
+    "ref-0391c4286c16",
+    "ref-1169e583356f",
+    "ref-8d258fe7c08a",
+    "ref-3889d232fa83",
+    "ref-332108f15baa",
+    "ref-0d7279973dd7",
+    "ref-fbd65c238fbf",
+    "ref-f7579096f261",
+    "ref-fe719d44aa67",
+    "ref-760119ae0716",
+    "ref-fd92ad0fc5fd",
+    "ref-4399dd1942ff",
+    "ref-35af4850121f",
+    "ref-793bb506695c",
+    "sha2024ensemble",
+    "ref-d10efcaf4ecf",
+    "ref-0c35374d89e7",
+    "ref-b3c2098307a8",
+    "ref-ce46cf84229c",
+    "ref-b627895a4e54",
+    "ref-ebfd7ff9e607",
+    "ref-936954d1528e",
+    "ref-ee92af4cbf77",
+    "ref-a94ec2b0ba21",
+    "ref-336933401946",
+    "ref-4c918c3f5f3b",
+    "ref-f69ecafd007a",
+    "ref-62eb3fd403b6",
+    "ref-000deb78440a",
+    "ref-517cc96e0665",
+    "ref-735a6231c8ad",
+    "ref-00e93d1e2e6a",
+    "ref-94e5745a77a1",
+    "ref-4fdfeae4d73b",
+    "ref-cbe15b1fe128",
+    "ref-c447159159f9",
+    "ref-dfc9875893a4",
+    "ref-6fc2c419a785",
+    "ref-b3ee0dc1d3b6",
+    "ref-034d85629f4d",
+    "ref-13e907e8a8fa",
+    "ref-428e9b6e37b9",
+    "ref-6a392aacf95b",
+    "ref-7c3edf08733e",
+    "ref-f6046a9906a4",
+    "ref-1a8a1915cfcb",
+    "icmla2025damage",
+    "ref-1fa6eaf95796",
+    "ref-9b124f6238f9",
+    "ref-646ddd0c116d",
+    "ref-388a0972a0d6",
+    "ref-2b9542dd385a",
+    "ref-bf2bc787b19e",
+    "ref-a962b9e596ac",
+    "ref-9f073a27047c",
+    "ref-53bc5f6eb5b0",
+    "ref-3e24a921dafb",
+    "ref-330b1a10e5d9",
+    "ref-e69ee9e16898",
+    "cui2026mrms",
+    "ref-3da97a470c4c",
+    "ref-07161f7ef93d",
+    "ref-b063bc71a599",
+    "ref-0caa9e5c0445",
+    "ref-d0f807792bf9",
+    "ref-cc324f6387ef",
+    "ref-6094465696fd",
+    "ref-bb060173a7e5",
+    "ref-8b08a2c3534a",
+    "ref-50d747df2d34",
+    "ref-85da50e9fc77",
+    "ref-c9ede2663d0d",
+    "ref-7235d52e6700",
+    "ref-5832bf22ea95",
+    "mccrone2026tda",
+    "ref-1828acd5e6ac",
+    "ref-881cbc2d57bd",
+    "ref-51cd017faf89",
+    "ref-d2a181a74020",
+    "ref-a8fd15b805f3",
+    "luo2026env",
+    "zhu2026tornado4d",
+    "tornado3d2025",
+    "iloilo2026",
+    "joplin2026winds",
+    "sun2026roof",
+    "xu2026warning",
+    "oklahoma2026actions",
+    "windhazard2025",
+    "coccomini2022",
+    "iknaningrum2025",
+    "yue2025",
+    "xu2024warning",
+    "buker2014",
+    "bystrai2012"
+  ],
+  "retired": [
+    {
+      "catalog_id": "ref-599025917783",
+      "doi": "10.5194/isprs-annals-x-4-w1-2022-429-2023",
+      "title": "IMPROVED TORNADO METHOD FOR GROUND POINT FILTERING FROM LIDAR POINT CLOUDS",
+      "previous_category": "sensing",
+      "reason": "Tornado is the name of a point cloud filter that fits vertical cones to terrain. It does not analyze a meteorological tornado.",
+      "source": "https://isprs-annals.copernicus.org/articles/X-4-W1-2022/429/2023/"
+    },
+    {
+      "catalog_id": "ref-ac7928467e8e",
+      "doi": "10.1057/s41599-017-0022-3",
+      "title": "On the elementals and their qualities in David Foster Wallace’s Derivative Sport in Tornado Alley",
+      "previous_category": "social",
+      "reason": "Literary analysis of an essay by David Foster Wallace. The article studies phenomenology without a tornado observation or impact analysis.",
+      "source": "https://www.nature.com/articles/s41599-017-0022-3"
+    }
+  ],
+  "recategorized": [
+    {
+      "catalog_id": "ref-000deb78440a",
+      "old": "social",
+      "new": "radar"
+    },
+    {
+      "catalog_id": "ref-0175ef316b4d",
+      "old": "forecast",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-06a2e0cae55e",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-06c559b20f91",
+      "old": "climatology",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-07161f7ef93d",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-0888a13cda57",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-0bcc1d3f299f",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-0c51ac0a7b01",
+      "old": "climatology",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-0d3f695bc085",
+      "old": "social",
+      "new": "ml"
+    },
+    {
+      "catalog_id": "ref-0d7279973dd7",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-0e1cf4d1a953",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-100a58ee1afe",
+      "old": "impacts",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-1169e583356f",
+      "old": "forecast",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-14bf9406a9c7",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-1630f1f5b606",
+      "old": "social",
+      "new": "evaluation"
+    },
+    {
+      "catalog_id": "ref-1aaf2b971c51",
+      "old": "forecast",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-1b89b8b35c0f",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-1d316f99fb06",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-1d64e3e374bf",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-1d9166e41cea",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-1e04001b4467",
+      "old": "social",
+      "new": "radar"
+    },
+    {
+      "catalog_id": "ref-2172bdb4f21d",
+      "old": "forecast",
+      "new": "data"
+    },
+    {
+      "catalog_id": "ref-2396061d186a",
+      "old": "social",
+      "new": "impacts"
+    },
+    {
+      "catalog_id": "ref-24b97927deb9",
+      "old": "social",
+      "new": "forecast"
+    },
+    {
+      "catalog_id": "ref-2773f38e0cda",
+      "old": "social",
+      "new": "impacts"
+    },
+    {
+      "catalog_id": "ref-27cb53edbd76",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-27db54f6de40",
+      "old": "social",
+      "new": "evaluation"
+    },
+    {
+      "catalog_id": "ref-330b1a10e5d9",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-3658c63d979d",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-374c410e8e32",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-3c0507f309c7",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-4206df2f7f66",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-42ef1c4a9f4b",
+      "old": "social",
+      "new": "ml"
+    },
+    {
+      "catalog_id": "ref-4399dd1942ff",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-4b53560ff4ed",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-51cd017faf89",
+      "old": "social",
+      "new": "forecast"
+    },
+    {
+      "catalog_id": "ref-51f008eca285",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-52f30b76c9cc",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-58c6c239eb19",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-5ea34c40ba77",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-600d8548c65f",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-6209fe752401",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-6323bd148117",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-6d251b023388",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-6ef64a7648ba",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-6fc2c419a785",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-77eddba5881a",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-7c3edf08733e",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-7eada5add0f9",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-7f0604856723",
+      "old": "social",
+      "new": "forecast"
+    },
+    {
+      "catalog_id": "ref-8a5bfcf437ae",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-8ac5c6647407",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-9186a5376618",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-91b71a537039",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-91bd8e22e610",
+      "old": "social",
+      "new": "forecast"
+    },
+    {
+      "catalog_id": "ref-94e5745a77a1",
+      "old": "social",
+      "new": "impacts"
+    },
+    {
+      "catalog_id": "ref-9b57cdbe4df3",
+      "old": "social",
+      "new": "impacts"
+    },
+    {
+      "catalog_id": "ref-9f91977d335e",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-a5a34ea7eac2",
+      "old": "foundations",
+      "new": "impacts"
+    },
+    {
+      "catalog_id": "ref-a5ddda0be679",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-a66e1196a88f",
+      "old": "foundations",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-a6b1f113c7a2",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-a8fd15b805f3",
+      "old": "social",
+      "new": "radar"
+    },
+    {
+      "catalog_id": "ref-ad42577eee9a",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-b063bc71a599",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-b08b258d42fd",
+      "old": "climatology",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-b3c2098307a8",
+      "old": "social",
+      "new": "radar"
+    },
+    {
+      "catalog_id": "ref-b8f9c0cbe1b3",
+      "old": "impacts",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-bbabb5366d20",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-beabc5e63446",
+      "old": "social",
+      "new": "forecast"
+    },
+    {
+      "catalog_id": "ref-bed3b0214205",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-bf4bbdfa7298",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-c019a01d10c9",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-c3acf371b71a",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-cc25efc1a209",
+      "old": "forecast",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-cc324f6387ef",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-cd7d43b20c57",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-cf636862b253",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-d0f807792bf9",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-d477b15ce33e",
+      "old": "forecast",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-d6a5a1f0824f",
+      "old": "social",
+      "new": "forecast"
+    },
+    {
+      "catalog_id": "ref-e0cd324e00ab",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-e223da22364d",
+      "old": "impacts",
+      "new": "social"
+    },
+    {
+      "catalog_id": "ref-e489a9b76e4c",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-e69ee9e16898",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-f90a58503c81",
+      "old": "social",
+      "new": "engineering"
+    },
+    {
+      "catalog_id": "ref-fa145e8556bf",
+      "old": "social",
+      "new": "impacts"
+    },
+    {
+      "catalog_id": "ref-fc6fb292a7a7",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-fcb04f3ba728",
+      "old": "social",
+      "new": "foundations"
+    },
+    {
+      "catalog_id": "ref-fd92ad0fc5fd",
+      "old": "social",
+      "new": "climatology"
+    },
+    {
+      "catalog_id": "ref-ff62ea406744",
+      "old": "social",
+      "new": "climatology"
+    }
+  ],
+  "updated_code_ids": [
+    "ref-00e93d1e2e6a",
+    "ref-329c421e2be3",
+    "ref-e489a9b76e4c",
+    "flora2026",
+    "bor2026",
+    "ref-68d1ca0f7c2b",
+    "ref-c912793810a9",
+    "ref-a962b9e596ac",
+    "ref-c9ede2663d0d",
+    "ref-fbd65c238fbf",
+    "ref-10c7b48a7af2",
+    "ref-45ece6a7ff26",
+    "ref-82e9330ea851",
+    "ref-ad7a0d7da255",
+    "ref-f6f34aad3fb5",
+    "ref-1fd3aabf85d6",
+    "ref-a942856cf727",
+    "ref-8e6170a88e83",
+    "ref-07161f7ef93d",
+    "ref-1fa6eaf95796",
+    "ref-fdd46d8c8cf4",
+    "ref-b3c2098307a8",
+    "lagerquist2020",
+    "ref-13298243d8ee",
+    "ref-e77f91cbfda5",
+    "ref-0175ef316b4d",
+    "ref-cc25efc1a209",
+    "ref-b54e33cd168a",
+    "ref-c51153aba71b",
+    "ref-c42e88977b27",
+    "ref-67e2bf85a5cd",
+    "ref-c9d97e6d2bb1",
+    "ref-6094465696fd",
+    "ref-53bc5f6eb5b0",
+    "ref-8edfaf27a0cc",
+    "ref-bccf80fc855f",
+    "ref-921a6a7c01b0",
+    "ref-3e24a921dafb",
+    "ref-c8d7251dea3d"
+  ],
+  "open_copy_sources": {
+    "matched_europe_pmc_records_by_doi_and_title": 34,
+    "matching_zenodo_landings": 20,
+    "repositories": "NOAA, arXiv, OSTI, university archives, Zenodo, publishers, author sites and open manuscript servers. Public links may lead to preprints or accepted manuscripts."
+  },
+  "screening": {
+    "candidates": 1742,
+    "decisions": {
+      "added": 1021,
+      "companion": 34,
+      "excluded": 624,
+      "version": 63
+    },
+    "manifest": "2026-12-26-r2-screen.csv",
+    "input": "2026-12-26-screen.csv",
+    "input_selection": "deferred",
+    "input_sha256_lf": "77a4f00af200e03f1ea73b9fba11c0cc82d9737149cbaa6b3fab0b71a49449e1",
+    "outside_queue": {
+      "withheld": 75
+    },
+    "initial_reasons": {
+      "author missing": 315,
+      "previous pending": 81,
+      "venue review": 343,
+      "needs review": 468,
+      "ambiguous title": 152,
+      "short": 55,
+      "no scholarly venue or identifier": 216,
+      "topic / genre": 11,
+      "topic, genre or version requires review": 24,
+      "thesis review": 73,
+      "topic": 1,
+      "missing or corrupt citation fields": 2,
+      "date": 1
+    },
+    "excluded_reasons": {
+      "Review or notice of a book, film or other publication rather than original tornado research.": 44,
+      "News, popular reporting or editorial item without an identifiable tornado study, technical discussion or primary event account.": 129,
+      "The Weather issue index lists the roll cloud as an inside back cover picture. No separate study or tornado observation.": 1,
+      "Single-page encyclopedia term with no identifiable analysis, event, byline or method. Kept in the screening ledger as a reference entry.": 1,
+      "Dictionary entry or isolated definition rather than a study.": 11,
+      "Term denotes something other than meteorological tornadoes, or a vortex application without a tornado research question.": 340,
+      "Literary, artistic or personal narrative without identifiable tornado research or a primary meteorological observation.": 82,
+      "Short general weather handbook entry. No distinct analysis or event identified.": 1,
+      "Forum heading on the page of separately indexed contributions. Retain the individual letters.": 1,
+      "Chemistry teaching/editorial item without a documented atmospheric tornado study.": 1,
+      "No identifiable meteorological evidence in the record for the proposed causal link or prevention measure.": 1,
+      "A one-page definition of a waterspout in The Adriatic Sea Encyclopedia. No separate study or specific event.": 1,
+      "Research funding campaign rather than a published result.": 1,
+      "Institutional web feature, outside the publication and technical report series.": 1,
+      "A framework amendment proposing intervention without identifiable atmospheric observations, experiment or benchmark.": 1,
+      "Prior-art disclosure of a proposed intervention, no evaluation of a tornado event or model.": 1,
+      "Public reference guide rather than a study or documented event report.": 1,
+      "Proposed storm-control treatise. No traceable tornado test, event analysis or validated data in the record.": 1,
+      "General list of hazards. Repository description discusses tropical cyclones without identifiable tornado analysis.": 1,
+      "Speculative cross-domain framework. No identifiable atmospheric dataset, tornado experiment or observational evaluation.": 1,
+      "Dataset only. The China event archive is listed separately in RESOURCES.md.": 1,
+      "Framework module. No traceable tornado evaluation or scientific publication could be established from this record.": 1,
+      "Standalone photograph without a separate research publication.": 1
+    }
+  },
+  "metadata": {
+    "crossref": 1598,
+    "openalex": 1700,
+    "datacite": 73,
+    "handle_targets": 1739,
+    "added_handle_targets": 1018,
+    "added_without_confirmed_byline": 193,
+    "added_with_abstract_or_repository_description": 467,
+    "new_entries_with_shared_title": 109,
+    "added_with_doi": 1018
+  },
+  "access_exceptions": [
+    {
+      "candidate": "10.24235/afd4d052",
+      "catalog_id": "ref-c9b0fd697f46",
+      "url": "https://journal1.uinssc.ac.id/index.php/edueksos/article/view/25310",
+      "note": "Supplied DOI did not resolve. Preserve the indexed identifier and use a journal, university or indexed record."
+    },
+    {
+      "candidate": "10.3785/kohesi.v3i4.3230",
+      "catalog_id": "ref-997d193b67dd",
+      "url": "https://jurnalcib.com/index.php/kohesi/article/view/3230",
+      "note": "Supplied DOI did not resolve. Preserve the indexed identifier and use a journal, university or indexed record."
+    },
+    {
+      "candidate": "10.3878/j.issn.1006-9585.2014.14127",
+      "catalog_id": "ref-b237f6d57769",
+      "url": "https://lmswe.nju.edu.cn/kxyj/lw/2015/index.html",
+      "note": "Supplied DOI did not resolve. Preserve the indexed identifier and use a journal, university or indexed record."
+    },
+    {
+      "candidate": "10.6028/nist.nwirp.001",
+      "catalog_id": "ref-f7a56646eec7",
+      "url": "https://api.crossref.org/works/10.6028/nist.nwirp.001",
+      "note": "The registered NIST file was unavailable. The Crossref metadata record is provided instead."
+    },
+    {
+      "candidate": "10.6028/nist.nwirp.2",
+      "catalog_id": "ref-d31dd5e2a4ec",
+      "url": "https://api.crossref.org/works/10.6028/nist.nwirp.2",
+      "note": "The registered NIST file was unavailable. The Crossref metadata record is provided instead."
+    },
+    {
+      "candidate": "10.6028/nwirp.1",
+      "catalog_id": "ref-f7a56646eec7",
+      "url": "https://api.crossref.org/works/10.6028/nwirp.1",
+      "note": "The registered NIST file was unavailable. The Crossref metadata record is provided instead."
+    }
+  ],
+  "open_pdfs": {
+    "check": "DOI with title check, verified version, or institutional / author source. Opening bytes matched a PDF. Access can change. No full text is distributed.",
+    "added": 230,
+    "previous": 481,
+    "total": 711
+  },
+  "repository_search": {
+    "queries": 189,
+    "unique_public_repositories_returned": 2013,
+    "github_paper_links": 73,
+    "github_distinct_owner_repo": 68,
+    "new_github_distinct_owner_repo": 24,
+    "github_materials_only": 9,
+    "materials_links": 10,
+    "archival_code_links_added": 9,
+    "added_paper_code_links": 1,
+    "existing_records_new_code_links": 38,
+    "code_hosts": {
+      "github.com": 73,
+      "doi.org": 7,
+      "www.datacommons.psu.edu": 3,
+      "gitlab.inria.fr": 1
+    }
+  },
+  "software_archives": {
+    "provider": "DataCite",
+    "queries": [
+      {
+        "term": "titles.title:(\"radar\" AND \"storm\") AND types.resourceTypeGeneral:Software",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado detection\") AND types.resourceTypeGeneral:Software",
+        "hits": 2,
+        "retrieved": 2
+      },
+      {
+        "term": "titles.title:(\"tornado prediction\") AND types.resourceTypeGeneral:Software",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"code\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 6,
+        "retrieved": 6
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"detection\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 1,
+        "retrieved": 1
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"intensity\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"population\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"risk\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"season\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"simulation\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 1,
+        "retrieved": 1
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND \"vortex\") AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 1,
+        "retrieved": 1
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND climatology) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND damage) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 1,
+        "retrieved": 1
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND forecast*) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 2,
+        "retrieved": 2
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND learning) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 2,
+        "retrieved": 2
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND model*) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 7,
+        "retrieved": 7
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND radar) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 1,
+        "retrieved": 1
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND storm) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND survey) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND track*) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND warning) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 2,
+        "retrieved": 2
+      },
+      {
+        "term": "titles.title:(\"tornado\" AND wind) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(\"tornadoes\") AND types.resourceTypeGeneral:Software",
+        "hits": 4,
+        "retrieved": 4
+      },
+      {
+        "term": "titles.title:(mesocyclone*) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 3,
+        "retrieved": 3
+      },
+      {
+        "term": "titles.title:(mesocyclone*) AND types.resourceTypeGeneral:Software",
+        "hits": 4,
+        "retrieved": 4
+      },
+      {
+        "term": "titles.title:(supercell*) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 27,
+        "retrieved": 27
+      },
+      {
+        "term": "titles.title:(supercell*) AND types.resourceTypeGeneral:Software",
+        "hits": 48,
+        "retrieved": 48
+      },
+      {
+        "term": "titles.title:(tornadic) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 3,
+        "retrieved": 3
+      },
+      {
+        "term": "titles.title:(tornadic) AND types.resourceTypeGeneral:Software",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(tornado*) AND types.resourceTypeGeneral:Software",
+        "hits": 57,
+        "retrieved": 57
+      },
+      {
+        "term": "titles.title:(tornadoes) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 10,
+        "retrieved": 10
+      },
+      {
+        "term": "titles.title:(tornadogenesis) AND (\"github.com\" OR \"gitlab.com\" OR \"source code\" OR \"analysis code\")",
+        "hits": 0,
+        "retrieved": 0
+      },
+      {
+        "term": "titles.title:(tornadogenesis) AND types.resourceTypeGeneral:Software",
+        "hits": 2,
+        "retrieved": 2
+      },
+      {
+        "term": "titles.title:(waterspout*) AND types.resourceTypeGeneral:Software",
+        "hits": 0,
+        "retrieved": 0
+      }
+    ],
+    "distinct_records": 145,
+    "scope": "Software and data deposits used only to link sources to catalog records. No extra paper records inferred."
+  },
+  "pdf_link_check": {
+    "recent_pdf_scan_outputs": 346,
+    "additional_document_checks": 182,
+    "earlier_pdf_first_page_checks": 153,
+    "note": "Automated URL and excerpt checks on accessible candidate PDFs. Counts include supplementary files and attempts with no readable text. Not full-text reviews."
+  },
+  "notes": [
+    "Older category errors include false matches on mental in environmental and experimental. Changes are recorded by identifier. Two earlier nonmeteorological homonyms have been retired separately from the 1,742 decisions.",
+    "Closed review of the exact deferred set. The separate withheld set is unchanged. No external identifier was promoted to an extra row.",
+    "All candidate titles and available source details were screened. Targeted abstracts, repository descriptions, publisher pages, issue tables, version relations and author pages informed the decisions. Abstract availability is not a full-text reading count.",
+    "Journal includes separately indexed observations, reports, letters and technical communications. A repository deposit does not certify peer review. Versions and companions are attached as sources.",
+    "A DOI registration or an OpenAlex entry is not a full-text availability check. Technical analogues and visual simulations are marked context.",
+    "GitHub searches used up to 100 items per query. Code, research materials and additional sources are counted separately. Directory links may share a repository. Some releases provide only access scripts or parameter files. Scripts and models were not executed."
+  ],
+  "unavailable_code": [
+    {
+      "catalog_id": "erickson2026",
+      "url": "https://github.com/erickson-wx/TorU",
+      "evidence": "https://arxiv.org/pdf/2609.35675",
+      "check": "Author-cited link returned HTTP 404 at review. Not included in the code count."
+    }
+  ],
+  "code_checks": [
+    {
+      "catalog_id": "diaz2018",
+      "url": "https://github.com/jdiaz4302/tornadoesr",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The authors provide the damage-analysis workflow and revisions."
+    },
+    {
+      "catalog_id": "flora2021",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-severe",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The NSSL product repository cites the study. The current pipeline may differ from the research configuration."
+    },
+    {
+      "catalog_id": "weatherqa2024",
+      "url": "https://github.com/chengqianma/WeatherQA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "cintineo2024",
+      "url": "https://github.com/jlc248/ProbSevere_v3_paper_2024",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The author supplies training and evaluation scripts for models similar to ProbSevere v3. Operational deployment files may differ."
+    },
+    {
+      "catalog_id": "tornet2025",
+      "url": "https://github.com/mit-ll/tornet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "tordet2025",
+      "url": "https://github.com/Tornado-AI/TorDet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "wofscast2025",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-cast",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "agentcaster2025",
+      "url": "https://github.com/agentcaster/agentcaster",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "radarqa2025",
+      "url": "https://github.com/hexmSeeU/RadarQA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "umeike2026",
+      "url": "https://github.com/crumeike/ASTRA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherr12026",
+      "url": "https://github.com/Marcowky/Weather-R1",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "dgmr2021",
+      "url": "https://github.com/google-deepmind/deepmind-research/tree/master/nowcasting",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The project moved to the google-deepmind organization."
+    },
+    {
+      "catalog_id": "nowcastnet2023",
+      "url": "https://doi.org/10.24433/CO.0832447.v1",
+      "checked_on": "2026-09-29",
+      "check": "carried forward from earlier release"
+    },
+    {
+      "catalog_id": "climax2023",
+      "url": "https://github.com/microsoft/ClimaX",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherbench2020",
+      "url": "https://github.com/pangeo-data/WeatherBench",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherbench22024",
+      "url": "https://github.com/google-research/weatherbench2",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "graphcast2023",
+      "url": "https://github.com/google-deepmind/weathernext",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The original GraphCast repository now redirects to WeatherNext, which includes GraphCast."
+    },
+    {
+      "catalog_id": "aurora2025",
+      "url": "https://github.com/microsoft/aurora",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "hrrrcast2026",
+      "url": "https://github.com/NOAA-GSL/HRRRCast-live",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "sessa2025",
+      "url": "https://github.com/michaelsessa/Machine_Learning_tor_int",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The release contains example model and pipeline notebooks. It covers only part of the study."
+    },
+    {
+      "catalog_id": "tornadonet2026",
+      "url": "https://github.com/crumeike/TORAL",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The original TornadoNet repository redirects to TORAL. The identifier and local reading-list key are unchanged."
+    },
+    {
+      "catalog_id": "shakya2026",
+      "url": "https://github.com/Mamunahmed33/From-Pixels-to-Semantic",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "robinson2026haste",
+      "url": "https://github.com/microsoft/haste",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "ref-b637a8a31094",
+      "url": "https://github.com/jelsner/cape-shear",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Outbreak-level analysis using instability and wind shear."
+    },
+    {
+      "catalog_id": "ref-db1ceffd966e",
+      "url": "https://github.com/Matt0604/Kmeans",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "This repository covers weather-regime clustering, only one step of the full study."
+    },
+    {
+      "catalog_id": "ref-6f37b75fe58c",
+      "url": "https://github.com/SeanErnst/Relative-Risk-Calculation-Code",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Code for calculating relative risk from historical report data."
+    },
+    {
+      "catalog_id": "ref-a45f27c89ac4",
+      "url": "https://github.com/EWolffWX/BAMS_TORE",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Contains tornado emergency analysis data and an example plotting notebook."
+    },
+    {
+      "catalog_id": "ref-85ea1b95b91a",
+      "url": "https://github.com/Tornado-AI/TorViNet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "ref-397ca7f928c0",
+      "url": "https://github.com/tjagger/CountyTornado",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "County-level statistical climatology analysis in R."
+    },
+    {
+      "catalog_id": "ref-81a52bec8b6e",
+      "url": "https://github.com/jelsner/Roughness",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Updated R Markdown analysis of terrain roughness. Check for differences from the paper."
+    },
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/tor-pwr-up",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R analysis of historical tornado power. The companion get_NARR project is linked in the sources."
+    },
+    {
+      "catalog_id": "ref-c656d5eda164",
+      "url": "https://github.com/tfricker/Tornado-Casualty-Rates",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R Markdown analysis for tornado casualty rates."
+    },
+    {
+      "catalog_id": "ref-f85ae6b4fc12",
+      "url": "https://github.com/tfricker/Tornado-level-socioeconomic-and-demographic-estimates",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R Markdown and spatial inputs for tornado-level demographic estimates."
+    },
+    {
+      "catalog_id": "ref-11772017473e",
+      "url": "https://github.com/ZhiangChen/tornado_ML",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Research code includes classification, segmentation and postprocessing components."
+    },
+    {
+      "catalog_id": "ref-f1e83c2b1ef6",
+      "url": "https://github.com/mwilson14/StormMotionDeltas",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Storm-motion analysis code for the concurrent-supercell comparison."
+    },
+    {
+      "catalog_id": "bi2023pangu",
+      "url": "https://github.com/198808xc/Pangu-Weather",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The official repository distributes inference code, model links and pseudocode. Check the training and usage limitations."
+    },
+    {
+      "catalog_id": "ref-65fbcf66d72e",
+      "url": "https://github.com/zschroder/HistoricalTornadoes",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Includes data cleaning, historical climatology and clustering analysis in R."
+    },
+    {
+      "catalog_id": "ref-c63b1915a21b",
+      "url": "https://github.com/seangrogan-researchprojects/2023-TornadoDynamRouting-GeneratedCases",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The main link covers simulated cases. The companion repository for historical cases is in the sources."
+    },
+    {
+      "catalog_id": "sha2024ensemble",
+      "url": "https://github.com/yingkaisha/AIES_23_0094",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The research repository covers the ensemble and severe-weather postprocessing study."
+    },
+    {
+      "catalog_id": "ref-98abe7b1a54e",
+      "url": "https://github.com/Matt0604/TornadoTrends",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Analysis of regional and seasonal trends."
+    },
+    {
+      "catalog_id": "ref-46b239b4b5aa",
+      "url": "https://github.com/Songningw99/EICPDD-info",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The supplement contains modified WRF source files, namelists and case lists. A complete executable environment is still needed."
+    },
+    {
+      "catalog_id": "martz2026wofs",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Use the paper-specific martz_latest branch identified by the NSSL project README."
+    },
+    {
+      "catalog_id": "ref-881cbc2d57bd",
+      "url": "https://github.com/bobleegogogo/ProbGLC",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "ProbGLC includes geolocation notebooks and dataset instructions."
+    },
+    {
+      "catalog_id": "luo2026env",
+      "url": "https://github.com/Mixtures-0218/Examine-ML-based-Models-Tornadic-Environment-Prediction-Performance",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Evaluation scripts are also archived at Zenodo. The global models have their own distribution terms."
+    },
+    {
+      "catalog_id": "coccomini2022",
+      "url": "https://github.com/davide-coccomini/Predicting-Tornadoes-days-ahead-with-Machine-Learning",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The authors provide code linked to their multi-day study."
+    },
+    {
+      "catalog_id": "ref-00e93d1e2e6a",
+      "url": "https://github.com/Canadian-Severe-Storms-Laboratory/Treefall_Pattern_Analysis",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/mwre/153/10/MWR-D-24-0249.1.xml",
+      "release_scope": "The paper links the ArcGIS Pro add-in and source code for evaluating forest tornadoes from treefall patterns."
+    },
+    {
+      "catalog_id": "ref-329c421e2be3",
+      "url": "https://github.com/zschroder/tornenvir_climate",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://eartharxiv.org/repository/object/2478/download/6055/",
+      "release_scope": "The manuscript cites this repository for model inputs. It also contains R Markdown analysis files. The exact version used in publication has not been established."
+    },
+    {
+      "catalog_id": "ref-e489a9b76e4c",
+      "url": "https://github.com/jelsner/tor-clusters",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://eartharxiv.org/repository/object/1141/download/2559/",
+      "release_scope": "The authors provide R Markdown, tornado records and model inputs for the analysis and figures on power dissipation in large outbreaks."
+    },
+    {
+      "catalog_id": "flora2026",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-w2w",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://arxiv.org/pdf/2603.20250",
+      "release_scope": "The authors link this training code for the WoFS-ML-Severe watch-to-warning guidance. Check target definitions before deriving tornado-specific lead times."
+    },
+    {
+      "catalog_id": "bor2026",
+      "url": "https://github.com/denniesbor/mhtran",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://arxiv.org/pdf/2605.23053",
+      "release_scope": "Multi-hazard exposure and risk model for the US transmission network. Includes preprocessing, model configuration and figure scripts."
+    },
+    {
+      "catalog_id": "ref-68d1ca0f7c2b",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/atd-wx-scripts",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75519/noaa_75519_DS1.pdf",
+      "release_scope": "NSSL Advanced Technology Demonstrator phased-array data analysis. See the alford-grl-qlcs directory for this paper."
+    },
+    {
+      "catalog_id": "ref-c912793810a9",
+      "url": "https://github.com/mehdi-ansari/Two_Stage_Robust_Tornado_Problem",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://arxiv.org/pdf/2309.00782",
+      "release_scope": "Two-stage robust optimization implementation, data and comparison tables."
+    },
+    {
+      "catalog_id": "ref-a962b9e596ac",
+      "url": "https://github.com/tuan-tran-24/tornadoNET",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.17603/ds2-fzhk-0j35",
+      "release_scope": "TornadoNET workflow for street-view housing recovery assessment. The project includes GIS tools, model notebooks and checkpoint files."
+    },
+    {
+      "catalog_id": "ref-c9ede2663d0d",
+      "url": "https://github.com/kuiper2000/tornado_forecast_2022",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.5281/zenodo.6999423",
+      "release_scope": "Notebook and download script for the postprocessed data cited in the paper (Zenodo v1.0.1). This link covers data access only."
+    },
+    {
+      "catalog_id": "ref-fbd65c238fbf",
+      "url": "https://github.com/Canadian-Severe-Storms-Laboratory/Tree_Tagger_ArcGIS_Add_On",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/aies-d-23-0062.1",
+      "release_scope": "Tree detection and orientation tools for ArcGIS. The project links to the journal article."
+    },
+    {
+      "catalog_id": "ref-10c7b48a7af2",
+      "url": "https://github.com/arread/2025-repeated-disaster-economic-valuation",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1007/s11111-025-00502-w",
+      "release_scope": "Analysis scripts for the housing valuation and repeated tornado exposure study."
+    },
+    {
+      "catalog_id": "ref-45ece6a7ff26",
+      "url": "https://github.com/joda80/vortex_waves",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-20-0426.1",
+      "release_scope": "Python routines for the dispersion relations in the review."
+    },
+    {
+      "catalog_id": "ref-82e9330ea851",
+      "url": "https://github.com/Matt0604/Springtime-Prediction-Manuscript",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.5194/wcd-7-1349-2026",
+      "release_scope": "Seasonal prediction notebooks, cross-validation and error analysis."
+    },
+    {
+      "catalog_id": "ref-ad7a0d7da255",
+      "url": "https://github.com/tfricker/Unusually-Devastating-Tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1080/24694452.2019.1638753",
+      "release_scope": "R Markdown analysis and figures for the study of unusually devastating tornadoes."
+    },
+    {
+      "catalog_id": "ref-f6f34aad3fb5",
+      "url": "https://github.com/AlUgarov/Benefits_ProbWarnings",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/wcas-d-22-0139.1",
+      "release_scope": "Analysis code and anonymized inputs for the probabilistic warning study."
+    },
+    {
+      "catalog_id": "ref-1fd3aabf85d6",
+      "url": "https://github.com/mariajmolina/wrf-sst-sensitivity",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/waf-d-19-0240.1",
+      "release_scope": "WRF sensitivity analysis and diagnostic notebooks for the winter outbreak study."
+    },
+    {
+      "catalog_id": "ref-a942856cf727",
+      "url": "https://github.com/mariajmolina/GRL_enso_annualtor",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1029/2018gl077482",
+      "release_scope": "Python analysis and plotting scripts for ENSO and the annual tornado cycle."
+    },
+    {
+      "catalog_id": "ref-8e6170a88e83",
+      "url": "https://github.com/usnistgov/ARC-Tornado",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1080/23789689.2025.2597164",
+      "release_scope": "NIST model files and a notebook for tornado resilience optimization."
+    },
+    {
+      "catalog_id": "ref-07161f7ef93d",
+      "url": "https://github.com/msiers2/Code_For_ZDRColumn_Paper",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://hammer.purdue.edu/articles/thesis/Effects_of_Multi-Moment_Microphysics_on_Tornado_Production_and_Z_sub_DR_sub_Column_Behavior_in_Ensemble_Simulations_of_Supercells/32117680",
+      "release_scope": "Scripts for figures from the microphysics and ZDR column study. These do not reproduce all ensemble runs."
+    },
+    {
+      "catalog_id": "ref-1fa6eaf95796",
+      "url": "https://github.com/joshuaostaszewski/PERiLS_SN",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-24-0166.1",
+      "release_scope": "PERiLS StickNet and cold-pool analysis notebooks."
+    },
+    {
+      "catalog_id": "ref-fdd46d8c8cf4",
+      "url": "https://github.com/jelsner/EF-dist",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/apme/58/12/jamc-d-19-0178.1.xml",
+      "release_scope": "R Markdown analysis for the cumulative logistic rating model."
+    },
+    {
+      "catalog_id": "ref-b3c2098307a8",
+      "url": "https://github.com/mdflournoy/supercell-environment-analysis",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/mwre/aop/MWR-D-23-0199.1/MWR-D-23-0199.1.xml",
+      "release_scope": "Mesocyclone and merger analysis notebook with storm data."
+    },
+    {
+      "catalog_id": "lagerquist2020",
+      "url": "https://github.com/thunderhoser/GewitterGefahr",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://mcgovern-fagg.org/idea_html/theses/lagerquist_phd/index.html",
+      "release_scope": "Author-linked storm-centered library listed with the paper on the dissertation page. Exact paper configuration and trained weights were not verified."
+    },
+    {
+      "catalog_id": "ref-13298243d8ee",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/a%20tale%20of%20two%20hazards%20studying%20broadcast%20meteorologist%20communication%20of%20simultaneous%20tornado%20and%20flash%20flood%20torff%20events",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-e77f91cbfda5",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/an%20analysis%20of%20tornado%20warning%20reception%20and%20response%20across%20time%20leveraging%20respondents%20confidence%20and%20a%20nocturnal%20tornado%20climatology",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-0175ef316b4d",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/exploring%20community%20differences%20in%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-cc25efc1a209",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/measuring%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-b54e33cd168a",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/the%20impact%20of%20hours%20of%20advance%20notice%20on%20protective%20action%20in%20response%20to%20tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-c51153aba71b",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/thinking%20outside%20the%20polygon",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-c42e88977b27",
+      "url": "https://gitlab.inria.fr/geomerix/public/twisterforge",
+      "checked_on": "2026-12-26",
+      "check": "Link on the first author’s project page. GitLab tree not verified.",
+      "evidence": "https://jiongchen.github.io/",
+      "release_scope": "The author project page links to this GitLab repository for the animation method. Source tree access was not independently verified."
+    },
+    {
+      "catalog_id": "ref-67e2bf85a5cd",
+      "url": "https://doi.org/10.6084/m9.figshare.31223566",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://api.figshare.com/v2/articles/31223566",
+      "release_scope": "R data analysis and figure scripts for the Romanian tornado climatology. The archived title uses the earlier manuscript year."
+    },
+    {
+      "catalog_id": "ref-c9d97e6d2bb1",
+      "url": "https://doi.org/10.5281/zenodo.7668281",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/7668281",
+      "release_scope": "Analysis scripts for the surface vorticity study. Zenodo links the article DOI and the separate simulation data."
+    },
+    {
+      "catalog_id": "ref-6094465696fd",
+      "url": "https://doi.org/10.5281/zenodo.21711035",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/21711035",
+      "release_scope": "Author archive of data and analysis code for the cyclone track regimes thesis."
+    },
+    {
+      "catalog_id": "ref-53bc5f6eb5b0",
+      "url": "https://doi.org/10.5281/zenodo.22733029",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/22733029",
+      "release_scope": "Version 2 includes figure scripts, processed soundings, self-organizing map checkpoints and feature selection results."
+    },
+    {
+      "catalog_id": "ref-8edfaf27a0cc",
+      "url": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6473",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description",
+      "evidence": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6473",
+      "release_scope": "Penn State Data Commons deposit with simulated supercell output and axisymmetric analysis code."
+    },
+    {
+      "catalog_id": "ref-bccf80fc855f",
+      "url": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6233",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description",
+      "evidence": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6233",
+      "release_scope": "Penn State Data Commons archive for the 26 May 2010 Colorado VORTEX2 analysis. The archive description cites this article."
+    },
+    {
+      "catalog_id": "ref-921a6a7c01b0",
+      "url": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description",
+      "evidence": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249",
+      "release_scope": "Penn State Data Commons deposit of CM1 simulations and Python scripts for automated warnings on simulated storms."
+    },
+    {
+      "catalog_id": "ref-3e24a921dafb",
+      "url": "https://doi.org/10.5281/zenodo.17162521",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/17162521",
+      "release_scope": "Fortran software for radar objective analysis, wind synthesis and Lagrangian diagnostics."
+    },
+    {
+      "catalog_id": "ref-c8d7251dea3d",
+      "url": "https://doi.org/10.5281/zenodo.7268931",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/7268931",
+      "release_scope": "Version 1 deposit of CM1 source, sounding and namelist inputs, and model-output averaging software."
+    }
+  ],
+  "materials_checks": [
+    {
+      "catalog_id": "maas2024",
+      "url": "https://github.com/malcolmmaas/tornadoarchive-pub",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/69259",
+      "release_scope": "Companion tornado archive data excluding ESWD records."
+    },
+    {
+      "catalog_id": "ref-4f2a12e5a1be",
+      "url": "https://github.com/Janfisch/FischerDahl2022",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/mwre/151/1/MWR-D-22-0026.1.xml",
+      "release_scope": "Case list, animations and simulation namelists. The current public tree did not establish an analysis-code release."
+    },
+    {
+      "catalog_id": "ref-9d6d7af57059",
+      "url": "https://github.com/abkenyon/HutsonWeiss2022",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-22-0288.1",
+      "release_scope": "Soundings and CM1 namelists for the ensemble experiments."
+    },
+    {
+      "catalog_id": "ref-ece8ce2054bc",
+      "url": "https://github.com/jelsner/SeasonalPrediction",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1371/journal.pone.0166895",
+      "release_scope": "Data and geographic files for the statistical climatology study."
+    },
+    {
+      "catalog_id": "ref-7acedd81004f",
+      "url": "https://github.com/kevingray92/The_Impact_of_Midlevel_Shear_Orientation_namelists_soundings",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-21-0085.1",
+      "release_scope": "Input soundings and namelists for the shear orientation simulations."
+    },
+    {
+      "catalog_id": "ref-8d258fe7c08a",
+      "url": "https://github.com/varunvenkatagiri11/published-research",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.47611/jsrhs.v13i1.5953",
+      "release_scope": "Repository copy of the paper. No code present at review."
+    },
+    {
+      "catalog_id": "ref-f952818d0a4a",
+      "url": "https://github.com/CSUtornado/Experimental-data",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1016/j.awe.2025.100038",
+      "release_scope": "Spreadsheets of measured vortex velocities."
+    },
+    {
+      "catalog_id": "ref-442e5dba2008",
+      "url": "https://github.com/DataScientist248/Master-s-Thesis---Time-Series-Forecasting-and-Data-Mining-of-Tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.17760/d20239505",
+      "release_scope": "The author project describes the thesis objectives. Only the README was visible at review."
+    },
+    {
+      "catalog_id": "ref-f6046a9906a4",
+      "url": "https://github.com/tfricker/KULM-Tornado-Climatology",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/jamc-d-24-0184.1",
+      "release_scope": "The paper points here for figure code. The public tree contained a README and .gitignore only at review."
+    },
+    {
+      "catalog_id": "ref-31b726a819ad",
+      "url": "https://doi.org/10.5281/zenodo.23445945",
+      "checked_on": "2026-12-26",
+      "check": "Record authorship, paper file and sample data verified in archive listing",
+      "evidence": "https://zenodo.org/records/23445952/files/tornadoes-research-paper.pdf",
+      "release_scope": "The dataset release includes sample records and coverage tables. The linked Prism client provides API access. Paper-specific analysis scripts were not confirmed there."
+    }
+  ],
+  "additional_repositories": [
+    {
+      "catalog_id": "ref-31b726a819ad",
+      "url": "https://github.com/fliarbi/prism-news-api",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://zenodo.org/records/23445952/files/tornadoes-research-paper.pdf",
+      "release_scope": "Prism news API client cited by the working paper. This is a platform dependency, not verified article-specific analysis code."
+    },
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/IncreasingTornadoPower",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1029/2018gl080819",
+      "release_scope": "Earlier supporting R Markdown analysis. The tor-pwr-up repository remains the primary code link."
+    },
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/get_NARR",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1029/2018gl080819",
+      "release_scope": "Reanalysis retrieval in R Markdown."
+    },
+    {
+      "catalog_id": "ref-10c7b48a7af2",
+      "url": "https://github.com/arread/census-fema-tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1007/s11111-025-00502-w",
+      "release_scope": "Related tutorial for the study data preparation rather than the full analysis."
+    }
+  ],
+  "github_queries": [
+    {
+      "query": "\"tornadoes\" \"climatology\" \"10.1175\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"10.1175\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadogenesis\" \"https://doi.org/\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"10.1175\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"10.1007\" \"tornadoes\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"EF-scale\" \"tornado\" \"paper\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"Tornadoes\" \"Thesis\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"forecast\" \"manuscript\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"reproducibility\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"Joplin\" \"tornado\" \"research\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"paper\" \"R\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"GitHub\" \"published\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"storm\" \"tornadoes\" \"KULM\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadic\" \"study\" \"github\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadic\" \"10.1175\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"Tornado\" \"10.1016/j.jweia\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"10.1029\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"10.1371\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"doi\" \"code availability\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"citation\" \"forecasting\" filename:README.md is:public",
+      "provider": "GitHub code",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "tornado climatology",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "tornadoes language:R",
+      "provider": "GitHub repository",
+      "reported": 44,
+      "retrieved": 44
+    },
+    {
+      "query": "tornadoes language:Jupyter Notebook",
+      "provider": "GitHub repository",
+      "reported": 19,
+      "retrieved": 19
+    },
+    {
+      "query": "tornadoes language:Python",
+      "provider": "GitHub repository",
+      "reported": 3541,
+      "retrieved": 100
+    },
+    {
+      "query": "tornado damage",
+      "provider": "GitHub repository",
+      "reported": 51,
+      "retrieved": 51
+    },
+    {
+      "query": "tornado detection radar",
+      "provider": "GitHub repository",
+      "reported": 9,
+      "retrieved": 9
+    },
+    {
+      "query": "tornado warning",
+      "provider": "GitHub repository",
+      "reported": 46,
+      "retrieved": 46
+    },
+    {
+      "query": "tornadogenesis",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "tornado forecasting",
+      "provider": "GitHub repository",
+      "reported": 33,
+      "retrieved": 33
+    },
+    {
+      "query": "tornado outbreak",
+      "provider": "GitHub repository",
+      "reported": 22,
+      "retrieved": 22
+    },
+    {
+      "query": "tornado prediction radar",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "tornado tracks",
+      "provider": "GitHub repository",
+      "reported": 86,
+      "retrieved": 86
+    },
+    {
+      "query": "waterspout meteorology",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadic\"",
+      "provider": "GitHub repository",
+      "reported": 23,
+      "retrieved": 23
+    },
+    {
+      "query": "\"mesocyclone\" radar",
+      "provider": "GitHub repository",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "tornado paper",
+      "provider": "GitHub repository",
+      "reported": 21,
+      "retrieved": 21
+    },
+    {
+      "query": "tornado research",
+      "provider": "GitHub repository",
+      "reported": 46,
+      "retrieved": 46
+    },
+    {
+      "query": "\"tornado intensity\"",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "tornadoes climate",
+      "provider": "GitHub repository",
+      "reported": 18,
+      "retrieved": 18
+    },
+    {
+      "query": "\"tornado\" \"Fujita\"",
+      "provider": "GitHub repository",
+      "reported": 6,
+      "retrieved": 6
+    },
+    {
+      "query": "tornadoes United States statistical",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" EF damage",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "tornadoes reproduction",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "tornadoes manuscript",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "tornado WRF",
+      "provider": "GitHub repository",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "tornadoes tornado simulation",
+      "provider": "GitHub repository",
+      "reported": 63,
+      "retrieved": 63
+    },
+    {
+      "query": "\"TORNET\" radar",
+      "provider": "GitHub repository",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"tornado\" \"wind\" research",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"losses\"",
+      "provider": "GitHub repository",
+      "reported": 20,
+      "retrieved": 20
+    },
+    {
+      "query": "tornadoes warning siren",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"forecast\" probabilities",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"casualties\"",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "tornadoes machine learning language:R",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"龙卷\" 雷达",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"dissertation\"",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"fragility\"",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "tornadoes publication",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"data and code\" in:readme \"doi.org\" language:R",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornadoes\" \"reproducible\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 89,
+      "retrieved": 89
+    },
+    {
+      "query": "\"tornadogenesis\" in:readme language:Python",
+      "provider": "GitHub repository",
+      "reported": 7,
+      "retrieved": 7
+    },
+    {
+      "query": "\"tornadoes\" \"replication\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 29,
+      "retrieved": 29
+    },
+    {
+      "query": "\"tornado\" \"10.1175\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "\"tornadoes\" \"10.1175\" in:readme language:Python",
+      "provider": "GitHub repository",
+      "reported": 19,
+      "retrieved": 19
+    },
+    {
+      "query": "\"tornado\" \"10.1175\" in:readme language:Jupyter Notebook",
+      "provider": "GitHub repository",
+      "reported": 6,
+      "retrieved": 6
+    },
+    {
+      "query": "\"Tornadoes\" in:readme user:jelsner",
+      "provider": "GitHub repository",
+      "reported": 8,
+      "retrieved": 8
+    },
+    {
+      "query": "\"Tornado\" in:readme user:tfricker",
+      "provider": "GitHub repository",
+      "reported": 6,
+      "retrieved": 6
+    },
+    {
+      "query": "\"Tornadoes\" in:readme user:tjagger",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" in:readme user:Matt0604",
+      "provider": "GitHub repository",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"Tornado\" in:readme org:NOAA-National-Severe-Storms-Laboratory",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "\"tornado\" \"replication data\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 13,
+      "retrieved": 13
+    },
+    {
+      "query": "\"tornado\" \"reproduce the results\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 9,
+      "retrieved": 9
+    },
+    {
+      "query": "\"tornado\" \"doi.org/10.1016/j.jweia\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornadoes\" \"code and data\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 9,
+      "retrieved": 9
+    },
+    {
+      "query": "\"tornado\" \"doi.org/10.1175\" in:readme \"reproduce\"",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"tornadoes\" \"manuscript\" in:readme language:Python",
+      "provider": "GitHub repository",
+      "reported": 175,
+      "retrieved": 100
+    },
+    {
+      "query": "\"tornadoes\" \"manuscript\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 33,
+      "retrieved": 33
+    },
+    {
+      "query": "\"tornadoes\" \"this paper\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 124,
+      "retrieved": 100
+    },
+    {
+      "query": "\"tornadoes\" \"the paper\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 19,
+      "retrieved": 19
+    },
+    {
+      "query": "\"TorNet\" \"tornado\" \"paper\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 12,
+      "retrieved": 11
+    },
+    {
+      "query": "\"tornado\" \"tornadoes\" \"archived\" in:readme \"Zenodo\"",
+      "provider": "GitHub repository",
+      "reported": 131,
+      "retrieved": 100
+    },
+    {
+      "query": "\"tornado\" \"doi.org/10.1175\" in:readme \"code\"",
+      "provider": "GitHub repository",
+      "reported": 11,
+      "retrieved": 11
+    },
+    {
+      "query": "\"tornado\" \"doi.org/10.1029\" in:readme \"code\"",
+      "provider": "GitHub repository",
+      "reported": 5,
+      "retrieved": 5
+    },
+    {
+      "query": "\"tornadoes\" \"reproduce\" in:readme \"climatology\"",
+      "provider": "GitHub repository",
+      "reported": 55,
+      "retrieved": 55
+    },
+    {
+      "query": "\"tornado\" \"data availability\" in:readme \"doi.org\" language:Python",
+      "provider": "GitHub repository",
+      "reported": 7,
+      "retrieved": 7
+    },
+    {
+      "query": "\"Tornado\" \"published\" in:readme \"doi.org\" language:MATLAB",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"vortex\" \"tornado\" in:readme \"doi.org\" language:Fortran",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"basalyga\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"UMBC\" \"HPCF\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"barajas\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 7,
+      "retrieved": 7
+    },
+    {
+      "query": "\"tornado\" \"Coffer\" \"supercell\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "\"tornado\" \"Reimel\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Hutson\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"Subramanian\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 5,
+      "retrieved": 5
+    },
+    {
+      "query": "\"Tornadoes\" \"Chirag\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 5,
+      "retrieved": 5
+    },
+    {
+      "query": "\"TwisterForge\" in:name,readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"JEF-3\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Makinohara\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"Tuftedal\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Foss\" \"tornadogenesis\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"debris signature\" radar in:readme",
+      "provider": "GitHub repository",
+      "reported": 28,
+      "retrieved": 28
+    },
+    {
+      "query": "\"storm-based tornado prediction\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Lagerquist\" \"storm\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"MESO-SAILS\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 9,
+      "retrieved": 9
+    },
+    {
+      "query": "\"Tornadoes\" \"time series forecasting and data mining\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"supercell tornado prediction\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"CSTAR\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"tornado\" \"weather\" user:DataScientist248",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Sills\" \"Northern\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 25,
+      "retrieved": 25
+    },
+    {
+      "query": "\"tornado\" \"Fujita\" \"wind\" in:readme language:MATLAB",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"intensity scale\" tornado in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Cumulative Logistic\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"vortex\" \"paper\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 190,
+      "retrieved": 100
+    },
+    {
+      "query": "\"tornado\" \"Japan\" \"tornadogenesis\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"Joplin\" \"paper\" in:readme language:R",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"vortex\" \"thesis\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 30,
+      "retrieved": 30
+    },
+    {
+      "query": "\"tornado\" \"casualties\" \"paper\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 57,
+      "retrieved": 57
+    },
+    {
+      "query": "\"tornado\" \"Liu\" \"forecasting\" in:readme language:Python",
+      "provider": "GitHub repository",
+      "reported": 10,
+      "retrieved": 10
+    },
+    {
+      "query": "\"tornado\" \"radar\" \"thesis\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 61,
+      "retrieved": 61
+    },
+    {
+      "query": "\"tornado\" \"econ\" \"replication\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 16,
+      "retrieved": 16
+    },
+    {
+      "query": "\"tornado\" \"thesis\" in:description language:MATLAB",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "user:Matt0604",
+      "provider": "GitHub repository",
+      "reported": 8,
+      "retrieved": 8
+    },
+    {
+      "query": "user:tfricker",
+      "provider": "GitHub repository",
+      "reported": 11,
+      "retrieved": 11
+    },
+    {
+      "query": "user:jelsner tornado",
+      "provider": "GitHub repository",
+      "reported": 5,
+      "retrieved": 5
+    },
+    {
+      "query": "user:mariajmolina tornado",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "user:DataScientist248 Tornadoes",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "user:msiers2",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"PERiLS\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 155,
+      "retrieved": 100
+    },
+    {
+      "query": "\"northern tornadoes project\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 17,
+      "retrieved": 17
+    },
+    {
+      "query": "\"tornado\" \"soundings\" \"CM1\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 10,
+      "retrieved": 10
+    },
+    {
+      "query": "\"tornado\" \"sounding\" \"ML\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 667,
+      "retrieved": 100
+    },
+    {
+      "query": "\"tornado\" \"infrasound\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 11,
+      "retrieved": 11
+    },
+    {
+      "query": "\"tornado\" \"NOAA\" \"dissertation\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 8,
+      "retrieved": 8
+    },
+    {
+      "query": "\"tornado\" \"radar\" \"MSc\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 30,
+      "retrieved": 30
+    },
+    {
+      "query": "\"satellite tornadoes\" in:readme",
+      "provider": "GitHub repository",
+      "reported": 5,
+      "retrieved": 5
+    },
+    {
+      "query": "\"tornado\" \"Basalyga\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Gobbert\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"CT2020\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"supercell\" \"environmental sounding\" tornado in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 5,
+      "retrieved": 5
+    },
+    {
+      "query": "\"torNado\" \"Belanger\" storm in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 6,
+      "retrieved": 6
+    },
+    {
+      "query": "\"tornado\" \"Swenson\" \"radar\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "\"tornado\" \"Bannigan\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Emma\" \"narratives\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 67,
+      "retrieved": 67
+    },
+    {
+      "query": "\"Tornado\" \"term extraction\" NOAA in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"property\" \"Demissie\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Koliou\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"McDaniel\" NOAA in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado watch probabilities\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"tornadogenesis\" \"precursors\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"Gillett\" \"CM1\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"sounding\" \"Coffer\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 27,
+      "retrieved": 27
+    },
+    {
+      "query": "\"tornado\" \"supercell\" \"UMBC\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Tornado Intercept\" \"Ross\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"storm mode\" \"Karpinski\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Gunn\" \"warning\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 14,
+      "retrieved": 14
+    },
+    {
+      "query": "\"tornado\" \"Kersh\" KAMA in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Prism\" \"Fliar\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"NTP\" \"thesis\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 7,
+      "retrieved": 7
+    },
+    {
+      "query": "\"tornado\" \"Krastel\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Sails\" \"detection\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 112,
+      "retrieved": 100
+    },
+    {
+      "query": "\"tornado\" \"Tuft\" radar in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 22,
+      "retrieved": 22
+    },
+    {
+      "query": "\"tornado\" \"Forbis\" \"tropical\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"Tornado\" \"Lebel\" terrain in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"Gomez\" \"Brasil\" terreno in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Holling\" \"Bangladesh\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"Tornado\" \"Joplin\" \"Sury\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"time series forecasting and data mining\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"Iowa State\" \"thesis\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "\"tornado\" \"vortex\" \"thesis\" \"Canada\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 9,
+      "retrieved": 9
+    },
+    {
+      "query": "\"tornado\" \"ENSO\" \"Collins\" tornadoes in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"significant tornado\" \"thesis\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"tornado\" \"ms thesis\" outbreak in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"shelter\" \"replication\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 69,
+      "retrieved": 69
+    },
+    {
+      "query": "\"tornado\" \"recovery\" \"paper\" \"Koliou\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"thesis\" \"damage\" \"survey\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 33,
+      "retrieved": 33
+    },
+    {
+      "query": "\"tornado\" \"PhD\" \"fragility\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 34,
+      "retrieved": 34
+    },
+    {
+      "query": "\"tornado\" \"tornadoes\" \"replication files\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"warning\" \"replication code\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"tornadoes\" \"dissertation\" \"climatology\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 6,
+      "retrieved": 6
+    },
+    {
+      "query": "\"tornado\" \"tornadoes\" \"master's thesis\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 40,
+      "retrieved": 40
+    },
+    {
+      "query": "\"tornado\" \"tornadoes\" \"honors thesis\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"tornadoes\" \"senior thesis\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"tornadoes\" \"Canada\" \"thesis\" damage in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 26,
+      "retrieved": 26
+    },
+    {
+      "query": "\"tornado\" \"tornadogenesis\" \"thesis\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"龙卷\" \"识别\" \"龙卷风\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 145,
+      "retrieved": 100
+    },
+    {
+      "query": "\"龙卷\" \"雷达\" \"龙卷风\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 56,
+      "retrieved": 56
+    },
+    {
+      "query": "\"龙卷\" \"龙卷风\" \"探测\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 48,
+      "retrieved": 48
+    },
+    {
+      "query": "\"龙卷\" \"雷达\" \"机器学习\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 8,
+      "retrieved": 8
+    },
+    {
+      "query": "\"竜巻\" \"レーダー\" \"予測\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"Tornadoes\" \"simulation\" \"JWEIA\" in:readme is:public",
+      "provider": "GitHub repository",
+      "reported": 1,
+      "retrieved": 1
+    }
+  ],
+  "new_by_status": {
+    "chapter": 65,
+    "conference": 44,
+    "journal": 707,
+    "preprint": 31,
+    "report": 103,
+    "thesis": 71
+  },
+  "new_by_category": {
+    "agents": 1,
+    "climatology": 148,
+    "data": 15,
+    "dl": 2,
+    "engineering": 133,
+    "evaluation": 9,
+    "forecast": 14,
+    "foundations": 419,
+    "impacts": 43,
+    "ml": 6,
+    "radar": 21,
+    "rating": 11,
+    "sensing": 59,
+    "social": 140
+  },
+  "new_by_record_type": {
+    "annotated": 91,
+    "bibliographic": 930
+  },
+  "new_by_scope": {
+    "context": 54,
+    "direct": 967
+  }
+}

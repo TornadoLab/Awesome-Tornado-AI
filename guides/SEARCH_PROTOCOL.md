@@ -1,6 +1,6 @@
 # Curation and search protocol
 
-**Edition 0.3.0 · 2026-12-26**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.4.0 · 2026-12-26**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
 
 ## Sources and retrieval
 
@@ -18,6 +18,21 @@ Use domain, publication type, title and venue to screen out unrelated uses of th
 
 The review uses automated filters and targeted source checks. Bibliographic topic assignments and geographic tags can be imperfect. The journal category includes short observations and correspondence when the provider classifies them as journal articles. A search that matches the provider's total may still miss papers because of indexing, language or query wording.
 
+### Closing the deferred queue
+
+For edition 0.4.0, select only `decision=deferred` from the original ledger. Keep the original identifiers, query tags and initial reasons in the [follow-up ledger](../data/curation/2026-12-26-r2-screen.csv). The [manifest](../data/curation/2026-12-26-r2-search.json) records the input file hash after normalizing line endings. Compare both identifier sets and require exactly one final decision per candidate.
+
+| Decision | Meaning |
+|---|---|
+| `added` | An independent paper, conference contribution, chapter, thesis, report, or identifiable observation. Create a single catalog ID. |
+| `version` | Another registration, edition, translation or prepublication of a catalog item. Keep the extra source on that item. |
+| `companion` | Material such as a correction, companion document or research highlight. Point to the underlying work and retain both sources. |
+| `excluded` | Record the reason in the ledger. Examples include nonmeteorological homonyms, reviews of books and standalone datasets. Related resources can still be useful in [RESOURCES](../RESOURCES.md). |
+
+Screen with titles, publication details, original scripts and available source metadata. Use abstracts, issue tables, author pages and full-text excerpts for ambiguity or to support specific annotations. For generic historical titles such as *Tornadoes*, retain distinct accounts only when a source, date, byline, volume or page separates them. Set `title_disambiguation` on each matching record. Preserve a missing byline as an empty list with `authors_complete: false` only when a DOI, source and verifiable citation identify the work. Omit the author field from BibTeX in that case. Do not infer the author from a neighboring article.
+
+For a broken DOI, keep its index key in the ledger and caveat, link a working journal or institutional record and leave an unregistered DOI out of the citation field. If the DOI is registered but the destination file has disappeared, use a metadata page with an explicit access caveat. The [manifest](../data/curation/2026-12-26-r2-search.json) records the exceptions.
+
 ## Identity, time and relevance
 
 One final paper and its preprint normally share a record. Compare DOI, normalized title, authors, venue and version history; exact DOI/title checks alone do not catch every duplicate. Use a journal issue year when established and already within the snapshot, otherwise an established available-online year with an explicit caveat. Keep first-preprint year separately. DOI suffixes and upload dates do not by themselves determine publication year. Retain correction/retraction sources when found; their absence is not proof that none exists.
@@ -30,7 +45,7 @@ Exclude software frameworks, cryptocurrency mixers, unrelated vortex/optimizatio
 
 | Field | Meaning |
 |---|---|
-| `record_type: bibliographic` | Title, authors, venue, identifier and topical relevance screened; detailed method, input, target and result extraction pending. Explicit pending fields are required. |
+| `record_type: bibliographic` | Title, available authorship, venue, identifier and relevance screened. Detailed extraction is pending. Explicit pending fields are required. |
 | `record_type: annotated` | Original task/method/input/target notes supplied from source material. This does not imply a full-text audit. |
 | `verification.level: metadata` | Bibliographic identity and, where annotated, abstract/source-level description checked. No full-text or experimental audit claimed. |
 | `verification.level: full_text` | Full paper read; methods/splits/limitations recorded with page/section evidence. Still not reproduction. |
@@ -40,7 +55,11 @@ All records in this edition remain at `metadata`, with `reproduced: false`. An o
 
 ## Paper and code links
 
-Every accepted record needs an HTTPS primary-source URL and provenance. Retain a DOI/arXiv link where verified. For `code_url`, require the authors, publisher, project page or responsible institution to establish the paper/repository relationship. Note an inference-only release, partial code or restricted dataset. Code Ocean and other author-linked archives are valid code destinations but should not be called GitHub repositories. Third-party implementations can be listed as such in resources; do not silently treat them as authors' code.
+Every accepted record needs an HTTPS publication, institutional or bibliographic source URL and provenance. Retain a DOI/arXiv link where verified. For `code_url`, require the authors, publisher, project page or responsible institution to establish the paper/repository relationship. Note an inference-only release, partial code or restricted dataset. Code Ocean and other author-linked archives are valid code destinations but should not be called GitHub repositories. Third-party implementations can be listed as such in resources; do not silently treat them as authors' code.
+
+Count GitHub links by catalog record, then group by case-insensitive owner and repository name for the unique count. For a shared repository, link the paper-specific directory where possible. Keep a separate `materials_url` for data, documents or non-executable supporting material. Put upstream dependencies and related implementations in the sources or resources. Give repository and archive searches, the evidence URL, availability caveats and release scope in the manifest.
+
+Reserve `open_pdf_url` for public direct PDF links to a matching publication or preprint. Confirm the PDF signature and match by source identifier and title or the author or institution's document listing. Inspect ambiguous files for a cover, summary, abstract, or appendix. Such files can serve as supporting sources. The public PDF filter should return the paper itself. A link is not a grant to redistribute the text.
 
 Missing `code_url` means **not verified in this snapshot**. It does not mean unavailable. URL syntax checks are not live availability tests; HTTP 403/429 can be access restrictions. A reachable URL is not evidence that the reported scientific result is correct.
 

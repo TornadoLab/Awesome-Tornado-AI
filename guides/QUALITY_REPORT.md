@@ -2,6 +2,23 @@
 
 The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
 
+## Edition 0.4.0
+
+| Check | Observed result |
+|---|---|
+| Source coverage | 4,792 distinct primary URLs and 15 populated categories. 4,746 DOI fields and 70 arXiv IDs overlap. 4,637 direct, 144 context and 11 transferable records. |
+| Reconciliation | Tests compare the line-ending-normalized SHA-256 digest of the old ledger, the exact deferred key set and every action in the [follow-up ledger](../data/curation/2026-12-26-r2-screen.csv). 1,021 additions, 63 versions, 34 companion records, 624 exclusions. Two retirements are separate. |
+| Metadata | 292 annotated entries and 4,500 bibliographic entries. Missing bylines stay explicit. Records with the same title require distinguishing metadata. 91 category changes are listed in the [manifest](../data/curation/2026-12-26-r2-search.json). |
+| Access | 711 open PDF links, including 230 for additions. Three unresolved DOI strings are retained for search. Two NIST entries link to metadata because the original files were unavailable. |
+| Software | The [code index](../papers/CODE_INDEX.md) lists 84 matches. 73 are GitHub links to 68 distinct repositories. A further ten links are listed as supporting materials. The release manifest records the author-linked GitLab project whose source tree could not be inspected. |
+| Build | All 28 generated files matched a clean regeneration. JavaScript syntax checks passed for the app, generated catalog and motion controller. Tests compare the new-record and new-code CSV files to the source records. |
+| Local regression | 44 tests run on Windows, 43 passed. Windows did not grant symlink creation for one test, which remains enabled on Linux. |
+| Browser | 41 Chrome checks passed across local HTTP and offline HTML. These covered combined new-record and PDF filters, direct filter links, alternate DOI search, separate materials, missing bylines, the reading list, filtered BibTeX export, desktop and narrow phone layouts, and tornado motion with the radar hidden. |
+
+The review used titles, metadata and selected original material. File signatures, identifiers and links establish provenance and access at the time checked. They cannot establish full-text review, long-term availability or independent reproduction. For the distinction between a new record, another version and associated material, see the [search protocol](SEARCH_PROTOCOL.md).
+
+## Archived checks · 0.3.0 · 2026-12-26
+
 | Check | Observed result |
 |---|---|
 | Catalog and identifiers | 3,773 entries across 15 populated categories. Every entry has a primary URL. 3,730 DOI fields and 70 arXiv IDs include overlaps. Validation covers required fields, identity, URL syntax, dates, publication types, evidence labels and reading-route references. |

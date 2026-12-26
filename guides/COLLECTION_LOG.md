@@ -1,6 +1,44 @@
 # Collection log / 检索与搜集记录
 
-## 2026-12-26 · 3,773 records
+## 2026-12-26 · 0.4.0 · 4,792 records
+
+本轮逐一核对上轮暂缓的 1,742 个标识符，新增 [1,021 条文献](../papers/NEW_PAPERS.csv)，合并 63 个重复版本，将 34 份配套资料关联到原文，排除 624 条。另修订旧库 664 条，移除两篇与气象龙卷无关的同名作品。现有 4,792 条，其中 4,637 条直接研究龙卷，144 条提供相关背景，11 条介绍可迁移方法。为新增的 91 条补写了中英文方法说明，全库共 292 条有注释，4,500 条为书目记录。另有 75 个在上轮标为 `withheld` 的标识符，未计入这批 `deferred` 候选。
+
+The [original ledger](../data/curation/2026-12-26-screen.csv) is unchanged. The [follow-up ledger](../data/curation/2026-12-26-r2-screen.csv) maps every deferred identifier, including 81 carried forward from September, to one decision. The [manifest](../data/curation/2026-12-26-r2-search.json) stores the input hash, original reasons, links, searches, changes to earlier records and access exceptions. Filtering by `decision` reproduces this breakdown.
+
+| Decision | Identifiers | Treatment |
+|---|---:|---|
+| `added` | 1,021 | Distinct records with a stable source. 967 directly address tornadoes and 54 provide context. |
+| `version` | 63 | Alternate registrations, translations, preprints or other versions linked to one record. |
+| `companion` | 34 | Corrections, related documents and research coverage linked to their underlying records. |
+| `excluded` | 624 | Each row retains the reason and source. Examples include 340 homonyms or unrelated vortex applications, 129 news or editorial items without identifiable research or an event account, and 44 publication reviews. |
+| **Total** | **1,742** | **One decision per input identifier, none pending in this queue.** |
+
+### New research and access
+
+The additions span 14 categories and include 707 journal records, 103 reports, 71 theses, 65 chapters, 44 conference contributions and 31 preprints. The journal count includes short observations and correspondence. Of 292 records dated 2026, 46 entered in this round. For historical titles shared by several accounts, compare the venue, byline, year and page or article number before merging.
+
+| Question | Examples added in this edition |
+|---|---|
+| What can radar identify during a typhoon? | [Polarimetric phased-array radar during Mangkhut](../papers/radar.md#ref-76d94f3c6411) · [Storm survey and weather radar in Shandong](../papers/radar.md#ref-a6f456cabd0a) |
+| How do observations inform ratings? | [Near-ground winds](../papers/rating.md#ref-a6503c678f78) · [Damage assessment in Brazil](../papers/rating.md#ref-3fbed8321d67) |
+| How do prediction methods differ? | [Short-range forecasting in European Russia](../papers/forecast.md#ref-898b66a81be5) · [Environmental soundings and machine learning](../papers/ml.md#ref-e5858abe368e) · [Real-time storm-based deep learning](../papers/dl.md#ref-caec26409c39) |
+
+Metadata sources overlap. Of the 1,742 identifiers, 1,598 had Crossref metadata, 1,700 had OpenAlex records, 73 had DataCite metadata and 1,739 had Handle targets. Of the additions, 467 had an abstract or repository description, 1,018 have registered DOI fields and 193 lack a confirmed byline. The original identifiers of three unresolved DOIs remain searchable through the ledger and the record caveats. Two NIST records use Crossref metadata because their registered files were unavailable. This accounts for three NIST identifiers, including an alternate version.
+
+[Open PDFs](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1) cover 230 additions and 481 earlier records. We checked file signatures and source identity through DOI, title, version, author or institutional evidence. The files may be manuscripts or preprints. Abstracts, summaries and partial files alone do not qualify. Some access conditions may change.
+
+### Paper and software matches
+
+The [39 new links](../papers/NEW_CODE_LINKS.csv) comprise 29 GitHub matches across 24 additional repositories, nine archived software releases and one GitLab project. Of these, 38 links enrich earlier records. The new GitLab link is on the [TwisterForge author's site](https://jiongchen.github.io/). We could not inspect its source tree. We found no verified primary GitHub software release for the 1,021 additions in the searches recorded here. The author-cited TorU repository returned 404 and stays outside the count.
+
+Across 189 GitHub searches, up to 100 results per query returned 2,013 unique public repository names. Another 34 DataCite queries returned 145 distinct records. The [code index](../papers/CODE_INDEX.md) gives the scope of each release and lists ten materials links separately. It includes 73 paper links to 68 GitHub repositories, one GitLab link, nine archived releases and one Code Ocean capsule. Multiple survey papers share one repository with separate folders. No software was run to reproduce the studies.
+
+### Corrections to earlier records
+
+The 3,773 previous records plus 1,021 additions, less two retirements, give 4,792 active records. A [terrain point filter](https://isprs-annals.copernicus.org/articles/X-4-W1-2022/429/2023/) and [literary criticism](https://www.nature.com/articles/s41599-017-0022-3) used the term outside this collection's scope. Among the 664 records updated, 91 moved to a more appropriate category. For example, a keyword rule had found “mental” inside “environmental” and “experimental”. The manifest records each category change. Previously shared topic links lead to the corrected entry or a retirement notice.
+
+## 2026-12-26 · 0.3.0 · 3,773 records (archived)
 
 本轮保留原有 930 个条目 ID，补入 2,843 条，更新 27 条已有记录。按研究范围，3,673 条直接涉及龙卷，89 条提供强对流等背景，11 条属于可迁移方法。按阅读深度，201 条有方法与任务说明，3,572 条只核对到题录层面。历史短报、学位论文、会议论文和预印本都计入总数。246 条的出版或预印本年份为 2026，其中本轮新增 131 条。
 
@@ -18,7 +56,7 @@ The [search manifest](../data/curation/2026-12-26-search.json) records query str
 - The 2,843 additions comprise 2,503 journal records, 169 chapters, 137 conference items, 17 theses, 15 preprints and two reports. Of these additions, 2,789 directly address tornadoes, 53 supply context and one describes a transferable weather model.
 - 37 additions have original method notes. The annotated total rose by 38 because an existing record was also upgraded. Topic and geographic tags for bibliography-only records are provisional and often reflect wording in the title.
 - Of 86 candidates held in September, three entered the catalog, one links to a companion record, one remains withheld and 81 remain deferred. The full ledger includes 1,742 deferred and 75 withheld identifiers across all sources. These queues may contain further duplicates or unrelated material.
-- The [paper and code index](../papers/CODE_INDEX.md) has 45 links, including 44 GitHub destinations. Release scope varies from demonstration notebooks and inference code to larger research pipelines. Separate [data and software resources](../RESOURCES.md) are outside that count.
+- In 0.3.0 the [paper and code index](../papers/CODE_INDEX.md) had 45 links, including 44 GitHub destinations. Release scope varies from demonstration notebooks and inference code to larger research pipelines. Separate [data and software resources](../RESOURCES.md) are outside that count.
 
 ### Examples to explore
 

@@ -2,7 +2,7 @@
 
 These are source-linked starting points, not mirrored datasets or guarantees of unrestricted access. Read each upstream license, version, provenance and data-use policy. Inclusion does not imply independent installation or testing. “Code” may mean inference code, not a full training pipeline.
 
-The generated [paper and code index](papers/CODE_INDEX.md) puts every verified paper/code pair in one table, including ASTRA, TORAL (formerly TornadoNet), TorViNet, TorDet, TorNet, AgentCaster, WoFSCast and HRRRCast. Code Ocean releases are labeled separately from GitHub.
+The generated [paper and code index](papers/CODE_INDEX.md) lists paper-linked releases and their sources, including ASTRA, TORAL (formerly TornadoNet), TorViNet, TorDet, TorNet, AgentCaster, WoFSCast and HRRRCast. GitHub, GitLab and software archives have separate labels. The materials section identifies supporting files.
 
 ## Additional software and data repositories
 
@@ -16,11 +16,16 @@ These links are listed separately from the paper and code count. The release typ
 | [NASA svrstormsig](https://github.com/nasa/svrstormsig) | GOES severe-storm signatures, including overshooting tops. Check the bundled instructions for model inputs. The signatures are indirect evidence. |
 | [Tornado Archive public data](https://github.com/malcolmmaas/tornadoarchive-pub) | Data used in [Maas et al. (2024)](https://repository.library.noaa.gov/view/noaa/69259). |
 | [SeasonalPrediction](https://github.com/jelsner/SeasonalPrediction) | Data files for seasonal prediction research. Verify time coverage and field definitions before reuse. |
+| [Treefall segmentation](https://github.com/Canadian-Severe-Storms-Laboratory/tornado-treefall-seg-ml-arcgis) | The Canadian Severe Storms Laboratory also links code to studies on [treefall patterns](papers/impacts.md#ref-00e93d1e2e6a) and [Tree Tagger](papers/impacts.md#ref-fbd65c238fbf). |
+| [Seasonal tornado forecast demo](https://github.com/kuiper2000/seasonal_tornado_forecast_demo) | Demonstration project. The [data access scripts](https://github.com/kuiper2000/tornado_forecast_2022) refer to a specific [Zenodo deposit](https://doi.org/10.5281/zenodo.6999423). |
+| [Iberian tornado hazard](https://github.com/gagurt01/iberian-tornado-hazard) | [Regional hazard analysis](https://doi.org/10.5194/egusphere-2026-4053). Check the geographic extent and event sample before comparing regions. |
 
 ## Tornado and storm datasets
 
 | Resource | Research use | Boundary / provenance |
 |---|---|---|
+| [Tornado data in China · 薛晓颖](https://doi.org/10.5281/zenodo.5644416) | Chinese tornado records from 1961 to 2013 | Standalone data deposit. See candidate 1603 in the [screening ledger](data/curation/2026-12-26-r2-screen.csv). |
+| [Northern Tornadoes Project](https://www.uwo.ca/ntp/blog/2022/How_to_download_ntp_datasets_Updated.html) | Download instructions for Canadian tornado and severe-weather data | Check the source survey, event type and revision date. |
 | [TorNet · MIT Lincoln Laboratory](https://github.com/mit-ll/tornet) | Full-resolution polarimetric radar benchmark and reference code | MIT Lincoln Laboratory authorship; preserve event/time splits and metadata; [paper record](https://journals.ametsoc.org/view/journals/aies/4/1/AIES-D-24-0006.1.xml). |
 | [AgentCaster dataset](https://huggingface.co/datasets/agentcaster/agentcaster) | Context for reasoning-guided tornado forecasting | Follow the [paper](https://arxiv.org/abs/2510.03349) for regional forecasting targets; not a replacement for radar-event labels. |
 | [WeatherQA](https://github.com/chengqianma/WeatherQA) | Multimodal severe-weather reasoning | Distinguish this 2024 benchmark from later datasets with reused names. |
@@ -53,6 +58,8 @@ These remain **transfer/context resources**, not established tornado solutions m
 | [Weather-R1](https://github.com/Marcowky/Weather-R1) | Meteorological reasoning and reinforcement fine-tuning; not automatically an adaptive radar-observation policy. |
 
 ## Institutional starting points
+
+[ECMWF on puting beliung in Indonesia](https://www.ecmwf.int/en/about/media-centre/science-blog/2026/tornadoes-indonesia-understanding-environments-behind-puting-beliung) explains tornado environments and local terminology. This institutional feature is indexed here outside the paper count.
 
 [NOAA NSSL tornado detection](https://www.nssl.noaa.gov/education/svrwx101/tornadoes/detection/) and [tornado types](https://www.nssl.noaa.gov/education/svrwx101/tornadoes/types/) are useful orientation resources, separate from peer-reviewed papers. Cite original research when making a quantitative scientific claim.
 

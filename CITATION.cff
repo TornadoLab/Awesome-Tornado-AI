@@ -4,7 +4,7 @@ type: dataset
 title: "Awesome Tornado AI: A Source-Linked Tornado Research Atlas"
 authors:
   - name: "TornadoLab contributors"
-version: "0.3.0"
+version: "0.4.0"
 repository-code: "https://github.com/TornadoLab/Awesome-Tornado-AI"
 license: CC-BY-4.0
 keywords:
@@ -13,4 +13,4 @@ keywords:
   - severe weather
   - machine learning
   - bibliography
-abstract: "A curated seed collection spanning tornado physics, radar signatures, detection, damage-based rating, prediction, operational context and transferable weather AI."
+abstract: "A curated collection spanning tornado physics, radar signatures, detection, damage-based rating, prediction, operational context and transferable weather AI."

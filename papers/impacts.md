@@ -1,6 +1,6 @@
 # Damage recognition & impacts
 
-灾后视觉识别与影响评估 · 217 records · snapshot 2026-12-26
+灾后视觉识别与影响评估 · 263 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -26,12 +26,12 @@ Compares tornado risk with other hazards using a common transmission-network fra
 
 - **Method / input:** Multi-hazard fragility and economic-impact modeling / Hazard datasets and U.S. transmission lines and substations.
 - **Target & horizon:** Comparative infrastructure exposure and modeled downstream losses.
-- **Reading caution:** Preprint; the authors describe modeled losses as first-order bounding estimates, not observed losses or forecasts of a specific event. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Reading caution:** Preprint; the authors describe modeled losses as first-order bounding estimates, not observed losses or forecasts of a specific event. Metadata/abstract-level review; experiments not independently reproduced. Multi-hazard exposure and risk model for the US transmission network. Includes preprocessing, model configuration and figure scripts.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2605.23053)
+[Primary source](https://arxiv.org/abs/2605.23053) · [Code](https://github.com/denniesbor/mhtran) · [Open PDF](https://arxiv.org/pdf/2605.23053)
 
-Code availability: not verified in this snapshot.
+Code availability: author-linked release above.
 
 ---
 
@@ -47,9 +47,9 @@ Fuses physics-based fragility priors with damage observations of varying reliabi
 - **Method / input:** Bayesian multi-fidelity updating and Gaussian processes / Wind-field priors, computer-vision damage observations and building characteristics.
 - **Target & horizon:** Updating spatial building-fragility fields after a tornado.
 - **Reading caution:** Explicitly non-peer-reviewed preprint; posterior uncertainty depends on observation fidelity and wind-field assumptions. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2601.13396)
+[Primary source](https://arxiv.org/abs/2601.13396) · [Open PDF](https://arxiv.org/pdf/2601.13396)
 
 Code availability: not verified in this snapshot.
 
@@ -78,9 +78,9 @@ Studies visual damage recognition under domain shift and class imbalance.
 - **Method / input:** Visual architecture comparison / Post-tornado building imagery.
 - **Target & horizon:** Post-event building-damage recognition.
 - **Reading caution:** Published online 6 August 2026; assigned to a January 2027 journal issue. The catalog uses the available-online year 2026 at this snapshot. Same work as arXiv:2602.14523, counted once. Building damage states are distinct from EF tornado ratings. Experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.eswa.2026.133915) · [arXiv](https://arxiv.org/abs/2602.14523) · [Code](https://github.com/crumeike/ASTRA) · [Evidence](https://www.sciencedirect.com/science/article/pii/S0957417426028228) · [Evidence](https://crumeike.github.io/astra-page/)
+[DOI](https://doi.org/10.1016/j.eswa.2026.133915) · [arXiv](https://arxiv.org/abs/2602.14523) · [Code](https://github.com/crumeike/ASTRA) · [Open PDF](https://arxiv.org/pdf/2602.14523) · [Evidence](https://www.sciencedirect.com/science/article/pii/S0957417426028228) · [Evidence](https://crumeike.github.io/astra-page/)
 
 Code availability: author-linked release above.
 
@@ -91,9 +91,9 @@ Code availability: author-linked release above.
 
 Tuan Tran; Abdullah M. Braik; Maria Koliou · *Resilient Cities and Structures* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.rcns.2026.11.006) · [Evidence](https://openalex.org/W7250351974)
+[DOI](https://doi.org/10.1016/j.rcns.2026.11.006) · [Code](https://github.com/tuan-tran-24/tornadoNET) · [Evidence](https://openalex.org/W7250351974) · [Evidence](https://doi.org/10.17603/ds2-fzhk-0j35) · [Evidence](https://doi.org/10.17603/ds2-9fq1-am39)
 
-OpenAlex metadata. Study design, results and code execution remain unverified.
+OpenAlex metadata. Study design, results and code execution remain unverified. TornadoNET workflow for street-view housing recovery assessment. The project includes GIS tools, model notebooks and checkpoint files.
 
 ---
 
@@ -105,6 +105,17 @@ Jooho Kim; Ruthvik Kanumuri; Joshua J. Hatzis; Sunyoung Park; Patrick A. Campbel
 [DOI](https://doi.org/10.1061/nhrefo.nheng-2701) · [Evidence](https://api.crossref.org/works/10.1061%2Fnhrefo.nheng-2701)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-e4a52794fa2f"></a>
+**2026 · Estimating Tornado Risk for Child-Serving Institutions in a Future Climate Scenario**
+
+Jonathan Sury; Zoe Schroder Searcy; Tyler Fricker; Sean E. Hansen · *Columbia University, Academic Commons* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7916/8bw0-za06) · [Open PDF](https://academiccommons.columbia.edu/doi/10.7916/qy30-4056/download) · [Evidence](https://openalex.org/W7213525680)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -131,9 +142,9 @@ Presents a web platform for scene-specific segmentation or embedding-based damag
 - **Method / input:** Interactive segmentation and foundation-model embeddings / Post-disaster satellite imagery, building footprints and analyst labels.
 - **Target & horizon:** Rapid post-event building-damage mapping.
 - **Reading caution:** Preprint; operational examples and aggregate xBD experiments are not a separate tornado-only performance benchmark. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2607.11838) · [Code](https://github.com/microsoft/haste)
+[Primary source](https://arxiv.org/abs/2607.11838) · [Code](https://github.com/microsoft/haste) · [Open PDF](https://arxiv.org/pdf/2607.11838)
 
 Code availability: author-linked release above.
 
@@ -197,7 +208,7 @@ One network outlines roofs and another classifies roof pixels, giving an area-ba
 - **Reading caution:** An area fraction is a building-level observation. EF assignment requires additional evidence.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2611.40103)
+[Primary source](https://arxiv.org/abs/2611.40103) · [Open PDF](https://arxiv.org/pdf/2611.40103)
 
 Code availability: not verified in this snapshot.
 
@@ -215,9 +226,9 @@ Compares geometric and quantum-inspired token-mixing heads on paired tornado-dam
 - **Method / input:** Geometric and quantum-inspired token mixing / Paired pre/post-event satellite image patches from xBD tornado events.
 - **Target & horizon:** Post-event building-damage classification with an unseen-event evaluation.
 - **Reading caution:** The quantum circuit is simulated; this is not a claim of demonstrated quantum-hardware advantage. Preprint results have not been independently reproduced. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2608.30633)
+[Primary source](https://arxiv.org/abs/2608.30633) · [Open PDF](https://arxiv.org/pdf/2608.30633)
 
 Code availability: not verified in this snapshot.
 
@@ -248,7 +259,7 @@ TORAL（原名 TornadoNet）以美国中西部龙卷灾后街景为输入，比�
 - **Reading caution:** Building localization and damage classification are separate tasks. These labels describe buildings, not tornado EF ratings. The original TornadoNet repository redirects to TORAL. The identifier and local reading-list key are unchanged.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2603.11557) · [Code](https://github.com/crumeike/TORAL) · [Evidence](https://github.com/crumeike/TornadoNet)
+[Primary source](https://arxiv.org/abs/2603.11557) · [Code](https://github.com/crumeike/TORAL) · [Open PDF](https://arxiv.org/pdf/2603.11557) · [Evidence](https://github.com/crumeike/TornadoNet)
 
 Code availability: author-linked release above.
 
@@ -268,7 +279,7 @@ ProbGLC 用跨视角图像匹配推断灾害照片的位置，测试数据覆盖
 - **Reading caution:** The endpoint is location accuracy. Pooled results cover multiple hazards. ProbGLC includes geolocation notebooks and dataset instructions.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.isprsjprs.2026.03.050) · [arXiv](https://arxiv.org/abs/2512.20056) · [Code](https://github.com/bobleegogogo/ProbGLC) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.isprsjprs.2026.03.050)
+[DOI](https://doi.org/10.1016/j.isprsjprs.2026.03.050) · [arXiv](https://arxiv.org/abs/2512.20056) · [Code](https://github.com/bobleegogogo/ProbGLC) · [Open PDF](https://arxiv.org/pdf/2512.20056) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.isprsjprs.2026.03.050)
 
 Code availability: author-linked release above.
 
@@ -332,7 +343,18 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Daniel G. Butt; Tim A. Newson; Connell S. Miller; David M. L. Sills; Gregory A. Kopp · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-24-0249.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0249.1)
+[DOI](https://doi.org/10.1175/mwr-d-24-0249.1) · [Code](https://github.com/Canadian-Severe-Storms-Laboratory/Treefall_Pattern_Analysis) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0249.1) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/153/10/MWR-D-24-0249.1.xml)
+
+Crossref metadata. Study design, results and code execution remain unverified. The paper links the ArcGIS Pro add-in and source code for evaluating forest tornadoes from treefall patterns.
+
+---
+
+<a id="ref-94e5745a77a1"></a>
+**2025 · Assessing Environmental and Pharmaceutical Vulnerability Using NDVI: A Case Study of the EF-3 Tornado in Rocky Mount, North Carolina**
+
+Logan McNeil; Daniel Chu; Rajendra Nath Dasari · *Journal of Biology and Health Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.56147/jbhs.2.4.53) · [Evidence](https://api.crossref.org/works/10.56147%2Fjbhs.2.4.53)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -346,6 +368,26 @@ Melissa Wagner; Michael Coniglio; Erik Rasmussen; Martin Satrio; David Bodine; D
 [DOI](https://doi.org/10.1175/bams-d-23-0234.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-23-0234.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-198418093bb1"></a>
+### 2025 · IDENTIFICATION OF AREAS AND HOUSING CONDITIONS IN TORNADO-PRONE AREAS IN SERDANG BEDAGAI REGENCY
+
+Christop HS. Pangaribuan; Abdi Sugiarto; Cut Nuraini · *Journal of Information Technology, computer science and Electrical Engineering* · **journal** · `direct` · `annotated`
+
+Combines mapped event information with housing surveys to support local rebuilding decisions.
+
+利用印尼北苏门答腊地方灾害记录和房屋调查资料，分析龙卷易发区及住宅受损程度，为当地重建提供依据。
+
+- **Method / input:** Field survey and geographic mapping / Housing observations and disaster agency records in Serdang Bedagai.
+- **Target & horizon:** Tornado exposure and dwelling damage in North Sumatra.
+- **Reading caution:** Publication type follows the repository deposit. External peer review was not verified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.5281/zenodo.25531073) · [Open PDF](https://zenodo.org/records/25531074/files/JITCSE_163.pdf) · [Evidence](https://ysmk.org/ejournal/index.php/jitcse/article/view/163) · [Evidence](https://openalex.org/W7217028284)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -374,7 +416,27 @@ Combines structured weather data with descriptions of hazardous wind events to a
 - **Reading caution:** Audit when narratives first became available before interpreting the task as advance prediction.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2505.14522)
+[Primary source](https://arxiv.org/abs/2505.14522) · [Open PDF](https://arxiv.org/pdf/2505.14522)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-8303fa596d12"></a>
+### 2025 · Natural Disasters and Real Asset Prices: What Can We Learn From Tornados?
+
+Violeta A. Gutkowski; Jeffrey P. Cohen · *Federal Reserve Bank of St. Louis* · **report** · `direct` · `annotated`
+
+Compares sales of undamaged homes at different distances from damaged properties to study how neighborhood effects evolve after a tornado.
+
+研究比较小石城受损房屋周边不同距离的未受损住房成交价，考察 2023 年 3 月 31 日龙卷后的邻里影响及其持续时间。
+
+- **Method / input:** Housing transaction comparison / Home sales and mapped damage near Little Rock, Arkansas, from January 2022 to August 2024.
+- **Target & horizon:** Changes in sale prices near damage from the 31 March 2023 tornado.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.20955/wp.2025.001) · [Open PDF](https://fraser.stlouisfed.org/files/docs/publications/frbsl_wp/2025-001.pdf)
 
 Code availability: not verified in this snapshot.
 
@@ -460,7 +522,7 @@ Compares object detection and image classification approaches for rapid visual d
 - **Reading caution:** Image-level classification and object-level detection have different denominators.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1109/metrocon62511.2024.10883935) · [arXiv](https://arxiv.org/abs/2412.18147) · [Evidence](https://api.crossref.org/works/10.1109%2Fmetrocon62511.2024.10883935)
+[DOI](https://doi.org/10.1109/metrocon62511.2024.10883935) · [arXiv](https://arxiv.org/abs/2412.18147) · [Open PDF](https://arxiv.org/pdf/2412.18147) · [Evidence](https://api.crossref.org/works/10.1109%2Fmetrocon62511.2024.10883935)
 
 Code availability: not verified in this snapshot.
 
@@ -488,12 +550,12 @@ Automates parts of the TrIDA mapping workflow to extract damage indicators along
 
 - **Method / input:** Automated treefall identification and direction analysis / High-resolution aerial imagery.
 - **Target & horizon:** Mapping fallen trees and their orientation after a tornado.
-- **Reading caution:** Treefall geometry is evidence for damage surveys. Wind estimation also depends on tree properties and exposure.
+- **Reading caution:** Treefall geometry is evidence for damage surveys. Wind estimation also depends on tree properties and exposure. Tree detection and orientation tools for ArcGIS. The project links to the journal article.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/aies-d-23-0062.1) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0062.1)
+[DOI](https://doi.org/10.1175/aies-d-23-0062.1) · [Code](https://github.com/Canadian-Severe-Storms-Laboratory/Tree_Tagger_ArcGIS_Add_On) · [Open PDF](https://uwo.scholaris.ca/bitstreams/6af0ad53-ebd4-4a9c-a7a1-a7086909f6ed/download) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0062.1)
 
-Code availability: not verified in this snapshot.
+Code availability: author-linked release above.
 
 ---
 
@@ -505,6 +567,17 @@ Daria Dobrogowska; Wiktoria Doroz; Julia Domachowska; Paulina Zachar · *Archive
 [DOI](https://doi.org/10.14681/apcrs-2024-002) · [Evidence](https://api.crossref.org/works/10.14681%2Fapcrs-2024-002)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-26a2e85784d7"></a>
+**2024 · Evaluating Different UAS Flight Methods for 3D Model Generation and Printing of a Tornado Destroyed Cultural Heritage: Caddo House in Texas**
+
+Yanli Zhang; David Kulhavy; Joseph Gerland; I-Kuai Hung; Daniel Unger; Xiaorong Wen; Reid Viegut · *Drones and Autonomous Vehicles · vol. 1 · no. 1 · p. 10003* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.35534/dav.2023.10003) · [Evidence](https://www.sciepublish.com/article/pii/19)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -568,9 +641,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Bimal Kanti Paul; Michel Stimers; Sharif Mahmood; Shakil Kashem; Max Lu · *Natural Hazards* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s11069-024-06598-x) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-024-06598-x)
+[DOI](https://doi.org/10.1007/s11069-024-06598-x) · [Open PDF](https://www.researchsquare.com/article/rs-3475223/latest.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-024-06598-x)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The PDF is a manuscript version. Consult the journal DOI for the version of record.
 
 ---
 
@@ -590,9 +663,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jie Zhao; Ji Yun Lee; Guirong Yan; Fangjiao Ma · *Natural Hazards* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s11069-024-06525-0) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-024-06525-0)
+[DOI](https://doi.org/10.1007/s11069-024-06525-0) · [Open PDF](https://www.researchsquare.com/article/rs-3467032/latest.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-024-06525-0)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The PDF is a manuscript version. Consult the journal DOI for the version of record.
 
 ---
 
@@ -651,6 +724,17 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-2e093e56fbc7"></a>
+**2023 · APPLICATION OF MACHINE LEARNING TO ESTIMATION OF DEATHS, INJURY AND PROPERTY DAMAGE FROM TORNADOS IN DIFFERENT COMMUNITIES**
+
+Zelalem Demissie; Glyn Rimmington · *Geological Society of America Abstracts with Programs* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1130/abs/2023sc-385193) · [Evidence](https://gsa.confex.com/gsa/2023SC/meetingapp.cgi/Paper/385193)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-b941c5b2fb02"></a>
 **2023 · Detection of Tornado damage in forested regions via convolutional neural networks and uncrewed aerial system photogrammetry**
 
@@ -667,7 +751,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Joseph L. IV Conrad · *Croatian journal of forest engineering* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5552/crojfe.2023.2245) · [Evidence](https://api.crossref.org/works/10.5552%2Fcrojfe.2023.2245)
+[DOI](https://doi.org/10.5552/crojfe.2023.2245) · [Open PDF](https://www.osti.gov/servlets/purl/1985892) · [Evidence](https://api.crossref.org/works/10.5552%2Fcrojfe.2023.2245)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -687,7 +771,7 @@ Describes a workflow used with the American Red Cross following the March 2023 R
 - **Reading caution:** Performance reflects a combined human and machine workflow.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1109/iccvw60793.2023.00405) · [arXiv](https://arxiv.org/abs/2306.12589) · [Evidence](https://api.crossref.org/works/10.1109%2Ficcvw60793.2023.00405)
+[DOI](https://doi.org/10.1109/iccvw60793.2023.00405) · [arXiv](https://arxiv.org/abs/2306.12589) · [Open PDF](https://arxiv.org/pdf/2306.12589) · [Evidence](https://api.crossref.org/works/10.1109%2Ficcvw60793.2023.00405)
 
 Code availability: not verified in this snapshot.
 
@@ -709,7 +793,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Joanne Kunkel; John Hanesiak; David Sills · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jamc-d-22-0070.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-22-0070.1)
+[DOI](https://doi.org/10.1175/jamc-d-22-0070.1) · [Open PDF](https://uwo.scholaris.ca/bitstreams/f5e47f49-66df-4abc-827a-0b09319b0a48/download) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-22-0070.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -723,6 +807,17 @@ Pitri Bhakta Adhikari; Upendra Bogati · *Contemporary Research: An Interdiscipl
 [DOI](https://doi.org/10.3126/craiaj.v6i1.55394) · [Evidence](https://api.crossref.org/works/10.3126%2Fcraiaj.v6i1.55394)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bf71977ae227"></a>
+**2023 · Trip Report - Amory, MS Tornado Damage Survey**
+
+Jairus Hines; Dakota Haldeman · *U.S. Department of Energy, Office of Scientific and Technical Information* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2172/1989555) · [Open PDF](https://www.osti.gov/servlets/purl/1989555) · [Evidence](https://www.osti.gov/biblio/1989555)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -753,7 +848,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Sara Hamideh; Payel Sen · *Global Environmental Change* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.gloenvcha.2022.102595) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.gloenvcha.2022.102595)
+[DOI](https://doi.org/10.1016/j.gloenvcha.2022.102595) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.gloenvcha.2022.102595) · [Evidence](https://doi.org/10.2139/ssrn.4020717)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -775,9 +870,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Snaebjorn Gunnsteinsson; Teresa Molina; Achyuta Adhvaryu; Parul Christian; Alain Labrique; Jonathan Sugimoto; Abu Ahmed Shamim; Keith P. West Jr. · *Journal of Development Economics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.jdeveco.2022.102914) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jdeveco.2022.102914)
+[DOI](https://doi.org/10.1016/j.jdeveco.2022.102914) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jdeveco.2022.102914) · [Evidence](https://doi.org/10.3386/w25969)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cc227d4f301f"></a>
+**2022 · RAPID-RESPONSE BIOGEOMORPHOLOGY: ASSESSMENT OF PERTURBATIONS RESULTING FROM RECORD FLOODING AND TORNADOES IN SE PENNSYLVANIA (IDA, 2021)**
+
+Ilya V. Buynevich; Amy Freestone; Laura Toran; Joshua Caplan; Mariana Bonfim; Jason Grabosky; Sara Weinberg · *Geological Society of America Abstracts with Programs* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1130/abs/2022ne-373552) · [Evidence](https://gsa.confex.com/gsa/2022NE/webprogram/Paper373552.html)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -786,7 +892,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Stephen M. Strader; Walker S. Ashley; Alex M. Haberlie; Kristie Kaminski · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-22-0020.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0020.1)
+[DOI](https://doi.org/10.1175/wcas-d-22-0020.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56080/noaa_56080_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0020.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -819,7 +925,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Robert H. Johns; Donald W. Burgess; Charles A. Doswell III; Matthew S. Gilmore; John A. Hart; Steven F. Piltz · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v8i2.47) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v8i2.47)
+[DOI](https://doi.org/10.55599/ejssm.v8i2.47) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/47/46) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v8i2.47)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -861,7 +967,7 @@ Uses high-resolution images collected after the Eureka tornado to locate and qua
 - **Reading caution:** One post-event survey provides limited information about generalization to different building types. Research code includes classification, segmentation and postprocessing components.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.3390/rs13091669) · [Code](https://github.com/ZhiangChen/tornado_ML) · [Evidence](https://api.crossref.org/works/10.3390%2Frs13091669) · [Evidence](https://repository.library.noaa.gov/view/noaa/31642/noaa_31642_DS1.pdf)
+[DOI](https://doi.org/10.3390/rs13091669) · [Code](https://github.com/ZhiangChen/tornado_ML) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31642/noaa_31642_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Frs13091669)
 
 Code availability: author-linked release above.
 
@@ -883,9 +989,29 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Mark D. Zenoble; Chris J. Peterson · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v12i1.66) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v12i1.66)
+[DOI](https://doi.org/10.55599/ejssm.v12i1.66) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/66/65) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v12i1.66)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-12312b0fddd1"></a>
+### 2021 · The Effects of Devastating Tornados on Employment and Income
+
+Courtney Titus · *Iowa State University* · **report** · `direct` · `annotated`
+
+Compares labor-market outcomes around severe tornado events, distinguishing jobs and wages from personal income.
+
+使用双重差分法，对比美国强龙卷受灾地区及周边社区的经济变化，分别考察就业、工资和收入。
+
+- **Method / input:** Difference-in-differences regression / Employment, income and wage indicators in affected and surrounding communities.
+- **Target & horizon:** Local economic changes after destructive US tornadoes.
+- **Reading caution:** Student research archived by the institution.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.31274/cc-20240624-1429) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/379631eb-fab1-477a-8625-bc331fdd9d4f/content) · [Evidence](https://dr.lib.iastate.edu/handle/20.500.12876/7vdXlE5v)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -905,7 +1031,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Stephen M. Strader; David B. Roueche; Brett M. Davis · *Natural Hazards Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000436) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29nh.1527-6996.0000436)
+[DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000436) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56123/noaa_56123_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29nh.1527-6996.0000436)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -993,9 +1119,40 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Oğuzhan KOLAY; Emrah Tuncay ÖZDEMİR; Ömer YETEMEN · *Journal of Anatolian Environmental and Animal Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.35229/jaes.759162) · [Evidence](https://api.crossref.org/works/10.35229%2Fjaes.759162)
+[DOI](https://doi.org/10.35229/jaes.759162) · [Open PDF](https://dergipark.org.tr/en/download/article-file/1173105) · [Evidence](https://api.crossref.org/works/10.35229%2Fjaes.759162)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e0f75834e4f5"></a>
+**2020 · Hindcasting Loss and Evaluating Implications of Track Location for the 2011 Joplin, Missouri Tornado**
+
+Stephanie F. Pilkington; Hussam Mahmoud; John W. van de Lindt; Maria Koliou; Steve Smith · *ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part B: Mechanical Engineering · vol. 6 · no. 2* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1115/1.4046326) · [Evidence](https://asmedigitalcollection.asme.org/risk/article/6/2/020902/1074536/Hindcasting-Loss-and-Evaluating-Implications-of)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-70204ad29dd4"></a>
+### 2020 · Mapping of Tornado Wind Vulnerability using Satellite Data (Study case of Humbang Hasudutan Regency, North Sumatera)
+
+Yahya Darmawan; Lamtupa Nainggolan; Thahir Daniel Hutapea; Erwin Eka Syahputra Makmur; Ivan Mambaul Munir · *IOP Conference Series: Materials Science and Engineering · vol. 982 · no. 1 · p. 012014* · **journal** · `direct` · `annotated`
+
+Combines satellite-derived and terrain indicators into vulnerability classes for a district in Indonesia. The map represents relative exposure across locations.
+
+综合降雨、土地覆盖和坡度信息，对印尼一地的龙卷风灾风险分区。分区结果表达地区差异，不能用于判断某一时刻是否会发生龙卷。
+
+- **Method / input:** Composite spatial mapping / Rainfall, land cover and terrain slope layers.
+- **Target & horizon:** Spatial vulnerability to tornado winds in Humbang Hasundutan.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1088/1757-899x/982/1/012014) · [Evidence](https://iopscience.iop.org/article/10.1088/1757-899X/982/1/012014)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1004,7 +1161,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Ashley Allen · *IDRiM Journal* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5595/001c.18136) · [Evidence](https://api.crossref.org/works/10.5595%2F001c.18136)
+[DOI](https://doi.org/10.5595/001c.18136) · [Open PDF](https://www.idrimjournal.com/article/18136.pdf) · [Evidence](https://api.crossref.org/works/10.5595%2F001c.18136)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1032,6 +1189,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-55fb2ef6e04e"></a>
+**2020 · Projecting end-of-century human exposure to eastern Colorado tornadoes and hailstorms: meteorological and societal perspectives**
+
+Samuel J. Childs · *Colorado State University* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.25675/3.04371) · [Open PDF](https://mountainscholar.org/bitstreams/0e62bcd2-8568-4422-882c-8ce6016225f7/download) · [Evidence](https://mountainscholar.org/handle/10217/211789) · [Evidence](https://openalex.org/W3091136523)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-160c1cfc99ff"></a>
 **2020 · Still struggling: intersectionality, vulnerability, and long-term recovery after the Tuscaloosa, Alabama USA Tornado**
 
@@ -1040,6 +1208,17 @@ Ariane Prohaska · *Critical Policy Studies* · `journal` · `direct` · `biblio
 [DOI](https://doi.org/10.1080/19460171.2020.1724549) · [Evidence](https://api.crossref.org/works/10.1080%2F19460171.2020.1724549)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6f23df3f5728"></a>
+**2020 · The lodging of crops by tornadoes**
+
+Chris Baker; Mark Sterling; Mike Jesson · *Journal of Theoretical Biology · vol. 500 · p. 110309* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.jtbi.2020.110309) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0022519320301648)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1076,12 +1255,23 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-e7179cf6c5db"></a>
+**2019 · A green recovery in Cunningham Park: Drury University responds to the Joplin tornado**
+
+Traci Sooter; Keith Hedges; Nancy Chicaraishi · *Green readiness, response, and recovery · p. 44* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2737/nrs-gtr-p-185-paper3) · [Open PDF](https://research.fs.usda.gov/download/treesearch/57982.pdf) · [Evidence](https://research.fs.usda.gov/treesearch/57982)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-8d3e392eff87"></a>
 **2019 · Evaluating the Ability of Remote Sensing Observations to Identify Significantly Severe and Potentially Tornadic Storms**
 
 Thea N. Sandmæl; Cameron R. Homeyer; Kristopher M. Bedka; Jason M. Apke; John R. Mecikalski; Konstantin Khlopenkov · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jamc-d-18-0241.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-18-0241.1)
+[DOI](https://doi.org/10.1175/jamc-d-18-0241.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-18-0241.1) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8050951/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1112,7 +1302,7 @@ Separates economic-impact modeling from tornado occurrence prediction.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The authors provide the damage-analysis workflow and revisions.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.wace.2019.100216) · [arXiv](https://arxiv.org/abs/1807.03456) · [Code](https://github.com/jdiaz4302/tornadoesr) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.wace.2019.100216) · [Evidence](https://repository.library.noaa.gov/view/noaa/28015/noaa_28015_DS1.pdf)
+[DOI](https://doi.org/10.1016/j.wace.2019.100216) · [arXiv](https://arxiv.org/abs/1807.03456) · [Code](https://github.com/jdiaz4302/tornadoesr) · [Open PDF](https://repository.library.noaa.gov/view/noaa/28015/noaa_28015_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.wace.2019.100216)
 
 Code availability: author-linked release above.
 
@@ -1126,6 +1316,17 @@ Kevin J. Dodds; Marc F. DiGirolomo; Shawn Fraver · *Forest Ecology and Manageme
 [DOI](https://doi.org/10.1016/j.foreco.2019.117489) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.foreco.2019.117489)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-760eabbf1d9b"></a>
+**2019 · Structural, compositional, and functional responses to tornado and salvage logging disturbance in southern New England hemlock-hardwood forests**
+
+Jennifer A. Santoro; Anthony W. D'Amato · *Forest Ecology and Management · vol. 444 · pp. 138–150* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.foreco.2019.04.039) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0378112719304311)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1148,6 +1349,28 @@ Christine D. Standohar-Alfano; John W. van de Lindt; Eric M. Holt · *Journal of
 [DOI](https://doi.org/10.1061/%28asce%29ae.1943-5568.0000283) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29ae.1943-5568.0000283)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-49a1029df935"></a>
+**2018 · Construction Capacity and New Housing Demand Caused by Tornados**
+
+Augusto Alves; David Arditi · *Modular and Offsite Construction (MOC) Summit Proceedings* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.29173/mocs47) · [Evidence](https://journalofindustrializedconstruction.com/index.php/mocs/article/view/47)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-d73a2f6f27ba"></a>
+**2018 · Does salvage logging erase a key physical legacy of a tornado blowdown? A case study of tree tip-up mounds**
+
+Michelle Elise Spicer; Kyle F. Suess; John W. Wenzel; Walter P. Carson · *Canadian Journal of Forest Research · vol. 48 · no. 8 · pp. 976–982* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1139/cjfr-2018-0037)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1189,7 +1412,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 J. Arn Womble; Richard L. Wood; Mohammad Ebrahim Mohammadi · *Frontiers in Built Environment* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3389/fbuil.2018.00066) · [Evidence](https://api.crossref.org/works/10.3389%2Ffbuil.2018.00066)
+[DOI](https://doi.org/10.3389/fbuil.2018.00066) · [Open PDF](https://www.frontiersin.org/articles/10.3389/fbuil.2018.00066/pdf) · [Evidence](https://api.crossref.org/works/10.3389%2Ffbuil.2018.00066)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1217,6 +1440,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-316f1e7a310d"></a>
+**2018 · Tornado damage modeling**
+
+John W. van de Lindt; Hassan Masoomi; Navid Attary; Christine D. Standohar-Alfano · *Routledge Handbook of Sustainable and Resilient Infrastructure · pp. 115–133* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4324/9781315142074-7) · [Evidence](https://www.taylorfrancis.com/books/9781351392778/chapters/10.4324/9781315142074-7)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-1e687e3bf98e"></a>
 **2017 · Double danger in the double wide: Dimensions of poverty, housing quality and tornado impacts**
 
@@ -1233,7 +1467,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Shawn Fraver; Kevin J. Dodds; Laura S. Kenefic; Rick Morrill; Robert S. Seymour; Eben Sypitkowski · *Canadian Journal of Forest Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1139/cjfr-2016-0395) · [Evidence](https://api.crossref.org/works/10.1139%2Fcjfr-2016-0395)
+[DOI](https://doi.org/10.1139/cjfr-2016-0395) · [Open PDF](https://utoronto.scholaris.ca/bitstreams/b070b325-afb2-4949-8626-2cf26b92daa1/download) · [Evidence](https://api.crossref.org/works/10.1139%2Fcjfr-2016-0395)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1313,6 +1547,17 @@ Stephen E. Petty · *Forensic Engineering* · `chapter` · `direct` · `bibliogr
 [DOI](https://doi.org/10.1201/b14052-25) · [Evidence](https://api.crossref.org/works/10.1201%2Fb14052-25) · [Evidence](https://openalex.org/W4240139004)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2f75fab12ff2"></a>
+**2017 · 盐城“6·23”特大龙卷风冰雹灾后农居建设规划探讨**
+
+龚晓芳; 李曙光; 倪明松 · *西部人居环境学刊* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.13791/j.cnki.hsfwest.20170318) · [Evidence](https://wenku.baidu.com/view/5af58cf080c758f5f61fb7360b4c2e3f5727256a) · [Evidence](https://openalex.org/W2781643983)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1481,6 +1726,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-88f2f49a5ec5"></a>
+**2015 · Geomorphological impacts of a tornado disturbance in a subtropical forest**
+
+Jonathan Phillips; Daniel A. Marion; Chad Yocum; Stephanie H. Mehlhope; Jeff W. Olson · *CATENA · vol. 125 · pp. 111–119* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.catena.2014.10.014) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0341816214002914)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-eb023768d648"></a>
 **2015 · Investigation of Vegetation Discontinuities Related to the Yazoo City Tornado Scar and Enhanced Convection**
 
@@ -1497,7 +1753,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Naoki Furumoto · *An Official Journal of the Japan Primary Care Association* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.14442/generalist.38.140) · [Evidence](https://api.crossref.org/works/10.14442%2Fgeneralist.38.140)
+[DOI](https://doi.org/10.14442/generalist.38.140) · [Open PDF](https://www.jstage.jst.go.jp/article/generalist/38/2/38_140/_pdf) · [Evidence](https://api.crossref.org/works/10.14442%2Fgeneralist.38.140)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1514,6 +1770,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-75dc16808309"></a>
+**2015 · Potential Tornado Vulnerability Variance over a 24-hour cycle for an Urban Metropolitan Region**
+
+Marius J. Paulikas · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.13140/rg.2.1.2174.0968) · [Open PDF](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=kent1427463367&disposition=inline) · [Evidence](https://openalex.org/W2339870174)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-62a2a4d5b2f7"></a>
 **2015 · The Relationship between Automated Low-Level Velocity Calculations from the WSR-88D and Maximum Tornado Intensity Determined from Damage Surveys**
 
@@ -1525,36 +1792,25 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-fa145e8556bf"></a>
+**2015 · Tornadic Storm Avoidance Behavior in Breeding Songbirds**
+
+Henry M. Streby; Gunnar R. Kramer; Sean M. Peterson; Justin A. Lehman; David A. Buehler; David E. Andersen · *Current Biology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.cub.2014.10.079) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.cub.2014.10.079)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-cdd458966241"></a>
 **2015 · Tropical Cyclone and Tornado Damages in Asia**
 
 Editorial Committee · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5359/jawe.40.251) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.40.251)
+[DOI](https://doi.org/10.5359/jawe.40.251) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe/40/3/40_251/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.40.251)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
----
-
-<a id="ref-e223da22364d"></a>
-**2015 · Twitter as a Potential Disaster Risk Reduction Tool. Part II: Descriptive Analysis of Identified Twitter Activity during the 2013 Hattiesburg F4 Tornado**
-
-Guy Paul Cooper Jr.; Violet Yeager; Frederick M. Burkle Jr.; Italo Subbarao · *PLoS Currents* · `journal` · `direct` · `bibliographic`
-
-[DOI](https://doi.org/10.1371/10.1371/currents.dis.f2e5b9e979af6174d2f97c1f0349be5c) · [Evidence](https://api.crossref.org/works/10.1371%2F10.1371%2Fcurrents.dis.f2e5b9e979af6174d2f97c1f0349be5c)
-
-Crossref metadata. Study design, results and code execution remain unverified.
-
----
-
-<a id="ref-b8f9c0cbe1b3"></a>
-**2015 · Twitter as a Potential Disaster Risk Reduction Tool. Part III: Evaluating Variables that Promoted Regional Twitter Use for At-risk Populations During the 2013 Hattiesburg F4 Tornado**
-
-Guy Paul Cooper Jr.; Violet Yeager; Frederick M. Burkle Jr.; Italo Subbarao · *PLoS Currents* · `journal` · `direct` · `bibliographic`
-
-[DOI](https://doi.org/10.1371/10.1371/currents.dis.b305fe1b479528fda724c6f84f546471) · [Evidence](https://api.crossref.org/works/10.1371%2F10.1371%2Fcurrents.dis.b305fe1b479528fda724c6f84f546471)
-
-Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1563,7 +1819,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Shuyang CAO · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5359/jawe.40.261) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.40.261)
+[DOI](https://doi.org/10.5359/jawe.40.261) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe/40/3/40_261/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.40.261)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1599,6 +1855,17 @@ Zhiyong Meng; Dan Yao · *Weather and Forecasting* · `journal` · `direct` · `
 [DOI](https://doi.org/10.1175/waf-d-13-00052.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00052.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2396061d186a"></a>
+**2014 · Immediate Report on Tornado Disasters Occurred on September, 2013**
+
+日本風工学会 風災害研究会 · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5359/jawe.39.69) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe/39/1/39_69/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.39.69) · [Evidence](https://openalex.org/W277407035)
+
+Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1666,6 +1933,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-2fa0e24b20ba"></a>
+**2013 · At the Crossroads of Long-Term Recovery: Joplin, Missouri Six Months after the May 22, 2011 Tornado**
+
+David M. Abramson; Derrin Culp · *Columbia University, Academic Commons* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7916/d8tb1g94) · [Open PDF](https://academiccommons.columbia.edu/doi/10.7916/D84T6ST3/download) · [Evidence](https://openalex.org/W1481300248)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-2773f38e0cda"></a>
+**2013 · Capturing Damage Assessment with a Spatial Video: An Example of a Building and Street-Scale Analysis of Tornado-Related Mortality in Joplin, Missouri, 2011**
+
+Andrew Curtis; William F. Fagan · *Annals of the Association of American Geographers* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00045608.2013.784098) · [Evidence](https://api.crossref.org/works/10.1080%2F00045608.2013.784098)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-f524cf7d175d"></a>
 **2013 · Effects of Tornado Damage, Prescribed Fire, and Salvage Logging on Natural Oak (Quercusspp.) Regeneration in a Xeric Southern USA Coastal Plain Oak and Pine Forest**
 
@@ -1693,9 +1982,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Satoru Suzuki; Yoshiaki Goto; Kenzo Kitamura; Satoru Takanashi; Michiaki Okano; Hironori Noguchi; Yoshikazu Ohtani; Tomoki Sakamoto · *Journal of the Japanese Forest Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.4005/jjfs.95.32) · [Evidence](https://api.crossref.org/works/10.4005%2Fjjfs.95.32)
+[DOI](https://doi.org/10.4005/jjfs.95.32) · [Open PDF](https://www.jstage.jst.go.jp/article/jjfs/95/1/95_32/_pdf) · [Evidence](https://api.crossref.org/works/10.4005%2Fjjfs.95.32)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5c24414a6241"></a>
+**2013 · Geographical Characteristics and the Components at Risk of Tornado in Rural Bangladesh: A Case Study of Brahmanbaria Tornado**
+
+M. R. Siddiqui; T. Hossain · *Journal of Geography & Natural Disasters · vol. 03 · no. 02* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4172/2167-0587.1000111)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1740,6 +2040,17 @@ Junji Maeda; Eriko Tomokiyo et al. (author metadata incomplete) · *Journal of D
 [DOI](https://doi.org/10.20965/jdr.2013.p1078) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2013.p1078)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-532ecfd495ab"></a>
+**2012 · 2012日本龍捲風災害報導**
+
+中華防災學刊編輯部 · *中華防災學刊* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.30052/jtdps.201208.0008) · [Evidence](https://www.airitilibrary.com/Article/Detail/20784880-201208-201209210009-201209210009-206-207) · [Evidence](https://openalex.org/W7253611220)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1809,6 +2120,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-44e64806c0c3"></a>
+**2012 · Tornadoes and Straight-Line Winds**
+
+Allen R. Coggins · *Tennessee Tragedies · pp. 59–77* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2307/jj.28697822.11) · [Evidence](https://books.google.com/books?id=SfK6aBuqohQC)
+
+Author credit follows the book byline as a whole. No separate chapter author was identified.
+
+---
+
+<a id="ref-60a00c2e5eb6"></a>
+**2011 · 2011美國龍捲風災害報導**
+
+編輯部 · *中華防災學刊* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.30052/jtdps.201108.0008) · [Evidence](https://www.airitilibrary.com/Article/Detail/20784880-201108-201110090008-201110090008-230-233) · [Evidence](https://openalex.org/W7253149934)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-d3a218557858"></a>
 **2011 · A Mediterranean nocturnal heavy rainfall and tornadic event. Part I: Overview, damage survey and radar analysis**
 
@@ -1836,7 +2169,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jaroslaw Sklodowski; Paulina Garbalinska · *ZooKeys* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3897/zookeys.100.1360) · [Evidence](https://api.crossref.org/works/10.3897%2Fzookeys.100.1360)
+[DOI](https://doi.org/10.3897/zookeys.100.1360) · [Evidence](https://api.crossref.org/works/10.3897%2Fzookeys.100.1360) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC3131026/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1850,6 +2183,17 @@ Kevin M. Simmons; Daniel Sutter · *Economic and Societal Impacts of Tornadoes* 
 [DOI](https://doi.org/10.1007/978-1-935704-02-7_6) · [Evidence](https://api.crossref.org/works/10.1007%2F978-1-935704-02-7_6)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-98ac4bdb90dd"></a>
+**2010 · Dendrochronological Responses to a Tornado**
+
+Paul R. Sheppard; Elizabeth M. May; Michael H. Ort; Kirk C. Anderson; Mark D. Elson · *Advances in Global Change Research · pp. 305–307* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-90-481-8736-2_29)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1869,7 +2213,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Veronika Beck; Nikolai Dotzek · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/2010jamc2254.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2010jamc2254.1)
+[DOI](https://doi.org/10.1175/2010jamc2254.1) · [Open PDF](https://elib.dlr.de/65098/1/Beck_and_Dotzek_2010.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F2010jamc2254.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1894,6 +2238,17 @@ R. W. Myster; M. P. Malahy · *Journal of Plant Ecology* · `journal` · `direct
 [DOI](https://doi.org/10.1093/jpe/rtq016) · [Evidence](https://api.crossref.org/works/10.1093%2Fjpe%2Frtq016)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a49de1680fa8"></a>
+**2009 · CSI New Hampshire: Hunting a Killer Tornado**
+
+Mish Michaels · *Weatherwise · vol. 62 · no. 5 · pp. 36–43* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3200/wewi.62.5.36.43)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -1950,6 +2305,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-a5a34ea7eac2"></a>
+**2009 · Twister! Employment responses to the 3 May 1999 Oklahoma City tornado**
+
+Bradley T. Ewing; Jamie B. Kruse; Mark A. Thompson · *Applied Economics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00036840601007468) · [Evidence](https://api.crossref.org/works/10.1080%2F00036840601007468)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-878bbd21511c"></a>
 **2008 · 2008年3月から5月にかけて鹿児島県で発生した竜巻等による被害について: いちき串木野市、垂水市、枕崎市および中種子町での被害**
 
@@ -1977,7 +2343,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Soe W. Myint; May Yuan; Randall S. Cerveny; Chandra P. Giri · *Sensors* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/s8021128) · [Evidence](https://api.crossref.org/works/10.3390%2Fs8021128)
+[DOI](https://doi.org/10.3390/s8021128) · [Evidence](https://api.crossref.org/works/10.3390%2Fs8021128) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC3927505/)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1999,7 +2365,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Yasushi UEMATSU; Yasuo OKUDA · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5359/jawe.2008.99) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.2008.99)
+[DOI](https://doi.org/10.5359/jawe.2008.99) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe1982/2008/115/2008_115_99/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.2008.99)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -2047,6 +2413,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-388cb9898d30"></a>
+**2007 · 北海道佐呂間町で発生した竜巻被害に関する現地報告**
+
+前坂 剛 · *National Research Institute for Earth Science and Disaster Resilience (NIED)* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.24732/nied.00003328) · [Open PDF](https://nied-repo.bosai.go.jp/record/1783/files/3328_22_1.pdf) · [Evidence](https://nied-repo.bosai.go.jp/records/1783) · [Evidence](https://openalex.org/W7144280405)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-5cc601822feb"></a>
 **2006 · A Simple Model for Simulating Tornado Damage in Forests**
 
@@ -2055,6 +2432,17 @@ Andrew P. Holland; Allen J. Riordan; E. C. Franklin · *Journal of Applied Meteo
 [DOI](https://doi.org/10.1175/jam2413.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjam2413.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-bf5ce7da4c1f"></a>
+**2006 · Boulder transport by waterspouts: An example from Aorangi Island, New Zealand**
+
+Willem P. de Lange; Peter J. de Lange; Vicki G. Moon · *Marine Geology · vol. 230 · no. 1-2 · pp. 115–125* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.margeo.2006.04.006) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0025322706000971)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -2119,6 +2507,28 @@ Examines changes in warning performance and tornado casualties around the instal
 [DOI](https://doi.org/10.1175/waf857.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf857.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b7ab730bb1d4"></a>
+**2004 · Employment Dynamics and the Nashville Tornado**
+
+Bradley T. Ewing; Jamie B. Kruse; Mark A. Thompson · *Journal of Regional Analysis & Policy · vol. 34 · no. 2* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.68479/001c.9412) · [Open PDF](https://jrap.scholasticahq.com/article/9412.pdf) · [Evidence](https://jrap.scholasticahq.com/article/9412-employment-dynamics-and-the-nashville-tornado)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-6ce66e7cbed1"></a>
+**2003 · A comparison of employment growth and stability before and after the Fort Worth tornado**
+
+B EWING; J KRUSE; M THOMPSON · *Global Environmental Change Part B: Environmental Hazards · vol. 5 · no. 3-4 · pp. 83–91* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.hazards.2004.05.002)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -2221,6 +2631,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1fb568790d3a"></a>
+**2001 · Tree regeneration responses to microsite characteristics following a severe tornado in the Georgia Piedmont, USA**
+
+Timothy B Harrington; Andrew A Bluhm · *Forest Ecology and Management · vol. 140 · no. 2-3 · pp. 265–275* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0378-1127%2800%2900317-0) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0378112700003170)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-15f64c62d8cf"></a>
+**1999 · Recovering from a Devastating Tornado at Andrew Jackson's Hermitage: A Case Study**
+
+Clare Adams · *APT Bulletin · vol. 30 · no. 1 · p. 43* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2307/1504626) · [Evidence](https://www.jstor.org/stable/1504626?origin=crossref)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-2e19867cf716"></a>
+**1997 · Tornado and fire effects on tree species composition in a savanna in the Big Thicket National Preserve, southeast Texas, USA**
+
+Changxiang Liu; Jeff S. Glitzenstein; Paul A. Harcombe; Robert G. Knox · *Forest Ecology and Management · vol. 91 · no. 2-3 · pp. 279–289* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0378-1127%2896%2903705-x) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S037811279603705X)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-40167c959bf4"></a>
 **1997 · Tornado damage and initial recovery in three adjacent, lowland temperate forests in Missouri**
 
@@ -2240,6 +2683,17 @@ Richard Archer · *Journal of Systemic Therapies* · `journal` · `direct` · `b
 [DOI](https://doi.org/10.1521/jsyt.1997.16.1.73) · [Evidence](https://api.crossref.org/works/10.1521%2Fjsyt.1997.16.1.73)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f3d06a374edf"></a>
+**1996 · Estimating dispersion from a tornado vortex and mesocyclone**
+
+A H Weber; C H Hunter · *U.S. Department of Energy, Office of Scientific and Technical Information* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2172/251651) · [Open PDF](https://www.osti.gov/servlets/purl/251651) · [Evidence](https://www.osti.gov/biblio/251651)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -2397,6 +2851,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-9b57cdbe4df3"></a>
+**1978 · Hurricane-Tornado Damage, Mortality, and Insect Infestations of Slash Pine**
+
+Robert C. Wilkinson; Robert W. Britt; Elwyn A. Spence; Stephen M. Seiber · *Southern Journal of Applied Forestry* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1093/sjaf/2.4.132) · [Evidence](https://api.crossref.org/works/10.1093%2Fsjaf%2F2.4.132)
+
+Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
 <a id="ref-cd52777d483f"></a>
 **1978 · Interpretation of Surface Marks and Debris Patterns from the 24 May 1973 Union City, Oklahoma Tornado**
 
@@ -2419,6 +2884,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d3c161c984d3"></a>
+**1978 · Tornado Damage at the Grand Gulf, Mississippi Nuclear Power Plant Site: Aerial and Ground Surveys**
+
+T. Theodore Fujita; J. R. McDonald · *U.S. Department of Energy, Office of Scientific and Technical Information* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2172/6385908) · [Open PDF](https://www.osti.gov/servlets/purl/6385908) · [Evidence](https://www.osti.gov/biblio/6385908)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-aea8b8264d0d"></a>
+**1972 · A Comparison of Populations of Boreal Red-backed Vole (Clethrionomys gapperi) in Tornado Blowdown and Standing Forest**
+
+Roger A. Powell · *The Canadian field-naturalist · vol. 86 · no. 4 · pp. 377–379* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5962/p.343648) · [Evidence](https://www.biodiversitylibrary.org/part/343648)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-529ffbb5bdcd"></a>
+**1969 · Corn Striations in the Charles City Tornado in Iowa**
+
+Paul J. Waite; C. E. Lamoureux · *Weatherwise · vol. 22 · no. 2 · pp. 54–59* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00431672.1969.9932844)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-414e0910a5c0"></a>
 **1967 · TORNADO DAMAGE PATTERNS IN TOPEKA, KANSAS, JUNE 8, 1966**
 
@@ -2438,6 +2936,28 @@ Edward H. Beales · *Hospital Topics* · `journal` · `direct` · `bibliographic
 [DOI](https://doi.org/10.1080/00185868.1966.12083294) · [Evidence](https://api.crossref.org/works/10.1080%2F00185868.1966.12083294)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-33ba3c857ae3"></a>
+**1965 · Unique Damage Patterns Caused by a Tornado in Dense Woodlands**
+
+Laurence J. Budney · *Weatherwise · vol. 18 · no. 2 · pp. 74–86* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00431672.1965.9930477)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-fb9dc5494b62"></a>
+**1964 · Tornado Razes part of City**
+
+L. W. Stankewitz; Alan Johnson; J. V. Dobry · *Weatherwise · vol. 17 · no. 2 · pp. 78–98* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00431672.1964.9941019)
+
+Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
@@ -2485,14 +3005,14 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
-<a id="ref-100a58ee1afe"></a>
-**1956 · Medical Aspects of the Worcester Tornado Disaster**
+<a id="ref-acb618d42ca0"></a>
+**1955 · WEATHER NOTES: TORNADOES OF BLACKWELL, OKLA.-UDALL, KANS., MAY 25, 1955**
 
-Donald Hight; James T. Blodgett; Edmund J. Groge; Elwood O. Horne; John W. McKoan Jr.; Charles S. Whelan · *New England Journal of Medicine* · `journal` · `direct` · `bibliographic`
+Author not identified in available metadata · *Monthly Weather Review · vol. 83 · no. 10 · p. 224* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1056/nejm195602092540605) · [Evidence](https://api.crossref.org/works/10.1056%2Fnejm195602092540605)
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0224%3Awntobo%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4235382536)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+No reliable author byline in the available metadata.
 
 ---
 
@@ -2540,6 +3060,28 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 ---
 
+<a id="ref-887a38b1742e"></a>
+**1926 · TORNADOES, WIND-STORMS, AND INSURANCE**
+
+Author not identified in available metadata · *Bulletin of the American Meteorological Society · vol. 7 · no. 4 · pp. 55a–55* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-7.4.55a) · [Evidence](https://openalex.org/W4255790536)
+
+No reliable author byline in the available metadata.
+
+---
+
+<a id="ref-28907027fec8"></a>
+**1905 · TORNADO INSURANCE.**
+
+HOWARD E. SIMPSON · *Monthly Weather Review · vol. 33 · no. 12 · pp. 534–539* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C534%3Ati%3E2.0.co%3B2)
+
+Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
 <a id="ref-22ef7f40fc11"></a>
 **1904 · TORNADO AT MOUNDVILLE, ALA**
 
@@ -2559,3 +3101,14 @@ H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1126/science.ns-16.388.15) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-16.388.15)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+## Previous links / 旧链接
+
+<a id="ref-100a58ee1afe"></a>
+Moved to [Medical Aspects of the Worcester Tornado Disaster](social.md#ref-100a58ee1afe).
+
+<a id="ref-b8f9c0cbe1b3"></a>
+Moved to [Twitter as a Potential Disaster Risk Reduction Tool. Part III: Evaluating Variables that Promoted Regional Twitter Use for At-risk Populations During the 2013 Hattiesburg F4 Tornado](social.md#ref-b8f9c0cbe1b3).
+
+<a id="ref-e223da22364d"></a>
+Moved to [Twitter as a Potential Disaster Risk Reduction Tool. Part II: Descriptive Analysis of Identified Twitter Activity during the 2013 Hattiesburg F4 Tornado](social.md#ref-e223da22364d).

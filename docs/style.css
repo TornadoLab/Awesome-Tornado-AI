@@ -372,6 +372,24 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
   font-size:2.75rem;
   margin-bottom:8px
 }
+.edition-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:0 20px;
+  color:var(--mint);
+  font-size:var(--text-base)
+}
+.edition-links a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  text-decoration:underline;
+  text-underline-offset:4px;
+  text-decoration-color:var(--line)
+}
+.edition-links a:hover {
+  text-decoration-color:currentColor
+}
 .section-note {
   font-size:var(--text-base);
   color:var(--muted);

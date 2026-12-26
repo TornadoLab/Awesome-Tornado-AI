@@ -6,7 +6,7 @@
 
 > **已收录 {{COUNT}} 条文献 · {{CATEGORY_COUNT}} 个研究方向 · {{START_YEAR}}—{{END_YEAR}} · 检索快照 {{DATE}}**
 >
-> **{{ANNOTATED_COUNT}} 条已有方法注释，{{BIBLIOGRAPHIC_COUNT}} 条为待深入阅读的书目记录，{{CODE_COUNT}} 条附已核实的代码链接。** 龙卷直接相关 {{DIRECT_COUNT}} 条、强对流与业务背景 {{CONTEXT_COUNT}} 条、可迁移天气 AI {{TRANSFER_COUNT}} 条。检索范围广，但**尚未穷尽全领域**；元数据核验不等于全文精读或独立复现。
+> **{{ANNOTATED_COUNT}} 条已有方法注释，{{BIBLIOGRAPHIC_COUNT}} 条为待深入阅读的书目记录，{{CODE_COUNT}} 条有作者或机构提供的代码入口。** 龙卷直接相关 {{DIRECT_COUNT}} 条、强对流与业务背景 {{CONTEXT_COUNT}} 条、可迁移天气 AI {{TRANSFER_COUNT}} 条。检索范围广，但**尚未穷尽全领域**；元数据核验不等于全文精读或独立复现。
 
 ## 不只是一个很长的 README
 
@@ -25,9 +25,13 @@ python -m http.server 8000 --directory docs
 
 龙卷图包含旋转流线、漏斗摆动和尘粒动画，支持播放、暂停及离屏暂停。系统开启“减少动态效果”时默认暂停，仍可点击 **Play tornado** 主动播放。README 的 SVG 横幅也包含动画；不支持 SVG 动画的阅读器仍能显示静态图。
 
-**12 月更新** · 在 9 月的 930 条记录上新增 {{ADDED_COUNT}} 条。现有 {{GITHUB_COUNT}} 条附 GitHub 仓库。覆盖 Crossref、OpenAlex、arXiv、DataCite 和中外期刊官网。[检索范围和限制](guides/COLLECTION_LOG.md) · [逐条筛选记录](data/curation/2026-12-26-screen.csv)
+**第 {{EDITION}} 版** · 上轮暂缓的 1,742 条候选已全部筛查，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?recent=1)，并从原有 {{PREVIOUS_COUNT}} 条中移除两篇同名误收。[新增清单 CSV](papers/NEW_PAPERS.csv) · [逐条筛选结果与理由](data/curation/{{CURATION_PREFIX}}-screen.csv) · [检索范围和限制](guides/COLLECTION_LOG.md)
 
-**从这批新增论文开始读** · [NOAA 龙卷检测算法改进报告](papers/radar.md#mccrone2026tda)和[中国组网雷达 TDA-RF](papers/ml.md#zeng2023tdarf)分别讨论检测参数与随机森林分类。[MRMS 与 EF 分级研究](papers/rating.md#cui2026mrms)比较不同强度分组。[Tornado4D](papers/sensing.md#zhu2026tornado4d)重建实验室涡旋。[盘古、风乌和伏羲的个例评估](papers/evaluation.md#luo2026env)检验提前 24 至 168 小时对龙卷环境的预报能力，不能把这个时间当成单次龙卷的预警提前量。
+全库 [{{PDF_COUNT}} 条有公开 PDF]({{WEBSITE_URL}}#collection?pdf=1)，含预印本。[{{CODE_COUNT}} 条有代码入口]({{WEBSITE_URL}}#collection?code=1)，其中 {{GITHUB_COUNT}} 条指向 {{GITHUB_REPOS}} 个不同的 GitHub 仓库。本轮[补齐 {{NEW_CODE_COUNT}} 条代码链接（CSV）](papers/NEW_CODE_LINKS.csv)，涵盖新旧条目。另有 {{MATERIALS_COUNT}} 条[配套资料](papers/CODE_INDEX.md)单独列出。
+
+**本轮选读** · 从[两个台风环流中龙卷的雷达特征](papers/radar.md#ref-8c74a92f7874)和 [73 个龙卷的近地风速观测](papers/rating.md#ref-a6503c678f78)入手，比较[筑波龙卷的高分辨率集合预报](papers/forecast.md#ref-1132aff6d48e)与[基于环境探空的机器学习预测](papers/ml.md#ref-e5858abe368e)，再看[应急管理者如何理解龙卷监视概率](papers/social.md#ref-de83c9914468)。
+
+**延伸阅读** · [NOAA 龙卷检测算法改进报告](papers/radar.md#mccrone2026tda)和[中国组网雷达 TDA-RF](papers/ml.md#zeng2023tdarf)分别讨论检测参数与随机森林分类。[MRMS 与 EF 分级研究](papers/rating.md#cui2026mrms)比较不同强度分组。[Tornado4D](papers/sensing.md#zhu2026tornado4d)重建实验室涡旋。[盘古、风乌和伏羲的个例评估](papers/evaluation.md#luo2026env)检验提前 24 至 168 小时对龙卷环境的预报能力，不能把这个时间当成单次龙卷的预警提前量。
 
 可从[钩状回波](papers/radar.md#zhao2026hook)、[组网雷达与随机森林](papers/ml.md#zeng2023tdarf)、[复数卷积网络](papers/dl.md#dong2026complexcnn)、[阜宁多波段雷达](papers/radar.md#liu2025funing2)、[EF 分级](papers/rating.md#cui2026mrms)和[天气大模型环境预报](papers/evaluation.md#luo2026env)开始。网站支持 DOI、arXiv 编号及 GitHub 路径检索，学位论文可单独筛选。
 
