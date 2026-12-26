@@ -1,14 +1,22 @@
 # Curation and search protocol
 
-**Edition:** 0.2.0. **Snapshot:** 2026-09-29. **Claim:** a broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.3.0 · 2026-12-26**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
 
 ## Sources and retrieval
 
-Use original publisher/institutional records, author project pages and deposited Crossref metadata. The current edition combines targeted AMS, NOAA, NASA, UCAR, Nature/Science, PNAS, IEEE, Wiley, Springer, MDPI, PMLR, CVF, Chinese journal and arXiv searches with a broader Crossref title/venue pass. Evidence for the dated expansion, including caps and unsuccessful requests, is linked from the [collection log](COLLECTION_LOG.md). Public Awesome lists inform organization, not scientific truth.
+Use original publisher/institutional records, author project pages and deposited Crossref metadata. The current edition combines targeted AMS, NOAA, NASA, UCAR, Nature/Science, PNAS, IEEE, Wiley, Springer, MDPI, PMLR, CVF, Chinese journal and arXiv searches with Crossref, OpenAlex and DataCite metadata. Evidence for the dated expansion, including caps and unsuccessful requests, is linked from the [collection log](COLLECTION_LOG.md). Public Awesome lists inform organization, not scientific truth.
 
 Query families include early observations, vortex dynamics, radar signatures, detection/tracking, rating and wind inference, statistical forecasting, ML/deep learning, multimodal reasoning, numerical simulation and assimilation, field campaigns, remote-sensing damage, engineering, climatology, warning verification, social response and regional/non-supercell tornado families. Search both English and original-language terms such as 龙卷、识别、检测、分级、预测、数值模拟、水龙卷、灾损. A single English keyword search cannot establish international completeness.
 
 Record the query, date window, provider, result cap, returned count, retrieval failure and per-candidate decision. Provider result totals are not counts of relevant studies. Capped queries and failed requests remain explicit limitations. Do not bypass rate limits; retain the failure or retry later with appropriate backoff.
+
+### December 2026 screening procedure
+
+Use the [dated query manifest](../data/curation/2026-12-26-search.json) to distinguish fully paginated queries from capped searches. Match normalized DOIs, then compare titles, authors, versions and dates. Check arXiv IDs against published works. A source may contribute one identifier to the [decision ledger](../data/curation/2026-12-26-screen.csv) even when another source provides the catalog metadata. The ledger counts candidate identifiers. The catalog counts accepted records.
+
+Use domain, publication type, title and venue to screen out unrelated uses of the word “tornado”, including software, astronomical objects, brand names and industrial vortices. Hold uncertain items and ambiguous collisions for review. For theses, compare the university, title and DataCite registration. For journal pages without a DOI, preserve the direct publisher URL and original title. Retain historically useful early communications with their publication genre in mind.
+
+The review uses automated filters and targeted source checks. Bibliographic topic assignments and geographic tags can be imperfect. The journal category includes short observations and correspondence when the provider classifies them as journal articles. A search that matches the provider's total may still miss papers because of indexing, language or query wording.
 
 ## Identity, time and relevance
 

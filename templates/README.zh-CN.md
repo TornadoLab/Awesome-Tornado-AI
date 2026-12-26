@@ -25,7 +25,11 @@ python -m http.server 8000 --directory docs
 
 龙卷图包含旋转流线、漏斗摆动和尘粒动画，支持播放、暂停及离屏暂停。系统开启“减少动态效果”时默认暂停，仍可点击 **Play tornado** 主动播放。README 的 SVG 横幅也包含动画；不支持 SVG 动画的阅读器仍能显示静态图。
 
-**相对最初的 67 条，本轮增加 {{ADDED_COUNT}} 条。** 已完成 36 组 Crossref 检索中的 33 组、期刊与机构原始页面检索，以及一次 2026 年 arXiv 实时检索。方法注释与书目索引分别标记；检索上限、排除项、待核验候选和版本合并见 [搜集记录](guides/COLLECTION_LOG.md)。
+**12 月更新** · 在 9 月的 930 条记录上新增 {{ADDED_COUNT}} 条。现有 {{GITHUB_COUNT}} 条附 GitHub 仓库。覆盖 Crossref、OpenAlex、arXiv、DataCite 和中外期刊官网。[检索范围和限制](guides/COLLECTION_LOG.md) · [逐条筛选记录](data/curation/2026-12-26-screen.csv)
+
+**从这批新增论文开始读** · [NOAA 龙卷检测算法改进报告](papers/radar.md#mccrone2026tda)和[中国组网雷达 TDA-RF](papers/ml.md#zeng2023tdarf)分别讨论检测参数与随机森林分类。[MRMS 与 EF 分级研究](papers/rating.md#cui2026mrms)比较不同强度分组。[Tornado4D](papers/sensing.md#zhu2026tornado4d)重建实验室涡旋。[盘古、风乌和伏羲的个例评估](papers/evaluation.md#luo2026env)检验提前 24 至 168 小时对龙卷环境的预报能力，不能把这个时间当成单次龙卷的预警提前量。
+
+可从[钩状回波](papers/radar.md#zhao2026hook)、[组网雷达与随机森林](papers/ml.md#zeng2023tdarf)、[复数卷积网络](papers/dl.md#dong2026complexcnn)、[阜宁多波段雷达](papers/radar.md#liu2025funing2)、[EF 分级](papers/rating.md#cui2026mrms)和[天气大模型环境预报](papers/evaluation.md#luo2026env)开始。网站支持 DOI、arXiv 编号及 GitHub 路径检索，学位论文可单独筛选。
 
 ## 先按问题分，再按方法找
 
@@ -43,13 +47,13 @@ python -m http.server 8000 --directory docs
 
 从 [1953 年钩状回波观测](papers/radar.md#stout1953)、[1970 年多普勒涡旋识别](papers/radar.md#donaldson1970)、[1971 年藤田原始报告](papers/rating.md#fujita1971)、[1978 年脉冲多普勒检测](papers/radar.md#brown1978)、[1996 年神经网络预测](papers/ml.md#marzban1996)，到 [三维多尺度深度学习](papers/dl.md#lagerquist2020)、[TPA](papers/ml.md#sandmael2023)、[TorDet](papers/dl.md#tordet2025)、[跨国雷达泛化评估](papers/evaluation.md#jiang2026) 和 [AgentCaster](papers/agents.md#agentcaster2025)，可以沿着方法谱系阅读，也可以从 [三条学习路线](guides/READING_ROUTES.md) 开始。
 
-物理与传统方法还包括 [实验室涡旋](papers/foundations.md#ward1972)、[非超级单体龙卷模拟](papers/foundations.md#lee1997b)、[中国龙卷雷达同化](papers/forecast.md#chen2019funing)、[强度分级制度](papers/rating.md#doswell2009) 和 [预警长期检验](papers/evaluation.md#brooks2018)。近期智能方法包含 [ASTRA](papers/impacts.md#umeike2026)、[TornadoNet](papers/impacts.md#tornadonet2026) 与 [视觉语言灾损解释](papers/agents.md#shakya2026)；灾后损伤识别与龙卷发生预测分别标注。
+物理与传统方法还包括 [实验室涡旋](papers/foundations.md#ward1972)、[非超级单体龙卷模拟](papers/foundations.md#lee1997b)、[中国龙卷雷达同化](papers/forecast.md#chen2019funing)、[强度分级制度](papers/rating.md#doswell2009) 和 [预警长期检验](papers/evaluation.md#brooks2018)。近期智能方法包含 [ASTRA](papers/impacts.md#umeike2026)、[TORAL (formerly TornadoNet)](papers/impacts.md#tornadonet2026) 与 [视觉语言灾损解释](papers/agents.md#shakya2026)；灾后损伤识别与龙卷发生预测分别标注。
 
 ## 学术底线
 
 [任务与评测指南](guides/TASKS.md) 专门处理容易混淆的地方：当前检测不等于未来发生预测；灾损等级不等于直接测得的风速；六种雷达变量不自动等于六个传感模态；区域天气模拟能力不等于龙卷事件级预报能力；缺少开放代码链接不代表代码不存在。
 
-每条数据带来源、检查日期和核验级别。本轮补齐了原目录中 17 条作者名单；新增书目采用出版方存入的作者信息，身份尚不完整的条目明确标记。正式投稿时仍需核对引用格式及后续更正。对 [Wurman 等人的强度研究](papers/rating.md#wurman2021) 保留了 2025 年更正来源；已识别出的同一工作版本合并计数。
+每条数据带来源、检查日期和核验级别。9 月首次扩充时补齐了 17 条作者名单。新增书目沿用期刊、机构或作者公开的元数据，作者不完整的条目已标记。正式投稿时仍需核对引用格式及后续更正。对 [Wurman 等人的强度研究](papers/rating.md#wurman2021) 保留了 2025 年更正来源；已识别出的同一工作版本合并计数。
 
 ## 持续扩充，而不是越积越乱
 

@@ -107,12 +107,26 @@ def main() -> None:
             record('Tornado visibly changes rendered pixels with the radar hidden')
             page.locator('#motion-toggle').click()
             assert page.locator('#motion-toggle').get_attribute('aria-pressed') == 'true'
-            page.wait_for_timeout(80)
+            # CSS pause is asynchronous. Wait for every animation's ready promise
+            # and a painted frame before comparing both time and rendered pixels.
+            paused_times = frame.evaluate('''async e => {
+              const animations = e.getAnimations({subtree:true});
+              await Promise.all(animations.map(a => a.ready));
+              await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+              return animations.map(a => [a.playState, a.currentTime]);
+            }''')
+            assert paused_times and all(state == 'paused' for state, _ in paused_times)
             offset = flow.evaluate('(e)=>getComputedStyle(e).strokeDashoffset')
             before = frame.screenshot(animations='allow')
             page.wait_for_timeout(250)
             assert flow.evaluate('(e)=>getComputedStyle(e).strokeDashoffset') == offset
-            assert changed_pixels(page, before, frame.screenshot(animations='allow')) == 0
+            assert frame.evaluate('e=>e.getAnimations({subtree:true}).map(a=>[a.playState,a.currentTime])') == paused_times
+            after = frame.screenshot(animations='allow')
+            drift = changed_pixels(page, before, after)
+            if drift:
+                (args.output/'paused-before.png').write_bytes(before)
+                (args.output/'paused-after.png').write_bytes(after)
+            assert drift == 0, f'Artwork still changed while paused ({drift:.6%} of pixels)'
             record('Pause control freezes tornado flow')
             page.locator('#motion-toggle').click()
             page.wait_for_timeout(150)
@@ -188,6 +202,19 @@ def main() -> None:
             assert page.locator('.paper-card').count() > 0
             assert set(page.locator('.paper-meta .year').all_text_contents()) == {newest}
             record('Combined year and publication-status filters')
+            page.locator('#clear-filters').click()
+            page.locator('#status').select_option('thesis')
+            page.reload()
+            page.wait_for_selector('.paper-card')
+            assert page.locator('#status').input_value() == 'thesis'
+            assert page.evaluate("[...document.querySelectorAll('.paper-card')].every(e=>TORNADO_CATALOG.papers.find(p=>p.id===e.dataset.id).publication_status==='thesis')")
+            record('Thesis filter persists after reload')
+            page.locator('#clear-filters').click()
+            for term,expected in [('10.2307/1005202','perkins1786'),('2611.31435','zhu2026tornado4d'),('crumeike/TORAL','tornadonet2026')]:
+                page.locator('#search').fill(term)
+                page.wait_for_selector(f'.paper-card[data-id="{expected}"]')
+                assert page.locator('.paper-card').count() == 1
+            record('DOI, arXiv identifier and GitHub path resolve to single records')
             page.locator('#clear-filters').click()
             page.locator('#code-only').check()
             assert page.locator('.paper-card').count() > 0

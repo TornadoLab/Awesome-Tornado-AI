@@ -59,7 +59,7 @@
     },
     "year": {
       "type": "integer",
-      "minimum": 1800
+      "minimum": 1700
     },
     "verification": {
       "type": "object",
@@ -135,7 +135,8 @@
         "conference",
         "preprint",
         "report",
-        "chapter"
+        "chapter",
+        "thesis"
       ]
     },
     "category": {

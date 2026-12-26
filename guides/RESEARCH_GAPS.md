@@ -1,14 +1,14 @@
 # Coverage and remaining work / 覆盖与待办
 
-The 2026-09-29 collection spans 15 directions, including early observations, physics, traditional radar detection, rating, forecasting, ML, multimodal methods, engineering and social consequences. A large entry count does not establish exhaustive or balanced coverage. The following gaps concern this collection, not an absence of research in these fields.
+The 2026-12-26 collection spans 15 directions, including early observations, physics, traditional radar detection, rating, forecasting, ML, multimodal methods, engineering and social consequences. A large entry count does not establish exhaustive or balanced coverage. The following gaps concern this collection, not an absence of research in these fields.
 
 | Priority | Remaining work | Completion evidence |
 |---|---|---|
-| P0 | Read and annotate the 767 bibliography-only entries | Source-backed method/input/target/limitations notes; upgrade `record_type` only when completed. |
-| P0 | Expand beyond capped retrieval | Rerun failed queries with rate-aware backoff, paginate relevant result sets and retain dated decisions. Crossref title matches alone are insufficient. |
+| P0 | Read and annotate the 3,572 bibliography-only entries | Source-backed method/input/target/limitations notes; upgrade `record_type` only when completed. |
+| P0 | Expand beyond capped retrieval | Extend capped secondary queries and review the 4,250 OpenAlex records lacking a DOI for stable institutional links. Keep dated decisions. |
 | P0 | Chinese-language and other national literature | Search original journals plus CNKI/Wanfang and institutional collections where accessible; retain original titles and resolve English/Chinese duplicate versions. |
-| P0 | Books, theses, conference proceedings and reports | Search publication types not covered by the broad journal-article filter; establish author/year/edition identities. |
-| P0 | Resolve 86 held candidates and uncertain versions | Inspect original genre, author and content evidence; record include/exclude/merge decisions rather than adding all hits. |
+| P0 | Books, theses, conference proceedings and reports | Expand beyond the selected chapters, theses and NOAA reports. Verify editions and check for related journal versions. |
+| P0 | Review the 1,742 deferred and 75 withheld identifiers | Start with the 81 still deferred from September. Check source genre, author identity and version history against the [ledger](../data/curation/2026-12-26-screen.csv). |
 | P0 | Continue code discovery | Check each relevant paper's code/data statement and authors' project pages; distinguish complete training releases, inference tools and third-party implementations. |
 | P1 | Audit early authorship and duplicate versions | Resolve the 1884 Science author initial and similarly titled historical items; inspect the related 2014/2015 fire-vortex presentations. |
 | P1 | Balance storm families and countries | Track supercell, QLCS, landspout, waterspout and tropical-cyclone cases by region; do not infer generalization from category membership. |

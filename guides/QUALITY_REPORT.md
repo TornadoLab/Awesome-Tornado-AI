@@ -1,6 +1,20 @@
-# Delivery checks — 2026-09-29
+# Delivery checks · 2026-12-26
 
-## Verified checks
+The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
+
+| Check | Observed result |
+|---|---|
+| Catalog and identifiers | 3,773 entries across 15 populated categories. Every entry has a primary URL. 3,730 DOI fields and 70 arXiv IDs include overlaps. Validation covers required fields, identity, URL syntax, dates, publication types, evidence labels and reading-route references. |
+| Provenance | [10,652 identifier decisions](../data/curation/2026-12-26-screen.csv) and a [search manifest](../data/curation/2026-12-26-search.json). The manifest lists all 27 updated IDs alongside the additions and records how older pending candidates were handled. |
+| Code | 44 GitHub destinations checked against their public pages. One previously linked Code Ocean archive carried forward. The code index and source records distinguish release scope. No code execution claimed. |
+| Generation | All 26 generated files match the canonical sources. JavaScript syntax checks passed for the app, generated data and motion controller. |
+| Regression suite | 37 tests on Windows, 36 passed and one symlink creation test skipped for insufficient privileges. This test remains enabled on Linux. |
+| Browser | 38 checks passed in Chrome with local HTTP and offline standalone HTML. Coverage includes DOI, arXiv and GitHub searches, thesis filtering, bilingual search, a saved reading list, reading routes, progressive loading, downloaded BibTeX, mobile layouts, blocked storage and JavaScript errors. |
+| Animation | With the radar hidden, the tornado itself changes the rendered image. The pause check waits for the browser to apply the pause, verifies that animation times stay fixed and compares rendered pixels. The test also covers resuming, leaving the viewport, reduced motion and explicit playback. |
+
+Only 201 records have task and method notes. The other 3,572 are bibliography-level records. All have metadata-level evidence. These checks cannot establish full-text accuracy, exhaustiveness, scientific validity, continued link availability or independent reproducibility.
+
+## Archived checks · 2026-09-29
 
 | Check | Result |
 |---|---|
@@ -18,9 +32,9 @@
 | GitHub access | SSH authenticated as `DerongDeng-dero`. The repository was made public with the owner's authorization. |
 | Public deployment | [GitHub Pages](https://tornadolab.github.io/Awesome-Tornado-AI/) returned HTTP 200 without authentication; `main/docs` publishes with HTTPS enforced. [Initial deployment](https://github.com/TornadoLab/Awesome-Tornado-AI/actions/runs/36564176526) succeeded. |
 
-## Boundaries
+### September scope
 
-The [collection log](COLLECTION_LOG.md) separates the 163 method-annotated entries from the 767 bibliography-only records. All current scientific evidence levels are `metadata`; no experiments were independently reproduced. A schema/CI pass does not validate scientific results, comprehensive retrieval, every publication's current correction/retraction status, or every external URL's availability.
+In September, the [collection log](COLLECTION_LOG.md) separated the 163 method-annotated entries from the 767 bibliography-only records. All scientific evidence levels were `metadata`; no experiments were independently reproduced. A schema/CI pass does not validate scientific results, comprehensive retrieval, every publication's current correction/retraction status, or every external URL's availability.
 
 Browser validation covers local HTTP, the actual GitHub Pages HTTPS origin, localStorage persistence and offline HTML. This establishes the tested site's operation at the checked snapshot, not future uptime. Remote CI and deployment status should be read from the repository Actions page for each later commit.
 

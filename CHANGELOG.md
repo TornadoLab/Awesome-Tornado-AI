@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 — 2026-12-26
+
+- Added 2,843 records and updated 27 existing records, preserving all 930 previous IDs. The 3,773 entries span 1786–2026, with 201 annotated and 3,572 bibliographic entries. Included 17 theses and two additional NOAA technical reports.
+- Published [search counts and code checks](data/curation/2026-12-26-search.json) and [identifier decisions](data/curation/2026-12-26-screen.csv). Reconciled preprint versions, journal records, renamed projects and alternate identifiers. The [code index](papers/CODE_INDEX.md) now links 44 GitHub releases and one Code Ocean archive.
+- Added DOI, arXiv, source and repository search, thesis filtering and annotated-first ordering within each year. Updated the compact paper index and versioned the web data. The standalone builder now embeds versioned local scripts and checks that each required resource was included.
+
 ## GitHub Pages publication — 2026-09-29
 
 Made the source repository public with the owner's authorization and published `main/docs` at `https://tornadolab.github.io/Awesome-Tornado-AI/`, with HTTPS enforced. Added live-site links to both READMEs and a deployed-URL mode to the browser smoke script. Verified 31 browser checks against the public site, including animation, mobile layouts, search, reading-list persistence and bibliography export.

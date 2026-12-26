@@ -1,0 +1,1511 @@
+{
+  "snapshot": "2026-12-26",
+  "previous_snapshot": "2026-09-29",
+  "previous_count": 930,
+  "added": 2843,
+  "updated_ids": [
+    "agentcaster2025",
+    "brooks2003",
+    "capecchi2026",
+    "cintineo2024",
+    "dgmr2021",
+    "diaz2018",
+    "elbing2019",
+    "flora2021",
+    "graphcast2023",
+    "maas2024",
+    "marzban1996",
+    "ref-34e61d3bf8e9",
+    "ref-47dc69fa2af7",
+    "ref-488d1ea34a87",
+    "ref-6f37b75fe58c",
+    "ref-9880eb714368",
+    "ref-a45f27c89ac4",
+    "ref-b3bd304ca0cb",
+    "ref-b637a8a31094",
+    "ref-c912793810a9",
+    "ref-db1ceffd966e",
+    "ref-ece8ce2054bc",
+    "ref-ef7c3696a5ab",
+    "sessa2025",
+    "tornadonet2026",
+    "wakimoto1989",
+    "zhou2024"
+  ],
+  "records": 3773,
+  "new_by_status": {
+    "chapter": 169,
+    "conference": 137,
+    "journal": 2503,
+    "preprint": 15,
+    "report": 2,
+    "thesis": 17
+  },
+  "new_by_category": {
+    "agents": 1,
+    "climatology": 491,
+    "data": 7,
+    "dl": 7,
+    "engineering": 389,
+    "evaluation": 52,
+    "forecast": 195,
+    "foundations": 779,
+    "impacts": 158,
+    "ml": 28,
+    "radar": 217,
+    "rating": 17,
+    "sensing": 124,
+    "social": 377,
+    "transfer": 1
+  },
+  "new_by_scope": {
+    "context": 53,
+    "direct": 2789,
+    "transfer": 1
+  },
+  "new_by_record_type": {
+    "annotated": 37,
+    "bibliographic": 2806
+  },
+  "new_by_source": {
+    "Crossref": 2659,
+    "Crossref + OpenAlex": 34,
+    "DataCite": 19,
+    "OpenAlex": 70,
+    "arXiv": 15,
+    "publisher": 46
+  },
+  "thesis_metadata": "DataCite registration, university and title checked together. Unresolved repository entries stay outside the catalog.",
+  "candidate_units": "Distinct normalized DOI strings or arXiv accession numbers, plus five publisher pages lacking a DOI. Versions and companion records can refer to one catalog ID. Counts here describe identifiers, not unique studies.",
+  "screening": {
+    "candidates": 10652,
+    "decisions": {
+      "added": 2843,
+      "companion": 1,
+      "deferred": 1742,
+      "known": 875,
+      "screened_out": 5064,
+      "updated": 6,
+      "version": 46,
+      "withheld": 75
+    },
+    "manifest": "2026-12-26-screen.csv",
+    "openalex_without_doi": 4250,
+    "crossref_distinct_doi": 9713,
+    "openalex_distinct_works": 10792,
+    "openalex_distinct_doi": 6542,
+    "arxiv_distinct_ids": 272
+  },
+  "notes": [
+    "Discovery is bounded by queries and by source coverage. Exact publication-type labels reflect source metadata, including historical observational notes.",
+    "Domain and topic screening used titles, authors, venues, type and targeted checks. Most additions are bibliography-only. No independent reproduction or audit of every result or working full-text link.",
+    "Two early chronological-sort probes returned HTTP 400. The pre1951 date-filter retry returned 282 entries. Query caps, sources and returns appear below.",
+    "Direct journal articles use journal-page in the manifest. DataCite reports and theses use datacite-doi. Both link to metadata in data/papers.json.",
+    "The 86 pending identifiers in the previous dated bibliography were reconsidered separately. Withholding a title collision does not prove two studies are the same."
+  ],
+  "queries": {
+    "ax-abstract": {
+      "provider": "arXiv",
+      "query": "abs:tornado OR abs:tornadic OR abs:tornadogenesis OR abs:TorNet",
+      "request": "https://export.arxiv.org/api/query?search_query=abs%3Atornado+OR+abs%3Atornadic+OR+abs%3Atornadogenesis+OR+abs%3ATorNet&max_results=100&start=0&sortBy=submittedDate&sortOrder=descending",
+      "pages": 3,
+      "reported": 260,
+      "cap": 400,
+      "returned": 260,
+      "reached_reported_total": true
+    },
+    "ax-main": {
+      "provider": "arXiv",
+      "query": "ti:tornado OR ti:tornadoes OR ti:tornadic OR ti:tornadogenesis OR ti:waterspout OR ti:mesocyclone OR ti:tornet",
+      "request": "https://export.arxiv.org/api/query?search_query=ti%3Atornado+OR+ti%3Atornadoes+OR+ti%3Atornadic+OR+ti%3Atornadogenesis+OR+ti%3Awaterspout+OR+ti%3Amesocyclone+OR+ti%3Atornet&max_results=100&start=0&sortBy=submittedDate&sortOrder=descending",
+      "pages": 2,
+      "reported": 112,
+      "cap": 500,
+      "returned": 112,
+      "reached_reported_total": true
+    },
+    "cr-chinese": {
+      "provider": "Crossref",
+      "query": "龙卷",
+      "request": "https://api.crossref.org/works?query.title=%E9%BE%99%E5%8D%B7&filter=until-pub-date%3A2026-12-26&rows=300&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 3,
+      "reported": 2390,
+      "cap": 900,
+      "returned": 900,
+      "reached_reported_total": false
+    },
+    "cr-chinese-f": {
+      "provider": "Crossref",
+      "query": "龙卷风",
+      "request": "https://api.crossref.org/works?query.title=%E9%BE%99%E5%8D%B7%E9%A3%8E&filter=until-pub-date%3A2026-12-26&rows=200&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 2,
+      "reported": 10512,
+      "cap": 400,
+      "returned": 400,
+      "reached_reported_total": false
+    },
+    "cr-ea": {
+      "provider": "Crossref",
+      "query": "tornado Japan Korea Bangladesh",
+      "request": "https://api.crossref.org/works?query.title=tornado+Japan+Korea+Bangladesh&filter=until-pub-date%3A2026-12-26&rows=100&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 501574,
+      "cap": 100,
+      "returned": 100,
+      "reached_reported_total": false
+    },
+    "cr-fujita": {
+      "provider": "Crossref",
+      "query": "enhanced Fujita scale",
+      "request": "https://api.crossref.org/works?query.title=enhanced+Fujita+scale&filter=until-pub-date%3A2026-12-26&rows=100&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 1374620,
+      "cap": 100,
+      "returned": 100,
+      "reached_reported_total": false
+    },
+    "cr-genesis": {
+      "provider": "Crossref",
+      "query": "tornadogenesis",
+      "request": "https://api.crossref.org/works?query.title=tornadogenesis&filter=until-pub-date%3A2026-12-26&rows=400&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 116,
+      "cap": 1600,
+      "returned": 116,
+      "reached_reported_total": true
+    },
+    "cr-hook": {
+      "provider": "Crossref",
+      "query": "hook echo",
+      "request": "https://api.crossref.org/works?query.title=hook+echo&filter=until-pub-date%3A2026-12-26&rows=100&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 48231,
+      "cap": 100,
+      "returned": 100,
+      "reached_reported_total": false
+    },
+    "cr-meso": {
+      "provider": "Crossref",
+      "query": "mesocyclone",
+      "request": "https://api.crossref.org/works?query.title=mesocyclone&filter=until-pub-date%3A2026-12-26&rows=300&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 86,
+      "cap": 900,
+      "returned": 86,
+      "reached_reported_total": true
+    },
+    "cr-mesos": {
+      "provider": "Crossref",
+      "query": "mesocyclones",
+      "request": "https://api.crossref.org/works?query.title=mesocyclones&filter=until-pub-date%3A2026-12-26&rows=300&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 65,
+      "cap": 600,
+      "returned": 65,
+      "reached_reported_total": true
+    },
+    "cr-ml": {
+      "provider": "Crossref",
+      "query": "tornado machine learning",
+      "request": "https://api.crossref.org/works?query.title=tornado+machine+learning&filter=until-pub-date%3A2026-12-26&rows=100&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 2453275,
+      "cap": 100,
+      "returned": 100,
+      "reached_reported_total": false
+    },
+    "cr-non": {
+      "provider": "Crossref",
+      "query": "landspout",
+      "request": "https://api.crossref.org/works?query.title=landspout&filter=until-pub-date%3A2026-12-26&rows=120&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 7,
+      "cap": 120,
+      "returned": 7,
+      "reached_reported_total": true
+    },
+    "cr-plural": {
+      "provider": "Crossref",
+      "query": "tornadoes",
+      "request": "https://api.crossref.org/works?query.title=tornadoes&filter=until-pub-date%3A2026-12-26&rows=500&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 3,
+      "reported": 1391,
+      "cap": 4500,
+      "returned": 1391,
+      "reached_reported_total": true
+    },
+    "cr-pre1951": {
+      "provider": "Crossref",
+      "query": "tornado",
+      "request": "https://api.crossref.org/works?query.title=tornado&filter=type%3Ajournal-article%2Cuntil-pub-date%3A1950-12-31&rows=500&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 282,
+      "cap": 1000,
+      "returned": 282,
+      "reached_reported_total": true
+    },
+    "cr-sp0": {
+      "provider": "Crossref",
+      "query": "Structural Damage Detection Using AI Super Resolution and Vision Language Model",
+      "request": "https://api.crossref.org/works?query.title=Structural+Damage+Detection+Using+AI+Super+Resolution+and+Vision+Language+Model&filter=until-pub-date%3A2026-12-26&rows=40&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 11528751,
+      "cap": 40,
+      "returned": 40,
+      "reached_reported_total": false
+    },
+    "cr-sp1": {
+      "provider": "Crossref",
+      "query": "Towards Generative Location Awareness for Disaster Response",
+      "request": "https://api.crossref.org/works?query.title=Towards+Generative+Location+Awareness+for+Disaster+Response&filter=until-pub-date%3A2026-12-26&rows=40&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 2430263,
+      "cap": 40,
+      "returned": 40,
+      "reached_reported_total": false
+    },
+    "cr-sp10": {
+      "provider": "Crossref",
+      "query": "nonmesocyclone landspouts",
+      "request": "https://api.crossref.org/works?query.title=nonmesocyclone+landspouts&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 5,
+      "cap": 160,
+      "returned": 5,
+      "reached_reported_total": true
+    },
+    "cr-sp11": {
+      "provider": "Crossref",
+      "query": "tromba marina trombe marine",
+      "request": "https://api.crossref.org/works?query.title=tromba+marina+trombe+marine&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 260938,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp12": {
+      "provider": "Crossref",
+      "query": "trombe de terre trombes marines tornade",
+      "request": "https://api.crossref.org/works?query.title=trombe+de+terre+trombes+marines+tornade&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 5531117,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp13": {
+      "provider": "Crossref",
+      "query": "竜巻",
+      "request": "https://api.crossref.org/works?query.title=%E7%AB%9C%E5%B7%BB&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 2385,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp14": {
+      "provider": "Crossref",
+      "query": "смерч",
+      "request": "https://api.crossref.org/works?query.title=%D1%81%D0%BC%D0%B5%D1%80%D1%87&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 0,
+      "cap": 160,
+      "returned": 0,
+      "reached_reported_total": true
+    },
+    "cr-sp15": {
+      "provider": "Crossref",
+      "query": "tornado vortex signature Fujita",
+      "request": "https://api.crossref.org/works?query.title=tornado+vortex+signature+Fujita&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 146038,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp16": {
+      "provider": "Crossref",
+      "query": "tornadogenesis climatology Japan tornado waterspout",
+      "request": "https://api.crossref.org/works?query.title=tornadogenesis+climatology+Japan+tornado+waterspout&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 271432,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp17": {
+      "provider": "Crossref",
+      "query": "tormentas tornados tornádicos Brasil",
+      "request": "https://api.crossref.org/works?query.title=tormentas+tornados+torn%C3%A1dicos+Brasil&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 154066,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp18": {
+      "provider": "Crossref",
+      "query": "tornadoes severe weather Bayesian data science lightning forecast tornado machine learning",
+      "request": "https://api.crossref.org/works?query.title=tornadoes+severe+weather+Bayesian+data+science+lightning+forecast+tornado+machine+learning&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 5589394,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp19": {
+      "provider": "Crossref",
+      "query": "Climatological Estimates of Local Daily Tornado Probability",
+      "request": "https://api.crossref.org/works?query.title=Climatological+Estimates+of+Local+Daily+Tornado+Probability&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 945123,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp2": {
+      "provider": "Crossref",
+      "query": "Interpretable Dual-Stream Learning for Local Wind Hazard Prediction",
+      "request": "https://api.crossref.org/works?query.title=Interpretable+Dual-Stream+Learning+for+Local+Wind+Hazard+Prediction&filter=until-pub-date%3A2026-12-26&rows=40&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 4315308,
+      "cap": 40,
+      "returned": 40,
+      "reached_reported_total": false
+    },
+    "cr-sp20": {
+      "provider": "Crossref",
+      "query": "Development and motivation of a gridpoint-based probabilistic nowcasting system for severe weather",
+      "request": "https://api.crossref.org/works?query.title=Development+and+motivation+of+a+gridpoint-based+probabilistic+nowcasting+system+for+severe+weather&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 11798448,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp21": {
+      "provider": "Crossref",
+      "query": "Adaptive Weather Sensing tornado phased array radar detection severe weather",
+      "request": "https://api.crossref.org/works?query.title=Adaptive+Weather+Sensing+tornado+phased+array+radar+detection+severe+weather&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 2973366,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp22": {
+      "provider": "Crossref",
+      "query": "Deep Learning Probabilistic Severe Weather Prediction hail wind tornado radar satellite",
+      "request": "https://api.crossref.org/works?query.title=Deep+Learning+Probabilistic+Severe+Weather+Prediction+hail+wind+tornado+radar+satellite&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 4203789,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp23": {
+      "provider": "Crossref",
+      "query": "tracking mesoscale mesovortices QLCS environment tornadogenesis radar",
+      "request": "https://api.crossref.org/works?query.title=tracking+mesoscale+mesovortices+QLCS+environment+tornadogenesis+radar&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 945015,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp24": {
+      "provider": "Crossref",
+      "query": "Radar-Vision tornadic thunderstorm mesoscale vortex signatures debris signature",
+      "request": "https://api.crossref.org/works?query.title=Radar-Vision+tornadic+thunderstorm+mesoscale+vortex+signatures+debris+signature&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 584543,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp3": {
+      "provider": "Crossref",
+      "query": "Reconstructing Tornadoes in 3D with Gaussian Splatting",
+      "request": "https://api.crossref.org/works?query.title=Reconstructing+Tornadoes+in+3D+with+Gaussian+Splatting&filter=until-pub-date%3A2026-12-26&rows=40&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 594868,
+      "cap": 40,
+      "returned": 40,
+      "reached_reported_total": false
+    },
+    "cr-sp4": {
+      "provider": "Crossref",
+      "query": "Deep convolutional neural network tornado forecast risk tornado days",
+      "request": "https://api.crossref.org/works?query.title=Deep+convolutional+neural+network+tornado+forecast+risk+tornado+days&filter=until-pub-date%3A2026-12-26&rows=40&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 3820907,
+      "cap": 40,
+      "returned": 40,
+      "reached_reported_total": false
+    },
+    "cr-sp5": {
+      "provider": "Crossref",
+      "query": "Warn-on-Forecast System machine learning severe weather hail tornadoes probabilistic guidance",
+      "request": "https://api.crossref.org/works?query.title=Warn-on-Forecast+System+machine+learning+severe+weather+hail+tornadoes+probabilistic+guidance&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 6046415,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp6": {
+      "provider": "Crossref",
+      "query": "tornado warnings QLCS supercells radar mesovortex tornadogenesis",
+      "request": "https://api.crossref.org/works?query.title=tornado+warnings+QLCS+supercells+radar+mesovortex+tornadogenesis&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 132882,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp7": {
+      "provider": "Crossref",
+      "query": "Development of an automated mesocyclone detection algorithm",
+      "request": "https://api.crossref.org/works?query.title=Development+of+an+automated+mesocyclone+detection+algorithm&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 4941643,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp8": {
+      "provider": "Crossref",
+      "query": "violent vortex signature prediction classification tornadic detection",
+      "request": "https://api.crossref.org/works?query.title=violent+vortex+signature+prediction+classification+tornadic+detection&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 2885685,
+      "cap": 160,
+      "returned": 160,
+      "reached_reported_total": false
+    },
+    "cr-sp9": {
+      "provider": "Crossref",
+      "query": "tornados",
+      "request": "https://api.crossref.org/works?query.title=tornados&filter=until-pub-date%3A2026-12-26&rows=160&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 130,
+      "cap": 160,
+      "returned": 130,
+      "reached_reported_total": true
+    },
+    "cr-spin": {
+      "provider": "Crossref",
+      "query": "tornadogenesis QLCS mesovortices",
+      "request": "https://api.crossref.org/works?query.title=tornadogenesis+QLCS+mesovortices&filter=until-pub-date%3A2026-12-26&rows=100&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 164,
+      "cap": 100,
+      "returned": 100,
+      "reached_reported_total": false
+    },
+    "cr-tor": {
+      "provider": "Crossref",
+      "query": "TorNet tornado deep learning",
+      "request": "https://api.crossref.org/works?query.title=TorNet+tornado+deep+learning&filter=until-pub-date%3A2026-12-26&rows=100&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 2614235,
+      "cap": 100,
+      "returned": 100,
+      "reached_reported_total": false
+    },
+    "cr-tornadic": {
+      "provider": "Crossref",
+      "query": "tornadic",
+      "request": "https://api.crossref.org/works?query.title=tornadic&filter=until-pub-date%3A2026-12-26&rows=500&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 432,
+      "cap": 3000,
+      "returned": 432,
+      "reached_reported_total": true
+    },
+    "cr-tornado": {
+      "provider": "Crossref",
+      "query": "tornado",
+      "request": "https://api.crossref.org/works?query.title=tornado&filter=until-pub-date%3A2026-12-26&rows=500&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 8,
+      "reported": 3857,
+      "cap": 5500,
+      "returned": 3857,
+      "reached_reported_total": true
+    },
+    "cr-waterspout": {
+      "provider": "Crossref",
+      "query": "waterspout",
+      "request": "https://api.crossref.org/works?query.title=waterspout&filter=until-pub-date%3A2026-12-26&rows=300&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 135,
+      "cap": 1200,
+      "returned": 135,
+      "reached_reported_total": true
+    },
+    "cr-waterspouts": {
+      "provider": "Crossref",
+      "query": "waterspouts",
+      "request": "https://api.crossref.org/works?query.title=waterspouts&filter=until-pub-date%3A2026-12-26&rows=300&cursor=*&select=DOI%2Ctitle%2Ccontainer-title%2Cauthor%2Cpublished%2Cpublished-online%2Cpublished-print%2Ctype%2Crelation%2Cupdate-to%2Cupdated-by%2Cpublisher%2Cabstract",
+      "pages": 1,
+      "reported": 123,
+      "cap": 900,
+      "returned": 123,
+      "reached_reported_total": true
+    },
+    "crossref-doi": {
+      "provider": "Crossref",
+      "query": "DOI metadata lookups",
+      "request": "https://api.crossref.org/works/{doi}",
+      "pages": 24,
+      "returned": 24
+    },
+    "oa-asia": {
+      "provider": "OpenAlex",
+      "query": "龙卷 OR 龍捲 OR 竜巻 OR смерч OR смерчи OR 용오름",
+      "request": "https://api.openalex.org/works?filter=title.search%3A%E9%BE%99%E5%8D%B7+OR+%E9%BE%8D%E6%8D%B2+OR+%E7%AB%9C%E5%B7%BB+OR+%D1%81%D0%BC%D0%B5%D1%80%D1%87+OR+%D1%81%D0%BC%D0%B5%D1%80%D1%87%D0%B8+OR+%EC%9A%A9%EC%98%A4%EB%A6%84%2Cto_publication_date%3A2026-12-26&per_page=200&cursor=*&select=id%2Cdoi%2Cdisplay_name%2Cauthorships%2Cpublication_date%2Cprimary_location%2Clanguage%2Cis_retracted%2Ctype",
+      "pages": 5,
+      "reported": 955,
+      "cap": 1400,
+      "returned": 955,
+      "reached_reported_total": true
+    },
+    "oa-main": {
+      "provider": "OpenAlex",
+      "query": "tornado OR tornadoes OR tornadic OR tornadogenesis OR waterspout OR waterspouts OR landspout OR mesocyclone OR mesocyclones",
+      "request": "https://api.openalex.org/works?filter=title.search%3Atornado+OR+tornadoes+OR+tornadic+OR+tornadogenesis+OR+waterspout+OR+waterspouts+OR+landspout+OR+mesocyclone+OR+mesocyclones%2Cto_publication_date%3A2026-12-26&per_page=200&cursor=*&select=id%2Cdoi%2Cdisplay_name%2Cauthorships%2Cpublication_date%2Cprimary_location%2Clanguage%2Cis_retracted%2Ctype",
+      "pages": 50,
+      "reported": 9921,
+      "cap": 11400,
+      "returned": 9921,
+      "reached_reported_total": true
+    }
+  },
+  "previous_pending_summary": {
+    "added": 3,
+    "companion": 1,
+    "deferred": 81,
+    "withheld": 1
+  },
+  "previous_pending": [
+    {
+      "candidate": 1,
+      "doi": "10.1038/scientificamerican07271850-360f",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 2,
+      "doi": "10.1038/scientificamerican04071855-238d",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 5,
+      "doi": "10.1038/018194e0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 8,
+      "doi": "10.1038/scientificamerican07311886-8822asupp",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 11,
+      "doi": "10.1126/science.ns-10.234.60.c",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 12,
+      "doi": "10.1126/science.ns-10.234.60-b",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 15,
+      "doi": "10.1038/043128b0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 19,
+      "doi": "10.1038/054104a0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 21,
+      "doi": "10.1175/1520-0493(1897)25[207b:wcot]2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 26,
+      "doi": "10.1175/1520-0493(1898)26[567c:twos]2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 27,
+      "doi": "10.1175/1520-0493(1898)26[67b:w]2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 30,
+      "doi": "10.1175/1520-0493(1900)28[115a:w]2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 32,
+      "doi": "10.1175/1520-0493(1902)30[487d:wacmnj]2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 33,
+      "doi": "10.1175/1520-0493(1903)31[534b:aw]2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 35,
+      "doi": "10.1175/1520-0493(1904)32<319a:timca>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 37,
+      "doi": "10.1175/1520-0493(1906)34<227b:tia>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 42,
+      "doi": "10.1175/1520-0493(1920)48<351a:awita>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 46,
+      "doi": "10.1175/1520-0493(1925)53<399a:awiln>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 47,
+      "doi": "10.1175/1520-0493(1925)53<505a:wotspo>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 48,
+      "doi": "10.1111/j.1949-8594.1926.tb07571.x",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 49,
+      "doi": "10.2307/3901428",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 50,
+      "doi": "10.1175/1520-0493(1926)54<501:tt>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 51,
+      "doi": "10.1038/scientificamerican0827-105",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 53,
+      "doi": "10.2307/1279138",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 57,
+      "doi": "10.2307/1280360",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 58,
+      "doi": "10.1038/125292a0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 60,
+      "doi": "10.1175/1520-0477-14.4.118",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 61,
+      "doi": "10.1175/1520-0493(1934)62<351a:wocbs>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 62,
+      "doi": "10.1175/1520-0493(1938)66<435a:wooitm>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 67,
+      "doi": "10.1002/qj.49707030608",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 71,
+      "doi": "10.1080/00431672.1949.9927039",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 77,
+      "doi": "10.1126/science.113.2947.3.s",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 78,
+      "doi": "10.1080/00431672.1951.9932156",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 80,
+      "doi": "10.2307/3930471",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 82,
+      "doi": "10.1109/ee.1953.6438192",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 84,
+      "doi": "10.1080/00431672.1953.9932944",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 85,
+      "doi": "10.2307/3931747",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 93,
+      "doi": "10.1038/186360c0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 99,
+      "doi": "10.1175/1520-0493(1962)090<0525:cotfii>2.0.co;2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 110,
+      "doi": "10.1177/216507996601400804",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 123,
+      "doi": "10.1111/j.1949-8594.1972.tb08865.x",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 125,
+      "doi": "10.1001/jama.1972.03200230047013",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 137,
+      "doi": "10.1088/0031-9112/26/9/005",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 144,
+      "doi": "10.1038/260457b0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 145,
+      "doi": "10.1038/260458b0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 146,
+      "doi": "10.1038/260457c0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 147,
+      "doi": "10.1038/260457a0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 148,
+      "doi": "10.1038/260459a0",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 163,
+      "doi": "10.1175/1520-0469(1979)036<0973:biiatv>2.0.co;2",
+      "outcome": "added",
+      "catalog_id": "ref-70ebe607640c",
+      "reason": "source record"
+    },
+    {
+      "candidate": 166,
+      "doi": "10.1111/j.1949-8594.1979.tb13897.x",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 168,
+      "doi": "10.1080/00431672.1979.9930068",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 175,
+      "doi": "10.1080/00431672.1980.9931883",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 177,
+      "doi": "10.1080/00431672.1981.9931981",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 178,
+      "doi": "10.1080/00431672.1981.9933601",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 191,
+      "doi": "10.1080/00431672.1984.9933226",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 193,
+      "doi": "10.1038/scientificamerican0484-86",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 195,
+      "doi": "10.1175/1520-0477-66.8.1040",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 202,
+      "doi": "10.1002/qj.49711448113",
+      "outcome": "withheld",
+      "catalog_id": "ref-b3bd304ca0cb",
+      "reason": "alternate edition collision / counterpart"
+    },
+    {
+      "candidate": 233,
+      "doi": "10.1029/eo076i013p00130-03",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 235,
+      "doi": "10.2307/3979927",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 249,
+      "doi": "10.1080/00431672.1998.9926130",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 250,
+      "doi": "10.1016/s1075-4210(99)90065-2",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 252,
+      "doi": "10.1080/00431679909604293",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 253,
+      "doi": "10.2307/4011396",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 259,
+      "doi": "10.1097/00001648-200007000-00079",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 270,
+      "doi": "10.2307/3981856",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 297,
+      "doi": "10.1080/00431670309605403",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 319,
+      "doi": "10.3200/wewi.60.2.64-71",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 346,
+      "doi": "10.1016/s0262-4079(09)60554-6",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 372,
+      "doi": "10.1038/news.2011.317",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 376,
+      "doi": "10.1063/pt.5.025265",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 377,
+      "doi": "10.1029/2011eo400002",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 391,
+      "doi": "10.1029/2012eo100020",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 503,
+      "doi": "10.1002/scin.2015.188006021",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 566,
+      "doi": "10.1029/2017eo078469",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 569,
+      "doi": "10.1029/2017eo073889",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 688,
+      "doi": "10.1175/bams-d-20-0012.a",
+      "outcome": "companion",
+      "catalog_id": "ref-34e61d3bf8e9",
+      "reason": "BAMS companion overview"
+    },
+    {
+      "candidate": 727,
+      "doi": "10.14529/jcem230104",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 739,
+      "doi": "10.22533/at.ed.5584322428106",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 752,
+      "doi": "10.1353/mwr.2025.a986749",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 763,
+      "doi": "10.54254/2753-8818/2025.dl28337",
+      "outcome": "added",
+      "catalog_id": "ref-e3fb26346a4a",
+      "reason": "source record"
+    },
+    {
+      "candidate": 770,
+      "doi": "10.22271/maths.2025.v10.i10c.2463",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 807,
+      "doi": "10.5194/asr-22-19-2025",
+      "outcome": "added",
+      "catalog_id": "ref-13e907e8a8fa",
+      "reason": "source record"
+    },
+    {
+      "candidate": 827,
+      "doi": "10.30829/zero.v9i3.27088",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 839,
+      "doi": "10.1386/eta_00189_3",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    },
+    {
+      "candidate": 884,
+      "doi": "10.70251/hyjr2348.42230237",
+      "outcome": "deferred",
+      "catalog_id": "",
+      "reason": "previous pending"
+    }
+  ],
+  "code_checks": [
+    {
+      "catalog_id": "diaz2018",
+      "url": "https://github.com/jdiaz4302/tornadoesr",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The authors provide the damage-analysis workflow and revisions."
+    },
+    {
+      "catalog_id": "flora2021",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-severe",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The NSSL product repository cites the study. The current pipeline may differ from the research configuration."
+    },
+    {
+      "catalog_id": "weatherqa2024",
+      "url": "https://github.com/chengqianma/WeatherQA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "cintineo2024",
+      "url": "https://github.com/jlc248/ProbSevere_v3_paper_2024",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The author supplies training and evaluation scripts for models similar to ProbSevere v3. Operational deployment files may differ."
+    },
+    {
+      "catalog_id": "tornet2025",
+      "url": "https://github.com/mit-ll/tornet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "tordet2025",
+      "url": "https://github.com/Tornado-AI/TorDet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "wofscast2025",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-cast",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "agentcaster2025",
+      "url": "https://github.com/agentcaster/agentcaster",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "radarqa2025",
+      "url": "https://github.com/hexmSeeU/RadarQA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "umeike2026",
+      "url": "https://github.com/crumeike/ASTRA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherr12026",
+      "url": "https://github.com/Marcowky/Weather-R1",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "dgmr2021",
+      "url": "https://github.com/google-deepmind/deepmind-research/tree/master/nowcasting",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The project moved to the google-deepmind organization."
+    },
+    {
+      "catalog_id": "nowcastnet2023",
+      "url": "https://doi.org/10.24433/CO.0832447.v1",
+      "checked_on": "2026-09-29",
+      "check": "carried forward from earlier release"
+    },
+    {
+      "catalog_id": "climax2023",
+      "url": "https://github.com/microsoft/ClimaX",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherbench2020",
+      "url": "https://github.com/pangeo-data/WeatherBench",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherbench22024",
+      "url": "https://github.com/google-research/weatherbench2",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "graphcast2023",
+      "url": "https://github.com/google-deepmind/weathernext",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The original GraphCast repository now redirects to WeatherNext, which includes GraphCast."
+    },
+    {
+      "catalog_id": "aurora2025",
+      "url": "https://github.com/microsoft/aurora",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "hrrrcast2026",
+      "url": "https://github.com/NOAA-GSL/HRRRCast-live",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "sessa2025",
+      "url": "https://github.com/michaelsessa/Machine_Learning_tor_int",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The release contains example model and pipeline notebooks. It covers only part of the study."
+    },
+    {
+      "catalog_id": "tornadonet2026",
+      "url": "https://github.com/crumeike/TORAL",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The original TornadoNet repository redirects to TORAL. The identifier and local reading-list key are unchanged."
+    },
+    {
+      "catalog_id": "shakya2026",
+      "url": "https://github.com/Mamunahmed33/From-Pixels-to-Semantic",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "robinson2026haste",
+      "url": "https://github.com/microsoft/haste",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "ref-b637a8a31094",
+      "url": "https://github.com/jelsner/cape-shear",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Outbreak-level analysis using instability and wind shear."
+    },
+    {
+      "catalog_id": "ref-db1ceffd966e",
+      "url": "https://github.com/Matt0604/Kmeans",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "This repository covers weather-regime clustering, only one step of the full study."
+    },
+    {
+      "catalog_id": "ref-6f37b75fe58c",
+      "url": "https://github.com/SeanErnst/Relative-Risk-Calculation-Code",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Code for calculating relative risk from historical report data."
+    },
+    {
+      "catalog_id": "ref-a45f27c89ac4",
+      "url": "https://github.com/EWolffWX/BAMS_TORE",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Contains tornado emergency analysis data and an example plotting notebook."
+    },
+    {
+      "catalog_id": "ref-85ea1b95b91a",
+      "url": "https://github.com/Tornado-AI/TorViNet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "ref-397ca7f928c0",
+      "url": "https://github.com/tjagger/CountyTornado",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "County-level statistical climatology analysis in R."
+    },
+    {
+      "catalog_id": "ref-81a52bec8b6e",
+      "url": "https://github.com/jelsner/Roughness",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Updated R Markdown analysis of terrain roughness. Check for differences from the paper."
+    },
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/tor-pwr-up",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R analysis of historical tornado power. The companion get_NARR project is linked in the sources."
+    },
+    {
+      "catalog_id": "ref-c656d5eda164",
+      "url": "https://github.com/tfricker/Tornado-Casualty-Rates",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R Markdown analysis for tornado casualty rates."
+    },
+    {
+      "catalog_id": "ref-f85ae6b4fc12",
+      "url": "https://github.com/tfricker/Tornado-level-socioeconomic-and-demographic-estimates",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R Markdown and spatial inputs for tornado-level demographic estimates."
+    },
+    {
+      "catalog_id": "ref-11772017473e",
+      "url": "https://github.com/ZhiangChen/tornado_ML",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Research code includes classification, segmentation and postprocessing components."
+    },
+    {
+      "catalog_id": "ref-f1e83c2b1ef6",
+      "url": "https://github.com/mwilson14/StormMotionDeltas",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Storm-motion analysis code for the concurrent-supercell comparison."
+    },
+    {
+      "catalog_id": "bi2023pangu",
+      "url": "https://github.com/198808xc/Pangu-Weather",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The official repository distributes inference code, model links and pseudocode. Check the training and usage limitations."
+    },
+    {
+      "catalog_id": "ref-65fbcf66d72e",
+      "url": "https://github.com/zschroder/HistoricalTornadoes",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Includes data cleaning, historical climatology and clustering analysis in R."
+    },
+    {
+      "catalog_id": "ref-c63b1915a21b",
+      "url": "https://github.com/seangrogan-researchprojects/2023-TornadoDynamRouting-GeneratedCases",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The main link covers simulated cases. The companion repository for historical cases is in the sources."
+    },
+    {
+      "catalog_id": "sha2024ensemble",
+      "url": "https://github.com/yingkaisha/AIES_23_0094",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The research repository covers the ensemble and severe-weather postprocessing study."
+    },
+    {
+      "catalog_id": "ref-98abe7b1a54e",
+      "url": "https://github.com/Matt0604/TornadoTrends",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Analysis of regional and seasonal trends."
+    },
+    {
+      "catalog_id": "ref-46b239b4b5aa",
+      "url": "https://github.com/Songningw99/EICPDD-info",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The supplement contains modified WRF source files, namelists and case lists. A complete executable environment is still needed."
+    },
+    {
+      "catalog_id": "martz2026wofs",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Use the paper-specific martz_latest branch identified by the NSSL project README."
+    },
+    {
+      "catalog_id": "ref-881cbc2d57bd",
+      "url": "https://github.com/bobleegogogo/ProbGLC",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "ProbGLC includes geolocation notebooks and dataset instructions."
+    },
+    {
+      "catalog_id": "luo2026env",
+      "url": "https://github.com/Mixtures-0218/Examine-ML-based-Models-Tornadic-Environment-Prediction-Performance",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Evaluation scripts are also archived at Zenodo. The global models have their own distribution terms."
+    },
+    {
+      "catalog_id": "coccomini2022",
+      "url": "https://github.com/davide-coccomini/Predicting-Tornadoes-days-ahead-with-Machine-Learning",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The authors provide code linked to their multi-day study."
+    }
+  ]
+}

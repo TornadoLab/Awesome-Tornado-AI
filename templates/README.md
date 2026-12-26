@@ -23,9 +23,13 @@ The site is published on **GitHub Pages**, with HTTPS enforced, from the `main` 
 
 The vortex rotates, sways and carries drifting particles. The site has a pause/play control and pauses artwork when offscreen. Reduced-motion visitors start with paused artwork and can choose **Play tornado**. The SVG banner also contains animation; hosts that suppress SVG motion show its static fallback.
 
-**September expansion:** {{ADDED_COUNT}} additions beyond the original 67-record set. A 36-query Crossref pass (33 successful responses), individual publisher searches and a live 2026 arXiv sweep are documented in the [collection log](guides/COLLECTION_LOG.md), including exclusions, pending candidates and version merges. Bibliography-only entries have explicit pending-method fields; they are not presented as fully read papers.
+**December update** · {{ADDED_COUNT}} records added to the September set of 930. The search covered Crossref, OpenAlex, arXiv, DataCite and journal archives. {{GITHUB_COUNT}} papers link to GitHub repositories. [Coverage and limits](guides/COLLECTION_LOG.md) · [Screening decisions](data/curation/2026-12-26-screen.csv)
 
-## Follow the scientific question, not the model acronym
+**Start with the new papers** · Compare [NOAA's TDA parameter study](papers/radar.md#mccrone2026tda) with [random forests for China's radar network](papers/ml.md#zeng2023tdarf). Explore [MRMS and EF rating groups](papers/rating.md#cui2026mrms) and [Tornado4D laboratory vortex reconstruction](papers/sensing.md#zhu2026tornado4d). A [case study of Pangu, FengWu and FuXi](papers/evaluation.md#luo2026env) evaluates 24–168 h forecasts of environmental parameters. Those horizons should not be interpreted as warning lead times for individual tornadoes.
+
+Try [early observations](papers/foundations.md#perkins1786), [NOAA’s revised detection tests](papers/radar.md#mccrone2026tda), [probabilistic guidance](papers/ml.md#hottinger2026storm), [EF classification](papers/rating.md#cui2026mrms) and [3D + time reconstruction](papers/sensing.md#zhu2026tornado4d). The website also searches DOI strings, arXiv identifiers and GitHub paths.
+
+## Explore the research questions
 
 | # | Research direction | Records |
 |---|---|---:|
@@ -48,7 +52,7 @@ The scope deliberately includes non-AI foundations. A stronger network does not 
 | [TorDet, 2026 journal volume](papers/dl.md#tordet2025) → [TDA-DARKNet, 2026](papers/dl.md#darknet2026) → [cross-domain evaluation, 2026](papers/evaluation.md#jiang2026) | Recent radar-specific deep learning and geographic generalization | A released inference interface is not necessarily a complete training pipeline. |
 | [AgentCaster, 2025](papers/agents.md#agentcaster2025) | Reasoning-guided tornado forecasting with meteorological context | Its regional 12–36 h guidance task differs from radar-event detection. |
 | [Erickson et al., 2026](papers/forecast.md#erickson2026) | Explainable probabilistic radar-reflectivity nowcasting | Predicting reflectivity in tornadic storms is not predicting tornado onset. |
-| [ASTRA](papers/impacts.md#umeike2026), [TornadoNet](papers/impacts.md#tornadonet2026) and [multi-stage vision-language assessment](papers/agents.md#shakya2026) | Recent post-tornado damage recognition and interpretation | Building damage states are separate from tornado occurrence and EF intensity. |
+| [ASTRA](papers/impacts.md#umeike2026), [TORAL (formerly TornadoNet)](papers/impacts.md#tornadonet2026) and [multi-stage vision-language assessment](papers/agents.md#shakya2026) | Recent post-tornado damage recognition and interpretation | Building damage states are separate from tornado occurrence and EF intensity. |
 
 All entries link back to source records. [Wurman et al. (2021)](papers/rating.md#wurman2021) also carries its **2025 correction** in the provenance notes.
 

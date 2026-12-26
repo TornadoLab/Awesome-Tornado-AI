@@ -1,5 +1,40 @@
 # Collection log / 检索与搜集记录
 
+## 2026-12-26 · 3,773 records
+
+本轮保留原有 930 个条目 ID，补入 2,843 条，更新 27 条已有记录。按研究范围，3,673 条直接涉及龙卷，89 条提供强对流等背景，11 条属于可迁移方法。按阅读深度，201 条有方法与任务说明，3,572 条只核对到题录层面。历史短报、学位论文、会议论文和预印本都计入总数。246 条的出版或预印本年份为 2026，其中本轮新增 131 条。
+
+The [search manifest](../data/curation/2026-12-26-search.json) records query strings, page counts, caps, old-ID changes and code checks. The [screening ledger](../data/curation/2026-12-26-screen.csv) records 10,652 identifier decisions. Each accepted record has a source link. A single study can have a DOI, an arXiv ID and alternative editions. The ledger counts these identifiers separately.
+
+| Discovery source | Coverage and limits |
+|---|---|
+| Crossref | 9,713 distinct DOIs across the search. The nine single-term title searches for tornado, tornadoes, tornadic, tornadogenesis, mesocyclone, mesocyclones, waterspout, waterspouts and landspout reached their reported totals. Supplemental searches have caps. After two rejected sort requests, a pre-1951 filter returned 282 items. |
+| OpenAlex | 10,792 distinct works. The DOI comparison used 6,542 distinct DOI strings. The remaining 4,250 works without DOIs did not enter the automatic DOI comparison. |
+| arXiv | Title and abstract searches yielded 272 distinct accession numbers. Reconcile journal versions and earlier postings before using publication counts. |
+| Journals, institutions and DataCite | Added 46 records from Chinese journal sites, 17 university theses and two NOAA reports. Five journal records use their publisher page without a DOI. These searches have narrower coverage than the English-language title pass. |
+
+### What entered the catalog
+
+- The 2,843 additions comprise 2,503 journal records, 169 chapters, 137 conference items, 17 theses, 15 preprints and two reports. Of these additions, 2,789 directly address tornadoes, 53 supply context and one describes a transferable weather model.
+- 37 additions have original method notes. The annotated total rose by 38 because an existing record was also upgraded. Topic and geographic tags for bibliography-only records are provisional and often reflect wording in the title.
+- Of 86 candidates held in September, three entered the catalog, one links to a companion record, one remains withheld and 81 remain deferred. The full ledger includes 1,742 deferred and 75 withheld identifiers across all sources. These queues may contain further duplicates or unrelated material.
+- The [paper and code index](../papers/CODE_INDEX.md) has 45 links, including 44 GitHub destinations. Release scope varies from demonstration notebooks and inference code to larger research pipelines. Separate [data and software resources](../RESOURCES.md) are outside that count.
+
+### Examples to explore
+
+| Question | Starting points |
+|---|---|
+| What did early observers document? | [An account from 1786](https://www.jstor.org/stable/1005202) |
+| How has radar detection changed? | [NOAA technical report](https://repository.library.noaa.gov/view/noaa/76538) · [2026 update](https://repository.library.noaa.gov/view/noaa/76539) · [Chinese random-forest detection study](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071) |
+| How can radar observations be compared with damage ratings? | [MRMS and EF ratings](https://doi.org/10.1029/2026JH001490) |
+| What do recent models predict? | [Tornado4D](https://arxiv.org/abs/2611.31435) · [Forecasting environments favorable for tornadoes](https://arxiv.org/abs/2611.31564) and [its analysis code](https://github.com/Mixtures-0218/Examine-ML-based-Models-Tornadic-Environment-Prediction-Performance). A favorable environment alone does not establish a tornado occurrence. |
+
+This release covers selected databases, languages and publication types. Source metadata and targeted primary-source checks support discovery. Remaining gaps include non-DOI material, local and non-English archives, ambiguous historical titles and full-text checks. See the [protocol](SEARCH_PROTOCOL.md) and [open questions](RESEARCH_GAPS.md). No result has been independently reproduced.
+
+---
+
+## Archived snapshot · September 2026
+
 Snapshot: **2026-09-29**. The collection contains **930 records**, spanning **1872–2026** and **15 directions**: **163 annotated** and **767 bibliographic**. Each entry links to a primary publication or institutional record. **20 entries have verified code links: 19 GitHub links and one Code Ocean archive.** See the generated [code index](../papers/CODE_INDEX.md) and [statistics](../data/stats.json).
 
 “Annotated” means that an original description of the task, method and inputs is present. It does not mean full-text audit or independent reproduction. “Bibliographic” means that identity and topical relevance were screened from the title, venue and deposited metadata; methods and findings remain unextracted. These labels can be filtered in the web explorer and are exported in CSV.

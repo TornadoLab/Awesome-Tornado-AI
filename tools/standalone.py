@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import base64
+import re
 from pathlib import Path
 from catalog import ROOT
 
@@ -10,9 +11,14 @@ def render(root: Path = ROOT) -> str:
     text=text.replace('<link rel="stylesheet" href="style.css">','<style>\n'+(docs/'style.css').read_text(encoding='utf-8')+'\n</style>')
     favicon=base64.b64encode((docs/'favicon.svg').read_bytes()).decode('ascii')
     text=text.replace('href="favicon.svg"','href="data:image/svg+xml;base64,'+favicon+'"')
-    for name in ['catalog.js','motion.js','app.js']:
+    # The website can version asset URLs. Resolve just the local filename
+    # from a fixed set, fail if a required script is absent or duplicated.
+    for name in ('catalog.js', 'motion.js', 'app.js'):
         content=(docs/name).read_text(encoding='utf-8').replace('</script','<\\/script')
-        text=text.replace(f'<script src="{name}"></script>','<script>\n'+content+'\n</script>')
+        pattern=rf'<script src="{re.escape(name)}(?:\?[^"]*)?"></script>'
+        text,count=re.subn(pattern,lambda _: '<script>\n'+content+'\n</script>',text)
+        if count != 1:
+            raise ValueError(f'Expected one script tag for {name}, found {count}')
     return text
 
 def main() -> int:

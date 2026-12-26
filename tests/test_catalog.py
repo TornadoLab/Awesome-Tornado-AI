@@ -7,12 +7,15 @@ import subprocess
 import sys
 import tempfile
 import unittest
+import csv
+from collections import Counter
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
 from catalog import load, validate, bibtex, bib_escape, safe_url, csv_text, filter_papers, normalized_title, doi_url
 from build import outputs, md
+from standalone import render as standalone
 from discover_arxiv import parse_feed
 from install_into_repo import install, plan
 
@@ -49,22 +52,74 @@ class CatalogTests(unittest.TestCase):
         self.assertNotRegex(target,r'[<>()]')
     def test_csv_formula_escape(self):
         p=copy.deepcopy(self.data[0][0]);p['title']='=1+1';self.assertIn("'=1+1",csv_text([p]))
+    def test_identifier_search(self):
+        papers=self.data[0]
+        for key in ('doi','arxiv','code_url'):
+            paper=next(p for p in papers if p[key])
+            self.assertIn(paper,filter_papers(papers,query=paper[key].upper()))
+    def test_historical_coverage_and_theses(self):
+        papers=self.data[0]
+        self.assertTrue(any(p['year']==1786 and p['doi']=='10.2307/1005202' for p in papers))
+        thesis=next(p for p in papers if p['publication_status']=='thesis')
+        self.assertIn('howpublished = {Thesis, ',bibtex(thesis))
+        self.assertIn(thesis['url'],bibtex(thesis))
     def test_search_chinese(self):self.assertTrue(filter_papers(self.data[0],query='雷达'))
     def test_search_agentcaster(self):self.assertEqual([p['id'] for p in filter_papers(self.data[0],query='AgentCaster')],['agentcaster2025'])
     def test_scope_is_not_tornado_proof(self):
         transfer=filter_papers(self.data[0],scope='transfer');self.assertTrue(transfer);self.assertTrue(all(p['scope']=='transfer' for p in transfer))
+    def test_offline_catalog_inlines_versioned_scripts(self):
+        html=standalone()
+        self.assertNotIn('<script src=',html)
+        self.assertIn('window.TORNADO_CATALOG = ',html)
+        self.assertIn('const searchIndex = ',html)
+        self.assertIn('zhu2026tornado4d',html)
     def test_deterministic_generation(self):self.assertEqual(outputs(),outputs())
     def test_generated_files_current(self):
         for path,text in outputs().items():self.assertEqual((ROOT/path).read_text(encoding='utf-8'),text,path)
     def test_no_unreplaced_template_tokens(self):
         for path in ['README.md','README.zh-CN.md']:self.assertNotRegex((ROOT/path).read_text(encoding='utf-8'),r'\{\{[A-Z_]+\}\}')
     def test_local_markdown_links_and_explicit_anchors(self):
+        anchors={}
         for file in list(ROOT.glob('*.md'))+list((ROOT/'guides').glob('*.md'))+list((ROOT/'papers').glob('*.md')):
             for link in re.findall(r'\]\(([^\s)]+)\)',file.read_text(encoding='utf-8')):
                 if '://' in link or link.startswith('#'):continue
                 name,_,anchor=link.partition('#');target=(file.parent/name).resolve()
                 self.assertTrue(target.exists(),f'{file.name}: missing {link}')
-                if anchor and target.suffix=='.md':self.assertIn(f'id="{anchor}"',target.read_text(encoding='utf-8'),f'{file.name}: missing explicit anchor {link}')
+                if anchor and target.suffix=='.md':
+                    if target not in anchors:
+                        anchors[target]=set(re.findall(r'id="([^"]+)"',target.read_text(encoding='utf-8')))
+                    self.assertIn(anchor,anchors[target],f'{file.name}: missing explicit anchor {link}')
+    def test_compact_index_reaches_every_paper(self):
+        index=(ROOT/'papers/ALL_PAPERS.md').read_text(encoding='utf-8')
+        targets=re.findall(r'\]\(([a-z-]+)\.md#([a-z0-9-]+)\)',index)
+        self.assertCountEqual(targets,[(p['category'],p['id']) for p in self.data[0]])
+    def test_release_manifest(self):
+        papers,_,config,_=self.data
+        prefix=ROOT/'data'/'curation'/config['snapshot_date']
+        if not Path(str(prefix)+'-search.json').exists():
+            self.skipTest('No screening manifest for this snapshot')
+        report=json.loads(Path(str(prefix)+'-search.json').read_text(encoding='utf-8'))
+        with Path(str(prefix)+'-screen.csv').open(encoding='utf-8',newline='') as handle:
+            rows=list(csv.DictReader(handle))
+        self.assertEqual(len(rows),report['screening']['candidates'])
+        self.assertEqual(report['snapshot'],config['snapshot_date'])
+        self.assertEqual(report['previous_count'],config['previous_count'])
+        self.assertEqual(len(rows),len({r['source_key'] for r in rows}))
+        self.assertEqual(Counter(r['decision'] for r in rows),report['screening']['decisions'])
+        new_ids={r['catalog_id'] for r in rows if r['decision']=='added'}
+        updated_ids=set(report['updated_ids'])
+        self.assertFalse(new_ids & updated_ids)
+        self.assertTrue(updated_ids <= {p['id'] for p in papers})
+        for field in ['category','record_type','scope','publication_status']:
+            totals=Counter(p[field] for p in papers if p['id'] in new_ids)
+            key='status' if field=='publication_status' else field
+            self.assertEqual(totals,report['new_by_'+key])
+        catalog_ids={p['id'] for p in papers}
+        self.assertTrue(all(not r['catalog_id'] or r['catalog_id'] in catalog_ids for r in rows))
+        self.assertEqual(len({r['catalog_id'] for r in rows if r['decision']=='added'}),report['added'])
+        self.assertEqual(report['added']+report['previous_count'],report['records'])
+        self.assertEqual(report['records'],len(papers))
+        self.assertCountEqual([(r['catalog_id'],r['url']) for r in report['code_checks']],[(p['id'],p['code_url']) for p in papers if p['code_url']])
     def test_discovery_fixture_deduplicates_known_arxiv(self):
         raw=(ROOT/'tests/fixtures/arxiv.xml').read_bytes();candidates,total=parse_feed(raw,{'2510.03349'},set())
         self.assertEqual(total,2);self.assertEqual(len(candidates),1);self.assertEqual(candidates[0]['arxiv'],'0000.00000');self.assertEqual(candidates[0]['review_status'],'unreviewed')

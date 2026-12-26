@@ -1,32 +1,43 @@
 {
-  "records": 930,
+  "records": 3773,
   "categories": 15,
   "by_scope": {
-    "context": 36,
-    "direct": 884,
-    "transfer": 10
+    "context": 89,
+    "direct": 3673,
+    "transfer": 11
   },
   "by_category": {
-    "agents": 5,
-    "climatology": 116,
-    "data": 10,
-    "dl": 16,
-    "engineering": 104,
-    "evaluation": 64,
-    "forecast": 54,
-    "foundations": 252,
-    "impacts": 59,
-    "ml": 19,
-    "radar": 58,
-    "rating": 46,
-    "sensing": 24,
-    "social": 98,
-    "transfer": 5
+    "agents": 6,
+    "climatology": 607,
+    "data": 17,
+    "dl": 23,
+    "engineering": 493,
+    "evaluation": 117,
+    "forecast": 249,
+    "foundations": 1030,
+    "impacts": 217,
+    "ml": 47,
+    "radar": 275,
+    "rating": 63,
+    "sensing": 148,
+    "social": 475,
+    "transfer": 6
   },
   "by_record_type": {
-    "annotated": 163,
-    "bibliographic": 767
+    "annotated": 201,
+    "bibliographic": 3572
   },
-  "code_links": 20,
-  "snapshot": "2026-09-29"
+  "by_status": {
+    "chapter": 170,
+    "conference": 149,
+    "journal": 3403,
+    "preprint": 31,
+    "report": 3,
+    "thesis": 17
+  },
+  "doi_links": 3730,
+  "arxiv_links": 70,
+  "github_links": 44,
+  "code_links": 45,
+  "snapshot": "2026-12-26"
 }

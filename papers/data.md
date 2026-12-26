@@ -1,8 +1,28 @@
 # Datasets & benchmarks
 
-数据集与基准 · 10 records · snapshot 2026-09-29
+数据集与基准 · 17 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-f511fb9afaf1"></a>
+### 2026 · Accelerating Tornado Disaster Response with Automated Level of Damage Classification: Dataset and Benchmark
+
+Da Hu; Tracy Le; Chao He · *Computing in Civil Engineering 2025* · **conference** · `direct` · `annotated`
+
+Introduces a visual benchmark for automating damage classification during post-tornado response.
+
+整理带等级标注的灾后影像，建立建筑损毁程度分类基准，服务龙卷灾后快速评估。
+
+- **Method / input:** Post-event image dataset and classification benchmark / Labeled tornado damage photographs.
+- **Target & horizon:** Image-based level-of-damage prediction.
+- **Reading caution:** An image label alone cannot determine the peak wind speed along an entire tornado path.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1061/9780784486443.040) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784486443.040) · [Evidence](https://ascelibrary.org/doi/10.1061/9780784486443.040)
+
+Code availability: not verified in this snapshot.
+
+---
 
 <a id="chen2026xwod"></a>
 ### 2026 · XWOD: A Real-World Benchmark for Object Detection under Extreme Weather Conditions
@@ -18,7 +38,7 @@ Introduces a traffic-object benchmark whose weather taxonomy includes tornado sc
 - **Reading caution:** Preprint; targets are traffic objects, not tornado boxes, radar signatures or EF intensity labels. Aggregate transfer results are not tornado detection accuracy. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2605.11521) · [arXiv](https://arxiv.org/abs/2605.11521)
+[Primary source](https://arxiv.org/abs/2605.11521)
 
 Code availability: not verified in this snapshot.
 
@@ -38,24 +58,51 @@ MIT Lincoln Laboratory 的开放雷达数据集与基线；为可复现的龙卷
 - **Reading caution:** TorNet belongs to MIT Lincoln Laboratory, not TornadoLab. Six radar fields are six variables, not six independent sensing modalities. The original benchmark baseline is chiefly detection; a forecasting claim needs explicit causal lead-time evaluation.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://journals.ametsoc.org/view/journals/aies/4/1/AIES-D-24-0006.1.xml) · [DOI](https://doi.org/10.1175/AIES-D-24-0006.1) · [arXiv](https://arxiv.org/abs/2401.16437) · [Author-linked code](https://github.com/mit-ll/tornet) · [Evidence 2](https://arxiv.org/html/2401.16437v1) · [Evidence 3](https://github.com/mit-ll/tornet) · [Evidence 4](https://api.crossref.org/works/10.1175%2Faies-d-24-0006.1)
+[Primary source](https://journals.ametsoc.org/view/journals/aies/4/1/AIES-D-24-0006.1.xml) · [DOI](https://doi.org/10.1175/AIES-D-24-0006.1) · [arXiv](https://arxiv.org/abs/2401.16437) · [Code](https://github.com/mit-ll/tornet) · [Evidence](https://arxiv.org/html/2401.16437v1) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-24-0006.1)
 
 Code availability: author-linked release above.
 
 ---
 
 <a id="ref-b626e3bbb251"></a>
-### 2025 · KANs Layer Integration: Benchmarking Deep Learning Architectures for Tornado Prediction
+**2025 · KANs Layer Integration: Benchmarking Deep Learning Architectures for Tornado Prediction**
 
-Shuo (Luna) Yang; Ehsaneh Vilataj; Muhammad Faizan Raza; Satish Mahadevan Srinivasan · *Big Data and Cognitive Computing* · **journal** · `direct` · `bibliographic`
+Shuo (Luna) Yang; Ehsaneh Vilataj; Muhammad Faizan Raza; Satish Mahadevan Srinivasan · *Big Data and Cognitive Computing* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/bdcc9120324) · [Evidence](https://api.crossref.org/works/10.3390%2Fbdcc9120324)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3390/bdcc9120324) · [DOI](https://doi.org/10.3390/bdcc9120324) · [Evidence 2](https://api.crossref.org/works/10.3390%2Fbdcc9120324)
+---
+
+<a id="tornado3d2025"></a>
+### 2025 · Reconstructing Tornadoes in 3D with Gaussian Splatting
+
+Adam Yang; Nadula Kadawedduwa; Tianfu Wang; Sunny Sharma; Emily F. Wisinski; Jhayron S. Pérez-Carrasquilla; Kyle J. C. Hall; Dean Calhoun; Jonathan Starfeldt; Timothy P. Canty; Maria Molina; Christopher Metzler · *arXiv* · **preprint** · `direct` · `annotated`
+
+Presents multiview data from a controlled tornado experiment and demonstrates 3D reconstruction of the visible vortex.
+
+提供小型实验室龙卷的多视角影像，演示如何用三维高斯泼溅重建可见漏斗结构。
+
+- **Method / input:** Multiview capture and 3D Gaussian splatting / Synchronized views of a small laboratory tornado.
+- **Target & horizon:** Visual structure reconstruction.
+- **Reading caution:** A controlled smoke experiment differs from field observations of condensation and debris.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[Primary source](https://arxiv.org/abs/2506.18677)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-a205562c2ff4"></a>
+**2024 · Development and application of a tornado database for the Chinese mainland**
+
+Genshen Fang; Yi Zhang; Jinxin Cao; Weichiang Pang; Jin Wang; Shuyang Cao; Yaojun Ge; Zuopeng Wen · *Advances in Wind Engineering* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.awe.2024.100019) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2024.100019)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -70,10 +117,10 @@ A reference for reconciling heterogeneous tornado records across the world.
 
 - **Method / input:** Global data curation and visualization / Multi-source tornado reports.
 - **Target & horizon:** Worldwide event archive.
-- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The linked public Tornado Archive repository is a data resource.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/69259) · [DOI](https://doi.org/10.1175/BAMS-D-23-0123.1)
+[Primary source](https://repository.library.noaa.gov/view/noaa/69259) · [DOI](https://doi.org/10.1175/BAMS-D-23-0123.1) · [Evidence](https://github.com/malcolmmaas/tornadoarchive-pub)
 
 Code availability: not verified in this snapshot.
 
@@ -93,24 +140,31 @@ Read for metric design, baselines and reproducible forecast comparison.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023MS004019) · [DOI](https://doi.org/10.1029/2023MS004019) · [arXiv](https://arxiv.org/abs/2308.15560) · [Author-linked code](https://github.com/google-research/weatherbench2) · [Evidence 2](https://api.crossref.org/works/10.1029%2F2023ms004019)
+[Primary source](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023MS004019) · [DOI](https://doi.org/10.1029/2023MS004019) · [arXiv](https://arxiv.org/abs/2308.15560) · [Code](https://github.com/google-research/weatherbench2) · [Evidence](https://api.crossref.org/works/10.1029%2F2023ms004019)
 
 Code availability: author-linked release above.
 
 ---
 
+<a id="ref-6347b1c62eda"></a>
+**2022 · AI-Tornado: An AI-based Software for analyzing Tornadoes from disaster event dataset**
+
+Fahim K. Sufi · *Software Impacts* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.simpa.2022.100357) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.simpa.2022.100357)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-37449ae127d8"></a>
-### 2021 · Performance Benchmarking of Parallel Hyperparameter Tuning for Deep Learning Based Tornado Predictions
+**2021 · Performance Benchmarking of Parallel Hyperparameter Tuning for Deep Learning Based Tornado Predictions**
 
-Jonathan N. Basalyga; Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Big Data Research* · **journal** · `direct` · `bibliographic`
+Jonathan N. Basalyga; Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Big Data Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.bdr.2021.100212) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.bdr.2021.100212)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.bdr.2021.100212) · [DOI](https://doi.org/10.1016/j.bdr.2021.100212) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.bdr.2021.100212)
-
-Code availability: not verified in this snapshot.
 
 ---
 
@@ -128,9 +182,31 @@ A benchmark-design reference, not a tornado dataset.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1029/2020MS002203) · [DOI](https://doi.org/10.1029/2020MS002203) · [arXiv](https://arxiv.org/abs/2002.00469) · [Author-linked code](https://github.com/pangeo-data/WeatherBench) · [Evidence 2](https://arxiv.org/html/2401.16437v1) · [Evidence 3](https://github.com/pangeo-data/WeatherBench)
+[DOI](https://doi.org/10.1029/2020MS002203) · [arXiv](https://arxiv.org/abs/2002.00469) · [Code](https://github.com/pangeo-data/WeatherBench) · [Evidence](https://arxiv.org/html/2401.16437v1)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="ref-d59e8aa524d5"></a>
+**2019 · A Bayesian Hierarchical Modeling Framework for Correcting Reporting Bias in the U.S. Tornado Database**
+
+Corey K. Potvin; Chris Broyles; Patrick S. Skinner; Harold E. Brooks; Erik Rasmussen · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-18-0137.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0137.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3b64454bb3be"></a>
+**2016 · Tornadoes in Europe: Synthesis of the Observational Datasets**
+
+Bogdan Antonescu; David M. Schultz; Fiona Lomas; Thilo Kühne · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0298.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-15-0298.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -148,24 +224,31 @@ Documents the VORTEX2 campaign design and its coordinated observations of tornad
 - **Reading caution:** A field-campaign overview is not a single harmonized machine-learning dataset. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/bams-d-11-00010.1) · [DOI](https://doi.org/10.1175/bams-d-11-00010.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fbams-d-11-00010.1)
+[DOI](https://doi.org/10.1175/bams-d-11-00010.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-11-00010.1)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-79ea4a2ad277"></a>
-### 2006 · Evolution of the U.S. Tornado Database: 1954–2003
+**2006 · Evolution of the U.S. Tornado Database: 1954–2003**
 
-Stephanie M. Verbout; Harold E. Brooks; Lance M. Leslie; David M. Schultz · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Stephanie M. Verbout; Harold E. Brooks; Lance M. Leslie; David M. Schultz · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/waf910.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf910.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/waf910.1) · [DOI](https://doi.org/10.1175/waf910.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwaf910.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-80ee02585768"></a>
+**2006 · Machine Learning Classifiers for Tornado Detection: Sensitivity Analysis on Tornado Data Sets**
+
+Indra Adrianto; Theodore B. Trafalis; Michael B. Richman; S. Lakshmivarahan; Jin Park · *Intelligent Engineering Systems through Artificial Neural Networks, Volume 16* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1115/1.802566.paper101) · [Evidence](https://api.crossref.org/works/10.1115%2F1.802566.paper101) · [Evidence](https://openalex.org/W890350091)
+
+Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -183,6 +266,6 @@ Describes the original VORTEX experiment and the measurements needed to investig
 - **Reading caution:** A campaign-design paper does not imply that every planned scientific question was resolved. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0477%281994%29075%3C0995%3Avotoor%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0477%281994%29075%3C0995%3Avotoor%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0477%281994%29075%3C0995%3Avotoor%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0477%281994%29075%3C0995%3Avotoor%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281994%29075%3C0995%3Avotoor%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.

@@ -1,6 +1,6 @@
 # Multimodal reasoning & agents
 
-多模态推理与智能体 · 5 records · snapshot 2026-09-29
+多模态推理与智能体 · 6 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -18,7 +18,7 @@ Combines image enhancement, object detection and a vision-language stage for dam
 - **Reading caution:** CVF workshop publication and arXiv:2603.22768 identify the same work, counted once. Mixed-disaster test imagery and generated descriptions do not establish general tornado reasoning or physical localization accuracy. No independent reproduction.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://openaccess.thecvf.com/content/CVPR2026W/AI4RWC/html/Shakya_From_Pixels_to_Semantics_A_Multi-Stage_AI_Framework_for_Structural_CVPRW_2026_paper.html) · [arXiv](https://arxiv.org/abs/2603.22768) · [Author-linked code](https://github.com/Mamunahmed33/From-Pixels-to-Semantic) · [Evidence 1](https://arxiv.org/abs/2603.22768) · [Evidence 3](https://github.com/Mamunahmed33/From-Pixels-to-Semantic)
+[Primary source](https://openaccess.thecvf.com/content/CVPR2026W/AI4RWC/html/Shakya_From_Pixels_to_Semantics_A_Multi-Stage_AI_Framework_for_Structural_CVPRW_2026_paper.html) · [arXiv](https://arxiv.org/abs/2603.22768) · [Code](https://github.com/Mamunahmed33/From-Pixels-to-Semantic)
 
 Code availability: author-linked release above.
 
@@ -38,7 +38,7 @@ A transferable reasoning-training method, not established tornado-detection evid
 - **Reading caution:** Its WeatherQA is a different benchmark from Ma et al. (2024). Reinforcement fine-tuning is not the same task as adaptive radar scanning or operational tornado-warning control. Conference status checked against the official ICASSP 2026 accepted-paper program (paper 9095); final proceedings DOI not verified.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=9095&bare=1) · [arXiv](https://arxiv.org/abs/2601.14044) · [Author-linked code](https://github.com/Marcowky/Weather-R1) · [Evidence 1](https://arxiv.org/abs/2601.14044) · [Evidence 3](https://github.com/Marcowky/Weather-R1)
+[Primary source](https://www.cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=9095&bare=1) · [arXiv](https://arxiv.org/abs/2601.14044) · [Code](https://github.com/Marcowky/Weather-R1)
 
 Code availability: author-linked release above.
 
@@ -56,9 +56,9 @@ Tests reasoning-guided agents on tornado-risk forecasting and explicit hallucina
 - **Method / input:** Multimodal reasoning agents / Convection-allowing forecast maps and soundings.
 - **Target & horizon:** 12–36 h tornado-risk polygon forecasting.
 - **Reading caution:** This is forecast-map/sounding-based regional risk forecasting, not raw polarimetric-radar event detection. Peer-reviewed publication status was not established in this seed.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2510.03349) · [arXiv](https://arxiv.org/abs/2510.03349) · [Author-linked code](https://github.com/agentcaster/agentcaster) · [Evidence 2](https://arxiv.org/html/2510.03349v1) · [Evidence 3](https://huggingface.co/datasets/agentcaster/agentcaster) · [Evidence 4](https://github.com/agentcaster/agentcaster)
+[Primary source](https://arxiv.org/abs/2510.03349) · [Code](https://github.com/agentcaster/agentcaster) · [Evidence](https://arxiv.org/html/2510.03349v1) · [Evidence](https://huggingface.co/datasets/agentcaster/agentcaster) · [Evidence](https://openreview.net/forum?id=ZTQNYngIyF)
 
 Code availability: author-linked release above.
 
@@ -78,9 +78,29 @@ Provides a radar-forecast assessment paradigm and the RQA-70K dataset.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2508.12291) · [arXiv](https://arxiv.org/abs/2508.12291) · [Author-linked code](https://github.com/hexmSeeU/RadarQA)
+[Primary source](https://arxiv.org/abs/2508.12291) · [Code](https://github.com/hexmSeeU/RadarQA)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="icmla2025damage"></a>
+### 2025 · Structural Damage Detection Using AI Super Resolution and Vision Language Model
+
+Catherine Hoier; Khandaker Mamun Ahmed · *2025 International Conference on Machine Learning and Applications (ICMLA)* · **conference** · `context` · `annotated`
+
+Evaluates a super-resolution and vision-language workflow on imagery from multiple disasters, including a tornado case.
+
+用视频复原模型增强图像，再让视觉语言模型判断建筑损毁，测试资料包含 2013 年美国摩尔龙卷和土耳其灾后影像。
+
+- **Method / input:** Video Restoration Transformer and Gemma 3 vision-language model / Drone footage and satellite imagery including the 2013 Moore tornado.
+- **Target & horizon:** Post-disaster structural damage assessment.
+- **Reading caution:** Sensor and hazard differences matter. Evaluate the tornado subset separately.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1109/icmla66185.2025.00171) · [arXiv](https://arxiv.org/abs/2508.17130) · [Evidence](https://api.crossref.org/works/10.1109%2Ficmla66185.2025.00171) · [Evidence](https://www.icmla-conference.org/icmla25/shortpapers.pdf)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -98,6 +118,6 @@ A benchmark for ingredient-based multimodal reasoning, not raw-volume tornado de
 - **Reading caution:** Do not confuse this WeatherQA (Ma et al., 2024) with the identically named benchmark introduced in Weather-R1 (Wu et al., 2026). Later publication status was not independently established.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2406.11217) · [arXiv](https://arxiv.org/abs/2406.11217) · [Author-linked code](https://github.com/chengqianma/WeatherQA)
+[Primary source](https://arxiv.org/abs/2406.11217) · [Code](https://github.com/chengqianma/WeatherQA)
 
 Code availability: author-linked release above.

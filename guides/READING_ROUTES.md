@@ -40,7 +40,7 @@ Explore reasoning, regional emulators and new benchmarks—without confusing the
 5. [2026 — Explainable Deep Learning for Probabilistic Nowcasting of Radar Reflectivity in Tornadic Storms](../papers/forecast.md#erickson2026)
 6. [2025 — RadarQA: Multi-modal Quality Analysis of Weather Radar Forecasts](../papers/agents.md#radarqa2025)
 7. [2026 — ASTRA: Architectural inSights for post-ToRnado damAge recognition](../papers/impacts.md#umeike2026)
-8. [2026 — TornadoNet: Real-Time Building Damage Detection with Ordinal Supervision](../papers/impacts.md#tornadonet2026)
+8. [2026 — TORAL: Transfer of ORdinal supervision Across reaL-time detectors for building damage assessment](../papers/impacts.md#tornadonet2026)
 9. [2026 — From Pixels to Semantics: A Multi-Stage AI Framework for Structural Damage Detection in Satellite Imagery](../papers/agents.md#shakya2026)
 
 **Do not skip the timestamp audit.** A convincing model can still learn from observations unavailable at its claimed forecast issue time.

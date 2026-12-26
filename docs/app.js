@@ -15,7 +15,7 @@
     const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
     if (Array.isArray(stored)) saved = new Set(stored.filter(id => byId.has(id)));
   } catch (_) { /* A blocked browser store must not break the explorer. */ }
-  const plainSearch = p => [p.id,p.title,...p.authors,p.venue,p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
+  const plainSearch = p => [p.id,p.title,...p.authors,p.venue,p.doi,p.arxiv,p.url,p.code_url,p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
   const searchIndex = new Map(papers.map(p => [p.id,plainSearch(p)]));
   function notify(message) {
     $('toast').textContent = message;
@@ -43,7 +43,7 @@
     if (!routes.some(r => r.id === state.route)) state.route = '';
     if (!['','direct','context','transfer'].includes(state.scope)) state.scope = '';
     if (!['','annotated','bibliographic'].includes(state.curation)) state.curation = '';
-    if (!['','journal','conference','preprint','report','chapter'].includes(state.status)) state.status = '';
+    if (![...$('status').options].some(option=>option.value===state.status)) state.status = '';
     if (!papers.some(p => String(p.year) === state.year)) state.year = '';
   }
   function syncControls() {
@@ -77,7 +77,8 @@
       (!state.curation || p.record_type===state.curation) &&
       (!state.code || p.code_url) && (!state.saved || saved.has(p.id)) && (!route || route.papers.includes(p.id)));
     filtered.sort((a,b) => state.sort==='title' ? a.title.localeCompare(b.title) :
-      (state.sort==='oldest' ? a.year-b.year : b.year-a.year) || a.title.localeCompare(b.title));
+      (state.sort==='oldest' ? a.year-b.year : b.year-a.year) ||
+      Number(b.record_type==='annotated')-Number(a.record_type==='annotated') || a.title.localeCompare(b.title));
     if (route && !state.q) filtered.sort((a,b)=>route.papers.indexOf(a.id)-route.papers.indexOf(b.id));
     $('papers').innerHTML = filtered.length ? filtered.slice(0,state.limit).map(card).join('') : '<div class="empty-state"><strong>No signals in this slice.</strong><br>Try a broader term, another scope, or Reset.</div>';
     $('result-count').textContent = `${filtered.length} ${filtered.length===1?'record':'records'} / ${papers.length} in the atlas`;

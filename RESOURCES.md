@@ -2,7 +2,20 @@
 
 These are source-linked starting points, not mirrored datasets or guarantees of unrestricted access. Read each upstream license, version, provenance and data-use policy. Inclusion does not imply independent installation or testing. “Code” may mean inference code, not a full training pipeline.
 
-The generated [paper and code index](papers/CODE_INDEX.md) puts every verified paper/code pair in one table, including ASTRA, TornadoNet, TorViNet, TorDet, TorNet, AgentCaster, WoFSCast and HRRRCast. Code Ocean releases are labeled separately from GitHub.
+The generated [paper and code index](papers/CODE_INDEX.md) puts every verified paper/code pair in one table, including ASTRA, TORAL (formerly TornadoNet), TorViNet, TorDet, TorNet, AgentCaster, WoFSCast and HRRRCast. Code Ocean releases are labeled separately from GitHub.
+
+## Additional software and data repositories
+
+These links are listed separately from the paper and code count. The release type determines what can be checked.
+
+| Project | What is available |
+|---|---|
+| [PhyFormer](https://github.com/Xunxingle/PhyFormer-Tornado-Detection) · [archived release](https://doi.org/10.5281/zenodo.24567792) | Radar candidate verification with a physics-aware transformer. The repository supplies model architecture, weights, inference and a demonstration case. A complete training pipeline has not been established. |
+| [TORP utilities at NSSL](https://github.com/NOAA-National-Severe-Storms-Laboratory/torp) | The maintainers describe this as an unofficial repository for the Tornado Probability Algorithm. |
+| [Nadocast](https://github.com/brianhempel/nadocast) | Gradient-boosted tree postprocessing of weather-model outputs for probabilistic severe-weather guidance, including tornadoes. |
+| [NASA svrstormsig](https://github.com/nasa/svrstormsig) | GOES severe-storm signatures, including overshooting tops. Check the bundled instructions for model inputs. The signatures are indirect evidence. |
+| [Tornado Archive public data](https://github.com/malcolmmaas/tornadoarchive-pub) | Data used in [Maas et al. (2024)](https://repository.library.noaa.gov/view/noaa/69259). |
+| [SeasonalPrediction](https://github.com/jelsner/SeasonalPrediction) | Data files for seasonal prediction research. Verify time coverage and field definitions before reuse. |
 
 ## Tornado and storm datasets
 

@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-STATUSES = {'journal', 'conference', 'preprint', 'report', 'chapter'}
+STATUSES = {'journal', 'conference', 'preprint', 'report', 'chapter', 'thesis'}
 SCOPES = {'direct', 'context', 'transfer'}
 RECORD_TYPES = {'annotated', 'bibliographic'}
 REQUIRED = {'id','year','title','authors','authors_complete','venue',
@@ -60,7 +60,7 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
             continue
         if not re.fullmatch(r'[a-z][a-z0-9-]*', p['id']):
             errors.append(f'{name}: invalid ID')
-        if not isinstance(p['year'], int) or not 1800 <= p['year'] <= snapshot.year:
+        if not isinstance(p['year'], int) or not 1700 <= p['year'] <= snapshot.year:
             errors.append(f'{name}: invalid/future year')
         if p['publication_status'] not in STATUSES or p['scope'] not in SCOPES:
             errors.append(f'{name}: invalid status/scope')
@@ -124,7 +124,8 @@ def bibtex(p: dict) -> str:
     kind={'journal':'article','conference':'inproceedings','report':'techreport','chapter':'incollection'}.get(p['publication_status'],'misc')
     fields={'title':bib_escape(p['title']), 'author':' and '.join(bib_escape(a) for a in p['authors'])+(' and others' if not p['authors_complete'] else ''),'year':str(p['year'])}
     venue_key={'journal':'journal','conference':'booktitle','chapter':'booktitle','report':'institution'}.get(p['publication_status'],'howpublished')
-    fields[venue_key]=bib_escape(p['venue'])
+    # Degree level is not always deposited. Avoid inferring a PhD.
+    fields[venue_key]=bib_escape(('Thesis, ' if p['publication_status']=='thesis' else '') + p['venue'])
     if p['doi']: fields['doi']=p['doi']
     fields['url']=p['url']
     if p['arxiv'] and p['publication_status']=='preprint':
@@ -148,8 +149,8 @@ def csv_text(papers: list[dict]) -> str:
 
 def filter_papers(papers: list[dict], query: str = '', category: str = '', scope: str = '') -> list[dict]:
     tokens=query.casefold().split()
-    fields=['title','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id']
+    fields=['title','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id','doi','arxiv','url','code_url']
     def matches(p):
-        text=' '.join(' '.join(p[k]) if isinstance(p[k],list) else str(p[k]) for k in fields).casefold()
+        text=' '.join(' '.join(p[k]) if isinstance(p[k],list) else str(p[k] or '') for k in fields).casefold()
         return all(t in text for t in tokens) and (not category or p['category']==category) and (not scope or p['scope']==scope)
     return [p for p in papers if matches(p)]

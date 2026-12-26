@@ -1,6 +1,6 @@
 # Deep tornado detection & prediction
 
-深度学习检测与发生预测 · 16 records · snapshot 2026-09-29
+深度学习检测与发生预测 · 23 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -18,7 +18,7 @@ Combines an analytical tornado representation with a physics-informed graph mode
 - **Reading caution:** Wind-field reconstruction or emulation is distinct from predicting tornado onset. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1016/j.awe.2026.100101) · [DOI](https://doi.org/10.1016/j.awe.2026.100101) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.awe.2026.100101)
+[DOI](https://doi.org/10.1016/j.awe.2026.100101) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2026.100101)
 
 Code availability: not verified in this snapshot.
 
@@ -38,24 +38,20 @@ Combines a dual-polarization tornado detection network with analysis of the evid
 - **Reading caution:** Attribution analysis does not prove the model learned a physically causal mechanism. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1016/j.eswa.2026.132803) · [DOI](https://doi.org/10.1016/j.eswa.2026.132803) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.eswa.2026.132803)
+[DOI](https://doi.org/10.1016/j.eswa.2026.132803) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.eswa.2026.132803)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-0891baad4eb7"></a>
-### 2026 · Physics-Enhanced Multistage Tornado Prediction Network Using Doppler Radar Data
+**2026 · Physics-Enhanced Multistage Tornado Prediction Network Using Doppler Radar Data**
 
-Jinyang Xie; Kanghui Zhou; Lei Han; Xuming Zhang; Yongguang Zheng · *IEEE Transactions on Geoscience and Remote Sensing* · **journal** · `direct` · `bibliographic`
+Jinyang Xie; Kanghui Zhou; Lei Han; Xuming Zhang; Yongguang Zheng · *IEEE Transactions on Geoscience and Remote Sensing* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1109/tgrs.2026.3705532) · [Evidence](https://api.crossref.org/works/10.1109%2Ftgrs.2026.3705532)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1109/tgrs.2026.3705532) · [DOI](https://doi.org/10.1109/tgrs.2026.3705532) · [Evidence 2](https://api.crossref.org/works/10.1109%2Ftgrs.2026.3705532)
-
-Code availability: not verified in this snapshot.
 
 ---
 
@@ -93,7 +89,7 @@ A recent two-stage detector with a released inference interface.
 - **Reading caution:** IEEE publisher metadata assigns this article to the 2026 journal volume; its DOI contains 2025. The legacy record ID is retained for stable links. A released inference interface does not by itself establish a complete reproducible training pipeline.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://ieeexplore.ieee.org/document/11313536/) · [DOI](https://doi.org/10.1109/TGRS.2025.3647545) · [Author-linked code](https://github.com/Tornado-AI/TorDet) · [Evidence 2](https://github.com/Tornado-AI/TorDet) · [Evidence 3](https://api.crossref.org/works/10.1109%2Ftgrs.2025.3647545)
+[Primary source](https://ieeexplore.ieee.org/document/11313536/) · [DOI](https://doi.org/10.1109/TGRS.2025.3647545) · [Code](https://github.com/Tornado-AI/TorDet) · [Evidence](https://api.crossref.org/works/10.1109%2Ftgrs.2025.3647545)
 
 Code availability: author-linked release above.
 
@@ -113,9 +109,69 @@ Uses a spatiotemporal network to recognize tornado footage in the TorVideo colle
 - **Reading caution:** Visible-scene recognition is distinct from radar detection and pre-onset prediction. Publisher links model/training/evaluation code, but reports that raw TorVideo cannot be redistributed because of platform copyright and privacy constraints. No reproduction was performed.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1016/j.eswa.2026.131093) · [DOI](https://doi.org/10.1016/j.eswa.2026.131093) · [Author-linked code](https://github.com/Tornado-AI/TorViNet) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.eswa.2026.131093) · [Evidence 3](https://www.sciencedirect.com/science/article/abs/pii/S0957417426000072) · [Evidence 4](https://github.com/Tornado-AI/TorViNet)
+[DOI](https://doi.org/10.1016/j.eswa.2026.131093) · [Code](https://github.com/Tornado-AI/TorViNet) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.eswa.2026.131093) · [Evidence](https://www.sciencedirect.com/science/article/abs/pii/S0957417426000072)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="dong2026complexcnn"></a>
+### 2026 · 基于 ComplexCNN 的龙卷识别算法
+
+董珈畅; 王鱼; 曾强宇; 黄尚丹 · *Technology and Application of Computer Science* · **journal** · `direct` · `annotated`
+
+Explores a complex-valued CNN for tornado recognition with radar samples from TorNet and China.
+
+联合 TorNet 和中国雷达样本，使用反射率、径向速度、速度谱宽构造复数卷积神经网络的输入，识别龙卷信号。
+
+- **Method / input:** Complex-valued convolutional neural network (ComplexCNN) / TorNet and Chinese radar reflectivity, radial velocity and spectrum width.
+- **Target & horizon:** Radar-based tornado recognition.
+- **Reading caution:** The journal metadata displays given names before family names. Chinese names here follow family-first order. Compare results within each radar network.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[Primary source](https://arttechpress.com/journal/TACS/3/7/10.61369/TACS.2026070048) · [DOI](https://doi.org/10.61369/tacs.2026070048)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="zhou2024"></a>
+### 2025 · A novel hybrid approach for Tornado prediction in the United States: Kalman-convolutional BiLSTM with multi-head attention
+
+Jiawei Zhou · *Intelligent Decision Technologies* · **journal** · `direct` · `annotated`
+
+A hybrid sequence-model entry whose temporal protocol deserves careful reading.
+
+覆盖卷积、双向时序网络与注意力组合；阅读时重点核对因果输入、划分与提前量。
+
+- **Method / input:** Kalman; CNN; BiLSTM; attention / MRMS radar-derived inputs.
+- **Target & horizon:** Tornado prediction; inspect causal horizon.
+- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1177/18724981251331366) · [arXiv](https://arxiv.org/abs/2408.02751) · [Evidence](https://api.crossref.org/works/10.1177%2F18724981251331366)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-109c3693f5c9"></a>
+### 2025 · Deep Learning-Based Tornado Detection Using Multi-Scale Spatiotemporal Fusion of Polarimetric Weather Radar Data
+
+Jiedi Chen · *2025 7th International Conference on Robotics, Intelligent Control and Artificial Intelligence (RICAI)* · **conference** · `direct` · `annotated`
+
+Combines features at different spatial and temporal scales to recognize tornado signatures in polarimetric radar observations.
+
+融合偏振天气雷达资料中的多尺度空间与时间特征，识别不同扫描时次的龙卷信号。
+
+- **Method / input:** Multiscale spatiotemporal feature fusion / Polarimetric weather radar data.
+- **Target & horizon:** Tornado identification across radar scans.
+- **Reading caution:** Check the target time, event definition and treatment of repeated scans before comparing scores.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1109/ricai68060.2025.11385080) · [Evidence](https://api.crossref.org/works/10.1109%2Fricai68060.2025.11385080) · [Evidence](https://eurekamag.com/research/105/312/105312218.php)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -133,74 +189,82 @@ Extends multi-task tornado identification by incorporating temporal evolution al
 - **Reading caution:** Temporal inputs do not by themselves establish a causal forecast horizon. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1016/j.asoc.2025.113834) · [DOI](https://doi.org/10.1016/j.asoc.2025.113834) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.asoc.2025.113834)
+[DOI](https://doi.org/10.1016/j.asoc.2025.113834) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.asoc.2025.113834)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-60eafd800706"></a>
-### 2025 · Shape-Aware Refinement of Deep Learning Detections from UAS Imagery for Tornado-Induced Treefall Mapping
+**2025 · Shape-Aware Refinement of Deep Learning Detections from UAS Imagery for Tornado-Induced Treefall Mapping**
 
-Mitra Nasimi; Richard L. Wood · *Remote Sensing* · **journal** · `direct` · `bibliographic`
+Mitra Nasimi; Richard L. Wood · *Remote Sensing* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/rs18010141) · [Evidence](https://api.crossref.org/works/10.3390%2Frs18010141)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3390/rs18010141) · [DOI](https://doi.org/10.3390/rs18010141) · [Evidence 2](https://api.crossref.org/works/10.3390%2Frs18010141)
+---
+
+<a id="tornadonetlite2025"></a>
+### 2025 · Tornadonet-Lite: a Lightweight Deep Learning Framework for Real-Time Tornado Video Detection on Mobile Devices
+
+Jiaqi Mao; Kanghui Zhou; Zhonghua Zheng; Lei Han; Yongguang Zheng; Hongjin Chen · *2025 6th International Conference on Computer Vision, Image and Deep Learning (CVIDL)* · **conference** · `direct` · `annotated`
+
+Targets fast inference under mobile memory and computation limits. Distinct from the TORAL image-based damage study.
+
+TornadoNet-Lite 针对移动设备的算力和内存限制，识别视频中可见的龙卷。与用于建筑灾损判别的 TORAL 是不同研究。
+
+- **Method / input:** TornadoNet-Lite lightweight video detector / Video frames processed on mobile devices.
+- **Target & horizon:** Visible tornado detection in video.
+- **Reading caution:** Video visibility limits detection. Forecast lead time and radar-based performance require different experiments.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1109/cvidl65390.2025.11085868) · [Evidence](https://api.crossref.org/works/10.1109%2Fcvidl65390.2025.11085868) · [Evidence](https://ieeexplore.ieee.org/abstract/document/11085868)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-a85747089237"></a>
-### 2025 · Using Neural Network Models and Synoptic Circulation Patterns to Project Future Changes in US Tornado Activity
+**2025 · Using Neural Network Models and Synoptic Circulation Patterns to Project Future Changes in US Tornado Activity**
 
-Cameron C. Lee; Omon A. Obarein; Erik Tyler Smith · *Journal of Geophysical Research: Machine Learning and Computation* · **journal** · `direct` · `bibliographic`
+Cameron C. Lee; Omon A. Obarein; Erik Tyler Smith · *Journal of Geophysical Research: Machine Learning and Computation* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1029/2025jh000629) · [Evidence](https://api.crossref.org/works/10.1029%2F2025jh000629)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1029/2025jh000629) · [DOI](https://doi.org/10.1029/2025jh000629) · [Evidence 2](https://api.crossref.org/works/10.1029%2F2025jh000629)
-
-Code availability: not verified in this snapshot.
-
----
-
-<a id="zhou2024"></a>
-### 2024 · A Novel Hybrid Approach for Tornado Prediction in the United States: Kalman-Convolutional BiLSTM with Multi-Head Attention
-
-Jiawei Zhou · *arXiv* · **preprint** · `direct` · `annotated`
-
-A hybrid sequence-model entry whose temporal protocol deserves careful reading.
-
-覆盖卷积、双向时序网络与注意力组合；阅读时重点核对因果输入、划分与提前量。
-
-- **Method / input:** Kalman; CNN; BiLSTM; attention / MRMS radar-derived inputs.
-- **Target & horizon:** Tornado prediction; inspect causal horizon.
-- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
-
-[Primary source](https://arxiv.org/abs/2408.02751) · [arXiv](https://arxiv.org/abs/2408.02751)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-cfd5ab87f798"></a>
-### 2024 · An LSTM deep learning framework for history-based tornado prediction using meteorological data and damage assessment using NDVI anomalies
+**2024 · An LSTM deep learning framework for history-based tornado prediction using meteorological data and damage assessment using NDVI anomalies**
 
-Omid Memarian Sorkhabi · *Results in Earth Sciences* · **journal** · `direct` · `bibliographic`
+Omid Memarian Sorkhabi · *Results in Earth Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.rines.2024.100040) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.rines.2024.100040)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.rines.2024.100040) · [DOI](https://doi.org/10.1016/j.rines.2024.100040) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.rines.2024.100040)
+---
 
-Code availability: not verified in this snapshot.
+<a id="sha2024ensemble"></a>
+### 2024 · Generative Ensemble Deep Learning Severe Weather Prediction from a Deterministic Convection-Allowing Model
+
+Yingkai Sha; Ryan A. Sobash; David John Gagne · *Artificial Intelligence for the Earth Systems* · **journal** · `context` · `annotated`
+
+Generates alternative forecast fields from a deterministic model and feeds them to a CNN for hazard-specific probabilities.
+
+用条件生成对抗网络把单次 HRRR 预报扩展成集合成员，再由卷积神经网络分别估计龙卷、冰雹和大风概率。
+
+- **Method / input:** Conditional generative adversarial network and convolutional postprocessing / HRRR model forecasts and SPC storm reports.
+- **Target & horizon:** Tornado, hail and wind probabilities from 1–24 h forecast inputs.
+- **Reading caution:** Scores depend on the report definition and the forecast window. Check tornado results separately. The research repository covers the ensemble and severe-weather postprocessing study.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/aies-d-23-0094.1) · [arXiv](https://arxiv.org/abs/2310.06045) · [Code](https://github.com/yingkaisha/AIES_23_0094) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0094.1)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -218,39 +282,53 @@ Jointly learns tornado identification and count estimation with attention-based 
 - **Reading caution:** Detection, count estimation and forecast lead time are distinct tasks. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1029/2024gl108809) · [DOI](https://doi.org/10.1029/2024gl108809) · [Evidence 2](https://api.crossref.org/works/10.1029%2F2024gl108809)
+[DOI](https://doi.org/10.1029/2024gl108809) · [Evidence](https://api.crossref.org/works/10.1029%2F2024gl108809)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-6ba8eba76cda"></a>
-### 2024 · Using Deep Learning and Advanced Image Processing for the Automated Estimation of Tornado-Induced Treefall
+**2024 · Using Deep Learning and Advanced Image Processing for the Automated Estimation of Tornado-Induced Treefall**
 
-Mitra Nasimi; Richard L. Wood · *Remote Sensing* · **journal** · `direct` · `bibliographic`
+Mitra Nasimi; Richard L. Wood · *Remote Sensing* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/rs16071130) · [Evidence](https://api.crossref.org/works/10.3390%2Frs16071130)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.3390/rs16071130) · [DOI](https://doi.org/10.3390/rs16071130) · [Evidence 2](https://api.crossref.org/works/10.3390%2Frs16071130)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-85c1d71a8353"></a>
-### 2022 · Development of Tornado Detection Technique with Doppler Radar using Deep Learning
+**2022 · Development of Tornado Detection Technique with Doppler Radar using Deep Learning**
 
-Kenichi KUSUNOKI; Naoki ISHITSU; Toru ADACHI; Osamu SUZUKI; Ken-ichiro ARAI; Chusei FUJIWARA; Hiroto SUZUKI · *Wind Engineers, JAWE* · **journal** · `direct` · `bibliographic`
+Kenichi KUSUNOKI; Naoki ISHITSU; Toru ADACHI; Osamu SUZUKI; Ken-ichiro ARAI; Chusei FUJIWARA; Hiroto SUZUKI · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.5359/jawe.47.218) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.47.218)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.5359/jawe.47.218) · [DOI](https://doi.org/10.5359/jawe.47.218) · [Evidence 2](https://api.crossref.org/works/10.5359%2Fjawe.47.218)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-beaa4f866931"></a>
+**2022 · Prediction of tornado days in the United States with deep convolutional neural networks**
+
+Michael P. McGuire; Todd W. Moore · *Computers & Geosciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.cageo.2021.104990) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.cageo.2021.104990)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-553de903cc66"></a>
+**2021 · Tornado Storm Data Synthesization Using Deep Convolutional Generative Adversarial Network**
+
+Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Transactions on Computational Science and Computational Intelligence* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-030-71704-9_25) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-71704-9_25)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -274,15 +352,22 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-8763d1a7a16f"></a>
+**2019 · Performance Benchmarking of Data Augmentation and Deep Learning for Tornado Prediction**
+
+Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *2019 IEEE International Conference on Big Data (Big Data)* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/bigdata47090.2019.9006531) · [Evidence](https://api.crossref.org/works/10.1109%2Fbigdata47090.2019.9006531)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-3c8575044fee"></a>
-### 2016 · A Study of Tornado Prediction Using Deep Belief Network
+**2016 · A Study of Tornado Prediction Using Deep Belief Network**
 
-Susumu SHIRAYAMA; Ryo SHIBATA · *The Proceedings of The Computational Mechanics Conference* · **journal** · `direct` · `bibliographic`
+Susumu SHIRAYAMA; Ryo SHIBATA · *The Proceedings of The Computational Mechanics Conference* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1299/jsmecmd.2016.29.4_213) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmecmd.2016.29.4_213)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1299/jsmecmd.2016.29.4_213) · [DOI](https://doi.org/10.1299/jsmecmd.2016.29.4_213) · [Evidence 2](https://api.crossref.org/works/10.1299%2Fjsmecmd.2016.29.4_213)
-
-Code availability: not verified in this snapshot.

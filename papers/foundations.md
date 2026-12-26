@@ -1,8 +1,63 @@
 # Foundations & dynamics
 
-物理基础与龙卷动力学 · 252 records · snapshot 2026-09-29
+物理基础与龙卷动力学 · 1030 records · snapshot 2026-12-26
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-388a0972a0d6"></a>
+**2026 · 2021年5月14日武汉龙卷风暴的环流背景和涡度来源分析**
+
+韩雪蕾; 郑衍欣; 赵树云; 肖艳姣; 王五科; 李双林 · *暴雨灾害* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.12406/byzh.2023-138) · [Evidence](https://openalex.org/W7253488895)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-45d6462d5da3"></a>
+**2026 · 2024年广州一次致灾龙卷成因和精细结构特征**
+
+黎煜满; 陈超; 吴乃庚; 韦凯华; 吴林; 兰宇; 麦冰瑶 · *热带气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2026.025)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2b9542dd385a"></a>
+**2026 · A Case Study of the Tornadic Supercell in the Province of Pampanga, Philippines (27 May 2024)**
+
+Generich H. Capuli; Michael Angelo O. Noveno; Marco Polo A. Ibañez · *Natural Hazards* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s11069-025-07915-8) · [arXiv](https://arxiv.org/abs/2504.20559) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-025-07915-8)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-54d75f6c8a09"></a>
+**2026 · A comparative ultra-high-resolution numerical study on the genesis of island-induced clockwise and counterclockwise tornadoes in Taiwan**
+
+Chih-Ying Chen; Chih-Hsien Wei; Feng Hsiao; Sen Chiao; Chuan-Yao Lin · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2026.109504) · [Evidence](https://openalex.org/W7252556336)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-960077bc2fc9"></a>
+**2026 · A comprehensive characterization of mesocyclonic and nonmesocyclonic tornadoes in Italy**
+
+Roberto Ingrosso; Leonardo Bagaglini; Federico Baggiani; Roberta D’Agostino; Gianni Messeri; Alessandro Piazza; Pierluigi Randi; Stefano Salvatore; Roberto Vallorani; Mario Marcello Miglietta · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2026.108970) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2026.108970)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
 
 <a id="kieu2026"></a>
 ### 2026 · A note on the shear-forced dynamics of tornadoes
@@ -18,249 +73,328 @@ Derives an idealized shear-forced vortex solution and studies how internal verti
 - **Reading caution:** Preprint; the prescribed axisymmetric flow is a mechanism study, not an operational tornado lifetime forecast. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2608.00416) · [arXiv](https://arxiv.org/abs/2608.00416)
+[Primary source](https://arxiv.org/abs/2608.00416)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-6e5395f1663e"></a>
+**2026 · A novel three-dimensional analytical model for tornado wind field simulation considering boundary layer and self-similarity assumptions**
+
+Shiqin Zeng; Haiquan Jing; Xuhui He; Dongqin Zhang; Baole Li; Gaowei Gu; Muhammad Naeem · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/5.0360336) · [Evidence](https://api.crossref.org/works/10.1063%2F5.0360336)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2c3d03bab33a"></a>
+**2026 · A parameter-modulated model for reproducing single-cell tornadic vortices**
+
+Yiyi Tian; Changdong Zhou; Bo Li · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/5.0331126) · [Evidence](https://api.crossref.org/works/10.1063%2F5.0331126)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-10ba4ed93737"></a>
-### 2026 · A sub-Gaussian model of vortex wandering and its application to tornado-like surface pressures
+**2026 · A sub-Gaussian model of vortex wandering and its application to tornado-like surface pressures**
 
-Yiyi Tian; Changdong Zhou; Bo Li · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Yiyi Tian; Changdong Zhou; Bo Li · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2026.106410) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2026.106410)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.jweia.2026.106410) · [DOI](https://doi.org/10.1016/j.jweia.2026.106410) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2026.106410)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-8748ea0c028c"></a>
-### 2026 · Advancing tornado-like vortex (TLV) generation in straight-line wind simulators: An LES study
+**2026 · Advancing tornado-like vortex (TLV) generation in straight-line wind simulators: An LES study**
 
-Mohammad Abid Hasan; Faiaz Khaled; Franklin T. Lombardo · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Mohammad Abid Hasan; Faiaz Khaled; Franklin T. Lombardo · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2026.106373) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2026.106373)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.jweia.2026.106373) · [DOI](https://doi.org/10.1016/j.jweia.2026.106373) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2026.106373)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-9c069c63efd4"></a>
-### 2026 · An Ultrafine-Resolution Numerical Investigation of the Influence of Terrain on Tornado Behavior
+**2026 · An Ultrafine-Resolution Numerical Investigation of the Influence of Terrain on Tornado Behavior**
 
-Jiamin Dang; Jana Houser; Leigh Orf; Peng Yue; Guirong (Grace) Yan · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Jiamin Dang; Jana Houser; Leigh Orf; Peng Yue; Guirong (Grace) Yan · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/mwr-d-24-0268.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0268.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/mwr-d-24-0268.1) · [DOI](https://doi.org/10.1175/mwr-d-24-0268.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0268.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-11ac0c647dea"></a>
+**2026 · Analysis of a Waterspout Sighted in Hong Kong on 12 October 2025**
+
+Pak-Wai Chan; Tsz-Ki Lau; Hon-Yin Yeung; Ka-Wai Lo; Hiu-Ching Tam; Kit-Ying Tsang; Yan-Yu Leung · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos17020145) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos17020145)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-e02c97d54a51"></a>
-### 2026 · Analysis of the Structure and Genesis of the June 23, 2016, Funing Tornado Based on 100‐Meter‐Scale Numerical Simulation
+**2026 · Analysis of the Structure and Genesis of the June 23, 2016, Funing Tornado Based on 100‐Meter‐Scale Numerical Simulation**
 
-Jialin Ying; Xulin Ma; Jie He; Fei Fan; Chuqian Zhang; Bing Chen · *Meteorological Applications* · **journal** · `direct` · `bibliographic`
+Jialin Ying; Xulin Ma; Jie He; Fei Fan; Chuqian Zhang; Bing Chen · *Meteorological Applications* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/met.70163) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.70163)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1002/met.70163) · [DOI](https://doi.org/10.1002/met.70163) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fmet.70163)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-06e0aac94f98"></a>
-### 2026 · Boundary layer beneath a tornado-like vortex
+**2026 · Boundary layer beneath a tornado-like vortex**
 
-Leven Davies; P. A. Davidson; John K. Harvey · *Physical Review Fluids* · **journal** · `direct` · `bibliographic`
+Leven Davies; P. A. Davidson; John K. Harvey · *Physical Review Fluids* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1103/28pj-lw6x) · [Evidence](https://api.crossref.org/works/10.1103%2F28pj-lw6x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1103/28pj-lw6x) · [DOI](https://doi.org/10.1103/28pj-lw6x) · [Evidence 2](https://api.crossref.org/works/10.1103%2F28pj-lw6x)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-80e1f96e714f"></a>
-### 2026 · Capturing an elusive tornado-like vortex (puting beliung) in Indonesia: Multi-platform observations and convection-permitting WRF dynamical reconstruction
+**2026 · Capturing an elusive tornado-like vortex (puting beliung) in Indonesia: Multi-platform observations and convection-permitting WRF dynamical reconstruction**
 
-Kiki; Yonny Koesmaryono; Rahmat Hidayat; Donaldi Sukma Permana; Perdinan; Adi Mulsandi · *Theoretical and Applied Climatology* · **journal** · `direct` · `bibliographic`
+Kiki; Yonny Koesmaryono; Rahmat Hidayat; Donaldi Sukma Permana; Perdinan; Adi Mulsandi · *Theoretical and Applied Climatology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s00704-026-06280-1) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00704-026-06280-1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1007/s00704-026-06280-1) · [DOI](https://doi.org/10.1007/s00704-026-06280-1) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs00704-026-06280-1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-58ae979a0b4d"></a>
-### 2026 · Caracterização meteorológica de um tornado ocorrido no Rio de Janeiro
+**2026 · Caracterização meteorológica de um tornado ocorrido no Rio de Janeiro**
 
-Lorena Ribeiro Kall; Monica Carneiro Alves Senna; Barbara Franz; Nilton Oliveira Moraes · *Revista Tamoios* · **journal** · `direct` · `bibliographic`
+Lorena Ribeiro Kall; Monica Carneiro Alves Senna; Barbara Franz; Nilton Oliveira Moraes · *Revista Tamoios* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.12957/tamoios.2026.82940) · [Evidence](https://api.crossref.org/works/10.12957%2Ftamoios.2026.82940)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.12957/tamoios.2026.82940) · [DOI](https://doi.org/10.12957/tamoios.2026.82940) · [Evidence 2](https://api.crossref.org/works/10.12957%2Ftamoios.2026.82940)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-9887d486b3d8"></a>
-### 2026 · CFD Modeling of Near-Field Tornado Flow Using RANS Turbulence Models
+**2026 · CFD Modeling of Near-Field Tornado Flow Using RANS Turbulence Models**
 
-Tomasz Lamparski; Maciej Dutkiewicz · *Applied Sciences* · **journal** · `direct` · `bibliographic`
+Tomasz Lamparski; Maciej Dutkiewicz · *Applied Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/app16157653) · [Evidence](https://api.crossref.org/works/10.3390%2Fapp16157653)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3390/app16157653) · [DOI](https://doi.org/10.3390/app16157653) · [Evidence 2](https://api.crossref.org/works/10.3390%2Fapp16157653)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-91aa47854e38"></a>
+**2026 · Characteristics of tornadoes in eastern China while a Northeast China cold vortex occurring and its influence**
+
+Shuang Li; Ziniu Xiao; Liqiang Chen; Guan Wang; Xingwen Li · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2025.108549) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2025.108549)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3e24a921dafb"></a>
+**2026 · Cold Pool Forcing of the Streamwise Vorticity Current and Low-Level Mesocyclone in the 9 June 2009 Supercell during VORTEX2**
+
+Conrad L. Ziegler; Paul M. Markowski; Yvette P. Richardson; Christopher C. Weiss; Sean M. Waugh · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0025.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-25-0025.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-91816c87b966"></a>
-### 2026 · Diagnosing Model Errors for the 20 May 2019 Oklahoma Tornado Outbreak
+**2026 · Diagnosing Model Errors for the 20 May 2019 Oklahoma Tornado Outbreak**
 
-Thomas J. Galarneau Jr.; Adam J. Clark · *Journal of Operational Meteorology* · **journal** · `direct` · `bibliographic`
+Thomas J. Galarneau Jr.; Adam J. Clark · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.15191/nwajom.2026.1406) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2026.1406)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.15191/nwajom.2026.1406) · [DOI](https://doi.org/10.15191/nwajom.2026.1406) · [Evidence 2](https://api.crossref.org/works/10.15191%2Fnwajom.2026.1406)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-322a195b3da1"></a>
-### 2026 · Direction of tornado movement and its relationship with the large-scale wind field
+**2026 · Direction of tornado movement and its relationship with the large-scale wind field**
 
-Yuri Mita; Tsubasa Kohyama; Hiroshi Niino · *Journal of the Meteorological Society of Japan* · **journal** · `direct` · `bibliographic`
+Yuri Mita; Tsubasa Kohyama; Hiroshi Niino · *Journal of the Meteorological Society of Japan* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s44394-026-00032-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs44394-026-00032-5)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/s44394-026-00032-5) · [DOI](https://doi.org/10.1007/s44394-026-00032-5) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs44394-026-00032-5)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-9f6b6396a585"></a>
+**2026 · Endwall Vortex Development during Tornadogenesis: Vorticity Dynamics and Ramp-Up**
+
+Johannes M. L. Dahl · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-25-0231.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-25-0231.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4280893020de"></a>
+**2026 · Features of anticyclonic tornadoes in a complex orography based on numerical simulations**
+
+Daniela Monterde; José Francisco León-Cruz; Noel Carbajal; Luis Felipe Pineda-Martínez · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2026.108876) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2026.108876)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dade232e0a7c"></a>
+**2026 · Fire-generated tornadic vortices during the 2019–20 Australian ‘Black Summer’**
+
+Barry Hanstrum; Mika Peace; Dragana Zovko-Rajak; Jesse Greenslade; Leon Majewski; Alain Protat; Valentin Louf; Hua Ye · *Journal of Southern Hemisphere Earth Systems Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es25033) · [Evidence](https://api.crossref.org/works/10.1071%2Fes25033)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5992f874ddbf"></a>
+**2026 · Formation Mechanism of a Waterspout Associated with a Mini-Supercell near Okinawa, Japan, in March 2024: Insights from Observations and Numerical Simulations**
+
+Miyu Sano; Kazuaki Nishii · *SOLA* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s44393-026-00048-6) · [Evidence](https://api.crossref.org/works/10.1007%2Fs44393-026-00048-6)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-06f8565f3630"></a>
+**2026 · Heterogeneous Surface Roughness Effects on Tornadoes**
+
+Dominic M. Candela; David J. Bodine; Melissa A. Wagner; Frank T. Lombardo · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-25-0190.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-25-0190.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8dec56f2b3ab"></a>
+**2026 · High-resolution numerical reproduction of the supercell that generated the Bihucourt EF3 tornado, France (October 23rd, 2022): Meso-NH simulation and WRF-ARW replication attempt**
+
+Matthieu Lacroix; Flavio T. Couto; Yanni Gunnell · *Weather and Climate Extremes* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.wace.2026.100990) · [Evidence](https://openalex.org/W7202289022)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-0abd1d8521fd"></a>
-### 2026 · Investigating the outer spiral tornado mechanism in Typhoon Mujigae
+**2026 · Investigating the outer spiral tornado mechanism in Typhoon Mujigae**
 
-Yuchen Liu; Qin Su; Lingkun Ran; Zhaoming Li; Baofeng Jiao · *Atmospheric and Oceanic Science Letters* · **journal** · `direct` · `bibliographic`
+Yuchen Liu; Qin Su; Lingkun Ran; Zhaoming Li; Baofeng Jiao · *Atmospheric and Oceanic Science Letters* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.aosl.2025.100671) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.aosl.2025.100671)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.aosl.2025.100671) · [DOI](https://doi.org/10.1016/j.aosl.2025.100671) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.aosl.2025.100671)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-d940e425d472"></a>
-### 2026 · Looking into the i of the Storm: An Overview of Mid-1880s Contingency Table Indices for Studying Tornado Data
+**2026 · Looking into the i of the Storm: An Overview of Mid-1880s Contingency Table Indices for Studying Tornado Data**
 
-Eric J. Beh · *Mathematics* · **journal** · `direct` · `bibliographic`
+Eric J. Beh · *Mathematics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/math14061019) · [Evidence](https://api.crossref.org/works/10.3390%2Fmath14061019)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3390/math14061019) · [DOI](https://doi.org/10.3390/math14061019) · [Evidence 2](https://api.crossref.org/works/10.3390%2Fmath14061019)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-ba7c58b5abe8"></a>
+**2026 · Mesocyclone Evolution in a Simulated QLCS-Supercell Merger**
+
+Morgan E. Schneider; Matthew D. Flournoy; Michael C. Coniglio · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0076.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-25-0076.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-32cfb04c4b4f"></a>
+**2026 · Moisture sources and transport pathways for spring and summer EF1 + tornadic thunderstorms in central and eastern China**
+
+Ruqian Zhang; Ming Xue · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.70161) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.70161)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-57f2257d47a6"></a>
-### 2026 · Multiscale Analysis of Dixie Alley Tornado and Null Events
+**2026 · Multiscale Analysis of Dixie Alley Tornado and Null Events**
 
-Jonathan P. Klepatzki; Shawn M. Milrad · *E-Journal of Severe Storms Meteorology* · **journal** · `direct` · `bibliographic`
+Jonathan P. Klepatzki; Shawn M. Milrad · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.55599/ejssm.v21i1.94) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v21i1.94)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.55599/ejssm.v21i1.94) · [DOI](https://doi.org/10.55599/ejssm.v21i1.94) · [Evidence 2](https://api.crossref.org/works/10.55599%2Fejssm.v21i1.94)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-7cbc6d2614d8"></a>
-### 2026 · Numerical Simulations of Tornado-Like Vortices Translating toward Rough Surfaces
+**2026 · Numerical Simulations of Tornado-Like Vortices Translating toward Rough Surfaces**
 
-Hiroki Sato; Tetsuya Takemi · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Hiroki Sato; Tetsuya Takemi · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/jas-d-25-0171.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-25-0171.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/jas-d-25-0171.1) · [DOI](https://doi.org/10.1175/jas-d-25-0171.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjas-d-25-0171.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
-<a id="ref-a45f27c89ac4"></a>
-### 2026 · Reflecting on a Decade of Formalized Tornado Emergencies
+<a id="ref-85da50e9fc77"></a>
+**2026 · Project Storm: A Case Study of Tornado Alley’s Continual Eastward Shift into Louisiana**
 
-Edward C. Wolff; James S. Goodnight; Leanne Blind-Doskocil; Elijah M. Conklin; Evan T. Gustafson; Joseph E. Trujillo-Falcón · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+Kuo-pao Yang; Amber Kirk; Sophia Worsham; Joshua Poche; Morgan Montet · *Engineering and Technology Journal* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.47191/etj/v11i12.07) · [Evidence](https://api.crossref.org/works/10.47191%2Fetj%2Fv11i12.07)
 
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/bams-d-25-0245.1) · [DOI](https://doi.org/10.1175/bams-d-25-0245.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fbams-d-25-0245.1)
-
-Code availability: not verified in this snapshot.
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-b8bd0ce0d219"></a>
-### 2026 · Rota e análise do tornado de Rio Bonito do Iguaçu
+**2026 · Rota e análise do tornado de Rio Bonito do Iguaçu**
 
-Marcos Balicki · *Revista Brasileira de Climatologia* · **journal** · `direct` · `bibliographic`
+Marcos Balicki · *Revista Brasileira de Climatologia* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.55761/abclima.v38i22.21160) · [Evidence](https://api.crossref.org/works/10.55761%2Fabclima.v38i22.21160)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.55761/abclima.v38i22.21160) · [DOI](https://doi.org/10.55761/abclima.v38i22.21160) · [Evidence 2](https://api.crossref.org/works/10.55761%2Fabclima.v38i22.21160)
-
-Code availability: not verified in this snapshot.
 
 ---
 
@@ -278,84 +412,75 @@ Studies singular steady flows and their stability, including swirling-vortex exa
 - **Reading caution:** Preprint; qualitative tornado-like structure is physical context, not validation against observed atmospheric tornadoes. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2606.22291) · [arXiv](https://arxiv.org/abs/2606.22291)
+[Primary source](https://arxiv.org/abs/2606.22291)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-488d1ea34a87"></a>
-### 2026 · Some generalizations of the tornado model
+**2026 · Some generalizations of the tornado model**
 
-S.N. Artekha · *Atmospheric Research* · **journal** · `direct` · `bibliographic`
+S.N. Artekha · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.atmosres.2025.108541) · [arXiv](https://arxiv.org/abs/2610.18663) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2025.108541)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.atmosres.2025.108541) · [DOI](https://doi.org/10.1016/j.atmosres.2025.108541) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.atmosres.2025.108541)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-568ef8c35a15"></a>
-### 2026 · Strain-resolved analysis of energy dissipation mechanisms in single-cell tornado-like vortices
+**2026 · Strain-resolved analysis of energy dissipation mechanisms in single-cell tornado-like vortices**
 
-Qinyu Cai; Yumeng Zhang; Qing Lv; Sijie Dong; Binbin Pei; Bo Wang · *International Journal of Heat and Fluid Flow* · **journal** · `direct` · `bibliographic`
+Qinyu Cai; Yumeng Zhang; Qing Lv; Sijie Dong; Binbin Pei; Bo Wang · *International Journal of Heat and Fluid Flow* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.ijheatfluidflow.2025.110018) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijheatfluidflow.2025.110018)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.ijheatfluidflow.2025.110018) · [DOI](https://doi.org/10.1016/j.ijheatfluidflow.2025.110018) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.ijheatfluidflow.2025.110018)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-66dfaa9bf1bd"></a>
-### 2026 · SUPERCELL DYNAMICS AND TORNADOGENESIS IN THE VENETO REGION: SYNOPTIC AND MESOSCALE REANALYSIS OF THE 8 JULY 2015 EF4 TORNADO
+**2026 · SUPERCELL DYNAMICS AND TORNADOGENESIS IN THE VENETO REGION: SYNOPTIC AND MESOSCALE REANALYSIS OF THE 8 JULY 2015 EF4 TORNADO**
 
-Center for Climate Change, Institute for Interdisciplinary and Multidisciplinary Studies, University of Montenegro, Cetinjska br. 2, 81000 Podgorica, Montenegro,      Department of Geography, Faculty of Philosophy, University of Montenegro, Danila Bojovića bb., 81400 Nikšić, Montenegro; Jovan MIHAJLOVIĆ; Zorica VULOVIĆ; Department of Tourism, Faculty of Geography, University of Belgrade, Studentski trg 3/III, 11000 Belgrade, Republic of Serbia · *Carpathian Journal of Earth and Environmental Sciences* · **journal** · `direct` · `bibliographic`
+Center for Climate Change, Institute for Interdisciplinary and Multidisciplinary Studies, University of Montenegro, Cetinjska br. 2, 81000 Podgorica, Montenegro,      Department of Geography, Faculty of Philosophy, University of Montenegro, Danila Bojovića bb., 81400 Nikšić, Montenegro; Jovan MIHAJLOVIĆ; Zorica VULOVIĆ; Department of Tourism, Faculty of Geography, University of Belgrade, Studentski trg 3/III, 11000 Belgrade, Republic of Serbia · *Carpathian Journal of Earth and Environmental Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.26471/cjees/2026/021/360) · [Evidence](https://api.crossref.org/works/10.26471%2Fcjees%2F2026%2F021%2F360)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.26471/cjees/2026/021/360) · [DOI](https://doi.org/10.26471/cjees/2026/021/360) · [Evidence 2](https://api.crossref.org/works/10.26471%2Fcjees%2F2026%2F021%2F360)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-5832bf22ea95"></a>
+**2026 · The May 24, 2016 Jagodina landspout: Insights from Serbia’s most documented tornadic event**
+
+Jovan Mihajlović · *Atmósfera* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.20937/atm.53549) · [Evidence](https://api.crossref.org/works/10.20937%2Fatm.53549)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-a854a9fabb71"></a>
-### 2026 · Tornado Impact on Public Infrastructure in the Czech Republic: A Case Study of the 2021 Moravia Event
+**2026 · Tornado Impact on Public Infrastructure in the Czech Republic: A Case Study of the 2021 Moravia Event**
 
-Federla Jakub; Nikola Cihalova; Frolova Simona; Cupal Martin; Korytarova Jana · *Buildings* · **journal** · `direct` · `bibliographic`
+Federla Jakub; Nikola Cihalova; Frolova Simona; Cupal Martin; Korytarova Jana · *Buildings* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/buildings16040697) · [Evidence](https://api.crossref.org/works/10.3390%2Fbuildings16040697)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.3390/buildings16040697) · [DOI](https://doi.org/10.3390/buildings16040697) · [Evidence 2](https://api.crossref.org/works/10.3390%2Fbuildings16040697)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-3c1b595faf47"></a>
-### 2026 · Tornado Strike in Mikulčice and Options for Dealing with its Consequences
+**2026 · Tornado Strike in Mikulčice and Options for Dealing with its Consequences**
 
-Pavel Otrisal; Otakar Jiri Mika; Sarka Hoskova-Mayerova · *Challenges to national defence in contemporary geopolitical situation* · **journal** · `direct` · `bibliographic`
+Pavel Otrisal; Otakar Jiri Mika; Sarka Hoskova-Mayerova · *Challenges to national defence in contemporary geopolitical situation* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.47459/cndcgs.2026.96) · [Evidence](https://api.crossref.org/works/10.47459%2Fcndcgs.2026.96)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.47459/cndcgs.2026.96) · [DOI](https://doi.org/10.47459/cndcgs.2026.96) · [Evidence 2](https://api.crossref.org/works/10.47459%2Fcndcgs.2026.96)
-
-Code availability: not verified in this snapshot.
 
 ---
 
@@ -373,809 +498,2302 @@ Resolves a tornado-like vortex interacting with building clusters to examine cha
 - **Reading caution:** Simulation of an urban case does not establish a general building-level risk forecast. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1029/2025jd044574) · [DOI](https://doi.org/10.1029/2025jd044574) · [Evidence 2](https://api.crossref.org/works/10.1029%2F2025jd044574)
+[DOI](https://doi.org/10.1029/2025jd044574) · [Evidence](https://api.crossref.org/works/10.1029%2F2025jd044574)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-d68740684b79"></a>
-### 2025 · A modified 3D analytical viscous model of single-cell tornado-like atmospheric vortices
+**2025 · A modified 3D analytical viscous model of single-cell tornado-like atmospheric vortices**
 
-Jagdish Prasad Maurya; Shruti; Sanjay Kumar Pandey · *Physica Scripta* · **journal** · `direct` · `bibliographic`
+Jagdish Prasad Maurya; Shruti; Sanjay Kumar Pandey · *Physica Scripta* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1088/1402-4896/ae24bc) · [Evidence](https://api.crossref.org/works/10.1088%2F1402-4896%2Fae24bc)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1088/1402-4896/ae24bc) · [DOI](https://doi.org/10.1088/1402-4896/ae24bc) · [Evidence 2](https://api.crossref.org/works/10.1088%2F1402-4896%2Fae24bc)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-c47bbf971293"></a>
+**2025 · A multiscale analysis of the Dolores, Uruguay, tornadoes of 6 December 2012 and 15 April 2016**
+
+Maurício I. Oliveira; Murilo M. Lopes; Vitor Goede; Marcelo Barreiro; Paola M. Salio; Eliton L. Figueiredo; Ming Xue · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2025.107947) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2025.107947)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-e5f8b839f503"></a>
-### 2025 · A numerical study of the Tornado-like vortex event over Oahu, Hawaii, on 8 June 2003
+**2025 · A numerical study of the Tornado-like vortex event over Oahu, Hawaii, on 8 June 2003**
 
-Chih-Ying Chen; Yi-Leng Chen; Feng Hsiao; Chuan-Yao Lin · *Geoscience Letters* · **journal** · `direct` · `bibliographic`
+Chih-Ying Chen; Yi-Leng Chen; Feng Hsiao; Chuan-Yao Lin · *Geoscience Letters* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1186/s40562-025-00386-6) · [Evidence](https://api.crossref.org/works/10.1186%2Fs40562-025-00386-6)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1186/s40562-025-00386-6) · [DOI](https://doi.org/10.1186/s40562-025-00386-6) · [Evidence 2](https://api.crossref.org/works/10.1186%2Fs40562-025-00386-6)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-c09a2c356f37"></a>
-### 2025 · A Significant Tornado Event near a Dryline Bulge in Northern Italy
+**2025 · A Significant Tornado Event near a Dryline Bulge in Northern Italy**
 
-Francesco De Martin; Federico Pavan; Nicola Carlon; Guido Cioni; Christopher Rozoff; Virginia Poli; Sebastiano Carpentari; Mario Marcello Miglietta · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Francesco De Martin; Federico Pavan; Nicola Carlon; Guido Cioni; Christopher Rozoff; Virginia Poli; Sebastiano Carpentari; Mario Marcello Miglietta · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/waf-d-25-0071.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-25-0071.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/waf-d-25-0071.1) · [DOI](https://doi.org/10.1175/waf-d-25-0071.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwaf-d-25-0071.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-3f95e5dd9488"></a>
-### 2025 · A unified model and analytical solution for wind fields associated with tornado vortices
+**2025 · A unified model and analytical solution for wind fields associated with tornado vortices**
 
-Jian Kang; Teng Wu · *Physics of Fluids* · **journal** · `direct` · `bibliographic`
+Jian Kang; Teng Wu · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1063/5.0292147) · [Evidence](https://api.crossref.org/works/10.1063%2F5.0292147)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1063/5.0292147) · [DOI](https://doi.org/10.1063/5.0292147) · [Evidence 2](https://api.crossref.org/works/10.1063%2F5.0292147)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-cb5d1c41e024"></a>
-### 2025 · An investigation of the major characteristics of surface pressure fields beneath two types of tornado-like vortices and their causes
+**2025 · An investigation of the major characteristics of surface pressure fields beneath two types of tornado-like vortices and their causes**
 
-Zhuo Tang; Qiang Chen; Xinyang Wu; Darryl L. James; Delong Zuo · *Experiments in Fluids* · **journal** · `direct` · `bibliographic`
+Zhuo Tang; Qiang Chen; Xinyang Wu; Darryl L. James; Delong Zuo · *Experiments in Fluids* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s00348-025-04099-6) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00348-025-04099-6)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1007/s00348-025-04099-6) · [DOI](https://doi.org/10.1007/s00348-025-04099-6) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs00348-025-04099-6)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-7e659e0bba13"></a>
-### 2025 · Analysis of the Dynamic Process of Tornado Formation on 28 July 2024
+**2025 · Analysis of the Dynamic Process of Tornado Formation on 28 July 2024**
 
-Xin Zhou; Ling Yang; Shuqing Ma; Ruifeng Wang; Zhaoming Li; Yuchen Song; Yongsheng Gao; Jinyan Xu · *Remote Sensing* · **journal** · `direct` · `bibliographic`
+Xin Zhou; Ling Yang; Shuqing Ma; Ruifeng Wang; Zhaoming Li; Yuchen Song; Yongsheng Gao; Jinyan Xu · *Remote Sensing* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/rs17152615) · [Evidence](https://api.crossref.org/works/10.3390%2Frs17152615)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3390/rs17152615) · [DOI](https://doi.org/10.3390/rs17152615) · [Evidence 2](https://api.crossref.org/works/10.3390%2Frs17152615)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-cbe15b1fe128"></a>
+**2025 · Connectivity and Rotation of Entropicly Defined Clusters as a Measure of Hurricane and Tornado State**
+
+Bryan Kerman · *International Journal of Atmospheric and Oceanic Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.11648/j.ijaos.20250901.14) · [Evidence](https://api.crossref.org/works/10.11648%2Fj.ijaos.20250901.14)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="iknaningrum2025"></a>
+**2025 · Energy Transfer Dynamics Generated by Non-Axisymmetric Tornado-Type Flows**
+
+Afifah Maya Iknaningrum; Pen-Yuan Hsu; Tsuyoshi Yoneda; Hirofumi Notsu · *arXiv* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/2509.05546)
+
+arXiv metadata. Study design, results and code execution remain unverified. This version has not been verified as a journal article.
+
+---
+
+<a id="ref-f2d61fa76402"></a>
+**2025 · Evolution of Southern Plains Supercells and Tornadoes through the Early Evening Transition**
+
+Austin T. Sabol; Christopher J. Nowotarski · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2025.1301) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2025.1301)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-4c2a234808f2"></a>
-### 2025 · Experimental investigation of vortex wandering dynamics in single-cell tornado-like vortices
+**2025 · Experimental investigation of vortex wandering dynamics in single-cell tornado-like vortices**
 
-Yumeng Zhang; Pengfei Lv; Sijie Dong; Yuxiang Liu; Bo Wang · *Journal of Fluid Mechanics* · **journal** · `direct` · `bibliographic`
+Yumeng Zhang; Pengfei Lv; Sijie Dong; Yuxiang Liu; Bo Wang · *Journal of Fluid Mechanics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1017/jfm.2025.10862) · [Evidence](https://api.crossref.org/works/10.1017%2Fjfm.2025.10862)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1017/jfm.2025.10862) · [DOI](https://doi.org/10.1017/jfm.2025.10862) · [Evidence 2](https://api.crossref.org/works/10.1017%2Fjfm.2025.10862)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-18693dd3ca56"></a>
-### 2025 · Favorability of Tornado-Like Vortex Formation and Duration as a Function of Surface Drag in Idealized Simulations
+**2025 · Favorability of Tornado-Like Vortex Formation and Duration as a Function of Surface Drag in Idealized Simulations**
 
-Qin Jiang; Daniel T. Dawson; Daniel R. Chavas · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Qin Jiang; Daniel T. Dawson; Daniel R. Chavas · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/mwr-d-24-0137.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0137.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/mwr-d-24-0137.1) · [DOI](https://doi.org/10.1175/mwr-d-24-0137.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0137.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-02d855b42073"></a>
+**2025 · First observational study of a waterspout at Victoria Harbour, Hong Kong on 28 September 2024**
+
+C.W. Choy; H.C. Tam; Y.W. Chan; Y.H. He; P.W. Chan; C.Y. Lam · *Meteorologische Zeitschrift* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1127/metz/2025/1260) · [Evidence](https://api.crossref.org/works/10.1127%2Fmetz%2F2025%2F1260)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-f4f9aea50309"></a>
-### 2025 · Geographic constraints on rapid comprehension of tornado warning information
+**2025 · Geographic constraints on rapid comprehension of tornado warning information**
 
-Jason C. Senkbeil; Kathleen Sherman-Morris; S.M. Asger Ali; Cole Vaughn; Bernard Abubakari; Daniella Alaso · *Applied Geography* · **journal** · `direct` · `bibliographic`
+Jason C. Senkbeil; Kathleen Sherman-Morris; S.M. Asger Ali; Cole Vaughn; Bernard Abubakari; Daniella Alaso · *Applied Geography* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.apgeog.2025.103598) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.apgeog.2025.103598)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.apgeog.2025.103598) · [DOI](https://doi.org/10.1016/j.apgeog.2025.103598) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.apgeog.2025.103598)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-e1c0bfa1efe5"></a>
+**2025 · How Are Vorticity Rivers in Supercell Storms Produced and Are They Important Vorticity Sources for Tornadoes?**
+
+Wei Huang; Ming Xue · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-24-0227.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-24-0227.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-f6c93b45aa02"></a>
-### 2025 · Influence of swirl ratio on the structure and dynamics of tornado-like vortices
+**2025 · Influence of swirl ratio on the structure and dynamics of tornado-like vortices**
 
-Soohyeon Kang; Rajesh Ramesh; Yulia Peet; Leonardo P. Chamorro · *Physics of Fluids* · **journal** · `direct` · `bibliographic`
+Soohyeon Kang; Rajesh Ramesh; Yulia Peet; Leonardo P. Chamorro · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1063/5.0270056) · [Evidence](https://api.crossref.org/works/10.1063%2F5.0270056)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1063/5.0270056) · [DOI](https://doi.org/10.1063/5.0270056) · [Evidence 2](https://api.crossref.org/works/10.1063%2F5.0270056)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-0527cfd7f39b"></a>
-### 2025 · INVIERNO: 11 de febrero de 2025, Tornado en el litoral de Huelva
+**2025 · INVIERNO: 11 de febrero de 2025, Tornado en el litoral de Huelva**
 
-Carlos Manuel Jiménez-Cavero · *Revista Tiempo y Clima* · **journal** · `direct` · `bibliographic`
+Carlos Manuel Jiménez-Cavero · *Revista Tiempo y Clima* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.30859/ametycn88p36) · [Evidence](https://api.crossref.org/works/10.30859%2Fametycn88p36)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.30859/ametycn88p36) · [DOI](https://doi.org/10.30859/ametycn88p36) · [Evidence 2](https://api.crossref.org/works/10.30859%2Fametycn88p36)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-88e23d9f70e4"></a>
+**2025 · Low-Level Mesocyclone Evolution of a Cyclic Tornadic Supercell Observed during TORUS on 17 May 2019**
+
+Martin A. Satrio; Michael C. Coniglio; Erik N. Rasmussen; Conrad L. Ziegler; Daniel M. Stechman; Anthony E. Reinhart · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-24-0051.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0051.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-9641a561677f"></a>
-### 2025 · Numerical Simulation of Tornado-like Vortices Induced by Small-Scale Cyclostrophic Wind Perturbations
+**2025 · Numerical Simulation of Tornado-like Vortices Induced by Small-Scale Cyclostrophic Wind Perturbations**
 
-Yuhan Liu; Yongqiang Jiang; Chaohui Chen; Yun Zhang; Hongrang He; Xiong Chen; Ruilin Zhong · *Atmosphere* · **journal** · `direct` · `bibliographic`
+Yuhan Liu; Yongqiang Jiang; Chaohui Chen; Yun Zhang; Hongrang He; Xiong Chen; Ruilin Zhong · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/atmos16010108) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos16010108)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.3390/atmos16010108) · [DOI](https://doi.org/10.3390/atmos16010108) · [Evidence 2](https://api.crossref.org/works/10.3390%2Fatmos16010108)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-057e17d72e6c"></a>
-### 2025 · On Discrete Convective Updrafts and Tornadoes in Quasi-Linear Convective Systems
+**2025 · On Discrete Convective Updrafts and Tornadoes in Quasi-Linear Convective Systems**
 
-Edward C. Wolff; Robert J. Trapp; Stephen W. Nesbitt; Matthew D. Parker; Karen A. Kosiba; Joshua Wurman · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Edward C. Wolff; Robert J. Trapp; Stephen W. Nesbitt; Matthew D. Parker; Karen A. Kosiba; Joshua Wurman · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/waf-d-24-0080.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0080.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/waf-d-24-0080.1) · [DOI](https://doi.org/10.1175/waf-d-24-0080.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0080.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6bf9559a5409"></a>
+**2025 · On the Evolution of Cyclonic and Anticyclonic Tornadoes in a Supercell in Kansas**
+
+Howard Bluestein; Jacob Margraf; Trey Greenwood; Samuel Emmerson; Jeffrey Snyder; Louis Wicker · *COMECAP 2025* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/eesp2025035019) · [Evidence](https://api.crossref.org/works/10.3390%2Feesp2025035019)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-da27384a6714"></a>
+**2025 · Possible Mechanisms Contributing to the Occurrence of a Waterspout in Victoria Harbour, Hong Kong, on 28 September 2024: Observational and Numerical Studies**
+
+Pak Wai Chan; Ka Wai Lo; Kai Kwong Lai · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos16070868) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos16070868)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-ac905e96c8ed"></a>
-### 2025 · Post-tornado roadway debris detection from satellite images: An integrated GIS and image processing approach
+**2025 · Post-tornado roadway debris detection from satellite images: An integrated GIS and image processing approach**
 
-Richard Boadu Antwi; Prince Lartey Lawson; Eren Erman Ozguven; Ren Moses · *Remote Sensing Applications: Society and Environment* · **journal** · `direct` · `bibliographic`
+Richard Boadu Antwi; Prince Lartey Lawson; Eren Erman Ozguven; Ren Moses · *Remote Sensing Applications: Society and Environment* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.rsase.2024.101439) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.rsase.2024.101439)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.rsase.2024.101439) · [DOI](https://doi.org/10.1016/j.rsase.2024.101439) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.rsase.2024.101439)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6c97211f583a"></a>
+**2025 · Some Common Ingredients for Tornadogenesis Associated with Landfalling Tropical Cyclones Impinging on Frontal Boundaries**
+
+Dicky Lee Armstrong; Yuh-Lang Lin · *Earth Science Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5539/esr.v14n1p18) · [Evidence](https://api.crossref.org/works/10.5539%2Fesr.v14n1p18)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f8f3751404a8"></a>
+**2025 · Statistical Characteristics of Dabie‐Vortex‐Associated Tornadogenesis During an 18‐Year Period (2006–2023)**
+
+Xue Xiao; Shen‐Ming Fu; Yuan‐Chun Zhang; Jing‐Ping Zhang; Jian‐Hua Sun; Xaio Li; You Dong; Shu‐Guang Ning; Shi‐Jun Sun · *Atmospheric Science Letters* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/asl.1323) · [Evidence](https://api.crossref.org/works/10.1002%2Fasl.1323)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-867cac21ad21"></a>
-### 2025 · Storm Chasing: The 1840 Natchez Tornado and an Atmospheric Understanding of Place
+**2025 · Storm Chasing: The 1840 Natchez Tornado and an Atmospheric Understanding of Place**
 
-Caroline Peyton · *Agricultural History* · **journal** · `context` · `bibliographic`
+Caroline Peyton · *Agricultural History* · `journal` · `context` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1215/00021482-11923121) · [Evidence](https://api.crossref.org/works/10.1215%2F00021482-11923121)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill.
 
-[Primary source](https://doi.org/10.1215/00021482-11923121) · [DOI](https://doi.org/10.1215/00021482-11923121) · [Evidence 2](https://api.crossref.org/works/10.1215%2F00021482-11923121)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1fa6eaf95796"></a>
+**2025 · Surface Cold Pool Observations near Tornadic and Nontornadic QLCS Mesovortices during PERiLS**
+
+Joshua S. Ostaszewski; Christopher C. Weiss; Jessica M. McDonald; Michael C. Coniglio; Sean M. Waugh · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-24-0166.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0166.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="yue2025"></a>
+**2025 · The mechanism of tornadogenesis from the perspective of vortex tubes**
+
+Peng Yue; Y. Charles Li; Jiamin Dang; Leigh Orf; Grace Yan · *arXiv* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/2506.18222)
+
+arXiv metadata. Study design, results and code execution remain unverified. This version has not been verified as a journal article.
+
+---
+
+<a id="ref-9b124f6238f9"></a>
+**2025 · Tornado over West Bengal on 25 May, 2021 in association with Very Severe Cyclonic Storm - YAAS over Bay of Bengal**
+
+A. J. Litta; M. Mohapatra; Monica Sharma; Daisuke Abe · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v76i2.6687) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v76i2.6687)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f4d2a36d36ae"></a>
+**2025 · Two archetypes of tornadic quasi‐linear convective systems in the United Kingdom: Relevance of horizontal shearing instability to vortexgenesis and maintenance**
+
+Ty J. Buckingham; David M. Schultz; Paul M. Markowski; Robert J. Trapp · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.4967) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.4967)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-f952818d0a4a"></a>
-### 2025 · Vortex characteristics of a large-scale Ward-type tornado simulator at Central South University
+**2025 · Vortex characteristics of a large-scale Ward-type tornado simulator at Central South University**
 
-Haiquan Jing; Shiqin Zeng; Xuhui He; Dongqin Zhang; Baole Li · *Advances in Wind Engineering* · **journal** · `direct` · `bibliographic`
+Haiquan Jing; Shiqin Zeng; Xuhui He; Dongqin Zhang; Baole Li · *Advances in Wind Engineering* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.awe.2025.100038) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2025.100038)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.awe.2025.100038) · [DOI](https://doi.org/10.1016/j.awe.2025.100038) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.awe.2025.100038)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-6f37b75fe58c"></a>
-### 2025 · What Defines a Relatively Normal Tornado Day? Exploring the Relative Risk of Tornadoes Using Practically Perfect Hindcasts for All U.S. Tornado Days from 1950 to 2021
+**2025 · What Defines a Relatively Normal Tornado Day? Exploring the Relative Risk of Tornadoes Using Practically Perfect Hindcasts for All U.S. Tornado Days from 1950 to 2021**
 
-Sean R. Ernst; Makenzie J. Krocak; Harold Brooks; Joseph Ripberger · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Sean R. Ernst; Makenzie J. Krocak; Harold Brooks; Joseph Ripberger · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/waf-d-24-0168.1) · [Code](https://github.com/SeanErnst/Relative-Risk-Calculation-Code) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0168.1)
 
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/waf-d-24-0168.1) · [DOI](https://doi.org/10.1175/waf-d-24-0168.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0168.1)
-
-Code availability: not verified in this snapshot.
+Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code for calculating relative risk from historical report data.
 
 ---
 
 <a id="ref-d5e63252047f"></a>
-### 2025 · What Forces the Rapid Vertical Acceleration and Vorticity Intensification near Ground in Tornadoes? Diagnostic Analysis Based on a Numerically Simulated Real Tornado
+**2025 · What Forces the Rapid Vertical Acceleration and Vorticity Intensification near Ground in Tornadoes? Diagnostic Analysis Based on a Numerically Simulated Real Tornado**
 
-Wei Huang; Ming Xue · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Wei Huang; Ming Xue · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/jas-d-25-0033.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-25-0033.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/jas-d-25-0033.1) · [DOI](https://doi.org/10.1175/jas-d-25-0033.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjas-d-25-0033.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-39ff0658e196"></a>
-### 2025 · “Just a severe thunderstorm”: Tracing tornado threat information from NOAA to broadcast meteorologists and to the public during a multi-hazard event
+**2025 · “Just a severe thunderstorm”: Tracing tornado threat information from NOAA to broadcast meteorologists and to the public during a multi-hazard event**
 
-Kelsey N. Ellis; Melanie Faizer; Cooper P. Corey; Jennifer M. First · *Journal of Operational Meteorology* · **journal** · `direct` · `bibliographic`
+Kelsey N. Ellis; Melanie Faizer; Cooper P. Corey; Jennifer M. First · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.15191/nwajom.2025.1307) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2025.1307)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.15191/nwajom.2025.1307) · [DOI](https://doi.org/10.15191/nwajom.2025.1307) · [Evidence 2](https://api.crossref.org/works/10.15191%2Fnwajom.2025.1307)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-8d293fdcf949"></a>
+**2025 · 一次强龙卷风暴的精细化结构演变分析**
+
+管理; 尹春光; 朱家恺; 张丽娟 · *热带气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2025.030)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4bbf1bcaa642"></a>
+**2024 · A Meteorological Investigation of a Tornado- Producing, “Hybrid” Supercell-Multicell Storm Near Delphi, Indiana, on May 8, 2023**
+
+Evelyn Rose K Girardi · *The Journal of Purdue Undergraduate Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7771/2158-4052.1709) · [Evidence](https://api.crossref.org/works/10.7771%2F2158-4052.1709)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a2dabcda3a1f"></a>
+**2024 · A zero-inflated model for spatiotemporal count data with extra zeros: application to 1950–2015 tornado data in Kansas**
+
+Hong-Ding Yang; Audrey Chang; Wei-Wen Hsu; Chun-Shu Chen · *Environmental and Ecological Statistics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s10651-023-00586-3) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10651-023-00586-3)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3c3651882778"></a>
+**2024 · An Analytical Model of the Tornado-Like Stationary Atmospheric Vortices**
+
+Jagdish Prasad Maurya · *Journal of Applied Nonlinear Dynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5890/jand.2024.09.004) · [Evidence](https://api.crossref.org/works/10.5890%2Fjand.2024.09.004)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a71afd7dc3b1"></a>
+**2024 · An analytical model of tornado generation**
+
+S. N. Artekha · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/5.0213431) · [arXiv](https://arxiv.org/abs/2410.16087) · [Evidence](https://api.crossref.org/works/10.1063%2F5.0213431)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fe719d44aa67"></a>
+**2024 · Cell Mergers, Boundary Interactions, and Convective Systems in Cases of Significant Tornadoes and Hail**
+
+Cameron J. Nixon; John T. Allen; Matthew B. Wilson; Matthew J. Bunkers; Mateusz Taszarek · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-23-0117.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-23-0117.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-aed5162ec87f"></a>
-### 2024 · Changes in tornado risk and societal vulnerability leading to greater tornado impact potential
+**2024 · Changes in tornado risk and societal vulnerability leading to greater tornado impact potential**
 
-Stephen M. Strader; Victor A. Gensini; Walker S. Ashley; Amanda N. Wagner · *npj Natural Hazards* · **journal** · `direct` · `bibliographic`
+Stephen M. Strader; Victor A. Gensini; Walker S. Ashley; Amanda N. Wagner · *npj Natural Hazards* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/s44304-024-00019-6) · [Evidence](https://api.crossref.org/works/10.1038%2Fs44304-024-00019-6)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1038/s44304-024-00019-6) · [DOI](https://doi.org/10.1038/s44304-024-00019-6) · [Evidence 2](https://api.crossref.org/works/10.1038%2Fs44304-024-00019-6)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-a2241a2ef396"></a>
+**2024 · Comparative Analysis of Two Tornado Processes in Southern Jiangsu**
+
+Yang Li; Shuya Cao; Xiaohua Wang; Lei Wang · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos15081010) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos15081010)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6edc378b4214"></a>
+**2024 · Controlled chaos: examining collaborative response to the 2017 Hattiesburg tornado**
+
+Braden Hale Bagley; Kathryn Anthony; Candace Bright; Edward Sayre; Carrie Reif-Stice; Steven Venette; Jessica Beckham · *Qualitative Research Reports in Communication* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/17459435.2023.2271938) · [Evidence](https://api.crossref.org/works/10.1080%2F17459435.2023.2271938)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-06181feb8c67"></a>
+**2024 · Cyclogenesis: Simulating Hurricanes and Tornadoes**
+
+Jorge Alejandro Amador Herrera; Jonathan Klein; Daoming Liu; Wojtek Pałubicki; Sören Pirk; Dominik L. Michels · *ACM Transactions on Graphics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1145/3658149) · [Evidence](https://api.crossref.org/works/10.1145%2F3658149)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-760119ae0716"></a>
+**2024 · Design and rocket deployment of a trackable pseudo-Lagrangian drifter-based meteorological probe into the Lawrence/Linwood EF4 tornado and mesocyclone on 28 May 2019**
+
+Reed Timmer; Mark Simpson; Sean Schofer; Curtis Brooks · *Atmospheric Measurement Techniques* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/amt-17-943-2024) · [Evidence](https://api.crossref.org/works/10.5194%2Famt-17-943-2024)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-819f43a9d006"></a>
+**2024 · Development of Tornado Vortex Generator for moving model train rig**
+
+Ryuichi NAGAI; Masahiro SUZUKI · *The Proceedings of the Transportation and Logistics Conference* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1299/jsmetld.2024.33.ps1-2) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmetld.2024.33.ps1-2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8dd9468df589"></a>
+**2024 · Estimating Wind Speeds in Tornadoes Using Debris Trajectories of Large Compact Objects**
+
+Connell S. Miller; Gregory A. Kopp; David M. L. Sills; Daniel G. Butt · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0251.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0251.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-793bb506695c"></a>
+**2024 · Formation mechanism of a multi-stage severe convective weather event accompanied by local tornado in Henan**
+
+杨慧; 张一平; 崔丽曼; 张璞; 史一丛; 李可 · *暴雨灾害* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.12406/byzh.2023-217) · [Evidence](https://openalex.org/W6941044813)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-da215f8ddf4a"></a>
+**2024 · Initiation of a Supercell by Convectively Generated Gravity Waves in the Simulated Kaiyuan Tornadic Event of 3 July 2019**
+
+Haojia Li; Ming Xue; Kefeng Zhu; Xin Xu · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0248.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0248.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0c35374d89e7"></a>
+**2024 · Numerical Simulation of Tornadoes in a Mini-Supercell Associated with Typhoon Tapah on 22 September 2019**
+
+Junshi ITO; Hiroshi NIINO; Eigo TOCHIMOTO · *Journal of the Meteorological Society of Japan. Ser. II* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/jmsj.2024-009) · [Evidence](https://api.crossref.org/works/10.2151%2Fjmsj.2024-009)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ee92af4cbf77"></a>
+**2024 · Recent developments in tornado theory and observations**
+
+Richard Rotunno; Howard B Bluestein · *Reports on Progress in Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1088/1361-6633/ad7f6a) · [Evidence](https://api.crossref.org/works/10.1088%2F1361-6633%2Fad7f6a)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-145e2a039c72"></a>
+**2024 · Right-Moving Supercell Tornadogenesis during Interaction with a Left-Moving Supercell’s Rear-Flank Outflow**
+
+Roger Edwards; Richard L. Thompson · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-23-0075.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-23-0075.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3fa0838f9808"></a>
+**2024 · Simulations of a tornadic supercell event in the south of Spain: Sensitivity to initial and boundary conditions and microphysics parameterizations**
+
+Francisco Javier Bello-Millán; Julián Palacios; Paloma Gutierrez-Castillo; Luis Parras · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2024.107262) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2024.107262)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1c0459055dd8"></a>
+**2024 · Supercell Tornadogenesis: Recent Progress in Our State of Understanding**
+
+Jannick Fischer; Johannes M. L. Dahl; Brice E. Coffer; Jana Lesak Houser; Paul M. Markowski; Matthew D. Parker; Christopher C. Weiss; Alex Schueth · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-23-0031.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-23-0031.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2216089dab61"></a>
+**2024 · Synoptic and Meso Scale Mechanisms of Reported Tornado-like Gust Wind Event in Korea Using High-resolution Numerical Simulation**
+
+변가영; 김정훈; 박이준 · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.14191/atmos.2024.34.4.397) · [Evidence](https://openalex.org/W7169867289)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6315f58dd8db"></a>
+**2024 · The effect of swirl ratio and surface roughness on the boundary layer of “tornado-like” vortices**
+
+Anant Gairola; Girma T. Bitsuamlak; Horia M. Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.jweia.2024.105841) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2024.105841)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-457ba3a0f7e3"></a>
+**2024 · The Impact of Tornadoes and Damaging Winds on County-Level Income Growth in the United States**
+
+Joel Huesler · *International Journal of Disaster Risk Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s13753-024-00605-2) · [Evidence](https://api.crossref.org/works/10.1007%2Fs13753-024-00605-2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5eea67fba3f9"></a>
+**2024 · The Jersey tornado and hailstorm of 1–2 November 2023**
+
+Paul Knightley; Sarah Horton; Matthew Clark; Matthew Winter · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.4530) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.4530)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-62eb3fd403b6"></a>
+**2024 · The Potential Roles of Preexisting Airmass Boundaries on a Tornadic Supercell Observed by TORUS on 28 May 2019**
+
+Kristen L. Axon; Adam L. Houston; Conrad L. Ziegler; Christopher C. Weiss; Erik N. Rasmussen; Michael C. Coniglio; Brian Argrow; Eric Frew; Sara Swenson; Anthony E. Reinhart; Matthew B. Wilson · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0007.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0007.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-621f1009e1b2"></a>
+**2024 · Tornadic Storm over the Foothills of Central Nepal Himalaya**
+
+Toshihiro Kitada; Sajan Shrestha; Sangeeta Maharjan; Suresh Bhattarai; Ram Prasad Regmi · *Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/meteorology3040020) · [Evidence](https://api.crossref.org/works/10.3390%2Fmeteorology3040020)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3c500f97e0f3"></a>
+**2024 · Tornadoes, Dust Devils, and Tidal Vortices**
+
+P A Davidson · *The Dynamics of Rotating Fluids* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1093/9780191994272.003.0018) · [Evidence](https://api.crossref.org/works/10.1093%2F9780191994272.003.0018)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-79797493a037"></a>
+**2024 · Tornadoes: Structure, Evolution, and Genesis**
+
+Jeffrey B. Halverson · *An Introduction to Severe Storms and Hazardous Weather* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4324/9781003344988-14) · [Evidence](https://api.crossref.org/works/10.4324%2F9781003344988-14)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-33cec68b093b"></a>
+**2024 · Understanding the 14 February 2024 tornado in Cyprus**
+
+Eleni Loulli; Silas Michaelides; Johannes Bühl; Rodanthi-Elisavet Mamouri; Argyro Nisantzi; Dragoş Ene; Patric Seifert; Demetris Charalambous; Filippos Tymvios; Diofantos G. Hadjimitsis · *Tenth International Conference on Remote Sensing and Geoinformation of the Environment (RSCy2024)* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1117/12.3037327) · [Evidence](https://api.crossref.org/works/10.1117%2F12.3037327)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-3f5b744c4b54"></a>
-### 2023 · A Comparative Analysis of Two Mediterranean Tornado Hotspots
+**2023 · A Comparative Analysis of Two Mediterranean Tornado Hotspots**
 
-Elenio Avolio; Mario Marcello Miglietta · *Atmosphere* · **journal** · `direct` · `bibliographic`
+Elenio Avolio; Mario Marcello Miglietta · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/atmos14010189) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos14010189)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3390/atmos14010189) · [DOI](https://doi.org/10.3390/atmos14010189) · [Evidence 2](https://api.crossref.org/works/10.3390%2Fatmos14010189)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-33f943f7e28a"></a>
+**2023 · A novel three-dimensional analytical tornado model constructed based on force balance analysis**
+
+Boo Cheong Khoo · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/5.0156170) · [Evidence](https://api.crossref.org/works/10.1063%2F5.0156170)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-e8d07b2043d3"></a>
-### 2023 · A numerical investigation of debris initialisation in tornado-like wind fields
+**2023 · A numerical investigation of debris initialisation in tornado-like wind fields**
 
-Shuan Huo; Hassan Hemida; Mark Sterling · *Journal of Fluids and Structures* · **journal** · `direct` · `bibliographic`
+Shuan Huo; Hassan Hemida; Mark Sterling · *Journal of Fluids and Structures* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jfluidstructs.2023.103938) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jfluidstructs.2023.103938)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jfluidstructs.2023.103938) · [DOI](https://doi.org/10.1016/j.jfluidstructs.2023.103938) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jfluidstructs.2023.103938)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-e5758c4443da"></a>
+**2023 · An investigation of the effect of surface roughness on the mean flow properties of “tornado-like” vortices using large eddy simulations**
+
+Anant Gairola; Girma T. Bitsuamlak; Horia M. Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.jweia.2023.105348) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2023.105348)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9daa6070043c"></a>
+**2023 · Analysis of a multiple non-supercell tornado event in Mexico**
+
+Daniela Monterde; Noel Carbajal; Luis Felipe Pineda-Martínez; José Francisco León-Cruz · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2023.106916) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2023.106916)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d8409314ed3a"></a>
+**2023 · Can the Flap of a Butterfly’s Wings Shift a Tornado into Texas—Without Chaos?**
+
+Yoshitaka Saiki; James A. Yorke · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos14050821) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos14050821)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f16d49b7ef63"></a>
+**2023 · Determining the Location of the 22 May 1855 Chicago Area Tornado**
+
+W. Scott Lincoln; Rafal Ogorek; Brett Borchardt; Siobhan Heraty · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-21-0289.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-21-0289.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4687f962e81b"></a>
+**2023 · Disentangling the Influences of Storm-Relative Flow and Horizontal Streamwise Vorticity on Low-Level Mesocyclones in Supercells**
+
+John M. Peters; Brice E. Coffer; Matthew D. Parker; Christopher J. Nowotarski; Jake P. Mulholland; Cameron J. Nixon; John T. Allen · *Journal of the Atmospheric Sciences* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-22-0114.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0114.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3dfcdc7f901d"></a>
+**2023 · Dynamical Analyses of a Supercell Tornado in Eastern China Based on a Real-Data Simulation**
+
+Shiqi Wang; Jinzhong Min · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos14050884) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos14050884)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-16a1ecfe50fa"></a>
+**2023 · Energy of Tornadoes and Landspouts**
+
+G. S. Golitsyn; A. V. Chernokulsky; N. V. Vazaeva · *Doklady Earth Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s1028334x23601554) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1028334x23601554)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-901824d2f01c"></a>
+**2023 · Equilibrium Energy and Entropy of Vortex Filaments in the Context of Tornadogenesis and Tornadic Flows**
+
+Pavel Bělík; Douglas P. Dokken; Mikhail M. Shvartsman; Eric Bibelnieks; Robert Laskowski; Alek Lukanen · *Open Journal of Fluid Dynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4236/ojfd.2023.133012) · [Evidence](https://api.crossref.org/works/10.4236%2Fojfd.2023.133012)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c9d97e6d2bb1"></a>
+**2023 · How Well Must Surface Vorticity Be Organized for Tornadogenesis?**
+
+Matthew D. Parker · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-22-0195.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0195.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c8d7251dea3d"></a>
+**2023 · Impact of the Streamwise Vorticity Current on Low‐Level Mesocyclone Development in a Simulated Supercell**
+
+Catherine A. Finley; Michelle Elmore; Leigh Orf; Bruce D. Lee · *Geophysical Research Letters* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2022gl100005) · [Evidence](https://api.crossref.org/works/10.1029%2F2022gl100005)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6c07282026a4"></a>
+**2023 · Modeling Near-Surface Turbulence in Large-Eddy Simulations of a Tornado: An Application of Thin Boundary Layer Equations**
+
+Aaron Wang; Ying Pan; George H. Bryan; Paul M. Markowski · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0060.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0060.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a5d1baa5f580"></a>
+**2023 · Observational analysis of a waterspout sighted in Macao, China, on 1 June 2021**
+
+P. W. Chan; W. Kong; J. Wurman; K. Kosiba; P. Robinson; Tang Zhan; Chan Wa Lok; Q. S. Li · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.4296) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.4296)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fa5e9dba2a51"></a>
+**2023 · On the Effect of Giant Dielectric Permittivity in the Process of Tornado Generation and Accompanying Phenomena**
+
+S. A. Maslov; V. L. Natyaganov · *Fluid Dynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s0015462823600177) · [Evidence](https://api.crossref.org/works/10.1134%2Fs0015462823600177)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-4585d81dfc46"></a>
-### 2023 · On the Origins of Vorticity in a Simulated Tornado-Like Vortex
+**2023 · On the Origins of Vorticity in a Simulated Tornado-Like Vortex**
 
-Johannes M. L. Dahl; Jannick Fischer · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Johannes M. L. Dahl; Jannick Fischer · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/jas-d-22-0145.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0145.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/jas-d-22-0145.1) · [DOI](https://doi.org/10.1175/jas-d-22-0145.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjas-d-22-0145.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-d5a497b2ac46"></a>
-### 2023 · Outbreak of a Tornado with Tropical Cyclone Yaas (2021) Formed over the Bay of Bengal
+**2023 · Outbreak of a Tornado with Tropical Cyclone Yaas (2021) Formed over the Bay of Bengal**
 
-Nasreen Akter; M. Rafiuddin · *Asia-Pacific Journal of Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Nasreen Akter; M. Rafiuddin · *Asia-Pacific Journal of Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s13143-022-00302-4) · [Evidence](https://api.crossref.org/works/10.1007%2Fs13143-022-00302-4)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/s13143-022-00302-4) · [DOI](https://doi.org/10.1007/s13143-022-00302-4) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs13143-022-00302-4)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-20c278de87e3"></a>
+**2023 · Prevention of Tornadoes**
+
+Benjamin J Scherlag · *Environmental Sciences and Ecology: Current Research (ESECR* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54026/esecr/1084) · [Evidence](https://api.crossref.org/works/10.54026%2Fesecr%2F1084)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d3e30f1c17f6"></a>
+**2023 · Relation between Baroclinity, Horizontal Vorticity, and Mesocyclone Evolution in the 6–7 April 2018 Monroe, Louisiana, Tornadic Supercell during VORTEX-SE**
+
+Michael J. Hosek; Conrad L. Ziegler; Michael I. Biggerstaff; Todd A. Murphy; Zhien Wang · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0313.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0313.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-aa20570f16f3"></a>
-### 2023 · Remote linkage of record-breaking U.S. Tornado outbreaks to the tropical cyclone in western North Pacific in December 2021
+**2023 · Remote linkage of record-breaking U.S. Tornado outbreaks to the tropical cyclone in western North Pacific in December 2021**
 
-Ning Jiang; Boqi Liu; Congwen Zhu; Yanying Chen · *Environmental Research Letters* · **journal** · `direct` · `bibliographic`
+Ning Jiang; Boqi Liu; Congwen Zhu; Yanying Chen · *Environmental Research Letters* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1088/1748-9326/acc880) · [Evidence](https://api.crossref.org/works/10.1088%2F1748-9326%2Facc880)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1088/1748-9326/acc880) · [DOI](https://doi.org/10.1088/1748-9326/acc880) · [Evidence 2](https://api.crossref.org/works/10.1088%2F1748-9326%2Facc880)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1527b44ce001"></a>
+**2023 · Subvortices within a Numerically Simulated Tornado: The Role of Unstable Vortex Rossby Waves**
+
+Wei Huang; Ming Xue · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-22-0237.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0237.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-546ee1f47bcb"></a>
+**2023 · Supercell Low-Level Mesocyclones: Origins of Inflow and Vorticity**
+
+Brice E. Coffer; Matthew D. Parker; John M. Peters; Andrew R. Wade · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0269.1) · [arXiv](https://arxiv.org/abs/2210.03715) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0269.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4f2a12e5a1be"></a>
+**2023 · Supercell-External Storms and Boundaries Acting as Catalysts for Tornadogenesis**
+
+Jannick Fischer; Johannes M. L. Dahl · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0026.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0026.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f3d01e066a87"></a>
+**2023 · Synoptic‐scale and mesoscale controls for tornadogenesis on cold fronts: A tornadic cold front in amplifying northwesterly flow**
+
+M. R. Clark · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.4465) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.4465)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7f702f636f96"></a>
+**2023 · The Impact of Surface Drag on the Structure and Evolution of Surface Boundaries Associated with Tornadogenesis in Simulated Supercells**
+
+Qin Jiang; Daniel T. Dawson · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0050.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0050.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c2269b7fca34"></a>
+**2023 · The Influence of Cell Mergers on Supercell Characteristics and Tornado Evolution on 27–28 April 2011**
+
+Anthony W. Lyza; Matthew D. Flournoy · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0189.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0189.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-acf26a456d90"></a>
+**2023 · Understanding the Performance of Historic Masonry Structures in Mayfield, KY after the 2021 Tornadoes**
+
+Saanchi S. Kaushal; Mariantonieta Gutierrez Soto; Rebecca Napolitano · *Journal of Cultural Heritage* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.culher.2023.07.002) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.culher.2023.07.002)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9d6d7af57059"></a>
+**2023 · Using Ensemble Sensitivity Analysis to Identify Storm Characteristics Associated with Tornadogenesis in High-Resolution Simulated Supercells**
+
+Abby Hutson; Christopher Weiss · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0288.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0288.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ada0f29e70d5"></a>
+**2022 · A 15-m resolution numerical simulation of a tornado in South China: Structure and vorticity budget of the suction vortices**
+
+Jingyuan Li; Yupeng Li; Fan Ping; Jiahui Tang · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2022.106390) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2022.106390)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4481bbf64d97"></a>
+**2022 · A Devastating Tornado in Moravia in 2021**
+
+Otakar Jiří MIKA; Pavel OTŘÍSAL · *Challenges to national defence in contemporary geopolitical situation* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.47459/cndcgs.2022.8) · [Evidence](https://api.crossref.org/works/10.47459%2Fcndcgs.2022.8)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-7cfd5e0538dc"></a>
-### 2022 · A Numerical Simulation of the “1907” Kaiyuan Tornado Weather Process in Liaoning, Northeast China
+**2022 · A Numerical Simulation of the “1907” Kaiyuan Tornado Weather Process in Liaoning, Northeast China**
 
-Yiping Wang; Tong Wang; Pu Yang; Wei Xue · *Atmosphere* · **journal** · `direct` · `bibliographic`
+Yiping Wang; Tong Wang; Pu Yang; Wei Xue · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3390/atmos13020219) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos13020219)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.3390/atmos13020219) · [DOI](https://doi.org/10.3390/atmos13020219) · [Evidence 2](https://api.crossref.org/works/10.3390%2Fatmos13020219)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-ec6850b85b80"></a>
-### 2022 · Analysis and numerical simulation of a supercell tornado at the Hong Kong adjacent waters
+**2022 · Analysis and numerical simulation of a supercell tornado at the Hong Kong adjacent waters**
 
-P. W. Chan; K. K. Hon; P. Robinson; K. Kosiba; J. Wurman; Q. S. Li · *Meteorological Applications* · **journal** · `direct` · `bibliographic`
+P. W. Chan; K. K. Hon; P. Robinson; K. Kosiba; J. Wurman; Q. S. Li · *Meteorological Applications* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/met.2056) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.2056)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1002/met.2056) · [DOI](https://doi.org/10.1002/met.2056) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fmet.2056)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-a3e5e340aacd"></a>
-### 2022 · Analysis of significant tornado events in Central Europe: synoptic situation and convective development
+**2022 · Analysis of significant tornado events in Central Europe: synoptic situation and convective development**
 
-Kathrin Wapler; Marcus Beyer · *Meteorologische Zeitschrift* · **journal** · `direct` · `bibliographic`
+Kathrin Wapler; Marcus Beyer · *Meteorologische Zeitschrift* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1127/metz/2022/1126) · [Evidence](https://api.crossref.org/works/10.1127%2Fmetz%2F2022%2F1126)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1127/metz/2022/1126) · [DOI](https://doi.org/10.1127/metz/2022/1126) · [Evidence 2](https://api.crossref.org/works/10.1127%2Fmetz%2F2022%2F1126)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-52a4eff0c3c9"></a>
+**2022 · Analysis of the 12 April 2020 Northern Louisiana Tornadic QLCS**
+
+Todd A. Murphy; Tessa M. Stetzer; Lauren Walker; Tyler Fricker; Brad Bryant; Charles Woodrum · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2022.1004) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2022.1004)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2306d2d896ac"></a>
+**2022 · Error Characteristics of Onboard Wind Field Estimation via Direct Method in a Simplified Tornado Model**
+
+Ujjval Patel; Imraan Faruque · *AIAA SCITECH 2022 Forum* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2514/6.2022-0998) · [Evidence](https://api.crossref.org/works/10.2514%2F6.2022-0998)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-23b6362f7ba2"></a>
-### 2022 · Fire-Generated Tornadic Vortices
+**2022 · Fire-Generated Tornadic Vortices**
 
-Neil P. Lareau; Nicholas J. Nauslar; Evan Bentley; Matthew Roberts; Samuel Emmerson; Brian Brong; Matthew Mehle; James Wallman · *Bulletin of the American Meteorological Society* · **journal** · `context` · `bibliographic`
+Neil P. Lareau; Nicholas J. Nauslar; Evan Bentley; Matthew Roberts; Samuel Emmerson; Brian Brong; Matthew Mehle; James Wallman · *Bulletin of the American Meteorological Society* · `journal` · `context` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/bams-d-21-0199.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-21-0199.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill.
 
-[Primary source](https://doi.org/10.1175/bams-d-21-0199.1) · [DOI](https://doi.org/10.1175/bams-d-21-0199.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fbams-d-21-0199.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-3e12118a489c"></a>
+**2022 · Halloween windstorm and tornadoes in England, 31 October 2021**
+
+Dan Holley; Members of TORRO · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.4158) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.4158)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b3269a81f86c"></a>
+**2022 · Hurricane, Tornado and Flood**
+
+Trevor J. Hughes · *Catastrophic Incidents* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1201/9781003360759-40) · [Evidence](https://api.crossref.org/works/10.1201%2F9781003360759-40)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-09ff808ee89b"></a>
+**2022 · Klerksdorp Tornado on March 4, 2007, in South Africa: A Synoptic Overview**
+
+Offoro N. Kimambo · *Journal of Extreme Events* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1142/s2345737624500027) · [Evidence](https://api.crossref.org/works/10.1142%2Fs2345737624500027)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f0ddc3fd66fd"></a>
+**2022 · Multi-Scale Interaction between a Squall Line and a Supercell and Its Impact on the Genesis of the “0612” Gaoyou Tornado**
+
+Jiajia Tang; Xiaowen Tang; Fen Xu; Fugui Zhang · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos13020272) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos13020272)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b95a32d4f0e0"></a>
+**2022 · Observed Characteristics of the Tornadic Supercells of 27–28 April 2011 in the Southeast United States**
+
+Anthony W. Lyza; Matthew D. Flournoy; Erik N. Rasmussen · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-21-0274.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0274.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-55004e79a5df"></a>
+**2022 · Poster: Multiple vortex tornadoes in bucket.**
+
+Giuseppe Di Labbio; Hamid Ait Abderrahmane; mohamed Fayed; Hoi Dick Ng · *75th Annual Meeting of the APS Division of Fluid Dynamics - Gallery of Fluid Motion* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1103/aps.dfd.2022.gfm.p0005) · [Evidence](https://api.crossref.org/works/10.1103%2Faps.dfd.2022.gfm.p0005)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dad23aa064a3"></a>
+**2022 · Rainfall Microphysics Influenced by Strong Wind during a Tornadic Storm**
+
+Abdullah Bolek; Firat Y. Testik · *Journal of Hydrometeorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jhm-d-21-0004.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjhm-d-21-0004.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-a66e1196a88f"></a>
-### 2022 · Rethinking Warning Compliance and Complacency by Examining How People Manage Risk and Vulnerability during Real-World Tornado Threats
+**2022 · Rethinking Warning Compliance and Complacency by Examining How People Manage Risk and Vulnerability during Real-World Tornado Threats**
 
-Julie L. Demuth; Jamie Vickery; Heather Lazrus; Jen Henderson; Rebecca E. Morss; Kevin D. Ash · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+Julie L. Demuth; Jamie Vickery; Heather Lazrus; Jen Henderson; Rebecca E. Morss; Kevin D. Ash · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/bams-d-21-0072.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-21-0072.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/bams-d-21-0072.1) · [DOI](https://doi.org/10.1175/bams-d-21-0072.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fbams-d-21-0072.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-a432ca019dbd"></a>
+**2022 · Spatiotemporal Shifts in Tornadic Activity of 1958–2017 in the Central United States**
+
+Trevor Krainz; Shunfu Hu · *Papers in Applied Geography* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/23754931.2022.2083979) · [Evidence](https://api.crossref.org/works/10.1080%2F23754931.2022.2083979)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-51991a2ad159"></a>
+**2022 · Terrain Effects on the 13 April 2018 Mountainburg, Arkansas EF2 Tornado**
+
+Matthew E. Anderson; Doug G. Schneider; Jeremy L. Buckles; David J. Bodine; Anthony E. Reinhart; Martin A. Satrio; Takashi Maruyama · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2022.1002) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2022.1002)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-74e9b7ced514"></a>
+**2022 · Tornado Heading and Speed Changes Associated with Large and Intense Internal Rear-Flank Surges in Three Supercells**
+
+Bruce D. Lee; Catherine A. Finley · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-21-0174.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0174.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-db826fbb8bca"></a>
+**2022 · Tornadogenesis in a Quasi-Linear Convective System over Kanto Plain in Japan: A Numerical Case Study**
+
+Eigo Tochimoto; Hiroshi Niino · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0402.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0402.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-84ecab8af469"></a>
+**2022 · Trailing Horizontal Vortices in Observed and Numerically Simulated Tornadoes**
+
+Maurício I. Oliveira; Ming Xue; Brett Roberts · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-20-0251.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-20-0251.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-492bd0fc8897"></a>
+**2022 · Transition of Near-Ground Vorticity Dynamics during Tornadogenesis**
+
+Jannick Fischer; Johannes M. L. Dahl · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-21-0181.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-21-0181.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-d6b194c9148a"></a>
-### 2022 · Wind Gusts Associated with Tornado-Scale Vortices in the Tropical Cyclone Boundary Layer: A Numerical Simulation
+**2022 · Wind Gusts Associated with Tornado-Scale Vortices in the Tropical Cyclone Boundary Layer: A Numerical Simulation**
 
-Qingyuan Liu; Liguang Wu; Nannan Qin; Jinjie Song; Na Wei · *Frontiers in Earth Science* · **journal** · `direct` · `bibliographic`
+Qingyuan Liu; Liguang Wu; Nannan Qin; Jinjie Song; Na Wei · *Frontiers in Earth Science* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3389/feart.2022.945058) · [Evidence](https://api.crossref.org/works/10.3389%2Ffeart.2022.945058)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3389/feart.2022.945058) · [DOI](https://doi.org/10.3389/feart.2022.945058) · [Evidence 2](https://api.crossref.org/works/10.3389%2Ffeart.2022.945058)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-c865b1ffbedf"></a>
+**2021 · 2016年9月通辽市一次龙卷过程的观测分析**
+
+郭鲁彦; 万宇; 于佳琪; 齐佳慧 · *中低纬山地气象* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://gzqx.ijournals.cn/gzqx/article/abstract/20210109)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8ac088b7b843"></a>
+**2021 · 2020年7月22日苏北地区EF2~EF3级龙卷天气分析**
+
+慕瑞琪; 吴海英; 李杨; 王啸华; 吕润清; 孙康远 · *热带气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.070?viewType=HTML) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.070)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-61f8f414d998"></a>
+**2021 · A dynamic and thermodynamic analysis of the 11 December 2017 tornadic supercell in the Highveld of South Africa**
+
+Lesetja E. Lekoloane; Mary-Jane M. Bopape; Tshifhiwa Gift Rambuwani; Thando Ndarana; Stephanie Landman; Puseletso Mofokeng; Morne Gijben; Ngwako Mohale · *Weather and Climate Dynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/wcd-2-373-2021) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-2-373-2021)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3180379f2ce3"></a>
+**2021 · A Multi-Platform Reanalysis of the Kankakee Valley Tornado Cluster on 30 June 2014**
+
+Anthony W. Lyza; Richard Castro; Eric Lenning; Matthew T. Friedlein; Brett S. Borchardt; Adam W. Clayton · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v14i3.73) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v14i3.73)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-96460126bb2c"></a>
+**2021 · A Statistical Evaluation of Tornado-Production Tendencies of Southernmost Supercells Compared to Adjacent Supercells in a North–South-Oriented Line**
+
+Susan L. Beveridge; Jana Lesak Houser; Sara R. Marzola · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v14i1.71) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v14i1.71)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8d3b45016e9d"></a>
+**2021 · An overview of tornado and waterspout events in Catalonia (2000–2019)**
+
+Oriol Rodríguez; Joan Bech; Joan Arús; Salvador Castán; Francesc Figuerola; Tomeu Rigo · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2020.105415) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2020.105415)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3d5b7891059b"></a>
+**2021 · Analysis and numerical simulation of a waterspout at the Hong Kong International Airport**
+
+P.W. Chan; K.K. Hon; P. Robinson; K. Kosiba; J. Wurman; Q.S. Li · *Meteorologische Zeitschrift* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1127/metz/2021/1078) · [Evidence](https://api.crossref.org/works/10.1127%2Fmetz%2F2021%2F1078)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b75082290f08"></a>
+**2021 · Analytical and Semi-empirical Models of Tornadoes and Downbursts**
+
+Djordje Romanic; Horia Hangan · *The Oxford Handbook of Non-Synoptic Wind Storms* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1093/oxfordhb/9780190670252.013.32) · [Evidence](https://api.crossref.org/works/10.1093%2Foxfordhb%2F9780190670252.013.32)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-bdc5d825f1d1"></a>
-### 2021 · Assessment of NWS County Warning Area Tornado Risk, Exposure, and Vulnerability
+**2021 · Assessment of NWS County Warning Area Tornado Risk, Exposure, and Vulnerability**
 
-Stephen M. Strader; Alex M. Haberlie; Alexandra G. Loitz · *Weather, Climate, and Society* · **journal** · `direct` · `bibliographic`
+Stephen M. Strader; Alex M. Haberlie; Alexandra G. Loitz · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/wcas-d-20-0107.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-20-0107.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/wcas-d-20-0107.1) · [DOI](https://doi.org/10.1175/wcas-d-20-0107.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwcas-d-20-0107.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-4868439fd3fc"></a>
+**2021 · Case Study in Forensic Meteorology: Investigating the 3 April 1956 Tornadoes in Western Lower Michigan**
+
+Ernest J. Ostuno · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v3i1.14) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v3i1.14)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-46ba5d9722cf"></a>
+**2021 · Change of Thunderstorms and Tornadoes**
+
+Zuzanna Bielec-Bąkowska; Mateusz Taszarek; Leszek Kolendowicz · *Springer Climate* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-030-70328-8_16) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-70328-8_16)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-858eec51d284"></a>
-### 2021 · Characteristics of compact debris induced by a tornado studied using large eddy simulations
+**2021 · Characteristics of compact debris induced by a tornado studied using large eddy simulations**
 
-Zhenqing Liu; Yiwen Cao; Yize Wang; Jinxin Cao; Xugang Hua; Shuyang Cao · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Zhenqing Liu; Yiwen Cao; Yize Wang; Jinxin Cao; Xugang Hua; Shuyang Cao · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2020.104422) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2020.104422)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2020.104422) · [DOI](https://doi.org/10.1016/j.jweia.2020.104422) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2020.104422)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-5bfa7868063f"></a>
+**2021 · Circulation Around a Constrained Curve: An Alternative Analysis Tool for Diagnosing the Origins of Tornado Rotation in Numerical Supercell Simulations**
+
+ROBERT DAVIES-JONES; PAUL M. MARKOWSKI · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-21-0020.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-21-0020.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-5d9a7433c794"></a>
-### 2021 · Discriminating between Tornadic and Non-Tornadic Supercells: A New Hodograph Technique
+**2021 · Discriminating between Tornadic and Non-Tornadic Supercells: A New Hodograph Technique**
 
-John M. Esterheld; Donald J. Giuliano · *E-Journal of Severe Storms Meteorology* · **journal** · `direct` · `bibliographic`
+John M. Esterheld; Donald J. Giuliano · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.55599/ejssm.v3i2.15) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v3i2.15)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.55599/ejssm.v3i2.15) · [DOI](https://doi.org/10.55599/ejssm.v3i2.15) · [Evidence 2](https://api.crossref.org/works/10.55599%2Fejssm.v3i2.15)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-b0d6ba08450c"></a>
+**2021 · Documentation of a Rare Tornadic Left-Moving Supercell**
+
+Matthew J. Bunkers; John W. Stoppkotte · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v2i2.7) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v2i2.7)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8411ac5ba666"></a>
+**2021 · Effect of Height of the Tornado Chamber on Vortex Touchdown**
+
+Sumit Verma; R. Panneer Selvam · *Lecture Notes in Mechanical Engineering* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-981-15-4308-1_38) · [Evidence](https://api.crossref.org/works/10.1007%2F978-981-15-4308-1_38)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-15675cc2cb15"></a>
+**2021 · Establishing a Cyclone Gyro Model to Study the Trajectory of Tornadoes**
+
+Yuanzhuo Zeng; Yanjie Fu; Chenglin Lv; Wei Liu · *IOP Conference Series: Earth and Environmental Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1088/1755-1315/734/1/012010) · [Evidence](https://api.crossref.org/works/10.1088%2F1755-1315%2F734%2F1%2F012010)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f505d82c366e"></a>
+**2021 · Evaluating Precursor Signals for QLCS Tornado and Higher Impact Straight-Line Wind Events**
+
+Justin G. Gibbs · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2021.0905) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2021.0905)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-67b1e0e610ab"></a>
+**2021 · Examining Terrain Effects on an Upstate New York Tornado Event Utilizing a High-Resolution Model Simulation**
+
+Luke J. LeBel; Brian H. Tang; Ross A. Lazear · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-21-0018.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0018.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-119315d1a998"></a>
-### 2021 · Examining Tornado Vulnerability in Kansas with Recent Findings from an EF4 Tornado
+**2021 · Examining Tornado Vulnerability in Kansas with Recent Findings from an EF4 Tornado**
 
-Elaina J. Sutley; Jae H. Kim; William J. Kirkham; Remy D. Lequesne · *Natural Hazards Review* · **journal** · `direct` · `bibliographic`
+Elaina J. Sutley; Jae H. Kim; William J. Kirkham; Remy D. Lequesne · *Natural Hazards Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000476) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29nh.1527-6996.0000476)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000476) · [DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000476) · [Evidence 2](https://api.crossref.org/works/10.1061%2F%28asce%29nh.1527-6996.0000476)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-02ac22927ccb"></a>
+**2021 · High resolution simulations of a tornadic storm affecting Sydney**
+
+Joshua Hartigan; Shev MacNamara; Lance Leslie; Milton Speer · *ANZIAM Journal* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.21914/anziamj.v62.16113) · [Evidence](https://api.crossref.org/works/10.21914%2Fanziamj.v62.16113)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-528e65374c98"></a>
+**2021 · High-resolution observations of microscale influences on a tornado track using Unpiloted Aerial Systems (UAS)**
+
+Melissa A. Wagner; Robert K. Doe; Chuyuan Wang; Erik Rasmussen; Michael C. Coniglio; Kimberly L. Elmore; Robert C. Balling; Randall S. Cerveny · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0213.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0213.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4d3a50ac1c25"></a>
+**2021 · Long-Lived Tornadic Supercell over Colorado and Wyoming, 22 May 2008**
+
+Jonathan D. Finch; Daniel Bikos · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v5i5.25) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v5i5.25)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d80b6475362a"></a>
+**2021 · Meteorological Analyses of the Tri-State Tornado Event of March 1925**
+
+Robert A. Maddox; Matthew S. Gilmore; Charles A. Doswell III; Robert H. Johns; Charlie A. Crisp; Donald W. Burgess; John A. Hart; Steven F. Piltz · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v8i1.46) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v8i1.46)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-2117bcf006c7"></a>
-### 2021 · Multivariate Analysis and Warning of a Tornado Embedded in Tropical Cyclone in Southern China
+**2021 · Multivariate Analysis and Warning of a Tornado Embedded in Tropical Cyclone in Southern China**
 
-Zhaoming Li; Haonan Chen; Hongxing Chu; Haobo Tan; V. Chandrasekar; Xianxiang Huang; Shuofu Wang · *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing* · **journal** · `direct` · `bibliographic`
+Zhaoming Li; Haonan Chen; Hongxing Chu; Haobo Tan; V. Chandrasekar; Xianxiang Huang; Shuofu Wang · *IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1109/jstars.2021.3125269) · [Evidence](https://api.crossref.org/works/10.1109%2Fjstars.2021.3125269)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1109/jstars.2021.3125269) · [DOI](https://doi.org/10.1109/jstars.2021.3125269) · [Evidence 2](https://api.crossref.org/works/10.1109%2Fjstars.2021.3125269)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-93b1ed1da5cb"></a>
-### 2021 · Negative Pressure Perturbations Associated With Tornado‐Scale Vortices in the Tropical Cyclone Boundary Layer
+**2021 · Negative Pressure Perturbations Associated With Tornado‐Scale Vortices in the Tropical Cyclone Boundary Layer**
 
-Yecheng Feng; Liguang Wu; Qingyuan Liu; Weican Zhou · *Geophysical Research Letters* · **journal** · `direct` · `bibliographic`
+Yecheng Feng; Liguang Wu; Qingyuan Liu; Weican Zhou · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1029/2020gl091339) · [Evidence](https://api.crossref.org/works/10.1029%2F2020gl091339)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1029/2020gl091339) · [DOI](https://doi.org/10.1029/2020gl091339) · [Evidence 2](https://api.crossref.org/works/10.1029%2F2020gl091339)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-27ac9d5186ef"></a>
-### 2021 · Numerical simulation of a violent supercell tornado over Vienna airport initialized and initiated with a cloud model
+**2021 · Numerical simulation of a violent supercell tornado over Vienna airport initialized and initiated with a cloud model**
 
-Vlado Spiridonov; Mladjen Ćurić; Goran Velinov; Boro Jakimovski · *Atmospheric Research* · **journal** · `direct` · `bibliographic`
+Vlado Spiridonov; Mladjen Ćurić; Goran Velinov; Boro Jakimovski · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.atmosres.2021.105758) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2021.105758)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.atmosres.2021.105758) · [DOI](https://doi.org/10.1016/j.atmosres.2021.105758) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.atmosres.2021.105758)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2e503f14c04f"></a>
+**2021 · Observation and numerical simulation of a weak waterspout at Hong Kong International Airport**
+
+K. K. Hon; S. M. Tse; P. W. Chan; Q. S. Li · *Meteorological Applications* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/met.1975) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.1975)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d847dbb633af"></a>
+**2021 · Synoptic characteristics of an extreme weather event: The tornadic waterspout in Tivat (Montenegro), on June 9, 2018**
+
+Jovan Mihajlović; Dragan Burić; Milan Milenković · *Geographia Polonica* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7163/gpol.0194) · [Evidence](https://api.crossref.org/works/10.7163%2Fgpol.0194)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0444dbab8137"></a>
+**2021 · Synoptic‐scale and mesoscale controls for tornadogenesis on cold fronts: Shear‐zone vortex‐genesis in a developing frontal wave**
+
+M. R. Clark; D. J. Parker; K. E. Hanley · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.4164) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.4164)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d51168593ad5"></a>
+**2021 · The tornadoes of 30–31 May 2019 in south-Central Chile: Sensitivity to topography and SST**
+
+Julio C. Marín; Bradford S. Barrett; Diana Pozo · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2020.105301) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2020.105301)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-491359a82e73"></a>
+**2021 · Tornado-strength winds interacting with a highway overpass**
+
+D. M. L. Meyer; Alex Ensign · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/5.0065233) · [Evidence](https://api.crossref.org/works/10.1063%2F5.0065233)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6e4df3fbb02d"></a>
+**2021 · Tornadoes and Waterspouts**
+
+Robert V. Rohli; Chunyan Li · *Meteorology for Coastal Scientists* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-030-73093-2_26) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-73093-2_26)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2fd3ec8cc862"></a>
+**2021 · Wind Flow Characteristics of Multivortex Tornadoes**
+
+Yi Zhao; Guirong (Grace) Yan; Ruoqiang Feng · *Natural Hazards Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000462) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29nh.1527-6996.0000462)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b93baa7d33ff"></a>
+**2021 · Would “Tornado-Preventing” Walls Work?**
+
+Brice E. Coffer · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v9i4.56) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v9i4.56)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7ca8b1dcef22"></a>
+**2021 · 一次罕见台风前侧偏北气流中的系列龙卷天气分析**
+
+张晶晶; 黄先香; 蔡康龙; 顾伯辉; 植江玲; 张弘豪; 白兰强 · *热带气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.072) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.072)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d19999b30784"></a>
+**2021 · 梅雨锋中尺度涡旋内微型超级单体龙卷的形成研究**
+
+戴建华; 王国荣; 龚剑; 宋宇辰; 朱家恺; 陈浩君; 乔丹; 罗川; 赵长健; 陆海荣; 管理; 孙敏; 邵一巳 · *热带气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.065)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e7b804e7f07c"></a>
+**2021 · 登陆台风“温比亚”引发的龙卷过程分析**
+
+邱阳阳; 程向阳; 杨祖祥; 周昆; 李慧敏 · *暴雨灾害* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/BYZH/html/2775.htm) · [DOI](https://doi.org/10.3969/j.issn.1004-9045.2021.05.010)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e83e8abb29df"></a>
+**2020 · A multiscale analysis of the tornadoes of 30–31 May 2019 in south-central Chile**
+
+Bradford S. Barrett; Julio C. Marin; Martin Jacques-Coper · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2019.104811) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2019.104811)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0de4d642a409"></a>
+**2020 · A Numerical Study of Intense Convection That Caused the Tornado in Blagoveshchensk on July 31, 2011**
+
+S. O. Romanskii; E. M. Verbitskaya; P. B. Sulyandziga · *Russian Meteorology and Hydrology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3103/s1068373920060035) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373920060035)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4a07ac4a0794"></a>
+**2020 · Analysis of a waterspout at Zhuhai, China, on June 12, 2019**
+
+Pak Wai Chan; S.M. Tse; Jeffrey Chi Wai Lee; Q.S. Li · *Meteorological Applications* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/met.1904) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.1904)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a31897934600"></a>
+**2020 · Characteristics and Structure of the Cumulonimbus Cloud with Waterspout over the Gulf of Finland**
+
+V. B. Popov; A. A. Sin’kevich; J. Yang; Yu. P. Mikhailovskii; M. L. Toropova; Yu. A. Dovgalyuk; N. E. Veremei; D. S. Starykh · *Russian Meteorology and Hydrology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3103/s1068373920090010) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373920090010)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-306e7af7c23b"></a>
+**2020 · Condições de tempo severo e formação de tornado em Brasília-DF: um estudo de caso**
+
+Rafaella de Araújo Aires Vilar; Magaly Fatima Correia; Maria Regina da Silva Aragão; Josefa Morgana Viturino de Almeida · *Revista Brasileira de Geografia Física* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.26848/rbgf.v13.07.p3219-3233) · [Evidence](https://api.crossref.org/works/10.26848%2Frbgf.v13.07.p3219-3233)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d2afc0045665"></a>
+**2020 · Delayed Tornadogenesis Within New York State Severe Storms**
+
+Matthew S. Wunsch; Michael M. French · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2020.0806) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2020.0806)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-044add83accb"></a>
+**2020 · Madden–Julian Oscillation–Induced Suppression of Northeast Pacific Convection Increases U.S. Tornadogenesis**
+
+Dongmin Kim; Sang-Ki Lee; Hosmay Lopez · *Journal of Climate* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jcli-d-19-0992.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjcli-d-19-0992.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-36ee32c0deac"></a>
-### 2020 · Numerical study of debris flight in a tornado-like vortex
+**2020 · Numerical study of debris flight in a tornado-like vortex**
 
-Shuan Huo; Hassan Hemida; Mark Sterling · *Journal of Fluids and Structures* · **journal** · `direct` · `bibliographic`
+Shuan Huo; Hassan Hemida; Mark Sterling · *Journal of Fluids and Structures* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jfluidstructs.2020.103134) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jfluidstructs.2020.103134)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jfluidstructs.2020.103134) · [DOI](https://doi.org/10.1016/j.jfluidstructs.2020.103134) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jfluidstructs.2020.103134)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1d202257b490"></a>
+**2020 · Numerical Study of the 6 May 2012 Tsukuba Supercell Tornado: Vorticity Sources Responsible for Tornadogenesis**
+
+Tao Tao; Tetsuro Tamura · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-19-0095.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-19-0095.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bccf80fc855f"></a>
+**2020 · Processes Preventing the Development of a Significant Tornado in a Colorado Supercell on 26 May 2010**
+
+Shawn S. Murdzek; Paul M. Markowski; Yvette P. Richardson; Robin L. Tanamachi · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-19-0288.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-19-0288.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c6afdc8672a9"></a>
+**2020 · Students of Purdue Observing Tornadic Thunderstorms for Research (SPOTTR) A Severe Storms Field Work Course at Purdue University**
+
+Robin L. Tanamachi; Daniel T. Dawson; Loran Carleton Parker · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-19-0025.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-19-0025.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-41a31acd0871"></a>
+**2020 · The Effect of Surface Drag Strength on Mesocyclone Intensification and Tornadogenesis in Idealized Supercell Simulations**
+
+Brett Roberts; Ming Xue; Daniel T. Dawson · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-19-0109.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-19-0109.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f253f13ec5e2"></a>
+**2020 · The Influence of Turbulence Memory on Idealized Tornado Simulations**
+
+Aaron Wang; Ying Pan; Paul M. Markowski · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0031.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0031.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1977a4b30419"></a>
+**2020 · The Relative Importance of Updraft and Cold Pool Characteristics in Supercell Tornadogenesis Using Highly Idealized Simulations**
+
+Jannick Fischer; Johannes M. L. Dahl · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-20-0126.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-20-0126.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6d6d49d77154"></a>
+**2020 · Was the earliest documented account of tornado dynamics published by an Indian scientist in an Indian journal?**
+
+S. De; A. K. Sahai · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.3485) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.3485)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-e894b3407b1f"></a>
-### 2020 · 中国热带气旋龙卷的气候统计特征(2006~2018)
+**2020 · 中国热带气旋龙卷的气候统计特征(2006~2018)**
 
-SUEKI Kenta; 瑞琳 周; 兰强 白; 智勇 孟; 桂兴 陈 · *SCIENTIA SINICA Terrae* · **journal** · `direct` · `bibliographic`
+SUEKI Kenta; 瑞琳 周; 兰强 白; 智勇 孟; 桂兴 陈 · *SCIENTIA SINICA Terrae* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1360/sste-2020-0041) · [Evidence](https://api.crossref.org/works/10.1360%2Fsste-2020-0041)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1360/sste-2020-0041) · [DOI](https://doi.org/10.1360/sste-2020-0041) · [Evidence 2](https://api.crossref.org/works/10.1360%2Fsste-2020-0041)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-02c9038bf41b"></a>
+**2019 · 1804号台风“艾云尼”龙卷分析**
+
+黄先香; 俞小鼎; 炎利军; 王硕甫; 李兆明 · *气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/qxxb_cn/html/2019055.htm) · [DOI](https://doi.org/10.11676/qxxb2019.055)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3f3f1ff5e096"></a>
+**2019 · [DC] Learning Tornado Formation via Collaborative Mixed Reality**
+
+Yan-Ming Chiou; Roghayeh Barmaki · *2019 IEEE Conference on Virtual Reality and 3D User Interfaces (VR)* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/vr.2019.8798339) · [Evidence](https://api.crossref.org/works/10.1109%2Fvr.2019.8798339)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b37738816e2e"></a>
+**2019 · A Violently Tornadic Supercell Thunderstorm Simulation Spanning a Quarter-Trillion Grid Volumes: Computational Challenges, I/O Framework, and Visualizations of Tornadogenesis**
+
+Leigh Orf · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos10100578) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10100578)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3d7e67967c7c"></a>
+**2019 · An index of anomalous convective instability to detect tornadic and hail storms**
+
+Weihong Qian; Jeremy Cheuk-Hin Leung; Weimeng Luo; Jun Du; Jidong Gao · *Meteorology and Atmospheric Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s00703-017-0576-z) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00703-017-0576-z)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-d59b3b55d478"></a>
-### 2019 · Are Tornado Vortex Generators fit for purpose?
+**2019 · Are Tornado Vortex Generators fit for purpose?**
 
-Chris Baker; Mark Sterling · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Chris Baker; Mark Sterling · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2019.05.011) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.011)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.jweia.2019.05.011) · [DOI](https://doi.org/10.1016/j.jweia.2019.05.011) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.011)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-1607b782c641"></a>
-### 2019 · Computer modelling of close-to-ground tornado wind-fields for different tornado widths
+**2019 · Computer modelling of close-to-ground tornado wind-fields for different tornado widths**
 
-M. Hossein Kashefizadeh; Sumit Verma; R. Panneer Selvam · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+M. Hossein Kashefizadeh; Sumit Verma; R. Panneer Selvam · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2019.05.008) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.008)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2019.05.008) · [DOI](https://doi.org/10.1016/j.jweia.2019.05.008) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.008)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-578a412e6759"></a>
+**2019 · Estudio múltiple de tornados del 4 de marzo de 2018 en Andalucía occidental**
+
+Juan de Dios Soriano Romero; Delia Gutiérrez Rubio · *Sexto Simposio Nacional de Predicción "Memorial Antonio Mestre"* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.31978/639-19-010-0.461) · [Evidence](https://api.crossref.org/works/10.31978%2F639-19-010-0.461)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5e82da69ae13"></a>
+**2019 · Genesis, Maintenance and Demise of a Simulated Tornado and the Evolution of Its Preceding Descending Reflectivity Core (DRC)**
+
+Dan Yao; Zhiyong Meng; Ming Xue · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos10050236) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10050236)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ea4d8ea5f7ad"></a>
+**2019 · High-resolution simulation of an isolated tornadic supercell in Poland on 20 June 2016**
+
+Natalia Pilguj; Mateusz Taszarek; Łukasz Pajurek; Maciej Kryza · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2018.11.017) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2018.11.017)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b0e48c800fc3"></a>
+**2019 · Large Eddy Simulation of a Tornado Flow Around a Train**
+
+K. Obara; S. Krajnovic; G. Minelli; B. Basara; N. Okura; M. Suzuki · *ERCOFTAC Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-030-04915-7_77) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-04915-7_77)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-207630cb244a"></a>
-### 2019 · Numerical simulation of a strong tornado in eastern China with different microphysical schemes
+**2019 · Numerical simulation of a strong tornado in eastern China with different microphysical schemes**
 
-Jingyuan Li; Fan Ping; Shunwu Zhou; Xinyong Shen · *Atmospheric Science Letters* · **journal** · `direct` · `bibliographic`
+Jingyuan Li; Fan Ping; Shunwu Zhou; Xinyong Shen · *Atmospheric Science Letters* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/asl.875) · [Evidence](https://api.crossref.org/works/10.1002%2Fasl.875)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1002/asl.875) · [DOI](https://doi.org/10.1002/asl.875) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fasl.875)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-479c946aa76d"></a>
-### 2019 · Numerical simulation of laboratory tornado simulator that can produce translating tornado-like wind flow
+**2019 · Numerical simulation of laboratory tornado simulator that can produce translating tornado-like wind flow**
 
-Fangping Yuan; Guirong Yan; Ryan Honerkamp; Kakkattukuzhy M. Isaac; Ming Zhao; Xiaoyong Mao · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Fangping Yuan; Guirong Yan; Ryan Honerkamp; Kakkattukuzhy M. Isaac; Ming Zhao; Xiaoyong Mao · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2019.05.001) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.001)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.jweia.2019.05.001) · [DOI](https://doi.org/10.1016/j.jweia.2019.05.001) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.001)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-3e0a19a61ec3"></a>
-### 2019 · Numerical tornado modeling for common interpretation of experimental simulators
+**2019 · Numerical tornado modeling for common interpretation of experimental simulators**
 
-Anant Gairola; Girma Bitsuamlak · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Anant Gairola; Girma Bitsuamlak · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2018.12.013) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2018.12.013)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2018.12.013) · [DOI](https://doi.org/10.1016/j.jweia.2018.12.013) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2018.12.013)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-caa74e4fcf81"></a>
+**2019 · Observation and Real-Time Simulation of a Tornado Event in Hong Kong on 29 August 2018**
+
+K. K. Hon; S. M. Tse; P. W. Chan; Q. S. Li · *Advances in Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1155/2019/8571430) · [Evidence](https://api.crossref.org/works/10.1155%2F2019%2F8571430)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5b43617e000d"></a>
+**2019 · On characteristic reanalysis-based values of convective instability indices for Northern Eurasia tornadoes**
+
+A V Chernokulsky; M V Kurgansky; I I Mokhov · *IOP Conference Series: Earth and Environmental Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1088/1755-1315/231/1/012012) · [Evidence](https://api.crossref.org/works/10.1088%2F1755-1315%2F231%2F1%2F012012)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f638ec84520d"></a>
+**2019 · On the Mechanism of Atmospheric Vortex Formation and How to Weaken a Tornado**
+
+Andrei Martenovich Nechayev; Alexander Solovyev · *European Journal of Applied Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.24018/ejphysics.2019.1.1.1) · [Evidence](https://api.crossref.org/works/10.24018%2Fejphysics.2019.1.1.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-da42b17b2c9a"></a>
+**2019 · On the Moisture Origins of Tornadic Thunderstorms**
+
+Maria J. Molina; John T. Allen · *Journal of Climate* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jcli-d-18-0784.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjcli-d-18-0784.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a1dd3571e764"></a>
+**2019 · Origins of Vorticity in a Simulated Tornadic Mesovortex Observed during PECAN on 6 July 2015**
+
+Matthew D. Flournoy; Michael C. Coniglio · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0221.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0221.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d9e747515b0d"></a>
+**2019 · Physical Mechanisms and Properties of Tornadoes**
+
+M. E. Mazurov · *Bulletin of the Russian Academy of Sciences: Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3103/s1062873819010155) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1062873819010155)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6800d1564b4f"></a>
+**2019 · Role of giant dielectric permittivity effect during tornado generation process**
+
+Sergey A. Maslov; Vladimir L. Natyaganov et al. (author metadata incomplete) · *Physical-Chemical Kinetics in Gas Dynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.33257/phchgd.20.2.828) · [Evidence](https://api.crossref.org/works/10.33257%2Fphchgd.20.2.828)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b52fd68d97b2"></a>
+**2019 · The Empirical Dependence of Tornadogenesis on Elevation Roughness: Historical Record Analysis Using Bayes’s Law in Arkansas**
+
+Zhanxiang Hua; Daniel R. Chavas · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jamc-d-18-0224.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-18-0224.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d330e9bf36c3"></a>
+**2019 · The first Tornado in Nepal: March 2019**
+
+Tribhuvan Chandra Jha · *Journal of General Practice and Emergency Medicine of Nepal* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.59284/jgpeman95) · [Evidence](https://api.crossref.org/works/10.59284%2Fjgpeman95)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-20bd9fadd975"></a>
+**2019 · The Impact of Stochastically Perturbed Parameterizations on Tornadic Supercell Cases in East China**
+
+Shizhang Wang; Xiaoshi Qiao; Jinzhong Min; Xiaoran Zhuang · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0182.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0182.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9f7746a65e51"></a>
+**2019 · Theories on Tornado and Waterspout Formation in Ancient Greece and Rome**
+
+Bogdan Antonescu; David M. Schultz; Hugo M. A. M. Ricketts; Dragoş Ene · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-19-0057.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-19-0057.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-bb1c72bd84e0"></a>
-### 2019 · Tornado Debris from the 23 May 2017 “Tybee Tornado”
+**2019 · Tornado Debris from the 23 May 2017 “Tybee Tornado”**
 
-Alan W. Black; John A. Knox; Jared A. Rackley; Nicholas S. Grondin · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+Alan W. Black; John A. Knox; Jared A. Rackley; Nicholas S. Grondin · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/bams-d-17-0176.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-17-0176.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/bams-d-17-0176.1) · [DOI](https://doi.org/10.1175/bams-d-17-0176.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fbams-d-17-0176.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-3254c393ffdb"></a>
-### 2019 · Tornado-scale vortices in the tropical cyclone boundary layer: numerical simulation with the WRF–LES framework
+**2019 · Tornado-scale vortices in the tropical cyclone boundary layer: numerical simulation with the WRF–LES framework**
 
-Liguang Wu; Qingyuan Liu; Yubin Li · *Atmospheric Chemistry and Physics* · **journal** · `direct` · `bibliographic`
+Liguang Wu; Qingyuan Liu; Yubin Li · *Atmospheric Chemistry and Physics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.5194/acp-19-2477-2019) · [Evidence](https://api.crossref.org/works/10.5194%2Facp-19-2477-2019)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.5194/acp-19-2477-2019) · [DOI](https://doi.org/10.5194/acp-19-2477-2019) · [Evidence 2](https://api.crossref.org/works/10.5194%2Facp-19-2477-2019)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-5a186406f598"></a>
+**2019 · Tornadogenesis and Early Tornado Evolution in the El Reno, Oklahoma, Supercell on 31 May 2013**
+
+Howard B. Bluestein; Kyle J. Thiem; Jeffrey C. Snyder; Jana B. Houser · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0338.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0338.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2f0726e497f9"></a>
+**2019 · Wake Vortex Pair Formation as an Analog for Dust Devil and Tornado Genesis**
+
+Robert L. Ash · *AIAA Aviation 2019 Forum* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2514/6.2019-3043) · [Evidence](https://api.crossref.org/works/10.2514%2F6.2019-3043)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b12d373a7da4"></a>
+**2019 · 热带一次致灾龙卷形成物理过程研究**
+
+王秀明; 俞小鼎 · *气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/qxxb_cn/html/2019031.htm) · [DOI](https://doi.org/10.11676/qxxb2019.031)
+
+publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-b2b35f21595b"></a>
-### 2018 · 1984 Ivanovo tornado outbreak: Determination of actual tornado tracks with satellite data
+**2018 · 1984 Ivanovo tornado outbreak: Determination of actual tornado tracks with satellite data**
 
-Alexander Chernokulsky; Andrey Shikhov · *Atmospheric Research* · **journal** · `direct` · `bibliographic`
+Alexander Chernokulsky; Andrey Shikhov · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.atmosres.2018.02.011) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2018.02.011)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.atmosres.2018.02.011) · [DOI](https://doi.org/10.1016/j.atmosres.2018.02.011) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.atmosres.2018.02.011)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-7297843e83a9"></a>
+**2018 · A Case Study of Tsukuba Tornado in Japan on 6 May 2012**
+
+Seonhee Choo; Ki-Hong Min; Kyung-Eak Kim; Gyuwon Lee et al. (author metadata incomplete) · *Journal of the Korean earth science society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5467/jkess.2018.39.5.403) · [Evidence](https://api.crossref.org/works/10.5467%2Fjkess.2018.39.5.403)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-05cc34c25466"></a>
-### 2018 · A reflection on analytical tornado-like vortex flow field models
+**2018 · A reflection on analytical tornado-like vortex flow field models**
 
-S. Gillmeier; M. Sterling; H. Hemida; C.J. Baker · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+S. Gillmeier; M. Sterling; H. Hemida; C.J. Baker · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2017.12.017) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2017.12.017)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2017.12.017) · [DOI](https://doi.org/10.1016/j.jweia.2017.12.017) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2017.12.017)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-b4449bae4a0f"></a>
+**2018 · CARACTERIZAÇÃO DO TORNADO OCORRIDO EM MARECHAL CÂNDIDO RONDON E QUATRO PONTES EM NOVEMBRO DE 2015**
+
+Karin Linete Hornes; Marcos Balicki · *Raega - O Espaço Geográfico em Análise* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5380/raega.v44i0.47761) · [Evidence](https://api.crossref.org/works/10.5380%2Fraega.v44i0.47761)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-b9e4e95505c7"></a>
-### 2018 · Characteristics of Tornado-Like Vortices Simulated in a Large-Scale Ward-Type Simulator
+**2018 · Characteristics of Tornado-Like Vortices Simulated in a Large-Scale Ward-Type Simulator**
 
-Zhuo Tang; Changda Feng; Liang Wu; Delong Zuo; Darryl L. James · *Boundary-Layer Meteorology* · **journal** · `direct` · `bibliographic`
+Zhuo Tang; Changda Feng; Liang Wu; Delong Zuo; Darryl L. James · *Boundary-Layer Meteorology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s10546-017-0305-7) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10546-017-0305-7)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1007/s10546-017-0305-7) · [DOI](https://doi.org/10.1007/s10546-017-0305-7) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs10546-017-0305-7)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-ea7fff1c9134"></a>
-### 2018 · Effects of ground roughness on near-surface flow field of a tornado-like vortex
+**2018 · Effects of ground roughness on near-surface flow field of a tornado-like vortex**
 
-Alireza Razavi; Wei Zhang; Partha P. Sarkar · *Experiments in Fluids* · **journal** · `direct` · `bibliographic`
+Alireza Razavi; Wei Zhang; Partha P. Sarkar · *Experiments in Fluids* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s00348-018-2625-x) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00348-018-2625-x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1007/s00348-018-2625-x) · [DOI](https://doi.org/10.1007/s00348-018-2625-x) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs00348-018-2625-x)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-f3507e5aa1ee"></a>
-### 2018 · Hysteretic growth and decay of a waterspout column
+**2018 · Hysteretic growth and decay of a waterspout column**
 
-Igor V. Naumov; Miguel A. Herrada; Bulat R. Sharifullin; Vladimir N. Shtern · *Physical Review Fluids* · **journal** · `direct` · `bibliographic`
+Igor V. Naumov; Miguel A. Herrada; Bulat R. Sharifullin; Vladimir N. Shtern · *Physical Review Fluids* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1103/physrevfluids.3.024701) · [Evidence](https://api.crossref.org/works/10.1103%2Fphysrevfluids.3.024701)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1103/physrevfluids.3.024701) · [DOI](https://doi.org/10.1103/physrevfluids.3.024701) · [Evidence 2](https://api.crossref.org/works/10.1103%2Fphysrevfluids.3.024701)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2c8e8452e9fe"></a>
+**2018 · Investigation into the Formation, Structure, and Evolution of an EF4 Tornado in East China Using a High-Resolution Numerical Simulation**
+
+Dan Yao; Haile Xue; Jinfang Yin; Jisong Sun; Xudong Liang; Jianping Guo · *Journal of Meteorological Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s13351-018-7083-0) · [Evidence](https://api.crossref.org/works/10.1007%2Fs13351-018-7083-0)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0e0edfc34424"></a>
+**2018 · Laboratory Study of Topographic Effects on the Near-surface Tornado Flow Field**
+
+Alireza Razavi; Partha P. Sarkar · *Boundary-Layer Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s10546-018-0347-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10546-018-0347-5)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-05eb9f21030a"></a>
-### 2018 · Near surface experimental exploration of tornado vortices
+**2018 · Near surface experimental exploration of tornado vortices**
 
-Maryam Refan; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Maryam Refan; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2018.01.042) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2018.01.042)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.jweia.2018.01.042) · [DOI](https://doi.org/10.1016/j.jweia.2018.01.042) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2018.01.042)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-4688b350dbfe"></a>
-### 2018 · Numerical Investigation on Temperature and Flow Characteristics of a Tornado-Like Vortex by using Large-Eddy Simulation
+**2018 · Numerical Investigation on Temperature and Flow Characteristics of a Tornado-Like Vortex by using Large-Eddy Simulation**
 
 K. Li; School of Energy
                         and Environment, Inner Mongolia University of Science and Technology,
@@ -1187,120 +2805,286 @@ K. Li; School of Energy
                         Thermal Engineering, Tsinghua University, Beijing 100084,
                         China; H. Y. Qi; Institute of
                         Thermal Engineering, Tsinghua University, Beijing 100084,
-                        China · *Journal of Applied Fluid Mechanics* · **journal** · `direct` · `bibliographic`
+                        China · *Journal of Applied Fluid Mechanics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.29252/jafm.11.03.28239) · [Evidence](https://api.crossref.org/works/10.29252%2Fjafm.11.03.28239)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.29252/jafm.11.03.28239) · [DOI](https://doi.org/10.29252/jafm.11.03.28239) · [Evidence 2](https://api.crossref.org/works/10.29252%2Fjafm.11.03.28239)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-8f10dd8f4f41"></a>
-### 2018 · Numerical study of the structure and dynamics of a tornado at the sub-critical vortex breakdown stage
+**2018 · Numerical study of the structure and dynamics of a tornado at the sub-critical vortex breakdown stage**
 
-Zhenqing Liu; Heping Liu; Shuyang Cao · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Zhenqing Liu; Heping Liu; Shuyang Cao · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2018.04.009) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2018.04.009)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2018.04.009) · [DOI](https://doi.org/10.1016/j.jweia.2018.04.009) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2018.04.009)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-11de43822079"></a>
+**2018 · Observations of a tornado at an Automatic Weather Station in northern Tasmania**
+
+Paul Fox-Hughes · *Journal of Southern Hemisphere Earth System Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.22499/3.6801.012) · [Evidence](https://api.crossref.org/works/10.22499%2F3.6801.012)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-adbb7d2a4550"></a>
-### 2018 · On Distribution of Mean Tangential Wind Speed of Tornado-like Vortex
+**2018 · On Distribution of Mean Tangential Wind Speed of Tornado-like Vortex**
 
-Minoru NODA; Minoru HACHIYA; Yuki MATSUURA; Fumiaki NAGAO · *Journal of Wind Engineering* · **journal** · `direct` · `bibliographic`
+Minoru NODA; Minoru HACHIYA; Yuki MATSUURA; Fumiaki NAGAO · *Journal of Wind Engineering* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.5359/jwe.43.48) · [Evidence](https://api.crossref.org/works/10.5359%2Fjwe.43.48)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.5359/jwe.43.48) · [DOI](https://doi.org/10.5359/jwe.43.48) · [Evidence 2](https://api.crossref.org/works/10.5359%2Fjwe.43.48)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-edcecb650726"></a>
+**2018 · On the Geometry, Velocity, and Energy Characteristics of the Bottom Parts of Tornadoes and Tropical Cyclones**
+
+Sergei P. Bautin; Irina Yu. Krutova; Olga V. Opryshko · *Tyumen State University Herald. Physical and Mathematical Modeling. Oil, Gas, Energy* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.21684/2411-7978-2018-4-1-55-67) · [Evidence](https://api.crossref.org/works/10.21684%2F2411-7978-2018-4-1-55-67)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-3a2e888ec222"></a>
-### 2018 · Orientation Analysis of Simulated Tornadic Debris
+**2018 · Orientation Analysis of Simulated Tornadic Debris**
 
-Arturo Umeyama; Boon Leng Cheong; Sebastián Torres; David Bodine · *Journal of Atmospheric and Oceanic Technology* · **journal** · `direct` · `bibliographic`
+Arturo Umeyama; Boon Leng Cheong; Sebastián Torres; David Bodine · *Journal of Atmospheric and Oceanic Technology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/jtech-d-17-0140.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjtech-d-17-0140.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/jtech-d-17-0140.1) · [DOI](https://doi.org/10.1175/jtech-d-17-0140.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjtech-d-17-0140.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-5a76f84c8a10"></a>
+**2018 · Possible implications of self-similarity for tornadogenesis and maintenance**
+
+Pavel Bělík; Brittany Dahl; Douglas Dokken; Corey K. Potvin; Kurt Scholz; Mikhail Shvartsman et al. (author metadata incomplete) · *AIMS Mathematics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3934/math.2018.3.365) · [arXiv](https://arxiv.org/abs/1806.04505) · [Evidence](https://api.crossref.org/works/10.3934%2Fmath.2018.3.365)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-86fa9cf04b45"></a>
-### 2018 · Prevalence of tornado-scale vortices in the tropical cyclone eyewall
+**2018 · Prevalence of tornado-scale vortices in the tropical cyclone eyewall**
 
-Liguang Wu; Qingyuan Liu; Yubin Li · *Proceedings of the National Academy of Sciences* · **journal** · `direct` · `bibliographic`
+Liguang Wu; Qingyuan Liu; Yubin Li · *Proceedings of the National Academy of Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1073/pnas.1807217115) · [Evidence](https://api.crossref.org/works/10.1073%2Fpnas.1807217115)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1073/pnas.1807217115) · [DOI](https://doi.org/10.1073/pnas.1807217115) · [Evidence 2](https://api.crossref.org/works/10.1073%2Fpnas.1807217115)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6d3a785af68f"></a>
+**2018 · Quantifying the Separation of Enhanced ZDR and KDP Regions in Nonsupercell Tornadic Storms**
+
+Scott D. Loeffler; Matthew R. Kumjian · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-18-0011.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0011.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-48d4f470eb62"></a>
-### 2018 · Restoration and functionality assessment of a community subjected to tornado hazard
+**2018 · Restoration and functionality assessment of a community subjected to tornado hazard**
 
-Hassan Masoomi; John W. van de Lindt · *Structure and Infrastructure Engineering* · **journal** · `direct` · `bibliographic`
+Hassan Masoomi; John W. van de Lindt · *Structure and Infrastructure Engineering* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/15732479.2017.1354030) · [Evidence](https://api.crossref.org/works/10.1080%2F15732479.2017.1354030)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1080/15732479.2017.1354030) · [DOI](https://doi.org/10.1080/15732479.2017.1354030) · [Evidence 2](https://api.crossref.org/works/10.1080%2F15732479.2017.1354030)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-c7427a492fd4"></a>
-### 2018 · The Deadliest Tornado (EF4) in the Past 40 Years in China
+**2018 · The Deadliest Tornado (EF4) in the Past 40 Years in China**
 
-Zhiyong Meng; Lanqiang Bai; Murong Zhang; Zhifang Wu; Zhaohui Li; Meijuan Pu; Yongguang Zheng; Xiaohua Wang; Dan Yao; Ming Xue; Kun Zhao; Zhaoming Li; Siqi Peng; Liye Li · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Zhiyong Meng; Lanqiang Bai; Murong Zhang; Zhifang Wu; Zhaohui Li; Meijuan Pu; Yongguang Zheng; Xiaohua Wang; Dan Yao; Ming Xue; Kun Zhao; Zhaoming Li; Siqi Peng; Liye Li · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/waf-d-17-0085.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0085.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/waf-d-17-0085.1) · [DOI](https://doi.org/10.1175/waf-d-17-0085.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0085.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-875f12c0c423"></a>
+**2018 · The Multiple-Vortex Structure of the El Reno, Oklahoma, Tornado on 31 May 2013**
+
+Howard B. Bluestein; Kyle J. Thiem; Jeffrey C. Snyder; Jana B. Houser · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0073.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0073.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-82e9763b66e9"></a>
+**2018 · Three-Dimensional Storm Structure and Low-Level Boundaries at Different Stages of Cyclic Mesocyclone Evolution in a High-Precipitation Tornadic Supercell**
+
+Daniel P. Betten; Michael I. Biggerstaff; Conrad L. Ziegler · *Advances in Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1155/2018/9432670) · [Evidence](https://api.crossref.org/works/10.1155%2F2018%2F9432670)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3af09249eff4"></a>
+**2018 · Tornado in the City of Blagoveshchensk on July 31, 2011**
+
+S. O. Romanskii; E. M. Verbitskaya; S. V. Ageeva; D. P. Istomin · *Russian Meteorology and Hydrology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3103/s1068373918090030) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373918090030)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-68631d9d3560"></a>
+**2018 · Tornadogenesis in the 12 May 2010 Supercell Thunderstorm Intercepted by VORTEX2 near Clinton, Oklahoma**
+
+Paul M. Markowski; Timothy P. Hatlee; Yvette P. Richardson · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0196.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0196.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c39bd5310bd6"></a>
+**2018 · Towards the development of analytical tornado-like models**
+
+D. Elsaesser; K. Fedorowicz; S. Utyuzhnikov · *AIP Advances* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/1.5055391) · [Evidence](https://api.crossref.org/works/10.1063%2F1.5055391)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e6649f47c122"></a>
+**2017 · 2013年と2015年に埼玉県さいたま市・越谷市境界付近で 発生した竜巻の発生要因**
+
+佐藤 和平; 足立 久男; 平社 定夫 · *地学教育と科学運動* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15080/chitoka.79.0_31) · [Evidence](https://openalex.org/W3031801128)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-96519d9935da"></a>
+**2017 · 2015年10月4日佛山龙卷过程的观测分析**
+
+李兆慧; 王东海; 麦雪湖; 吴凯露; 刘英; 王红艳; 朱建军; 炎利军; 李彩玲; 陈慧娴; 龙妍妍 · *气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [DOI](https://doi.org/10.11676/qxxb2017.013)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6a9ffcb5a4fa"></a>
+**2017 · A long-lived tornado on 7 December 2010 in mainland Portugal**
+
+Margarida Belo-Pereira; Cristina Andrade; Paulo Pinto · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2016.11.002) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2016.11.002)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-368e878879c7"></a>
+**2017 · Analysis of a non-supercell tornado in Sombor on July 10, 2014**
+
+Jovan Mihajlovic · *Journal of the Geographical Institute Jovan Cvijic, SASA* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2298/ijgi1702115m) · [Evidence](https://api.crossref.org/works/10.2298%2Fijgi1702115m)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-939ef5d473ec"></a>
+**2017 · Analysis of changes in tornadogenesis conditions over Northern Eurasia based on a simple index of atmospheric convective instability**
+
+A. V. Chernokulsky; M. V. Kurgansky; I. I. Mokhov · *Doklady Earth Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s1028334x17120236) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1028334x17120236)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-70e7d7b2b419"></a>
-### 2017 · Analytical and empirical models of tornado vortices: A comparative study
+**2017 · Analytical and empirical models of tornado vortices: A comparative study**
 
-Yong Chul Kim; Masahiro Matsui · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Yong Chul Kim; Masahiro Matsui · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2017.10.009) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2017.10.009)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2017.10.009) · [DOI](https://doi.org/10.1016/j.jweia.2017.10.009) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2017.10.009)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1482367b4144"></a>
+**2017 · Applications of Vortex Gas Models to Tornadogenesis and Maintenance**
+
+Pavel Bělík; Douglas P. Dokken; Corey K. Potvin; Kurt Scholz; Mikhail M. Shvartsman · *Open Journal of Fluid Dynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4236/ojfd.2017.74040) · [arXiv](https://arxiv.org/abs/1601.08119) · [Evidence](https://api.crossref.org/works/10.4236%2Fojfd.2017.74040)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b7b3405f980c"></a>
+**2017 · Axisymmetric Tornado Simulations with a Semi-Slip Boundary**
+
+Brian Fiedler · *Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/fluids2040068) · [Evidence](https://api.crossref.org/works/10.3390%2Ffluids2040068)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-360dfe1f698a"></a>
+**2017 · Effect of a positive Sea Surface Temperature anomaly on a Mediterranean tornadic supercell**
+
+Mario Marcello Miglietta; Jordi Mazon; Vincenzo Motola; Antonello Pasini · *Scientific Reports* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/s41598-017-13170-0) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41598-017-13170-0)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bb45ef69fa19"></a>
+**2017 · Evidências de um tornado em Campinas em junho de 2016: considerações preliminares**
+
+Lucí Hidalgo Nunes; Ana Maria Gomes; Gerhard Held; Kleber Naccarato; Laura De Bona; Raul Reis Amorim; Jeferson Prietsch Machado · *Os Desafios da Geografia Física na Fronteira do Conhecimento* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.20396/sbgfa.v1i2017.2408) · [Evidence](https://api.crossref.org/works/10.20396%2Fsbgfa.v1i2017.2408)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1325,17 +3109,112 @@ Code availability: not verified in this snapshot.
 ---
 
 <a id="ref-42d111e208a3"></a>
-### 2017 · Experimental Study on Effects of Ground Roughness on Flow Characteristics of Tornado-Like Vortices
+**2017 · Experimental Study on Effects of Ground Roughness on Flow Characteristics of Tornado-Like Vortices**
 
-Jin Wang; Shuyang Cao; Weichiang Pang; Jinxin Cao · *Boundary-Layer Meteorology* · **journal** · `direct` · `bibliographic`
+Jin Wang; Shuyang Cao; Weichiang Pang; Jinxin Cao · *Boundary-Layer Meteorology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s10546-016-0201-6) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10546-016-0201-6)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/s10546-016-0201-6) · [DOI](https://doi.org/10.1007/s10546-016-0201-6) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs10546-016-0201-6)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-5de1cfe7b200"></a>
+**2017 · FunnelCloud: a cloud-based system for exploring tornado events**
+
+Jie Lian; Michael P. McGuire; Todd W. Moore · *International Journal of Digital Earth* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/17538947.2017.1279235) · [Evidence](https://api.crossref.org/works/10.1080%2F17538947.2017.1279235)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cec9aa94fea7"></a>
+**2017 · Land Surface Heterogeneity and Tornado Formation: A Comparison of Tornado Alley and Dixie Alley**
+
+Frazier AE; Hemingway B; Brasher J · *Journal of Climatology & Weather Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4172/2332-2594.1000203) · [Evidence](https://api.crossref.org/works/10.4172%2F2332-2594.1000203)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d69a4947e58b"></a>
+**2017 · Meteorological analysis of the tornado in Ciudad Acuña, Coahuila State, Mexico, on May 25, 2015**
+
+José F. León-Cruz; Noel Carbajal; Luis F. Pineda-Martínez · *Natural Hazards* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s11069-017-2972-6) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-017-2972-6)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d7e93b4d5e42"></a>
+**2017 · Movement of heavy particles in tornadoes**
+
+L. Kh. Ingel · *Izvestiya, Atmospheric and Oceanic Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s0001433817040065) · [Evidence](https://api.crossref.org/works/10.1134%2Fs0001433817040065)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-aa2f92c30efb"></a>
+**2017 · Numerical Modeling Analysis of Tornadoes Using the COSMO.GR Model Over Greece**
+
+Ioannis T. Matsangouras; E. Avgoustoglou; F. Gofa; I. Pytharoulis; P. T. Nastos; H. W. Bluestein · *Springer Atmospheric Sciences* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-319-35095-0_18) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-319-35095-0_18)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c351d4f04b43"></a>
+**2017 · Numerical Modeling of a Tornado Event at Skala, Lakonia, Peloponnese in September 2015**
+
+M. P. Mylonas; P. T. Nastos; Ioannis T. Matsangouras · *Springer Atmospheric Sciences* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-319-35095-0_12) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-319-35095-0_12)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-967ce36efdf6"></a>
+**2017 · Numerical Simulations of a Tornadic Supercell over the Mediterranean**
+
+Mario Marcello Miglietta; Jordi Mazon; Richard Rotunno · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-16-0223.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-16-0223.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-11e226b85e70"></a>
+**2017 · Observations of the Intensity and Structure Changes within a Winter Tornadic Storm during Landfall over the Japan Sea Area**
+
+Kenichi Kusunoki; Ken-ichiro Arai; Ryohei Kato; Chusei Fujiwara · *IEEJ Transactions on Fundamentals and Materials* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1541/ieejfms.137.141) · [Evidence](https://api.crossref.org/works/10.1541%2Fieejfms.137.141)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-98914f6d3123"></a>
+**2017 · On atmospheric vortices of tornado type in the axial convection model with moist air**
+
+P.B. Rutkevich; B.P. Rutkevych; N.Yu. Komarova et al. (author metadata incomplete) · *Sovremennye problemy distantsionnogo zondirovaniya Zemli iz kosmosa* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.21046/2070-7401-2017-14-2-221-229) · [Evidence](https://api.crossref.org/works/10.21046%2F2070-7401-2017-14-2-221-229)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1353,24 +3232,174 @@ Uses observed composite environments to investigate why superficially similar su
 - **Reading caution:** Composite-environment experiments do not provide population-wide tornado probabilities. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/mwr-d-16-0226.1) · [DOI](https://doi.org/10.1175/mwr-d-16-0226.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0226.1)
+[DOI](https://doi.org/10.1175/mwr-d-16-0226.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0226.1)
 
 Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-635ca5995f70"></a>
+**2017 · Super High-Resolution Simulation of the 6 May 2012 Tsukuba Supercell Tornado: Near-Surface Structure and Its Evolution**
+
+Wataru Mashiko; Hiroshi Niino · *SOLA* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/sola.2017-025) · [Evidence](https://api.crossref.org/works/10.2151%2Fsola.2017-025)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-425d17cce869"></a>
+**2017 · The Role of Surface Drag in Mesocyclone Intensification Leading to Tornadogenesis within an Idealized Supercell Simulation**
+
+Brett Roberts; Ming Xue · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-16-0364.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0364.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8dd4ac01e463"></a>
+**2017 · The Unusual Early Morning Tornado in Ciudad Acuña, Coahuila, Mexico, on 25 May 2015**
+
+Bradford S. Barrett; Luis M. Farfán; Graciela B. Raga; Daribel H. Hernández · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-16-0252.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0252.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-641c92d9f511"></a>
-### 2017 · Tornado hazards on June 23 in Jiangsu Province, China: preliminary investigation and analysis
+**2017 · Tornado hazards on June 23 in Jiangsu Province, China: preliminary investigation and analysis**
 
-Hai-Min Lyu; Guo-Fu Wang; Wen-Chieh Cheng; Shui-Long Shen · *Natural Hazards* · **journal** · `direct` · `bibliographic`
+Hai-Min Lyu; Guo-Fu Wang; Wen-Chieh Cheng; Shui-Long Shen · *Natural Hazards* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s11069-016-2588-2) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-016-2588-2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/s11069-016-2588-2) · [DOI](https://doi.org/10.1007/s11069-016-2588-2) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs11069-016-2588-2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-ddefd564e340"></a>
+**2017 · Tornado Vortex Structure, Intensity, and Surface Wind Gusts in Large-Eddy Simulations with Fully Developed Turbulence**
+
+David S. Nolan; Nathan A. Dahl; George H. Bryan; Richard Rotunno · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-16-0258.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0258.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-708827e5e548"></a>
+**2017 · Tornado Width for Computer Modeling from Google Earth Data and the Period of the Vortex**
+
+Damaso Dominguez; R. Panneer Selvam · *AEI 2017* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1061/9780784480502.039) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784480502.039)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6a246e299356"></a>
+**2017 · 强台风“彩虹”衍生的龙卷风特征分析**
+
+肖柳斯; 谌志刚; 胡东明; 廖菲 · *Journal of Meteorology and Environment* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1673-503x.2017.03.003) · [Evidence](https://openalex.org/W2975560548)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dd60f4bf9242"></a>
+**2016 · 1522号台风“彩虹”外围佛山强龙卷特征分析**
+
+李彩玲; 炎利军; 李兆慧; 麦雪湖; 黄先香 · *热带气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/20160313?st=alljournals)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c7ea8e2bdd93"></a>
+**2016 · 2015. 8. 17に発生した 埼玉県さいたま市・越谷市の竜巻について**
+
+足立 久男; 平社 定夫; 佐藤 和平 · *地学教育と科学運動* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15080/chitoka.77.0_53) · [Evidence](https://openalex.org/W3031564257)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ed37aab2fb6d"></a>
+**2016 · 2015年5月华南一次龙卷过程观测分析**
+
+陈元昭; 俞小鼎; 陈训来; 王书欣; 罗鸣 · *应用气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/yyqxxb/html/20160308.htm) · [DOI](https://doi.org/10.11898/1001-7313.20160308)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2aeee0667be5"></a>
+**2016 · A Mechanism Analysis of Landspout Generation Occurred over Ilsan on June 10 2014 using a Numerical Model**
+
+So-Ra In; Sueng-Pil Jung; JaeKwan Shim; Byoung-Choel Choi et al. (author metadata incomplete) · *Journal of the Korean earth science society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5467/jkess.2016.37.4.187) · [Evidence](https://api.crossref.org/works/10.5467%2Fjkess.2016.37.4.187)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ae0a6f7cef7b"></a>
+**2016 · A Numerical Study of the 6 May 2012 Tsukuba City Supercell Tornado. Part I: Vorticity Sources of Low-Level and Midlevel Mesocyclones**
+
+Wataru Mashiko · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0123.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-15-0123.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1d6f5d103362"></a>
+**2016 · A Numerical Study of the 6 May 2012 Tsukuba City Supercell Tornado. Part II: Mechanisms of Tornadogenesis**
+
+Wataru Mashiko · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0122.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-15-0122.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-aaf0f08879f0"></a>
+**2016 · A Possible Mechanism of Tornadogenesis Associated with the Interaction between a Supercell and an Outflow Boundary without Horizontal Shear**
+
+Takumi Honda; Tetsuya Kawano · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-14-0347.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-14-0347.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8eeb0ac3a51f"></a>
+**2016 · A technology of waterspout monitoring over the Russian part of the Black Sea**
+
+O. V. Kalmykova; V. M. Shershakov · *Russian Meteorology and Hydrology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3103/s1068373916100095) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373916100095)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1388,114 +3417,262 @@ Investigates how surface drag changes the relative contributions of imported, ba
 - **Reading caution:** Surface drag and free-slip experiments represent different physical assumptions. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/jas-d-16-0150.1) · [DOI](https://doi.org/10.1175/jas-d-16-0150.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjas-d-16-0150.1)
+[DOI](https://doi.org/10.1175/jas-d-16-0150.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0150.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-6a40171c8d59"></a>
+**2016 · Axisymmetric Tornado Simulations at High Reynolds Number**
+
+Richard Rotunno; George H. Bryan; David S. Nolan; Nathan A. Dahl · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-16-0038.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0038.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6212b1b8dd3c"></a>
+**2016 · Characteristics of flash initiations in a supercell cluster with tornadoes**
+
+Dong Zheng; Donald R. MacGorman · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2015.08.015) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2015.08.015)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-882f7cc9060a"></a>
-### 2016 · Characterization of tornado-like flow fields in a new model scale wind testing chamber
+**2016 · Characterization of tornado-like flow fields in a new model scale wind testing chamber**
 
-Maryam Refan; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Maryam Refan; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2016.02.002) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2016.02.002)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2016.02.002) · [DOI](https://doi.org/10.1016/j.jweia.2016.02.002) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2016.02.002)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-4b05114fb76d"></a>
+**2016 · Comparison of the Tornadic and Nontornadic Supercells Intercepted by VORTEX2 on 10 June 2010**
+
+Alicia M. Klees; Yvette P. Richardson; Paul M. Markowski; Christopher Weiss; Joshua M. Wurman; Karen K. Kosiba · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0345.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-15-0345.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5dfe11dc9a49"></a>
+**2016 · Crowdsourcing the El Reno 2013 Tornado: A New Approach for Collation and Display of Storm Chaser Imagery for Scientific Applications**
+
+Anton Seimon; John T. Allen; Tracie A. Seimon; Skip J. Talbot; David K. Hoadley · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-15-00174.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-15-00174.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-ee54b5ea0b65"></a>
-### 2016 · Dynamics and thermodynamics of a tornado: Rotation effects
+**2016 · Dynamics and thermodynamics of a tornado: Rotation effects**
 
-N. Ben-Amots · *Atmospheric Research* · **journal** · `direct` · `bibliographic`
+N. Ben-Amots · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.atmosres.2016.03.025) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2016.03.025)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.atmosres.2016.03.025) · [DOI](https://doi.org/10.1016/j.atmosres.2016.03.025) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.atmosres.2016.03.025)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-088e9eff0d02"></a>
+**2016 · Evaluating the Progress of Atmospheric Research in Understanding the Mechanics Behind Tropical Cyclone-Induced Tornadogenesis**
+
+Jordan L. Rabinowitz · *Recent Developments in Tropical Cyclone Dynamics, Prediction, and Detection* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5772/64142) · [Evidence](https://api.crossref.org/works/10.5772%2F64142)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2a762d8a7126"></a>
+**2016 · Flows’ Similarities between Tornadoes or Cyclones Kinematics and Motions Resulting from Weather Phenomena Coupling Geostrophic Wind with Passive Convection**
+
+César Mbane Biouele · *Atmospheric and Climate Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4236/acs.2016.63032) · [Evidence](https://api.crossref.org/works/10.4236%2Facs.2016.63032)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5a465c04ea0a"></a>
+**2016 · On relations between form and intensity of tornado funnel cloud**
+
+P.B. Rutkevich; P.P. Rutkevych; N.Yu. Komarova et al. (author metadata incomplete) · *Sovremennye problemy distantsionnogo zondirovaniya Zemli iz kosmosa* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.21046/2070-7401-2016-13-6-159-171) · [Evidence](https://api.crossref.org/works/10.21046%2F2070-7401-2016-13-6-159-171)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bf9fb930ed78"></a>
+**2016 · Simulating the 20 May 2013 Moore, Oklahoma tornado with a 100‐metre grid‐length NWP model**
+
+Kirsty E. Hanley; Andrew I. Barrett; Humphrey W. Lean · *Atmospheric Science Letters* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/asl.678) · [Evidence](https://api.crossref.org/works/10.1002%2Fasl.678)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7f9703d6f912"></a>
+**2016 · Simulation of severe storms of tornadic intensity over Indo-Bangla region**
+
+SOMESHWAR DAS; MD. NAZRUL ISLAM; MOHAN K. DAS · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v67i2.1355) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v67i2.1355)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-763f822db119"></a>
-### 2016 · Study of the effects of translation and roughness on tornado-like vortices by large-eddy simulations
+**2016 · Study of the effects of translation and roughness on tornado-like vortices by large-eddy simulations**
 
-Zhenqing Liu; Takeshi Ishihara · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Zhenqing Liu; Takeshi Ishihara · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2016.01.006) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2016.01.006)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2016.01.006) · [DOI](https://doi.org/10.1016/j.jweia.2016.01.006) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2016.01.006)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-f9eadb414fdf"></a>
+**2016 · Study of the tornado event in Greece on March 25, 2009: Synoptic analysis and numerical modeling using modified topography**
+
+I.T. Matsangouras; P.T. Nastos; I. Pytharoulis · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2015.08.010) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2015.08.010)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5778fdd30b60"></a>
+**2016 · The Cause of Internal Outflow Surges in a High-Resolution Simulation of the 8 May 2003 Oklahoma City Tornadic Supercell**
+
+Alexander D. Schenkman; Ming Xue; Daniel T. Dawson II · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-15-0112.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-15-0112.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-37fd6df1f85e"></a>
+**2016 · The Role of Surface Drag in Tornadogenesis within an Idealized Supercell Simulation**
+
+Brett Roberts; Ming Xue; Alexander D. Schenkman; Daniel T. Dawson II · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-15-0332.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-15-0332.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5f5a5ac18ae1"></a>
+**2016 · Topographic and Boundary Influences on the 22 May 2014 Duanesburg, New York, Tornadic Supercell**
+
+Brian Tang; Matthew Vaughan; Ross Lazear; Kristen Corbosiero; Lance Bosart; Thomas Wasula; Ian Lee; Kevin Lipton · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-15-0101.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0101.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-7929fab5d9e8"></a>
-### 2016 · Tornado outbreak variability follows Taylor’s power law of fluctuation scaling and increases dramatically with severity
+**2016 · Tornado outbreak variability follows Taylor’s power law of fluctuation scaling and increases dramatically with severity**
 
-Michael K. Tippett; Joel E. Cohen · *Nature Communications* · **journal** · `direct` · `bibliographic`
+Michael K. Tippett; Joel E. Cohen · *Nature Communications* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/ncomms10668) · [Evidence](https://api.crossref.org/works/10.1038%2Fncomms10668)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1038/ncomms10668) · [DOI](https://doi.org/10.1038/ncomms10668) · [Evidence 2](https://api.crossref.org/works/10.1038%2Fncomms10668)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-e528f650aa1f"></a>
-### 2016 · Toward Development of the Tornado Impact-Community Vulnerability Index
+**2016 · Toward Development of the Tornado Impact-Community Vulnerability Index**
 
-Stimers MJ; Paul BK · *Journal of Geography & Natural Disasters* · **journal** · `direct` · `bibliographic`
+Stimers MJ; Paul BK · *Journal of Geography & Natural Disasters* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.4172/2167-0587.1000161) · [Evidence](https://api.crossref.org/works/10.4172%2F2167-0587.1000161)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.4172/2167-0587.1000161) · [DOI](https://doi.org/10.4172/2167-0587.1000161) · [Evidence 2](https://api.crossref.org/works/10.4172%2F2167-0587.1000161)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-6490ff1baf97"></a>
-### 2016 · Tropical cyclone Ivan’s tornado cluster in the Mid-Atlantic region of the United States on 17–18 September 2004
+**2016 · Tropical cyclone Ivan’s tornado cluster in the Mid-Atlantic region of the United States on 17–18 September 2004**
 
-Todd W. Moore; Richard W. Dixon; Nicholas J. Sokol · *Physical Geography* · **journal** · `direct` · `bibliographic`
+Todd W. Moore; Richard W. Dixon; Nicholas J. Sokol · *Physical Geography* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/02723646.2016.1189299) · [Evidence](https://api.crossref.org/works/10.1080%2F02723646.2016.1189299)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/02723646.2016.1189299) · [DOI](https://doi.org/10.1080/02723646.2016.1189299) · [Evidence 2](https://api.crossref.org/works/10.1080%2F02723646.2016.1189299)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-9febe6d05a73"></a>
+**2016 · Visualization of a simulated long-track EF5 tornado embedded within a supercell thunderstorm**
+
+Leigh Orf; Robert Wilhelmson; Louis Wicker · *Parallel Computing* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.parco.2015.10.014) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.parco.2015.10.014)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-657d77ce185f"></a>
+**2016 · Waterspouts in the Eastern Adriatic from 2001 to 2013**
+
+Tanja Renko; Josipa Kuzmić; Vinko Šoljan; Nataša Strelec Mahović · *Natural Hazards* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s11069-016-2192-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-016-2192-5)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-ce7cbffa6a8d"></a>
-### 2015 · 309 3-D Numerical Simulation of Fire Tornado Model
+**2015 · 309 3-D Numerical Simulation of Fire Tornado Model**
 
-Yuki Sugimoto; Masahisa Shinoda · *The Proceedings of Autumn Conference of Tohoku Branch* · **conference** · `context` · `bibliographic`
+Yuki Sugimoto; Masahisa Shinoda · *The Proceedings of Autumn Conference of Tohoku Branch* · `conference` · `context` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1299/jsmetohoku.2015.51._309-1_) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmetohoku.2015.51._309-1_)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill. Related presentations by the same authors appear in the 2014 and 2015 Tohoku proceedings; their content overlap has not been established. They are distinct proceedings records, not demonstrated independent experiments.
 
-[Primary source](https://doi.org/10.1299/jsmetohoku.2015.51._309-1_) · [DOI](https://doi.org/10.1299/jsmetohoku.2015.51._309-1_) · [Evidence 2](https://api.crossref.org/works/10.1299%2Fjsmetohoku.2015.51._309-1_)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1a26a69f85d5"></a>
+**2015 · A Multiscale Overview of the El Reno, Oklahoma, Tornadic Supercell of 31 May 2013**
+
+Howard B. Bluestein; Jeffrey C. Snyder; Jana B. Houser · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-14-00152.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-14-00152.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1519,93 +3696,267 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-74654617ab90"></a>
+**2015 · A study of the 21 March 2012 tornadic quasi linear convective system in Catalonia**
+
+Joan Bech; Joan Arús; Salvador Castán; Nicolau Pineda; Tomeu Rigo; Joan Montanyà; Oscar van der Velde · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2014.08.009) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2014.08.009)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8a4572b5fc8b"></a>
+**2015 · A year in ‘Tornado Alley’**
+
+Sabrina Lee · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.2552) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.2552)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-99832b5875e8"></a>
-### 2015 · Central American biomass burning smoke can increase tornado severity in the U.S.
+**2015 · Central American biomass burning smoke can increase tornado severity in the U.S.**
 
-P. E. Saide; S. N. Spak; R. B. Pierce; J. A. Otkin; T. K. Schaack; A. K. Heidinger; A. M. da Silva; M. Kacenelenbogen; J. Redemann; G. R. Carmichael · *Geophysical Research Letters* · **journal** · `direct` · `bibliographic`
+P. E. Saide; S. N. Spak; R. B. Pierce; J. A. Otkin; T. K. Schaack; A. K. Heidinger; A. M. da Silva; M. Kacenelenbogen; J. Redemann; G. R. Carmichael · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/2014gl062826) · [Evidence](https://api.crossref.org/works/10.1002%2F2014gl062826)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1002/2014gl062826) · [DOI](https://doi.org/10.1002/2014gl062826) · [Evidence 2](https://api.crossref.org/works/10.1002%2F2014gl062826)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6ddf74d1f1cb"></a>
+**2015 · Documenting a Rare Tornado Merger Observed in the 24 May 2011 El Reno–Piedmont, Oklahoma, Supercell**
+
+Michael M. French; Patrick S. Skinner; Louis J. Wicker; Howard B. Bluestein · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00349.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00349.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-248db688f6fd"></a>
+**2015 · Electric mechanisms of vorticity amplification in the funnel of a tornado**
+
+S. A. Maslov · *Moscow University Mechanics Bulletin* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3103/s0027133015060035) · [Evidence](https://api.crossref.org/works/10.3103%2Fs0027133015060035)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-37380d88468b"></a>
+**2015 · Ensemble experiments using a nested LETKF system to reproduce intense vortices associated with tornadoes of 6 May 2012 in Japan**
+
+Hiromu Seko; Masaru Kunii; Sho Yokota; Tadashi Tsuyuki; Takemasa Miyoshi · *Progress in Earth and Planetary Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1186/s40645-015-0072-3) · [Evidence](https://api.crossref.org/works/10.1186%2Fs40645-015-0072-3)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1daa2af807df"></a>
+**2015 · Estimation of Local-Scale Precipitable Water Vapor Distribution Around Each GNSS Station Using Slant Path Delay: Evaluation of a Severe Tornado Case Using High-Resolution NHM**
+
+Yoshinori Shoji; Wataru Mashiko; Hiroshi Yamauchi; Eiichi Sato · *SOLA* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/sola.2015-008) · [Evidence](https://api.crossref.org/works/10.2151%2Fsola.2015-008)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-77d73ad7a3aa"></a>
+**2015 · Impacts of a Storm Merger on the 24 May 2011 El Reno, Oklahoma, Tornadic Supercell**
+
+Robin L. Tanamachi; Pamela L. Heinselman; Louis J. Wicker · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-14-00164.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-14-00164.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-869530e8c614"></a>
+**2015 · Internal Pressure Dynamics in Simulated Tornadoes**
+
+Chris Letchford; Benjamin Levitz; Darryl James · *Structures Congress 2015* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1061/9780784479117.233) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784479117.233)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-94ec09d24e5b"></a>
+**2015 · Numerical study of turbulent flow fields and the similarity of tornado vortices using large-eddy simulations**
+
+Zhenqing Liu; Takeshi Ishihara · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.jweia.2015.05.008) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2015.05.008)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5167a82b5c9f"></a>
+**2015 · Safety Measures after the 2011 Joplin, Missouri, Tornado**
+
+Bimal Kanti Paul; Mitchel Stimers · *Geographical Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1111/j.1931-0846.2014.12065.x) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.1931-0846.2014.12065.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2625815ab56a"></a>
+**2015 · Simulation of a Tornadoes as a Particular Case of an Attractor-repeller Pairs**
+
+Giménez Lorente Araceli · *Universal Journal of Physics and Application* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.13189/ujpa.2015.090603) · [Evidence](https://api.crossref.org/works/10.13189%2Fujpa.2015.090603)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d9ed8d5bcf4b"></a>
+**2015 · Supercell Low-Level Mesocyclones in Simulations with a Sheared Convective Boundary Layer**
+
+Christopher J. Nowotarski; Paul M. Markowski; Yvette P. Richardson; George H. Bryan · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00151.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00151.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-a497ff4ec186"></a>
-### 2015 · The increasing efficiency of tornado days in the United States
+**2015 · The increasing efficiency of tornado days in the United States**
 
-James B. Elsner; Svetoslava C. Elsner; Thomas H. Jagger · *Climate Dynamics* · **journal** · `direct` · `bibliographic`
+James B. Elsner; Svetoslava C. Elsner; Thomas H. Jagger · *Climate Dynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s00382-014-2277-3) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00382-014-2277-3)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1007/s00382-014-2277-3) · [DOI](https://doi.org/10.1007/s00382-014-2277-3) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs00382-014-2277-3)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-4ea09612ad0e"></a>
-### 2015 · Visualization of tornado-like vortex interacting with wide tornado-break wall
+**2015 · Visualization of tornado-like vortex interacting with wide tornado-break wall**
 
-Piotr M. Gorecki; R. Panneer Selvam · *Journal of Visualization* · **journal** · `direct` · `bibliographic`
+Piotr M. Gorecki; R. Panneer Selvam · *Journal of Visualization* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s12650-014-0245-y) · [Evidence](https://api.crossref.org/works/10.1007%2Fs12650-014-0245-y)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/s12650-014-0245-y) · [DOI](https://doi.org/10.1007/s12650-014-0245-y) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs12650-014-0245-y)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-e153b38cfa14"></a>
+**2015 · WRF SIMULATION OF TORNADO DEVELOPMENT: A CASE STUDY IN TUZLA, ISTANBUL**
+
+Kübra Ağaç; Nilcan Akataş; Ali Deniz et al. (author metadata incomplete) · *Proceedings* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.18509/gbp.2015.22) · [Evidence](https://api.crossref.org/works/10.18509%2Fgbp.2015.22)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-a89442cd1ec6"></a>
-### 2014 · 416 3-D Numerical Simulation of Fire Tornado Model
+**2014 · 416 3-D Numerical Simulation of Fire Tornado Model**
 
-Yuki Sugimoto; Masahisa Shinoda · *The Proceedings of Autumn Conference of Tohoku Branch* · **conference** · `context` · `bibliographic`
+Yuki Sugimoto; Masahisa Shinoda · *The Proceedings of Autumn Conference of Tohoku Branch* · `conference` · `context` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1299/jsmetohoku.2014.50.89) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmetohoku.2014.50.89)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill. Related presentations by the same authors appear in the 2014 and 2015 Tohoku proceedings; their content overlap has not been established. They are distinct proceedings records, not demonstrated independent experiments.
-
-[Primary source](https://doi.org/10.1299/jsmetohoku.2014.50.89) · [DOI](https://doi.org/10.1299/jsmetohoku.2014.50.89) · [Evidence 2](https://api.crossref.org/works/10.1299%2Fjsmetohoku.2014.50.89)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-4684f1eeac72"></a>
-### 2014 · A Multiple-Vortex Tornado in Southeastern Brazil
+**2014 · A Multiple-Vortex Tornado in Southeastern Brazil**
 
-Ernani de Lima Nascimento; Gerhard Held; Ana Maria Gomes · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Ernani de Lima Nascimento; Gerhard Held; Ana Maria Gomes · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/mwr-d-13-00319.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00319.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/mwr-d-13-00319.1) · [DOI](https://doi.org/10.1175/mwr-d-13-00319.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00319.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-ce53789fbb39"></a>
+**2014 · An Analysis of the 7 July 2004 Rockwell Pass, California, Tornado: Highest-Elevation Tornado Documented in the United States**
+
+John P. Monteverdi; Roger Edwards; Gregory J. Stumpf · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00222.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00222.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ba136f298379"></a>
+**2014 · CHAPTER 6 PHYSICAL MODELING OF TORNADOS**
+
+Varaksin, Aleksey Yur'evich; Romash, M.E.; Kopeitsev, V.N. · *Tornado* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1615/978-1-56700-283-6.195) · [Evidence](https://api.crossref.org/works/10.1615%2F978-1-56700-283-6.195) · [Evidence](https://openalex.org/W4386526413)
+
+Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-72bafe1a1c1d"></a>
+**2014 · CHAPTER 7 A NEW METHOD FOR TORNADO CONTROL**
+
+Varaksin, Aleksey Yur'evich; Romash, M.E.; Kopeitsev, V.N. · *Tornado* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1615/978-1-56700-283-6.210) · [Evidence](https://api.crossref.org/works/10.1615%2F978-1-56700-283-6.210) · [Evidence](https://openalex.org/W4386500945)
+
+Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-de5eccabd277"></a>
-### 2014 · Eliminating the major tornado threat in Tornado Alley
+**2014 · Eliminating the major tornado threat in Tornado Alley**
 
-R. Tao · *International Journal of Modern Physics B* · **journal** · `direct` · `bibliographic`
+R. Tao · *International Journal of Modern Physics B* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1142/s0217979214501756) · [Evidence](https://api.crossref.org/works/10.1142%2Fs0217979214501756)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1142/s0217979214501756) · [DOI](https://doi.org/10.1142/s0217979214501756) · [Evidence 2](https://api.crossref.org/works/10.1142%2Fs0217979214501756)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-dec49d0d12b5"></a>
+**2014 · Entropic Balance Theory and Variational Field Lagrangian Formalism: Tornadogenesis**
+
+Yoshi K. Sasaki · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-13-0211.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0211.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-46f7fba30093"></a>
+**2014 · Factors contributing to tornadogenesis in landfalling Gulf of Mexico tropical cyclones**
+
+Cory L. Rhodes; Jason C. Senkbeil · *Meteorological Applications* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/met.1437) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.1437)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1623,39 +3974,108 @@ Separates environmental and storm-generated contributions to near-ground vortici
 - **Reading caution:** Vorticity-source conclusions depend on the simulated storm and trajectory analysis. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/jas-d-13-0123.1) · [DOI](https://doi.org/10.1175/jas-d-13-0123.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjas-d-13-0123.1)
+[DOI](https://doi.org/10.1175/jas-d-13-0123.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0123.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="buker2014"></a>
+**2014 · Localized vorticity enhancement through superhelical coherent structure in observed tornadic supercells**
+
+Marcus Büker; Luke Odell; Joshua Wurman; Karen Kosiba; James Marquis · *arXiv* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/1408.4366)
+
+arXiv metadata. Study design, results and code execution remain unverified. This version has not been verified as a journal article.
 
 ---
 
 <a id="ref-ca0ea0db560a"></a>
-### 2014 · Meteorological Overview of the Devastating 27 April 2011 Tornado Outbreak
+**2014 · Meteorological Overview of the Devastating 27 April 2011 Tornado Outbreak**
 
-Kevin R. Knupp; Todd A. Murphy; Timothy A. Coleman; Ryan A. Wade; Stephanie A. Mullins; Christopher J. Schultz; Elise V. Schultz; Lawrence Carey; Adam Sherrer; Eugene W. McCaul Jr.; Brian Carcione; Stephen Latimer; Andy Kula; Kevin Laws; Patrick T. Marsh; Kim Klockow · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+Kevin R. Knupp; Todd A. Murphy; Timothy A. Coleman; Ryan A. Wade; Stephanie A. Mullins; Christopher J. Schultz; Elise V. Schultz; Lawrence Carey; Adam Sherrer; Eugene W. McCaul Jr.; Brian Carcione; Stephen Latimer; Andy Kula; Kevin Laws; Patrick T. Marsh; Kim Klockow · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/bams-d-11-00229.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-11-00229.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/bams-d-11-00229.1) · [DOI](https://doi.org/10.1175/bams-d-11-00229.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fbams-d-11-00229.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-70404be7e935"></a>
+**2014 · Numerical modeling and analysis of the effect of complex Greek topography on tornadogenesis**
+
+I. T. Matsangouras; I. Pytharoulis; P. T. Nastos · *Natural Hazards and Earth System Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/nhess-14-1905-2014) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-14-1905-2014)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-125bbf403bd4"></a>
+**2014 · Numerical Pattern of 3D Tornado Rise with Account for Mirror Asymmetry**
+
+Alexander Yu. Gubar; Victor N. Nikolaevskiy · *Global Journal of Earth Science and Engineering* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15377/2409-5710.2014.01.01.1) · [Evidence](https://api.crossref.org/works/10.15377%2F2409-5710.2014.01.01.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5e7acf394348"></a>
+**2014 · On the Mesoscale Structure of Surface Wind and Pressure Fields near Tornadic and Nontornadic Cold Fronts**
+
+Matthew R. Clark; Douglas J. Parker · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-13-00395.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00395.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-70a8d7af0d8d"></a>
+**2014 · Reflectivity vortex hole in a tornadic supercell**
+
+Chauncy Schultz · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2014.0209) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2014.0209)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-a228854e52b8"></a>
-### 2014 · S0540203 Influence of moving tornado-like swirl flow on structures using numerical simulation
+**2014 · S0540203 Influence of moving tornado-like swirl flow on structures using numerical simulation**
 
-Mamoru WATANABE · *The Proceedings of Mechanical Engineering Congress, Japan* · **conference** · `direct` · `bibliographic`
+Mamoru WATANABE · *The Proceedings of Mechanical Engineering Congress, Japan* · `conference` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1299/jsmemecj.2014._s0540203-) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmemecj.2014._s0540203-)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1299/jsmemecj.2014._s0540203-) · [DOI](https://doi.org/10.1299/jsmemecj.2014._s0540203-) · [Evidence 2](https://api.crossref.org/works/10.1299%2Fjsmemecj.2014._s0540203-)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-d7b35dcfa681"></a>
+**2014 · Sensitivities of tornadogenesis to drop size distribution in a simulated subtropical supercell over eastern China**
+
+Kailin Zheng; Baojun Chen · *Advances in Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s00376-013-3143-7) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00376-013-3143-7)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5e4fb1947897"></a>
+**2014 · The 5 June 2012 central Montana tornado event**
+
+Ariel Cohen; Megan VanDenHeuvel; Gregory Carbin; David Bernhardt · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2014.0202) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2014.0202)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -1673,474 +4093,1483 @@ Separates the roles of low-level shear and cooling in idealized supercell-like f
 - **Reading caution:** Dry pseudostorm experiments isolate mechanisms rather than reproduce complete storms. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/jas-d-13-0159.1) · [DOI](https://doi.org/10.1175/jas-d-13-0159.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjas-d-13-0159.1)
+[DOI](https://doi.org/10.1175/jas-d-13-0159.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0159.1)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-644ce24ae828"></a>
-### 2014 · Tornado folk science in Alabama and Mississippi in the 27 April 2011 tornado outbreak
+**2014 · Tornado folk science in Alabama and Mississippi in the 27 April 2011 tornado outbreak**
 
-Kimberly E. Klockow; Randy A. Peppler; Renee A. McPherson · *GeoJournal* · **journal** · `direct` · `bibliographic`
+Kimberly E. Klockow; Randy A. Peppler; Renee A. McPherson · *GeoJournal* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s10708-013-9518-6) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10708-013-9518-6)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/s10708-013-9518-6) · [DOI](https://doi.org/10.1007/s10708-013-9518-6) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs10708-013-9518-6)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-e6d52178de0b"></a>
+**2014 · Tornadoes and the Global Anisotropy of the Physical Space**
+
+Yuriy Alexeevich Baurov; Igor Fedorovich Malov; Francesco Meneguzzo · *American Journal of Modern Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.11648/j.ajmp.20140302.19) · [Evidence](https://api.crossref.org/works/10.11648%2Fj.ajmp.20140302.19)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-daf6ac5d6966"></a>
+**2014 · Tornadogenesis in a High-Resolution Simulation of the 8 May 2003 Oklahoma City Supercell**
+
+Alexander D. Schenkman; Ming Xue; Ming Hu · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-13-073.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-073.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fb426e34e056"></a>
+**2014 · VORTEX2 Observations of a Low-Level Mesocyclone with Multiple Internal Rear-Flank Downdraft Momentum Surges in the 18 May 2010 Dumas, Texas, Supercell**
+
+Patrick S. Skinner; Christopher C. Weiss; Michael M. French; Howard B. Bluestein; Paul M. Markowski; Yvette P. Richardson · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-13-00240.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00240.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-36eb29865186"></a>
+**2014 · Vorticity Evolution Leading to Tornadogenesis and Tornadogenesis Failure in Simulated Supercells**
+
+Jason Naylor; Matthew S. Gilmore · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-13-0219.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0219.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-81abdcd6fda2"></a>
+**2014 · Wind Field of a Nonmesocyclone Anticyclonic Tornado Crossing the Hong Kong International Airport**
+
+Karen A. Kosiba; Paul Robinson; P. W. Chan; Joshua Wurman · *Advances in Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1155/2014/597378) · [Evidence](https://api.crossref.org/works/10.1155%2F2014%2F597378)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4c2c0e251e84"></a>
+**2014 · 东北冷涡背景下一次龙卷过程的观测分析**
+
+王宁; 王婷婷; 张硕; 慕秀香; 杨秀峰 · *应用气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/yyqxxb/html/20140409.htm)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-891381c3f06c"></a>
+**2013 · An Australian pyro-tornadogenesis event**
+
+Richard H. D. McRae; Jason J. Sharples; Stephen R. Wilkes; Alan Walker · *Natural Hazards* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s11069-012-0443-7) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-012-0443-7)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4f101506018e"></a>
+**2013 · Analysis of the 18 July 2005 Tornadic Supercell over the Lake Geneva Region**
+
+Lionel Peyraud · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-13-00022.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00022.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-c1f8b4344663"></a>
-### 2013 · Behavior of Flying Debris in Tornado-like Flow
+**2013 · Behavior of Flying Debris in Tornado-like Flow**
 
-Minoru NODA; Kazuhito MASAI; Megumi NINOMIYA; Fumiaki NAGAO · *Journal of Wind Engineering* · **journal** · `direct` · `bibliographic`
+Minoru NODA; Kazuhito MASAI; Megumi NINOMIYA; Fumiaki NAGAO · *Journal of Wind Engineering* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.5359/jwe.38.63) · [Evidence](https://api.crossref.org/works/10.5359%2Fjwe.38.63)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.5359/jwe.38.63) · [DOI](https://doi.org/10.5359/jwe.38.63) · [Evidence 2](https://api.crossref.org/works/10.5359%2Fjwe.38.63)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-55c9ee740d22"></a>
-### 2013 · Dual-Objective-Based Tornado Design Philosophy
+**2013 · Dual-Objective-Based Tornado Design Philosophy**
 
-John W. van de Lindt; Shiling Pei; Thang Dao; Andrew Graettinger; David O. Prevatt; Rakesh Gupta; William Coulbourne · *Journal of Structural Engineering* · **journal** · `direct` · `bibliographic`
+John W. van de Lindt; Shiling Pei; Thang Dao; Andrew Graettinger; David O. Prevatt; Rakesh Gupta; William Coulbourne · *Journal of Structural Engineering* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1061/%28asce%29st.1943-541x.0000622) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29st.1943-541x.0000622)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1061/%28asce%29st.1943-541x.0000622) · [DOI](https://doi.org/10.1061/%28asce%29st.1943-541x.0000622) · [Evidence 2](https://api.crossref.org/works/10.1061%2F%28asce%29st.1943-541x.0000622)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-13f05ee7d05a"></a>
-### 2013 · Genesis of the Goshen County, Wyoming, Tornado on 5 June 2009 during VORTEX2
+**2013 · Genesis of the Goshen County, Wyoming, Tornado on 5 June 2009 during VORTEX2**
 
-Karen Kosiba; Joshua Wurman; Yvette Richardson; Paul Markowski; Paul Robinson; James Marquis · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Karen Kosiba; Joshua Wurman; Yvette Richardson; Paul Markowski; Paul Robinson; James Marquis · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/mwr-d-12-00056.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-12-00056.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/mwr-d-12-00056.1) · [DOI](https://doi.org/10.1175/mwr-d-12-00056.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fmwr-d-12-00056.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2cc7001b61f7"></a>
+**2013 · KILLER TORNADOES DURING HIGH TIDE PERIOD**
+
+VINOD KUMAR; D.S. KAMBLE; K.S. HOSALIKAR; V.K. RAJEEV; N.I. PAREEKH; N. KHANUM · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v64i2.696) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v64i2.696)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-721251f6f6e1"></a>
-### 2013 · Landspout across Novi Beograd, 24 may 2012: Synoptic analysis
+**2013 · Landspout across Novi Beograd, 24 may 2012: Synoptic analysis**
 
-Jovan Mihajlovic; Vladan Ducic; Dragan Buric; Rade Ivanovic; Dusan Ristic · *Glasnik Srpskog geografskog drustva* · **journal** · `direct` · `bibliographic`
+Jovan Mihajlovic; Vladan Ducic; Dragan Buric; Rade Ivanovic; Dusan Ristic · *Glasnik Srpskog geografskog drustva* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.2298/gsgd1302055m) · [Evidence](https://api.crossref.org/works/10.2298%2Fgsgd1302055m)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.2298/gsgd1302055m) · [DOI](https://doi.org/10.2298/gsgd1302055m) · [Evidence 2](https://api.crossref.org/works/10.2298%2Fgsgd1302055m)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-50df147ed391"></a>
+**2013 · Leveraging the Power of Relationships: A Case Analysis of the City of Tuscaloosa and the American Red Cross' Response to the April 27, 2011 Tornado**
+
+McBride, Scott · *University of North Carolina at Chapel Hill* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://cdr.lib.unc.edu/concern/dissertations/4q77fs05n?locale=en) · [DOI](https://doi.org/10.17615/hvxr-tm74) · [Evidence](https://api.datacite.org/dois/10.17615/hvxr-tm74)
+
+DataCite metadata. Study design, results and code execution remain unverified. The degree and defense date should be checked in the institutional record.
+
+---
+
+<a id="ref-ce0718fc6391"></a>
+**2013 · Mesocyclone Evolution and Differences between Isolated and Embedded Supercells**
+
+Xiuguang Diao; Qian Shi; Houfu Zhou · *Atmospheric and Climate Sciences* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.4236/acs.2013.33a001) · [Evidence](https://api.crossref.org/works/10.4236%2Facs.2013.33a001)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7c9e066a9461"></a>
+**2013 · Meteorological Situation near the Time of the Tornadogenesis and Characteristics of Tornadoes and their Parent Storms**
+
+科研費（特別研究促進費） 気象グループ · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5359/jawe.38.5) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.38.5) · [Evidence](https://openalex.org/W4248158702)
+
+Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7045d5703cf6"></a>
+**2013 · Microwave Radiometric Observation of a Waterspout Over Coastal Arabian Sea**
+
+C. Suresh Raju; R. Renju; T. Antony; N. Mathew; K. Krishna Moorthy · *IEEE Geoscience and Remote Sensing Letters* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/lgrs.2012.2229960) · [Evidence](https://api.crossref.org/works/10.1109%2Flgrs.2012.2229960)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-eb1bf51c1575"></a>
+**2013 · Numerical Investigation of the Role of Topography in Tornado Events in Greece**
+
+I. T. Matsangouras; I. Pytharoulis; P. T. Nastos · *Springer Atmospheric Sciences* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-642-29172-2_30) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-642-29172-2_30)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-d61e9b90cd95"></a>
-### 2013 · Spin-up of a magnetically driven tornado-like vortex
+**2013 · Spin-up of a magnetically driven tornado-like vortex**
 
-Tobias Vogt; Ilmārs Grants; Sven Eckert; Gunter Gerbeth · *Journal of Fluid Mechanics* · **journal** · `context` · `bibliographic`
+Tobias Vogt; Ilmārs Grants; Sven Eckert; Gunter Gerbeth · *Journal of Fluid Mechanics* · `journal` · `context` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1017/jfm.2013.552) · [Evidence](https://api.crossref.org/works/10.1017%2Fjfm.2013.552)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill.
 
-[Primary source](https://doi.org/10.1017/jfm.2013.552) · [DOI](https://doi.org/10.1017/jfm.2013.552) · [Evidence 2](https://api.crossref.org/works/10.1017%2Fjfm.2013.552)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-9c58e6c58eb9"></a>
+**2013 · The Fluid Dynamics of Tornadoes**
+
+Richard Rotunno · *Annual Review of Fluid Mechanics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1146/annurev-fluid-011212-140639) · [Evidence](https://api.crossref.org/works/10.1146%2Fannurev-fluid-011212-140639)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-e68ebbdb3883"></a>
-### 2013 · The Three-Dimensional Structure and Evolution of a Tornado Boundary Layer
+**2013 · The Three-Dimensional Structure and Evolution of a Tornado Boundary Layer**
 
-Karen A. Kosiba; Joshua Wurman · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Karen A. Kosiba; Joshua Wurman · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/waf-d-13-00070.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00070.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/waf-d-13-00070.1) · [DOI](https://doi.org/10.1175/waf-d-13-00070.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00070.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6c8542359868"></a>
+**2013 · The tornado over Khanty-Mansiysk: An exception or a symptom?**
+
+M. V. Kurgansky; A. V. Chernokulsky; I. I. Mokhov · *Russian Meteorology and Hydrology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3103/s1068373913080049) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373913080049)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-06712a5dd89e"></a>
+**2012 · A damaging microburst and tornado near York on 3 August 2011**
+
+David Smart; Matthew Clark; Louise Hill; Tim Prosser · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.1925) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.1925)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-ee9930c24cfc"></a>
-### 2012 · After the Storm: Personal Experiences Following an EF4 Tornado
+**2012 · After the Storm: Personal Experiences Following an EF4 Tornado**
 
-Olivia W. May; Amy B. Bigham · *Journal of Pediatric Nursing* · **journal** · `direct` · `bibliographic`
+Olivia W. May; Amy B. Bigham · *Journal of Pediatric Nursing* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.pedn.2012.02.008) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.pedn.2012.02.008)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.pedn.2012.02.008) · [DOI](https://doi.org/10.1016/j.pedn.2012.02.008) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.pedn.2012.02.008)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-f6dca65763a8"></a>
+**2012 · Comparing Aerosol and Low-Level Moisture Influences on Supercell Tornadogenesis: Three-Dimensional Idealized Simulations**
+
+David G. Lerach; William R. Cotton · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-11-043.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-11-043.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0ff6aa0b75f3"></a>
+**2012 · Impact of the May 2011 Tornado on Joplin's Sewer System**
+
+Dan Johnson; Ray Greek · *Proceedings of the Water Environment Federation* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2175/193864712811699799) · [Evidence](https://api.crossref.org/works/10.2175%2F193864712811699799)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-173d6d217fa0"></a>
-### 2012 · Large eddy simulations of translation and surface roughness effects on tornado-like vortices
+**2012 · Large eddy simulations of translation and surface roughness effects on tornado-like vortices**
 
-Diwakar Natarajan; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Diwakar Natarajan; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2012.05.004) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2012.05.004)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2012.05.004) · [DOI](https://doi.org/10.1016/j.jweia.2012.05.004) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2012.05.004)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-face2b20b946"></a>
+**2012 · Numerical Simulation of a Tornado Generating Supercell**
+
+Fred Proctor; Nashat Ahmad; Fanny Limon Duparcmeur · *50th AIAA Aerospace Sciences Meeting including the New Horizons Forum and Aerospace Exposition* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2514/6.2012-557) · [Evidence](https://api.crossref.org/works/10.2514%2F6.2012-557)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="bystrai2012"></a>
+**2012 · Self-organization in the tornado: the new approach in the tornado description**
+
+G. P. Bystrai; I. A Lykov · *arXiv* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/1204.6158)
+
+arXiv metadata. Study design, results and code execution remain unverified. This version has not been verified as a journal article.
+
+---
+
+<a id="ref-c3aeee833973"></a>
+**2012 · Simulation of tornado over Orissa (India) on March 31, 2009, using WRF–NMM model**
+
+A. J. Litta; U. C. Mohanty; S. Kiran Prasad; M. Mohapatra; Ajit Tyagi; S. C. Sahu · *Natural Hazards* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s11069-011-9979-1) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-011-9979-1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7315945eaef0"></a>
+**2012 · The 16 April 2011 EF3 Tornado in Greene County, Eastern North Carolina**
+
+Thomas M. Rickenbach · *Southeastern Geographer* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1353/sgo.2012.0014) · [Evidence](https://api.crossref.org/works/10.1353%2Fsgo.2012.0014)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f72e5e5159e6"></a>
+**2012 · The 2011 Tornadoes and the Future of Tornado Research**
+
+Kevin M. Simmons; Daniel Sutter · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-11-00126.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-11-00126.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bef13e1f0ba2"></a>
+**2012 · The Bowdle, South Dakota, Cyclic Tornadic Supercell of 22 May 2010: Surface Analysis of Rear-Flank Downdraft Evolution and Multiple Internal Surges**
+
+Bruce D. Lee; Catherine A. Finley; Christopher D. Karstens · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-11-00351.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-11-00351.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b6ce85f4b4e2"></a>
+**2012 · The Roehampton tornado – another mid‐October storm**
+
+Julian Mayes; Alan Heasman · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.1955) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.1955)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c719e8233761"></a>
+**2012 · The tornadoes of spring 2011 in the USA: an historical perspective**
+
+Charles A. Doswell III; Gregory W. Carbin; Harold E. Brooks · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.1902) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.1902)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-cb348a3ecd05"></a>
-### 2012 · Tornado Vulnerability in Texas
+**2012 · Tornado Vulnerability in Texas**
 
-Richard W. Dixon; Todd W. Moore · *Weather, Climate, and Society* · **journal** · `direct` · `bibliographic`
+Richard W. Dixon; Todd W. Moore · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/wcas-d-11-00004.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-11-00004.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/wcas-d-11-00004.1) · [DOI](https://doi.org/10.1175/wcas-d-11-00004.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwcas-d-11-00004.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-8d423febc97a"></a>
-### 2012 · Tornado-Borne Debris
+**2012 · Tornado-Borne Debris**
 
-Takashi MARUYAMA; Minoru NODA · *Wind Engineers, JAWE* · **journal** · `direct` · `bibliographic`
+Takashi MARUYAMA; Minoru NODA · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.5359/jawe.37.124) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.37.124)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.5359/jawe.37.124) · [DOI](https://doi.org/10.5359/jawe.37.124) · [Evidence 2](https://api.crossref.org/works/10.5359%2Fjawe.37.124)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-9d6e8d98ad32"></a>
+**2012 · Tornadogenesis in a Simulated Mesovortex within a Mesoscale Convective System**
+
+Alexander D. Schenkman; Ming Xue; Alan Shapiro · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-12-038.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-12-038.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a18ea5a62219"></a>
+**2012 · Uncertainties in Trajectory Calculations within Near-Surface Mesocyclones of Simulated Supercells**
+
+Johannes M. L. Dahl; Matthew D. Parker; Louis J. Wicker · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00131.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-12-00131.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-90179389ed8e"></a>
+**2012 · 区域暴雨过程中两次龙卷风事件分析**
+
+张一平; 俞小鼎; 吴蓁; 梁俊平; 吕林宜 · *气象学报* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/qxxb_cn/html/20120505.htm) · [DOI](https://doi.org/10.11676/qxxb2012.081)
+
+publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ee985562e7b2"></a>
+**2011 · Albany Tornado, Tuesday 03 May 2011**
+
+Kreft; Crouch et al. (author metadata incomplete) · *Weather and Climate* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2307/26169718) · [Evidence](https://api.crossref.org/works/10.2307%2F26169718)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9100d4f73733"></a>
+**2011 · Condensational theory of stationary tornadoes**
+
+A.M. Makarieva; V.G. Gorshkov; A.V. Nefiodov · *Physics Letters A* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.physleta.2011.04.023) · [arXiv](https://arxiv.org/abs/1208.2580) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.physleta.2011.04.023)
+
+Crossref metadata. Study design, results and code execution remain unverified. The arXiv version was posted in 2012, after journal publication.
+
+---
+
+<a id="ref-480d05dfc517"></a>
+**2011 · Introduction of an atmospheric moment combining Eulerian and Lagrangian aspects of vortices: Application to tornadoes**
+
+Lisa Schielicke; Peter Névir · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2010.08.027) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.08.027)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f35ec429661a"></a>
+**2011 · l tornado che colpì la laguna di Venezia I ' l l Settembre 1970 Qualche considerazione intorno alla teoria elettrica dei tornado**
+
+R. JANESELLI · *Annals of Geophysics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4401/ag-5112) · [Evidence](https://api.crossref.org/works/10.4401%2Fag-5112)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7ecb15654f11"></a>
+**2011 · Mathematical modeling of tornadoes and squall storms**
+
+Sergey A. Arsen’yev · *Geoscience Frontiers* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.gsf.2011.03.007) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.gsf.2011.03.007)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-fbab94fc221d"></a>
-### 2011 · Mesocyclone Evolution Associated with Varying Shear Profiles during the 24 June 2003 Tornado Outbreak
+**2011 · Mesocyclone Evolution Associated with Varying Shear Profiles during the 24 June 2003 Tornado Outbreak**
 
-Philip N. Schumacher; Joshua M. Boustead · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Philip N. Schumacher; Joshua M. Boustead · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/waf-d-10-05021.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-10-05021.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/waf-d-10-05021.1) · [DOI](https://doi.org/10.1175/waf-d-10-05021.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fwaf-d-10-05021.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-b47f8e7de9cd"></a>
-### 2011 · Numerical study on flow fields of tornado-like vortices using the LES turbulence model
+**2011 · Numerical study on flow fields of tornado-like vortices using the LES turbulence model**
 
-Takeshi Ishihara; Sho Oh; Yoshiteru Tokuyama · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Takeshi Ishihara; Sho Oh; Yoshiteru Tokuyama · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2011.01.014) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2011.01.014)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/j.jweia.2011.01.014) · [DOI](https://doi.org/10.1016/j.jweia.2011.01.014) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2011.01.014)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-501d7de9f575"></a>
-### 2011 · Simulation of flying debris using a numerically generated tornado-like vortex
+**2011 · Simulation of flying debris using a numerically generated tornado-like vortex**
 
-Takashi Maruyama · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Takashi Maruyama · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2011.01.016) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2011.01.016)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2011.01.016) · [DOI](https://doi.org/10.1016/j.jweia.2011.01.016) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2011.01.016)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-4987ebe374eb"></a>
+**2011 · Simulation of Tornadoes over India Using WRF-NMM Model**
+
+A. J. Litta; U. C. Mohanty; S. C. Bhan; M. Mohapatra · *Challenges and Opportunities in Agrometeorology* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-642-19360-6_12) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-642-19360-6_12)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dd2938069abf"></a>
+**2011 · Synoptic-mesoscale analysis and numerical modeling of a tornado event on 12 February 2010 in northern Greece**
+
+I. T. Matsangouras; P. T. Nastos; I. Pytharoulis · *Advances in Science and Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/asr-6-187-2011) · [Evidence](https://api.crossref.org/works/10.5194%2Fasr-6-187-2011)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f6de0a1f266e"></a>
+**2011 · The development of tornadic storms on the cold side of a front favoured by local enhancement of moisture and CAPE**
+
+P. Groenemeijer; U. Corsmeier; Ch. Kottmeier · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2010.10.028) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.10.028)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-826b20211e3a"></a>
+**2011 · Tornadoes and waterspouts in Catalonia (1950–2009)**
+
+M. Gayà; M.-C. Llasat; J. Arús · *Natural Hazards and Earth System Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/nhess-11-1875-2011) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-11-1875-2011)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-f3ee90b2b499"></a>
-### 2011 · Vorticity budget of a tornado-like vortex
+**2011 · Vorticity budget of a tornado-like vortex**
 
-Koji Sassa; Saki Takemura · *Journal of Physics: Conference Series* · **conference** · `direct` · `bibliographic`
+Koji Sassa; Saki Takemura · *Journal of Physics: Conference Series* · `conference` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1088/1742-6596/318/6/062020) · [Evidence](https://api.crossref.org/works/10.1088%2F1742-6596%2F318%2F6%2F062020)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1088/1742-6596/318/6/062020) · [DOI](https://doi.org/10.1088/1742-6596/318/6/062020) · [Evidence 2](https://api.crossref.org/works/10.1088%2F1742-6596%2F318%2F6%2F062020)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-68dca14254dc"></a>
+**2011 · Why do tornados and hailstorms rest on weekends?**
+
+Daniel Rosenfeld; Thomas L. Bell · *Journal of Geophysical Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2011jd016214) · [Evidence](https://api.crossref.org/works/10.1029%2F2011jd016214)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a4d8464afb16"></a>
+**2010 · A Numerical Investigation of a Supercell Tornado: Genesis and Vorticity Budget**
+
+Akira T. NODA; Hiroshi NIINO · *Journal of the Meteorological Society of Japan. Ser. II* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/jmsj.2010-203) · [Evidence](https://api.crossref.org/works/10.2151%2Fjmsj.2010-203)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-efcee5268c0a"></a>
+**2010 · A PROPOSAL OF TORNADO DETECTION METHOD USING WIND SENSING ON MOBILE PLATFORM**
+
+Masato ABE; Yozo FUJINO · *Doboku Gakkai Ronbunshuu A* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2208/jsceja.66.637) · [Evidence](https://api.crossref.org/works/10.2208%2Fjsceja.66.637)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-51b4334946fc"></a>
+**2010 · Comparison of Evaporation and Cold Pool Development between Single-Moment and Multimoment Bulk Microphysics Schemes in Idealized Simulations of Tornadic Thunderstorms**
+
+Daniel T. Dawson II; Ming Xue; Jason A. Milbrandt; M. K. Yau · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2009mwr2956.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2009mwr2956.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-7e36351a42e7"></a>
-### 2010 · Decision Making by Austin, Texas, Residents in Hypothetical Tornado Scenarios
+**2010 · Decision Making by Austin, Texas, Residents in Hypothetical Tornado Scenarios**
 
-David M. Schultz; Eve C. Gruntfest; Mary H. Hayden; Charles C. Benight; Sheldon Drobot; Lindsey R. Barnes · *Weather, Climate, and Society* · **journal** · `direct` · `bibliographic`
+David M. Schultz; Eve C. Gruntfest; Mary H. Hayden; Charles C. Benight; Sheldon Drobot; Lindsey R. Barnes · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/2010wcas1067.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2010wcas1067.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/2010wcas1067.1) · [DOI](https://doi.org/10.1175/2010wcas1067.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2F2010wcas1067.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-328925bd48b3"></a>
-### 2010 · Experimental investigation of tornado-like vortex dynamics with swirl ratio: The mean and turbulent flow fields
+**2010 · Experimental investigation of tornado-like vortex dynamics with swirl ratio: The mean and turbulent flow fields**
 
-Pooyan Hashemi Tari; Roi Gurka; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Pooyan Hashemi Tari; Roi Gurka; Horia Hangan · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2010.10.001) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2010.10.001)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2010.10.001) · [DOI](https://doi.org/10.1016/j.jweia.2010.10.001) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2010.10.001)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2ce46cf7764b"></a>
+**2010 · Nonlinear vortex dynamics in open nonequilibrium systems with bulk mass loss and a generation mechanism for tornadoes and typhoons**
+
+É. A. Pashitskii · *Journal of Experimental and Theoretical Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s1063776110060129) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1063776110060129)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-7511ad15b9a0"></a>
-### 2010 · Numerical simulation of a tornado over Ludhiana (India) using WRF‐NMM model
+**2010 · Numerical simulation of a tornado over Ludhiana (India) using WRF‐NMM model**
 
-A. J. Litta; U. C. Mohanty; S. C. Bhan · *Meteorological Applications* · **journal** · `direct` · `bibliographic`
+A. J. Litta; U. C. Mohanty; S. C. Bhan · *Meteorological Applications* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/met.162) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.162)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1002/met.162) · [DOI](https://doi.org/10.1002/met.162) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fmet.162)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-52d31808f251"></a>
+**2010 · Shear Features Matching Approach and Its Application to Rapid Positioning of Mesocyclone**
+
+Yunhong Pan; Zhifang Wu; Yun Zhang; Zhong Ling · *2010 International Conference on Intelligent Computing and Cognitive Informatics* · `conference` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/icicci.2010.72) · [Evidence](https://api.crossref.org/works/10.1109%2Ficicci.2010.72)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-86f6133bb5c8"></a>
+**2010 · The 27 July 2002 tornado event in Athens, Greece**
+
+J. T. Matsangouras; P. T. Nastos · *Advances in Science and Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/asr-4-9-2010) · [Evidence](https://api.crossref.org/works/10.5194%2Fasr-4-9-2010)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7803d40696eb"></a>
+**2010 · The possibilities of visualization in the case of simulation of air tornados**
+
+A. Yu. Varaksin; M. E. Romash; V. N. Kopeitsev · *High Temperature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s0018151x10040176) · [Evidence](https://api.crossref.org/works/10.1134%2Fs0018151x10040176)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-92f11c73331c"></a>
+**2010 · Tornado-type stationary vortex with nonlinear term due to moisture transport**
+
+P. B. Rutkevich; P. P. Rutkevych · *Advances in Science and Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/asr-4-77-2010) · [Evidence](https://api.crossref.org/works/10.5194%2Fasr-4-77-2010)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-63bb70e83d65"></a>
+**2010 · Wellposedness of the tornado-hurricane equations**
+
+Jürgen Saal · *Discrete and Continuous Dynamical Systems* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3934/dcds.2010.26.649) · [Evidence](https://api.crossref.org/works/10.3934%2Fdcds.2010.26.649)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ee7f09c38f74"></a>
+**2009 · A TORNADO WITH ANTICYCLONIC ROTATION AT CLOONCAN, CO. MAYO**
+
+John G. Tyrrell · *Biology and Environment: Proceedings of the Royal Irish Academy* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1353/bae.2009.0012) · [Evidence](https://api.crossref.org/works/10.1353%2Fbae.2009.0012)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-326fb7dced78"></a>
+**2009 · Analysis of a Strong Tornado in the Outer-Region of the Super Typhoon "Sepat" in 2007**
+
+Zheng Feng; Chen Lian-shou; Zhong Jian-feng · *2009 WRI World Congress on Computer Science and Information Engineering* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/csie.2009.407) · [Evidence](https://api.crossref.org/works/10.1109%2Fcsie.2009.407)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a39d90567c2d"></a>
+**2009 · Condensation-induced kinematics and dynamics of cyclones, hurricanes and tornadoes**
+
+A.M. Makarieva; V.G. Gorshkov · *Physics Letters A* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.physleta.2009.09.023) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.physleta.2009.09.023)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-c6025301f246"></a>
-### 2009 · Numerical simulation of tornado-like vortices around complex geometries
+**2009 · Numerical simulation of tornado-like vortices around complex geometries**
 
-Frederique Drullion · *International Journal of Computer Mathematics* · **journal** · `direct` · `bibliographic`
+Frederique Drullion · *International Journal of Computer Mathematics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00207160903023532) · [Evidence](https://api.crossref.org/works/10.1080%2F00207160903023532)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00207160903023532) · [DOI](https://doi.org/10.1080/00207160903023532) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00207160903023532)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-334fcaa4db41"></a>
+**2009 · Numerical Simulation of Tornadogenesis in an Outer-Rainband Minisupercell of Typhoon Shanshan on 17 September 2006**
+
+Wataru Mashiko; Hiroshi Niino; Teruyuki Kato · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2009mwr2959.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2009mwr2959.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5359324120f9"></a>
+**2009 · Prognosis of Central-Eastern Mediterranean waterspouts**
+
+Alexander G. Keul; Michalis V. Sioutas; Wade Szilagyi · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2008.10.028) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.10.028)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d2922478b8b9"></a>
+**2009 · Severe convective storms initiated by intense wildfires: Numerical simulations of pyro‐convection and pyro‐tornadogenesis**
+
+Philip Cunningham; Michael J. Reeder · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2009gl039262) · [Evidence](https://api.crossref.org/works/10.1029%2F2009gl039262)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-c0223aedc6a2"></a>
-### 2009 · Severe thunderstorm and tornado warnings in Europe
+**2009 · Severe thunderstorm and tornado warnings in Europe**
 
-Jenni Rauhala; David M. Schultz · *Atmospheric Research* · **journal** · `direct` · `bibliographic`
+Jenni Rauhala; David M. Schultz · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.atmosres.2008.09.026) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.09.026)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.atmosres.2008.09.026) · [DOI](https://doi.org/10.1016/j.atmosres.2008.09.026) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.09.026)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-bc86f1606164"></a>
+**2009 · The Formation and Early Evolution of the Greensburg, Kansas, Tornadic Supercell on 4 May 2007**
+
+Howard B. Bluestein · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2009waf2222206.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2009waf2222206.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-bfed66755d6b"></a>
-### 2009 · The Proposed 1883 Holden Tornado Warning System
+**2009 · The Proposed 1883 Holden Tornado Warning System**
 
-Timothy A. Coleman; Kevin J. Pence · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+Timothy A. Coleman; Kevin J. Pence · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/2009bams2886.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2009bams2886.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/2009bams2886.1) · [DOI](https://doi.org/10.1175/2009bams2886.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2F2009bams2886.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-24b9660eff50"></a>
+**2009 · Thunderstorms and Tornadoes**
+
+Jack Williams · *The AMS Weather Book: The Ultimate Guide to America’s Weather* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-1-935704-55-3_8) · [Evidence](https://api.crossref.org/works/10.1007%2F978-1-935704-55-3_8)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b1ac7cac8372"></a>
+**2009 · Tornado funnel-shaped cloud as convection in a cloudy layer**
+
+M. V. Zavolgenskiy; P. B. Rutkevich · *Advances in Science and Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/asr-3-17-2009) · [Evidence](https://api.crossref.org/works/10.5194%2Fasr-3-17-2009)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a5a34ea7eac2"></a>
+**2009 · Twister! Employment responses to the 3 May 1999 Oklahoma City tornado**
+
+Bradley T. Ewing; Jamie B. Kruse; Mark A. Thompson · *Applied Economics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00036840601007468) · [Evidence](https://api.crossref.org/works/10.1080%2F00036840601007468)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2269dc7a58fe"></a>
+**2009 · Waterspout near Indjija: The analysis of the case from 6th June 2008**
+
+Milan Radovanovic · *Glasnik Srpskog geografskog drustva* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2298/gsgd0904295r) · [Evidence](https://api.crossref.org/works/10.2298%2Fgsgd0904295r)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a09acb1e39d3"></a>
+**2008 · An electric force facilitator in descending vortex tornadogenesis**
+
+Forest S. Patton; Gregory D. Bothun; Sharon L. Sessions · *Journal of Geophysical Research: Atmospheres* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2007jd009027) · [Evidence](https://api.crossref.org/works/10.1029%2F2007jd009027)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-474ef7de22bf"></a>
+**2008 · Can a Descending Rain Curtain in a Supercell Instigate Tornadogenesis Barotropically?**
+
+Robert Davies-Jones · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2007jas2516.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2007jas2516.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-76d74e0cfb4f"></a>
-### 2008 · CFD simulations of the flow field of a laboratory-simulated tornado for parameter sensitivity studies and comparison with field measurements
+**2008 · CFD simulations of the flow field of a laboratory-simulated tornado for parameter sensitivity studies and comparison with field measurements**
 
-Le Kuai; Fred L. Jr. Haan; William A. Jr. Gallus; Partha P. Sarkar · *Wind and Structures* · **journal** · `direct` · `bibliographic`
+Le Kuai; Fred L. Jr. Haan; William A. Jr. Gallus; Partha P. Sarkar · *Wind and Structures* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.12989/was.2008.11.2.075) · [Evidence](https://api.crossref.org/works/10.12989%2Fwas.2008.11.2.075)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.12989/was.2008.11.2.075) · [DOI](https://doi.org/10.12989/was.2008.11.2.075) · [Evidence 2](https://api.crossref.org/works/10.12989%2Fwas.2008.11.2.075)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-f49f60bbd2ab"></a>
+**2008 · CONDICIONANTES FÍSICOS E IMPACTOS DOS TORNADOS DO FINAL DE MARÇO DE 2006 NO INTERIOR PAULISTA**
+
+Luci Hidalgo Nunes; Daniel Henrique Candido · *GEOUSP: Espaço e Tempo (Online)* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.11606/issn.2179-0892.geousp.2008.74083) · [Evidence](https://api.crossref.org/works/10.11606%2Fissn.2179-0892.geousp.2008.74083)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-ea36d6dfda12"></a>
-### 2008 · Cross Sectional Particle Concentration of Laboratory Model Tornado
+**2008 · Cross Sectional Particle Concentration of Laboratory Model Tornado**
 
-Takahiro YOSHIMOTO · *Journal of the Visualization Society of Japan* · **journal** · `direct` · `bibliographic`
+Takahiro YOSHIMOTO · *Journal of the Visualization Society of Japan* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3154/jvs.28.413) · [Evidence](https://api.crossref.org/works/10.3154%2Fjvs.28.413)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.3154/jvs.28.413) · [DOI](https://doi.org/10.3154/jvs.28.413) · [Evidence 2](https://api.crossref.org/works/10.3154%2Fjvs.28.413)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-4199f791f1a5"></a>
-### 2008 · Effects of Finescale Debris on Near-Surface Tornado Dynamics
+**2008 · Effects of Finescale Debris on Near-Surface Tornado Dynamics**
 
-D. C. Lewellen; Baiyun Gong; W. S. Lewellen · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+D. C. Lewellen; Baiyun Gong; W. S. Lewellen · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/2008jas2686.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2008jas2686.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/2008jas2686.1) · [DOI](https://doi.org/10.1175/2008jas2686.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2F2008jas2686.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-60cabbea6c0b"></a>
+**2008 · Effects of microphysical drop size distribution on tornadogenesis in supercell thunderstorms**
+
+Nathan Snook; Ming Xue · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2008gl035866) · [Evidence](https://api.crossref.org/works/10.1029%2F2008gl035866)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f102fb3822b0"></a>
+**2008 · Idealized simulations of aerosol influences on tornadogenesis**
+
+David G. Lerach; Brian J. Gaudet; William R. Cotton · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2008gl035617) · [Evidence](https://api.crossref.org/works/10.1029%2F2008gl035617)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-257d7db21601"></a>
-### 2008 · On calculation of wind speed in tornado
+**2008 · On calculation of wind speed in tornado**
 
-E. P. Veselov · *Russian Meteorology and Hydrology* · **journal** · `direct` · `bibliographic`
+E. P. Veselov · *Russian Meteorology and Hydrology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3103/s1068373908020052) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373908020052)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.3103/s1068373908020052) · [DOI](https://doi.org/10.3103/s1068373908020052) · [Evidence 2](https://api.crossref.org/works/10.3103%2Fs1068373908020052)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-b6ebbd159427"></a>
-### 2008 · Physical simulation of a single-celled tornado-like vortex, Part A: Flow field characterization
+**2008 · Physical simulation of a single-celled tornado-like vortex, Part A: Flow field characterization**
 
-Amit R. Mishra; Darryl L. James; Chris. W. Letchford · *Journal of Wind Engineering and Industrial Aerodynamics* · **journal** · `direct` · `bibliographic`
+Amit R. Mishra; Darryl L. James; Chris. W. Letchford · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/j.jweia.2008.02.063) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2008.02.063)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1016/j.jweia.2008.02.063) · [DOI](https://doi.org/10.1016/j.jweia.2008.02.063) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fj.jweia.2008.02.063)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-316e5583f3b4"></a>
+**2008 · Structure of a Waterspout Occurred over Tokyo Bay on May 31, 2007**
+
+Yuya Sugawara; Fumiaki Kobayashi · *SOLA* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/sola.2008-001) · [Evidence](https://api.crossref.org/works/10.2151%2Fsola.2008-001)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-befcda5e1263"></a>
+**2008 · Supercells and mesocyclones in outer rainbands of Hurricane Katrina (2005)**
+
+Wen‐Chau Lee; Michael M. Bell; Keith E. Goodman Jr. · *Geophysical Research Letters* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2008gl034724) · [Evidence](https://api.crossref.org/works/10.1029%2F2008gl034724)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fd8882cf4f8e"></a>
+**2008 · Surface Analysis of the Rear-Flank Downdraft Outflow in Two Tornadic Supercells**
+
+Brian D. Hirth; John L. Schroeder; Christopher C. Weiss · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2007mwr2285.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2007mwr2285.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f062ec0aee53"></a>
+**2008 · The Interactions of Gravity Waves with Mesocyclones: Preliminary Observations and Theory**
+
+Timothy A. Coleman; Kevin R. Knupp · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2008mwr2391.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2008mwr2391.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c6602afb9ab1"></a>
+**2008 · The Mechanism of Tornadogenesis**
+
+Hiroshi NIINO · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5359/jawe.2008.91) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.2008.91)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-57b56c1d438c"></a>
+**2008 · The possibility of physical simulation of air tornados under laboratory conditions**
+
+A. Yu. Varaksin; M. E. Romash; V. N. Kopeitsev; S. I. Taekin · *High Temperature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s0018151x08060229) · [Evidence](https://api.crossref.org/works/10.1134%2Fs0018151x08060229)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-81f9821ae4f1"></a>
+**2008 · Tornado rise: 3D numerical model in the mesoscale turbulence theory of Nikolaevskiy**
+
+A. Yu. Gubar; A. I. Avetisyan; V. V. Babkova · *Doklady Earth Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s1028334x08030264) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1028334x08030264)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-282b7aca6cb9"></a>
+**2008 · Weather sayings and waterspouts**
+
+Stan Cornford · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/wea.203) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.203)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cd22d8f0bf02"></a>
+**2007 · A High-resolution Numericai Simulation of a Supercell Tornado**
+
+Akira T. NODA; Hiroshi NIINO · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5359/jawe.2007.357) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.2007.357)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-754530d43bbc"></a>
+**2007 · A multiscale observational case study of an isolated tornadic supercell**
+
+Dario B. Giaiotti; Fulvio Stel · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2005.08.007) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2005.08.007)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9844dbf0330a"></a>
+**2007 · Evolution of Low-Level Angular Momentum in the 2 June 1995 Dimmitt, Texas, Tornado Cyclone**
+
+Erik N. Rasmussen; Jerry M. Straka · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas3829.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas3829.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-3f07b2ee687c"></a>
-### 2007 · Flow structure in a fire tornado-like vortex
+**2007 · Flow structure in a fire tornado-like vortex**
 
-D. G. Akhmetov; N. V. Gavrilov; V. V. Nikulin · *Doklady Physics* · **journal** · `context` · `bibliographic`
+D. G. Akhmetov; N. V. Gavrilov; V. V. Nikulin · *Doklady Physics* · `journal` · `context` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1134/s1028335807110055) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1028335807110055)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill.
 
-[Primary source](https://doi.org/10.1134/s1028335807110055) · [DOI](https://doi.org/10.1134/s1028335807110055) · [Evidence 2](https://api.crossref.org/works/10.1134%2Fs1028335807110055)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-c43656819c15"></a>
+**2007 · Mesoscale Aspects of the Rapid Intensification of a Tornadic Convective Line across Central Florida: 22–23 February 1998**
+
+Alicia C. Wasula; Lance F. Bosart; Russell Schneider; Steven J. Weiss; Robert H. Johns; Geoffrey S. Manikin; Patrick Welsh · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf977.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf977.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-8c38dc59216c"></a>
-### 2007 · Near-Surface Intensification of Tornado Vortices
+**2007 · Near-Surface Intensification of Tornado Vortices**
 
-D. C. Lewellen; W. S. Lewellen · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+D. C. Lewellen; W. S. Lewellen · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/jas3965.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas3965.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/jas3965.1) · [DOI](https://doi.org/10.1175/jas3965.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2Fjas3965.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-50541d65c643"></a>
+**2007 · Observational Analysis of the 27 May 1997 Central Texas Tornadic Event. Part II: Tornadoes**
+
+Adam L. Houston; Robert B. Wilhelmson · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3301.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr3301.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-80848501590a"></a>
-### 2007 · Real time simulation of a tornado
+**2007 · Real time simulation of a tornado**
 
-Shiguang Liu; Zhangye Wang; Zheng Gong; Qunsheng Peng · *The Visual Computer* · **journal** · `context` · `bibliographic`
+Shiguang Liu; Zhangye Wang; Zheng Gong; Qunsheng Peng · *The Visual Computer* · `journal` · `context` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/s00371-007-0118-7) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00371-007-0118-7)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill.
 
-[Primary source](https://doi.org/10.1007/s00371-007-0118-7) · [DOI](https://doi.org/10.1007/s00371-007-0118-7) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fs00371-007-0118-7)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-994f39f6190b"></a>
+**2007 · The North Dakota Tornadic Supercells of 18 July 2004: Issues Concerning High LCL Heights and Evapotranspiration**
+
+David J. Kellenbenz; Thomas J. Grafenauer; Jonathan M. Davies · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2007waf2006109.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2007waf2006109.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6e0a0ef15cee"></a>
+**2007 · Tornado Generation in a Narrow Cold Frontal Rainband -Fujisawa Tornado on April 20, 2006-**
+
+Fumiaki Kobayashi; Yuya Sugawara; Maki Imai; Masahiro Matsui; Akihito Yoshida; Yukio Tamura · *SOLA* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/sola.2007-006) · [Evidence](https://api.crossref.org/works/10.2151%2Fsola.2007-006)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-67c9575200fb"></a>
+**2007 · Tornadoes in Germany 1950–2003 and their relation to particular weather conditions**
+
+P BISSOLLI; J GRIESER; N DOTZEK; M WELSCH · *Global and Planetary Change* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.gloplacha.2006.11.007) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.gloplacha.2006.11.007)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-402205ee12b1"></a>
+**2006 · A virtual tornadic thunderstorm enabling students to construct knowledge about storm dynamics through data collection and analysis**
+
+W. A. Gallus Jr.; C. Cervato; C. Cruz-Neira; G. Faidley · *Advances in Geosciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/adgeo-8-27-2006) · [Evidence](https://api.crossref.org/works/10.5194%2Fadgeo-8-27-2006)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5191adee6169"></a>
+**2006 · Low-Level Mesocyclonic Concentration by Nonaxisymmetric Transport. Part I: Supercell and Mesocyclone Evolution**
+
+Brian J. Gaudet; William R. Cotton · *Journal of the Atmospheric Sciences* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas3685.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas3685.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dd4a7ef7c778"></a>
+**2006 · Mechanisms Leading to Tornado Generation and Sustainment**
+
+O. A. Sinkevich · *Heat Transfer Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1615/heattransres.v37.i8.70) · [Evidence](https://api.crossref.org/works/10.1615%2Fheattransres.v37.i8.70)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ed5bf81d99bd"></a>
+**2006 · Meteorological conditions contributing to the development of severe tornadoes in southern Cyprus**
+
+Michalis Sioutas; Robert Doe; Silas Michaelides; Maria Christodoulou; Ric Robins · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1256/wea.268.04) · [Evidence](https://api.crossref.org/works/10.1256%2Fwea.268.04)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e842be6ca717"></a>
+**2006 · Supercell Tornadogenesis over Complex Terrain: The Great Barrington, Massachusetts, Tornado on 29 May 1995**
+
+Lance F. Bosart; Anton Seimon; Kenneth D. LaPenta; Michael J. Dickinson · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf957.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf957.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7b533eb1eb54"></a>
+**2006 · UTILIZAÇÃO DE SIG NA ANÁLISE DE TORNADOS: UMA FERRAMENTA METODOLÓGICA PARA O BRASIL**
+
+Isabela Pena Viana de Oliveira Marcelino; Lucí Hidalgo Nunes · *Revista Brasileira de Climatologia* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5380/abclima.v2i0.25389) · [Evidence](https://api.crossref.org/works/10.5380%2Fabclima.v2i0.25389)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-75950209ca93"></a>
+**2005 · A Multiscale Examination of the 31 May 1998 Mechanicville, New York, Tornado**
+
+Kenneth D. LaPenta; Lance F. Bosart; Thomas J. Galarneau Jr.; Michael J. Dickinson · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf875.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf875.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-228b3dbea8d6"></a>
+**2005 · A Reassessment of the Percentage of Tornadic Mesocyclones**
+
+Robert J. Trapp; Gregory J. Stumpf; Kevin L. Manross · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf864.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf864.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-084ff1b84084"></a>
+**2005 · A Renaissance Depiction of a Tornado**
+
+Klaus P. Hoinka; Manuel de Castro · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-86-4-543) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-86-4-543)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6c569009f367"></a>
+**2005 · Comparison between Tornadic and Nontornadic Mesocyclones Using the Vorticity (Pseudovorticity) Line Technique**
+
+Huaqing Cai · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr2990.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr2990.1)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b314c3d0a658"></a>
+**2005 · Dusty debris in tornadoes modelled by high Reynolds number two cells vortices**
+
+Arnaud Chauvière; Joël Chaskalovic · *International Journal of Engineering Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.ijengsci.2005.08.001) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijengsci.2005.08.001)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-db78573c8d30"></a>
+**2005 · Genesis and Structure of a Major Tornado in a Numerically-Simulated Supercell Storm: Importance of Vertical Vorticity in a Gust Front**
+
+Akira T. Noda; Hiroshi Niino · *SOLA* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/sola.2005-002) · [Evidence](https://api.crossref.org/works/10.2151%2Fsola.2005-002)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-22ca28e8ebb6"></a>
+**2005 · Interaction Of Petroleum Deposits To Atmosphere In Formation Of Tornadoes**
+
+S. Mori · *4th Congress of the Balkan Geophysical Society* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3997/2214-4609-pdb.26.o12-03) · [Evidence](https://api.crossref.org/works/10.3997%2F2214-4609-pdb.26.o12-03)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fa9b01ba8e77"></a>
+**2005 · Visualization of an F3 tornado within a simulated supercell thunderstorm**
+
+Robert Patterson; Donna Cox · *ACM SIGGRAPH 2005 Electronic Art and Animation Catalog* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1145/1086057.1086164) · [Evidence](https://api.crossref.org/works/10.1145%2F1086057.1086164)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-409186d41bf0"></a>
+**2004 · Aspects of a Tornadic Left-Moving Thunderstorm of 25 May 1999**
+
+John F. Dostalek; John F. Weaver; G. Loren Phillips · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%282004%29019%3C0614%3Aaoatlt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282004%29019%3C0614%3Aaoatlt%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-3f46726d60ef"></a>
-### 2004 · Bristol Channel waterspout, 11 January 2004
+**2004 · Bristol Channel waterspout, 11 January 2004**
 
-Andrew Sibley; Tony Brown; Tom McIlwaine · *Weather* · **journal** · `direct` · `bibliographic`
+Andrew Sibley; Tony Brown; Tom McIlwaine · *Weather* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1256/wea.21.04) · [Evidence](https://api.crossref.org/works/10.1256%2Fwea.21.04)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1256/wea.21.04) · [DOI](https://doi.org/10.1256/wea.21.04) · [Evidence 2](https://api.crossref.org/works/10.1256%2Fwea.21.04)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-b0c8b0896ba3"></a>
+**2004 · Estimations of CIN and LFC Associated with Tornadic and Nontornadic Supercells**
+
+Jonathan M. Davies · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%282004%29019%3C0714%3Aeocala%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282004%29019%3C0714%3Aeocala%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e133eb0522f2"></a>
+**2004 · How to Destruct Tornadic Thunderstorms**
+
+Hiroshi Kikuchi · *17th International Wroclaw Symposium and Exhibition on Electromagnetic Compatibility* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.23919/emc.2004.10844589) · [Evidence](https://api.crossref.org/works/10.23919%2Femc.2004.10844589)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-f0a9247e9ca0"></a>
-### 2004 · On the Relationship of Tornado Path Length and Width to Intensity
+**2004 · On the Relationship of Tornado Path Length and Width to Intensity**
 
-Harold E. Brooks · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Harold E. Brooks · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0434%282004%29019%3C0310%3Aotrotp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282004%29019%3C0310%3Aotrotp%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0434%282004%29019%3C0310%3Aotrotp%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0434%282004%29019%3C0310%3Aotrotp%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0434%282004%29019%3C0310%3Aotrotp%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-ce8f09c8d39c"></a>
+**2004 · The 3 November Tornadic Event during Sydney 2000: Storm Evolution and the Role of Low-Level Boundaries**
+
+David M. L. Sills; James W. Wilson; Paul I. Joe; Donald W. Burgess; Robert M. Webb; Neil I. Fox · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%282004%29019%3C0022%3Atnteds%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282004%29019%3C0022%3Atnteds%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e151bfa6b9b9"></a>
+**2003 · A strong, long-track, Romanian tornado**
+
+Leslie R. Lemon; Aurora Stan-Sion; Cornel Soci; Elena Cordoneanu · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0169-8095%2803%2900063-2) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2803%2900063-2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-05fdccd4631a"></a>
+**2003 · An interesting case of tornado in Friuli-Northeastern Italy**
+
+Mirko Bertato; Dario B. Giaiotti; Agostino Manzato; Fulvio Stel · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0169-8095%2803%2900043-7) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2803%2900043-7)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-51295f556477"></a>
+**2003 · Further tornado and funnel‐cloud pictures**
+
+J. F. P. Galvin · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1256/191a.02) · [Evidence](https://api.crossref.org/works/10.1256%2F191a.02)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-aed10c0b4ea5"></a>
+**2003 · Influence of Mach Number on Tornado Corner Flow Dynamics**
+
+J. Xia; W. S. Lewellen; D. C. Lewellen · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%282003%29060%3C2820%3Aiomnot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%282003%29060%3C2820%3Aiomnot%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2158,24 +5587,75 @@ Examines low-level mesovortices in squall lines and bow echoes and their depende
 - **Reading caution:** A mesovortex in a convective line is not necessarily tornadic. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0493%282003%29131%3C2779%3Almwsla%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%282003%29131%3C2779%3Almwsla%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%282003%29131%3C2779%3Almwsla%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%282003%29131%3C2779%3Almwsla%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282003%29131%3C2779%3Almwsla%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-6f91e77c899c"></a>
+**2003 · Observations of tornadoes over southern England, early August 2002**
+
+Geoff Monk · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1256/004316502322115410) · [Evidence](https://api.crossref.org/works/10.1256%2F004316502322115410)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-3aa833b6e54c"></a>
-### 2003 · Tornado hazards in the United States
+**2003 · Tornado hazards in the United States**
 
-BJ Boruff; JA Easoz; SD Jones; HR Landry; JD Mitchem; SL Cutter · *Climate Research* · **journal** · `direct` · `bibliographic`
+BJ Boruff; JA Easoz; SD Jones; HR Landry; JD Mitchem; SL Cutter · *Climate Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3354/cr024103) · [Evidence](https://api.crossref.org/works/10.3354%2Fcr024103)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.3354/cr024103) · [DOI](https://doi.org/10.3354/cr024103) · [Evidence 2](https://api.crossref.org/works/10.3354%2Fcr024103)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-7d0b7ba836c7"></a>
+**2003 · Tornadoes and waterspouts in Greece**
+
+Michalis V. Sioutas · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0169-8095%2803%2900078-4) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2803%2900078-4)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fb05e65176eb"></a>
+**2003 · Tornadoes over complex terrain: an analysis of the 28th August 1999 tornadic event in eastern Spain**
+
+V Homar; M Gayà; R Romero; C Ramis; S Alonso · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0169-8095%2803%2900064-4) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2803%2900064-4)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-041927c373a1"></a>
+**2003 · Tornadogenesis Resulting from the Transport of Circulation by a Downdraft: Idealized Numerical Simulations**
+
+Paul M. Markowski; Jerry M. Straka; Erik N. Rasmussen · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%282003%29060%3C0795%3Atrftto%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%282003%29060%3C0795%3Atrftto%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-78ee86db2e82"></a>
+**2002 · A Multiscale Observational Case Study of the Development of an Isolated High Plains Tornadic Supercell**
+
+Mace L. Bentley; Michael Buban; Stonie Cooper · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C1268%3Aamocso%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C1268%3Aamocso%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2193,7 +5673,7 @@ Compares direct near-surface thermodynamic measurements in rear-flank downdrafts
 - **Reading caution:** Observational associations do not remove storm sampling and causal interpretation limits. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0493%282002%29130%3C1692%3Adstowt%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C1692%3Adstowt%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C1692%3Adstowt%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C1692%3Adstowt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C1692%3Adstowt%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
@@ -2213,69 +5693,108 @@ Reviews how hook echoes and rear-flank downdrafts relate to tornado formation, i
 - **Reading caution:** Review conclusions depend on the observations and simulations available at publication. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0493%282002%29130%3C0852%3Ahearfd%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C0852%3Ahearfd%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C0852%3Ahearfd%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C0852%3Ahearfd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C0852%3Ahearfd%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-f08d305efe9d"></a>
-### 2002 · Numerical Simulation of Two-Phase Flow in a Tornado Funnel
+**2002 · Numerical Simulation of Two-Phase Flow in a Tornado Funnel**
 
-O. A. Sinkevich; S. E. Chikunov · *High Temperature* · **journal** · `direct` · `bibliographic`
+O. A. Sinkevich; S. E. Chikunov · *High Temperature* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1023/a%3A1019679517058) · [Evidence](https://api.crossref.org/works/10.1023%2Fa%3A1019679517058)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1023/a%3A1019679517058) · [DOI](https://doi.org/10.1023/a%3A1019679517058) · [Evidence 2](https://api.crossref.org/works/10.1023%2Fa%3A1019679517058)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2cfa36b9e79e"></a>
+**2002 · Prevention of destructive tropical and extratropical storms, hurricanes, tornadoes, dangerous thunderstorms, and catastrophic floods**
+
+E. Yu. Krasilnikov · *Nonlinear Processes in Geophysics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/npg-9-51-2002) · [Evidence](https://api.crossref.org/works/10.5194%2Fnpg-9-51-2002)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-cac57c45a8b8"></a>
-### 2002 · Synoptic Regulation of the 3 May 1999 Tornado Outbreak
+**2002 · Synoptic Regulation of the 3 May 1999 Tornado Outbreak**
 
-Paul J. Roebber; David M. Schultz; Romualdo Romero · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Paul J. Roebber; David M. Schultz; Romualdo Romero · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0399%3Asrotmt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C0399%3Asrotmt%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0434%282002%29017%3C0399%3Asrotmt%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0399%3Asrotmt%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C0399%3Asrotmt%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-0cf6f2dabe1b"></a>
+**2002 · The 8 June 1995 McLean, Texas, Storm. Part I: Observations of Cyclic Tornadogenesis**
+
+David C. Dowell; Howard B. Bluestein · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C2626%3Atjmtsp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C2626%3Atjmtsp%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-2f29be93b1f5"></a>
-### 2002 · The 8 June 1995 McLean, Texas, Storm. Part II: Cyclic Tornado Formation, Maintenance, and Dissipation
+**2002 · The 8 June 1995 McLean, Texas, Storm. Part II: Cyclic Tornado Formation, Maintenance, and Dissipation**
 
-David C. Dowell; Howard B. Bluestein · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+David C. Dowell; Howard B. Bluestein · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C2649%3Atjmtsp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C2649%3Atjmtsp%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0493%282002%29130%3C2649%3Atjmtsp%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C2649%3Atjmtsp%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C2649%3Atjmtsp%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-53c2e671dbe1"></a>
-### 2002 · The Multiple-Vortex Structure of a Tornado
+**2002 · The Multiple-Vortex Structure of a Tornado**
 
-Joshua Wurman · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Joshua Wurman · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0473%3Atmvsoa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C0473%3Atmvsoa%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0434%282002%29017%3C0473%3Atmvsoa%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0473%3Atmvsoa%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C0473%3Atmvsoa%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-e818a75f7340"></a>
+**2002 · The Spatial, Temporal, and Thermodynamic Characteristics of Southern-Atlantic United States Tornado Events**
+
+Michael E. Brown · *Physical Geography* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2747/0272-3646.23.5.401) · [Evidence](https://api.crossref.org/works/10.2747%2F0272-3646.23.5.401)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9d516bedd0b6"></a>
+**2002 · Uncharged and Charged EHD Vortices and Tornadic Thunderstorms**
+
+Hiroshi Kikuchi · *Sixteenth International Wrocław Symposium and Exhibition, Electromagnetic Compatibility 2002* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.23919/emc.2002.10842372) · [Evidence](https://api.crossref.org/works/10.23919%2Femc.2002.10842372)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-27b493655df9"></a>
+**2001 · A case study of tornado-producing storm south of Rhodopes mountain in the Eastern Mediterranean**
+
+Petio Simeonov; Christo G Georgiev · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0169-8095%2801%2900071-0) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2801%2900071-0)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2293,39 +5812,53 @@ Uses a heat-engine framework to interpret waterspout intensification and possibl
 - **Reading caution:** An idealized intensity argument is not a validated operational waterspout forecast. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%282001%29058%3C0927%3Aastfw%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%282001%29058%3C0927%3Aastfw%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%282001%29058%3C0927%3Aastfw%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%282001%29058%3C0927%3Aastfw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%282001%29058%3C0927%3Aastfw%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-1823985bbee1"></a>
-### 2001 · Advances in tornado and storm research in the United Kingdom and Europe: the role of the Tornado and Storm Research Organisation
+**2001 · Advances in tornado and storm research in the United Kingdom and Europe: the role of the Tornado and Storm Research Organisation**
 
-D.M. Elsom; G.T. Meaden; D.J. Reynolds; M.W. Rowe; J.D.C. Webb · *Atmospheric Research* · **journal** · `direct` · `bibliographic`
+D.M. Elsom; G.T. Meaden; D.J. Reynolds; M.W. Rowe; J.D.C. Webb · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1016/s0169-8095%2800%2900084-3) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2800%2900084-3)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1016/s0169-8095%2800%2900084-3) · [DOI](https://doi.org/10.1016/s0169-8095%2800%2900084-3) · [Evidence 2](https://api.crossref.org/works/10.1016%2Fs0169-8095%2800%2900084-3)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-2a8acfb4720f"></a>
-### 2001 · Nonhydrostatic Barotropic Instability: Applicability to Nonsupercell Tornadogenesis
+**2001 · Nonhydrostatic Barotropic Instability: Applicability to Nonsupercell Tornadogenesis**
 
-Mankin Mak · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Mankin Mak · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%282001%29058%3C1965%3Anbiatn%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%282001%29058%3C1965%3Anbiatn%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%282001%29058%3C1965%3Anbiatn%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%282001%29058%3C1965%3Anbiatn%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%282001%29058%3C1965%3Anbiatn%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-5300152e75e2"></a>
+**2001 · Numerical Simulation of Tornadogenesis in a High-Precipitation Supercell. Part I: Storm Evolution and Transition into a Bow Echo**
+
+Catherine A. Finley; W. R. Cotton; R. A. Pielke Sr. · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%282001%29058%3C1597%3Ansotia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%282001%29058%3C1597%3Ansotia%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b2526124ba99"></a>
+**2001 · The June 4th 1999 severe weather episode in San Quirino, Italy: a tornado event?**
+
+Renzo Bechini; Dario Giaiotti; Agostino Manzato; Fulvio Stel; Stefano Micheletti · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0169-8095%2800%2900074-0) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2800%2900074-0)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2343,39 +5876,174 @@ A physical reference to read alongside data-driven tornado papers.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1007/978-1-935704-06-5_5) · [DOI](https://doi.org/10.1007/978-1-935704-06-5_5) · [Evidence 2](https://www.flame.org/~cdoswell/tornado_musings/tornado_musings_08.html)
+[DOI](https://doi.org/10.1007/978-1-935704-06-5_5) · [Evidence](https://www.flame.org/~cdoswell/tornado_musings/tornado_musings_08.html)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-4610c0455179"></a>
+**2000 · 3. Tornado-like mltiple vortices in a simulated supercell thunderstorm**
+
+A. Noda; H. Niino; R. Kimura · *Journal of Visualization* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/bf03181839) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf03181839)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-75ed4dd7d6d4"></a>
+**2000 · A Clarification of Vortex Breakdown and Tornadogenesis**
+
+R. Jeffrey Trapp · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C0888%3Aacovba%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282000%29128%3C0888%3Aacovba%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-201ab1ecec47"></a>
+**2000 · A Tornadic Supercell over Elevated, Complex Terrain: The Divide, Colorado, Storm of 12 July 1996**
+
+Howard B. Bluestein · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C0795%3Aatsoec%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282000%29128%3C0795%3Aatsoec%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9bf5ba3f7a09"></a>
+**2000 · Multiple Waterspouts at Lake Tahoe**
+
+Richard Grotjahn · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477%282000%29081%3C0695%3Amwalt%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%282000%29081%3C0695%3Amwalt%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-16570c1c083e"></a>
+**2000 · Simulation of the tornado hazard in the U.S**
+
+B.M. Sigal; A. Singhal; Kai Pan; P. Seneviratna; M.M. Zadeh · *2000 Winter Simulation Conference Proceedings (Cat. No.00CH37165)* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/wsc.2000.899090) · [Evidence](https://api.crossref.org/works/10.1109%2Fwsc.2000.899090) · [Evidence](https://openalex.org/W4213074074)
+
+Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
 
 ---
 
 <a id="ref-d3920e647932"></a>
-### 2000 · The 12 July 1995 Pinellas County, Florida, Tornado/Waterspout
+**2000 · The 12 July 1995 Pinellas County, Florida, Tornado/Waterspout**
 
-Waylon G. Collins; Charles H. Paxton; Joseph H. Golden · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Waylon G. Collins; Charles H. Paxton; Joseph H. Golden · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0434%282000%29015%3C0122%3Atjpcft%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282000%29015%3C0122%3Atjpcft%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0434%282000%29015%3C0122%3Atjpcft%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0434%282000%29015%3C0122%3Atjpcft%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0434%282000%29015%3C0122%3Atjpcft%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-214075efdb75"></a>
-### 2000 · The Influence of a Local Swirl Ratio on Tornado Intensification near the Surface
+**2000 · The Influence of a Local Swirl Ratio on Tornado Intensification near the Surface**
 
-D. C. Lewellen; W. S. Lewellen; J. Xia · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+D. C. Lewellen; W. S. Lewellen; J. Xia · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%282000%29057%3C0527%3Atioals%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%282000%29057%3C0527%3Atioals%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%282000%29057%3C0527%3Atioals%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%282000%29057%3C0527%3Atioals%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%282000%29057%3C0527%3Atioals%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-77b4b99cd0cc"></a>
+**2000 · The Numerical Simulation of Nonsupercell Tornadogenesis. Part III: Parameter Tests Investigating the Role of CAPE, Vortex Sheet Strength, and Boundary Layer Vertical Shear**
+
+Bruce D. Lee; Robert B. Wilhelmson · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%282000%29057%3C2246%3Atnsont%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%282000%29057%3C2246%3Atnsont%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ceff3b5c29c2"></a>
+**2000 · The Origin of Severe Winds in a Tornadic Bow-Echo Storm over Northern Switzerland**
+
+Willi Schmid; Hans-Heinrich Schiesser; Markus Furger; Mario Jenni · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C0192%3Atooswi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282000%29128%3C0192%3Atooswi%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d1644c82d543"></a>
+**2000 · The relevance of Johannes P. Letzmann’s “Guidelines for Research on Tornadoes, Waterspouts and Dust Devils” for contemporary tornado research**
+
+Nikolai Dotzek; Gerhard Berz; Ernst Rauch · *Meteorologische Zeitschrift* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1127/metz/9/2000/165) · [Evidence](https://api.crossref.org/works/10.1127%2Fmetz%2F9%2F2000%2F165)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2a856e5281e9"></a>
+**2000 · Tornado-Producing Mini Supercells Associated with Typhoon 9019**
+
+Osamu Suzuki; Hiroshi Niino; Hisao Ohno; Hiroshi Nirasawa · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C1868%3Atpmsaw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282000%29128%3C1868%3Atpmsaw%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bfbaf27917f3"></a>
+**2000 · Un suceso atmosférico singular: el tornado del 17 de octubre de 1999 en la comarca de la Vega Baja del Segura**
+
+Francisco Javier Soriano Andreu · *Investigaciones Geográficas* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.14198/ingeo2000.23.08) · [Evidence](https://api.crossref.org/works/10.14198%2Fingeo2000.23.08)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9a1859f5a7ab"></a>
+**1999 · Observations of Nontornadic Low-Level Mesocyclones and Attendant Tornadogenesis Failure during VORTEX**
+
+R. J. Trapp · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281999%29127%3C1693%3Aoonllm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281999%29127%3C1693%3Aoonllm%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c4b15c850d7a"></a>
+**1999 · The Edmonton tornado and hailstorm: A decade of research by R. B. Charlton, B. M. Kachman and L. Wojtiw.**
+
+W. S. Pike · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1999.tb06452.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1999.tb06452.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-54c196ce6c5d"></a>
+**1999 · The May 3, 1999, Tornado in Oklahoma City**
+
+David E Hogan; Dale C Askins; Alvin Eugene Osburn · *Annals of Emergency Medicine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0196-0644%2899%2970235-0) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0196-0644%2899%2970235-0)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2393,24 +6061,130 @@ Investigates how forcing and viscosity control idealized tornado-like vortices, 
 - **Reading caution:** Axisymmetry and prescribed forcing constrain transfer to observed three-dimensional storms. This is a dynamics study, not a validated operational forecast system.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://journals.ametsoc.org/view/journals/atsc/56/16/1520-0469_1999_056_2908_tsadot_2.0.co_2.xml) · [DOI](https://doi.org/10.1175/1520-0469%281999%29056%3C2908%3ATSADOT%3E2.0.CO%3B2) · [Evidence 2](https://doi.org/10.1175/1520-0469%281999%29056%3C2908%3ATSADOT%3E2.0.CO%3B2)
+[Primary source](https://journals.ametsoc.org/view/journals/atsc/56/16/1520-0469_1999_056_2908_tsadot_2.0.co_2.xml) · [DOI](https://doi.org/10.1175/1520-0469%281999%29056%3C2908%3ATSADOT%3E2.0.CO%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-99060d217196"></a>
+**1999 · The Tinker AFB Tornadoes of March 1948**
+
+Robert A. Maddox; Charlie A. Crisp · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281999%29014%3C0492%3Attatom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281999%29014%3C0492%3Attatom%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b2ecfa1fba30"></a>
+**1998 · Autumnal funnel clouds over west Hampshire: A precursor to wintertime tornadoes**
+
+Nigel Paice · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1998.tb06360.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1998.tb06360.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d7858c4260eb"></a>
+**1998 · Eta Model Storm-Relative Winds Associated with Tornadic and Nontornadic Supercells**
+
+Richard L. Thompson · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281998%29013%3C0125%3Aemsrwa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281998%29013%3C0125%3Aemsrwa%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f05a74e17ef6"></a>
+**1998 · Fallstudie eines Tornados im Oberrheingraben**
+
+R. Hannesen; N. Dotzek; H. Gysi; K.D. Beheng · *Meteorologische Zeitschrift* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1127/metz/7/1998/163) · [Evidence](https://api.crossref.org/works/10.1127%2Fmetz%2F7%2F1998%2F163)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-81f25100a862"></a>
-### 1998 · Long-Distance Debris Transport by Tornadic Thunderstorms.Part I: The 7 May 1995 Supercell Thunderstorm
+**1998 · Long-Distance Debris Transport by Tornadic Thunderstorms.Part I: The 7 May 1995 Supercell Thunderstorm**
 
-Michael A. Magsig; John T. Snow · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Michael A. Magsig; John T. Snow · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281998%29126%3C1430%3Alddtbt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281998%29126%3C1430%3Alddtbt%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281998%29126%3C1430%3Alddtbt%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281998%29126%3C1430%3Alddtbt%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281998%29126%3C1430%3Alddtbt%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-a2f997c1f0ad"></a>
+**1998 · The Garden City, Kansas, Storm during VORTEX 95. Part II: The Wall Cloud and Tornado**
+
+Roger M. Wakimoto; Chinghwang Liu · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281998%29126%3C0393%3Atgcksd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281998%29126%3C0393%3Atgcksd%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b6a1d5cecce5"></a>
+**1998 · The overnight tornadoes of 7/8 January 1998 and a coastal front**
+
+W. S. Pike · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1998.tb06393.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1998.tb06393.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0f0f729d8f5b"></a>
+**1998 · Wind‐speed limits in numerically simulated tornadoes with suction vortices**
+
+B. H. Fiedler · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.49712455110) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49712455110)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-79c2f13008f2"></a>
+**1997 · Discriminating between Tornadic and Nontornadic Thunderstorms Using Mesoscale Model Output**
+
+David J. Stensrud; John V. Cortinas Jr.; Harold E. Brooks · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281997%29012%3C0613%3Adbtant%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281997%29012%3C0613%3Adbtant%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-98029d045f90"></a>
+**1997 · Large-Eddy Simulation of a Tornado’s Interaction with the Surface**
+
+W. S. Lewellen; D. C. Lewellen; R. I. Sykes · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281997%29054%3C0581%3Alesoat%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2178187579)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5d542c2243b6"></a>
+**1997 · The Arcadia, Oklahoma, Storm of 17 May 1981: Analysis of a Supercell during Tornadogenesis**
+
+David C. Dowell; Howard B. Bluestein · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281997%29125%3C2562%3Ataosom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281997%29125%3C2562%3Ataosom%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2428,7 +6202,7 @@ Studies the development of small boundary vortices before non-supercell tornadog
 - **Reading caution:** Dry pretornadic boundary vortices are not yet fully developed moist-convective tornadoes. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281997%29054%3C0032%3Atnsons%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281997%29054%3C0032%3Atnsons%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281997%29054%3C0032%3Atnsons%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281997%29054%3C0032%3Atnsons%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281997%29054%3C0032%3Atnsons%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
@@ -2448,39 +6222,141 @@ Extends boundary-vortex simulations to the development of a tornado family along
 - **Reading caution:** The simulated mechanism should not be assumed to describe every landspout or waterspout. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281997%29054%3C2387%3Atnsont%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281997%29054%3C2387%3Atnsont%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281997%29054%3C2387%3Atnsont%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281997%29054%3C2387%3Atnsont%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281997%29054%3C2387%3Atnsont%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-5a3b7fc32aee"></a>
+**1997 · The Sigüenza tornado: a case study based on convective ingredients concept and conceptual models**
+
+F Martín; R Riosalido; L de Esteban · *Meteorological Applications* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1017/s1350482797000479) · [Evidence](https://api.crossref.org/works/10.1017%2Fs1350482797000479)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2f126ead49d8"></a>
+**1997 · Tornadogenesis with and without a Dynamic Pipe Effect**
+
+R. Jeffrey Trapp; Robert Davies-Jones · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281997%29054%3C0113%3Atwawad%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281997%29054%3C0113%3Atwawad%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-254e9bf3a8b1"></a>
+**1997 · “Bookend Vortex” Induced Tornadoes along the Natchez Trace**
+
+Russell L. Pfost; Alan E. Gerard · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281997%29012%3C0572%3Abvitat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281997%29012%3C0572%3Abvitat%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ee90b9342610"></a>
+**1996 · A tornadic thunderstorm in northwest Tasmania: 22 November 1992**
+
+Paul Fox-Hughes; John Bally · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es96019) · [Evidence](https://api.crossref.org/works/10.1071%2Fes96019)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d7efea3ea36e"></a>
+**1996 · Devastating tornado -of Kandi (9 April 1993) -A case study**
+
+P, K. MISRA; R. N. GOLDAR; S. K. BANERJEE · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v47i3.3748) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v47i3.3748)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-12b484495051"></a>
+**1996 · Duration and Movement of Mesocyclones Associated with Southern Great Plains Thunderstorms**
+
+Vincent T. Wood; Rodger A. Brown; Donald W. Burgess · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281996%29124%3C0097%3Adamoma%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281996%29124%3C0097%3Adamoma%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-00487b7f34c8"></a>
+**1996 · Im Innern des Tornados**
+
+Geoffrey A. Moore · *Das Tornado-Phänomen* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-322-82737-1_4) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-322-82737-1_4)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e14c93664ade"></a>
+**1996 · Observations of 250-km-Wavelength Clear-Air Eddies and 750-km-Wavelength Mesocyclones Associated with a Synoptic-Scale Midlatitude Cyclone**
+
+F. Martin Ralph · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281996%29124%3C1199%3Aookwca%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281996%29124%3C1199%3Aookwca%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f8a268d642f7"></a>
+**1996 · Observations on the Origins of Rotation: The Newcastle Tornado during VORTEX 94**
+
+Roger M. Wakimoto; Nolan T. Atkins · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281996%29124%3C0384%3Aootoor%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281996%29124%3C0384%3Aootoor%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-8ec156ca4265"></a>
-### 1995 · Fallout of Debris from Tornadic Thunderstorms: A Historical Perspective and Two Examples from VORTEX
+**1995 · Fallout of Debris from Tornadic Thunderstorms: A Historical Perspective and Two Examples from VORTEX**
 
-John T. Snow; Amy Lee Wyatt; Ann K. McCarthy; Eric K. Bishop · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+John T. Snow; Amy Lee Wyatt; Ann K. McCarthy; Eric K. Bishop · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0477%281995%29076%3C1777%3Afodftt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281995%29076%3C1777%3Afodftt%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0477%281995%29076%3C1777%3Afodftt%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0477%281995%29076%3C1777%3Afodftt%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0477%281995%29076%3C1777%3Afodftt%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-8063c222475c"></a>
-### 1995 · Numerical Simulation of a Tornado Vortex
+**1995 · Numerical Simulation of a Tornado Vortex**
 
-Lewis D. Grasso; William R. Cotton · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Lewis D. Grasso; William R. Cotton · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281995%29052%3C1192%3Ansoatv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281995%29052%3C1192%3Ansoatv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281995%29052%3C1192%3Ansoatv%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281995%29052%3C1192%3Ansoatv%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281995%29052%3C1192%3Ansoatv%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-abd4c2623671"></a>
+**1995 · On Modelling Tornadoes in isolation from the Parent Storm**
+
+Brian H. Fiedler · *Atmosphere-Ocean* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/07055900.1995.9649542) · [Evidence](https://api.crossref.org/works/10.1080%2F07055900.1995.9649542)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2498,144 +6374,383 @@ Simulates tornado formation and decay within a three-dimensional supercell, allo
 - **Reading caution:** A simulated tornado life cycle is not proof of real-time forecast performance. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281995%29052%3C2675%3Asaaotd%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281995%29052%3C2675%3Asaaotd%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281995%29052%3C2675%3Asaaotd%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281995%29052%3C2675%3Asaaotd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281995%29052%3C2675%3Asaaotd%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-b77ea2691c41"></a>
-### 1995 · Tornado-like Vortexgenesis in a Simplified Numerical Model
+**1995 · Tornado-like Vortexgenesis in a Simplified Numerical Model**
 
-R. Jeffrey Trapp; Brian H. Fiedler · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+R. Jeffrey Trapp; Brian H. Fiedler · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281995%29052%3C3757%3Atlvias%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281995%29052%3C3757%3Atlvias%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0469%281995%29052%3C3757%3Atlvias%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281995%29052%3C3757%3Atlvias%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281995%29052%3C3757%3Atlvias%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-c161c7f1779e"></a>
-### 1994 · Landspout!
+**1994 · Landspout!**
 
-David A. J. Seargent · *Weatherwise* · **journal** · `direct` · `bibliographic`
+David A. J. Seargent · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1994.9930296) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1994.9930296)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1080/00431672.1994.9930296) · [DOI](https://doi.org/10.1080/00431672.1994.9930296) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1994.9930296)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-d1c6181a8cc0"></a>
-### 1994 · On tornado-like vortex flows
+**1994 · On tornado-like vortex flows**
 
-Jakob J. Keller · *Physics of Fluids* · **journal** · `direct` · `bibliographic`
+Jakob J. Keller · *Physics of Fluids* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1063/1.868266) · [Evidence](https://api.crossref.org/works/10.1063%2F1.868266)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1063/1.868266) · [DOI](https://doi.org/10.1063/1.868266) · [Evidence 2](https://api.crossref.org/works/10.1063%2F1.868266)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-d6fbc02b36b7"></a>
+**1994 · Passive Microwave Structure of Severe Tornadic Storms on 16 November 1987**
+
+Gerald M. Heymsfield; Richard Fulton · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281994%29122%3C2587%3Apmsost%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281994%29122%3C2587%3Apmsost%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7bf4b743f748"></a>
+**1994 · Similarity in the tornado vortices between nature and laboratory as inferred from the visualization**
+
+Nobutaka MONJI · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5359/jawe.1994.59_97) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.1994.59_97)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-50958777e6bb"></a>
+**1994 · Some Mesoscale Aspects of the 6 June 1990 Limon, Colorado, Tornado Case**
+
+John F. Weaver; James F. W. Purdom; Edward J. Szoke · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281994%29009%3C0045%3Asmaotj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281994%29009%3C0045%3Asmaotj%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d7b1eba2fe6d"></a>
+**1994 · Some Noteworthy Aspects of the Hesston, Kansas, Tornado Family of 13 March 1990**
+
+Jonathan M. Davies; Charles A. Doswell Jr.; Donald W. Burgess; John F. Weaver · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477%281994%29075%3C1007%3Asnaoth%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281994%29075%3C1007%3Asnaoth%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-cefc7e7e4d66"></a>
-### 1994 · The NOAA-National Geographic Society Waterspout Expedition (1993)
+**1994 · The NOAA-National Geographic Society Waterspout Expedition (1993)**
 
-Joseph H. Golden; Howard B. Bluestein · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+Joseph H. Golden; Howard B. Bluestein · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0477%281994%29075%3C2281%3Atnngsw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281994%29075%3C2281%3Atnngsw%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0477%281994%29075%3C2281%3Atnngsw%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0477%281994%29075%3C2281%3Atnngsw%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0477%281994%29075%3C2281%3Atnngsw%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-dec2a5f01554"></a>
+**1994 · The Observed Inflow Structure of a Thunderstorm with a Mesocyclone**
+
+John Marwitz; Donald W. Burgess · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281994%29122%3C0393%3Atoisoa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281994%29122%3C0393%3Atoisoa%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-06263b653443"></a>
+**1994 · The Role of Midtropospheric Winds in the Evolution and Maintenance of Low-Level Mesocyclones**
+
+Harold E. Brooks; Charles A. Doswell III; Robert B. Wilhelmson · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281994%29122%3C0126%3Atromwi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281994%29122%3C0126%3Atromwi%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3bf611f53615"></a>
+**1993 · An Observational Study of the Mobara Tornado**
+
+H. Niino; O. Suzuki; T. Fujitant; H. Nirasawa; H. Ohno; I. Takayabu; N. Kinoshita; T. Murota; N. Yamaguchi · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0511) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0511)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-da167617d3be"></a>
+**1993 · Barron County, Wisconsin, Multiple Tornadoes and Hailstorms of 11 September 1990**
+
+Karl A. Jungbluth · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281993%29008%3C0440%3Abcwmta%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281993%29008%3C0440%3Abcwmta%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-df4905b7e6d0"></a>
+**1993 · Hysteresis in a swirling jet as a model tornado**
+
+V. Shtern; F. Hussain · *Physics of Fluids A: Fluid Dynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/1.858888) · [Evidence](https://api.crossref.org/works/10.1063%2F1.858888)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b9e44c8d5cae"></a>
+**1993 · Laboratory models of tornadoes**
+
+Christopher R. Church; John T. Snow · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0277) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0277)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7305de49042e"></a>
+**1993 · Numerical simulation of axisymmetric tornadogenesis in forced convection**
+
+Brian H. Fiedler · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0041) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0041)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-870c2ea0a84a"></a>
+**1993 · Numerical simulation of tornadogenesis within a supercell thunderstorm**
+
+Louis J. Wicker; Robert B. Wilhelmson · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0075) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0075)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8c77369e3e34"></a>
+**1993 · Observations and simulations of hurricane-spawned tornadic storms**
+
+Eugene W. McCaul Jr. · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0119) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0119)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-9dbe97431452"></a>
-### 1993 · Observations of a Florida Waterspout during CaPE
+**1993 · Observations of a Florida Waterspout during CaPE**
 
-Roger M. Wakimoto; Jeffrey K. Lew · *Weather and Forecasting* · **journal** · `direct` · `bibliographic`
+Roger M. Wakimoto; Jeffrey K. Lew · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0434%281993%29008%3C0412%3Aooafwd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281993%29008%3C0412%3Aooafwd%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0434%281993%29008%3C0412%3Aooafwd%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0434%281993%29008%3C0412%3Aooafwd%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0434%281993%29008%3C0412%3Aooafwd%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-d9afe02119c7"></a>
+**1993 · Tornado spin-up beneath a convective cell: Required basic structure of the near-field boundary layer winds**
+
+Robert L. Walko · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0089) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0089)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cb6e630eb4d0"></a>
+**1993 · Tornado Vortex Theory**
+
+W. S. Lewellen · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0019) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0019)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9ac4bc1ebac8"></a>
+**1993 · Tornadoes in Chiba Prefecture on 11 December 1990**
+
+Hiroshi Niino; Osamu Suzuki; Hiroshi Nirasawa; Tokunosuke Fujitani; Hisao Ohno; Izuru Takayabu; Nobuyuki Kinoshita; Yoshimitsu Ogura · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281993%29121%3C3001%3Aticpod%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281993%29121%3C3001%3Aticpod%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e251f00c949e"></a>
+**1993 · Tornadoes: The Most Violent of all Atmospheric Phenomena**
+
+Allen Perry; David Reynolds · *Geography* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/20436564.1993.12220552) · [Evidence](https://api.crossref.org/works/10.1080%2F20436564.1993.12220552)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2d66a5577344"></a>
+**1993 · Tornadogenesis via squall line and supercell interaction: The November 15, 1989, Huntsville, Alabama, Tornado**
+
+Steven J. Goodman; Kevin R. Knupp · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gm079p0183) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0183)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-f19b453f1afe"></a>
-### 1992 · Analog of the shallow-water vortex equation for hollow and tornado-like vortices. Height of a steady tornado-like vortex
+**1992 · Analog of the shallow-water vortex equation for hollow and tornado-like vortices. Height of a steady tornado-like vortex**
 
-V. V. Nikulin · *Journal of Applied Mechanics and Technical Physics* · **journal** · `direct` · `bibliographic`
+V. V. Nikulin · *Journal of Applied Mechanics and Technical Physics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/bf00851584) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf00851584)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/bf00851584) · [DOI](https://doi.org/10.1007/bf00851584) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fbf00851584)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-7ee65a8173a0"></a>
+**1992 · ANTICYCLONIC TORNADO NEAR RAIPUR IN SOUTHEAST MADHYA PRADESH**
+
+S. VISWANADHAM; A. M. SUD · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v43i4.3580) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v43i4.3580)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-13227599b108"></a>
-### 1992 · Contour Dynamics of Tornado-like Vortices
+**1992 · Contour Dynamics of Tornado-like Vortices**
 
-Shian-Jiann Lin · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Shian-Jiann Lin · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281992%29049%3C1745%3Acdotlv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281992%29049%3C1745%3Acdotlv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0469%281992%29049%3C1745%3Acdotlv%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281992%29049%3C1745%3Acdotlv%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281992%29049%3C1745%3Acdotlv%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-1496b1b67e4c"></a>
-### 1992 · Decay of a vertical tornado-like vortex
+**1992 · Decay of a vertical tornado-like vortex**
 
-V. V. Nikulin · *Journal of Applied Mechanics and Technical Physics* · **journal** · `direct` · `bibliographic`
+V. V. Nikulin · *Journal of Applied Mechanics and Technical Physics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/bf00864274) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf00864274)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/bf00864274) · [DOI](https://doi.org/10.1007/bf00864274) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fbf00864274)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6c5e5720f78b"></a>
+**1992 · Letzmann and Koschmieder's “Guidelines for Research on Funnels, Tornadoes, Waterspouts and Whirlwinds”**
+
+Richard E. Peterson · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477%281992%29073%3C0597%3Alakfro%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281992%29073%3C0597%3Alakfro%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-e57c7ac8593c"></a>
-### 1991 · A Great Salt Lake Waterspout
+**1991 · A Great Salt Lake Waterspout**
 
-Joanne Simpson; G. Roff; B. R. Morton; K. Labas; G. Dietachmayer; M. McCumber; R. Penc · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Joanne Simpson; G. Roff; B. R. Morton; K. Labas; G. Dietachmayer; M. McCumber; R. Penc · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493-119-12-2740.1) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-119-12-2740.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493-119-12-2740.1) · [DOI](https://doi.org/10.1175/1520-0493-119-12-2740.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493-119-12-2740.1)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-15421bfa35dc"></a>
+**1990 · A unified theory of formation of downbursts and tornadoes**
+
+C.T. Hsu; E. Uzal · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/0167-6105%2890%2990297-p) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2890%2990297-p)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0561e510628c"></a>
+**1990 · TORNADO OVER CHAPRA AND NEIGHBOURHOOD IN BIHAR ON 19 OCTOBER 1987**
+
+B. PRASAD · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v41i3.2755) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v41i3.2755)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ae5fe39b1e3b"></a>
+**1990 · Waterspouts in the Gulf of Carpentaria**
+
+G.D. Hess; K.T. Spillane · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es90021) · [Evidence](https://api.crossref.org/works/10.1071%2Fes90021)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f2191c3119be"></a>
+**1989 · A Case Study of Nonmesocyclone Tornado Development in Northeast Colorado: Similarities to Waterspout Formation**
+
+Raymond H. Brady; Edward J. Szoke · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281989%29117%3C0843%3Aacsont%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281989%29117%3C0843%3Aacsont%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-133c382d85ca"></a>
+**1989 · An elementary model of a tornado**
+
+Kern E. Kenyon; Douglas C. Kenyon · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/gl016i011p01281) · [Evidence](https://api.crossref.org/works/10.1029%2Fgl016i011p01281)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2651,86 +6766,242 @@ Broadens the physical map beyond supercell tornadoes.
 - **Method / input:** Observational mechanism study / Storm observations.
 - **Target & horizon:** Nonsupercell tornadogenesis.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://opensky.ucar.edu/islandora/object/articles%3A16190)
+[Primary source](https://opensky.ucar.edu/islandora/object/articles%3A16190) · [DOI](https://doi.org/10.1175/1520-0493%281989%29117%3C1113%3Anst%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281989%29117%3C1113%3Anst%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-b3bd304ca0cb"></a>
-### 1988 · A comparative study of atmospheric and laboratory-analogue numerical tornado-vortex models
+**1988 · A comparative study of atmospheric and laboratory-analogue numerical tornado-vortex models**
 
-PETER AC HOWELLS; RICHARD ROTUNNO; ROGER K SMITH · *Quarterly Journal of the Royal Meteorological Society* · **journal** · `direct` · `bibliographic`
+PETER AC HOWELLS; RICHARD ROTUNNO; ROGER K SMITH · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1256/smsqj.48112) · [Evidence](https://api.crossref.org/works/10.1256%2Fsmsqj.48112) · [Evidence](https://doi.org/10.1002/qj.49711448113)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1256/smsqj.48112) · [DOI](https://doi.org/10.1256/smsqj.48112) · [Evidence 2](https://api.crossref.org/works/10.1256%2Fsmsqj.48112)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-b6fbff7cccc3"></a>
+**1988 · A Winter Mesocyclone over the Midwestern United States**
+
+Boniface J. Mils; John E. Walsh · *Weather and Forecasting* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281988%29003%3C0230%3Aawmotm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281988%29003%3C0230%3Aawmotm%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8b241be5e239"></a>
+**1988 · On the Kinematics and Dynamics of the 18 July 1986 Minneapolis Tornado**
+
+Randal L. Ipauley; John T. Snow · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281988%29116%3C2731%3Aotkado%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281988%29116%3C2731%3Aotkado%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cc62f44ddd42"></a>
+**1988 · Plausibility of Substantial Dry Adiabatic Subsidence in a Tornado Core**
+
+Robert L. Walko · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281988%29045%3C2251%3Aposdas%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281988%29045%3C2251%3Aposdas%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-482ab919f52e"></a>
+**1988 · The Tornado Hazard in Canada**
+
+Michael J. Newark · *Natural and Man-Made Hazards* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-94-009-1433-9_50) · [Evidence](https://api.crossref.org/works/10.1007%2F978-94-009-1433-9_50)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-74efa5970b55"></a>
+**1988 · The Unusual Dissipation of a Tornado Funnel**
+
+Howard B. Bluestein; Eugene W. McCaul Jr.; Gregory P. Byrd; Gary R. Woodall · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281988%29116%3C0950%3Atudoat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281988%29116%3C0950%3Atudoat%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-fea8da12ed1e"></a>
-### 1987 · A Velocity Measurement Technique for Tornado Vortex Simulators
+**1987 · A Velocity Measurement Technique for Tornado Vortex Simulators**
 
-Lans P. Rothfusz · *Journal of Atmospheric and Oceanic Technology* · **journal** · `direct` · `bibliographic`
+Lans P. Rothfusz · *Journal of Atmospheric and Oceanic Technology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0426%281987%29004%3C0582%3Aavmtft%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0426%281987%29004%3C0582%3Aavmtft%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0426%281987%29004%3C0582%3Aavmtft%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0426%281987%29004%3C0582%3Aavmtft%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0426%281987%29004%3C0582%3Aavmtft%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-444645de1243"></a>
+**1987 · Dynamics of Tornadic Thunderstorms**
+
+J B Klemp · *Annual Review of Fluid Mechanics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1146/annurev.fl.19.010187.002101) · [Evidence](https://api.crossref.org/works/10.1146%2Fannurev.fl.19.010187.002101)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8308e52b5bab"></a>
+**1987 · Effects of Convection Cell Geometry on Simulated Tornadoes**
+
+Eugene M. Wilkins; Chris J. Diamond · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281987%29044%3C0140%3Aeoccgo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281987%29044%3C0140%3Aeoccgo%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8555e2f45b88"></a>
+**1987 · Growth and Development of a Tornado**
+
+Helen L. Reed · *The Physics of Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/1.4738811) · [Evidence](https://api.crossref.org/works/10.1063%2F1.4738811)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2d70cb687fe3"></a>
+**1987 · Observations Related to the Rotational Dynamics of the 20 May 1977 Tornadic Storms**
+
+Kenneth W. Johnson; Peter S. Ray; Brenda C. Johnson; Robert P. Davies-Jones · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281987%29115%3C2463%3Aorttrd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281987%29115%3C2463%3Aorttrd%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-af51e142dd36"></a>
-### 1986 · A Mesocyclone and Tornado-like Vortex Generated by the Tilting of Horizontal Vorticity: Preliminary Results of a Laboratory Simulation
+**1986 · A Mesocyclone and Tornado-like Vortex Generated by the Tilting of Horizontal Vorticity: Preliminary Results of a Laboratory Simulation**
 
-Lans P. Rothfusz · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Lans P. Rothfusz · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281986%29043%3C2677%3Aamatlv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281986%29043%3C2677%3Aamatlv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0469%281986%29043%3C2677%3Aamatlv%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281986%29043%3C2677%3Aamatlv%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281986%29043%3C2677%3Aamatlv%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-a7424bcc3a24"></a>
-### 1986 · A WATERSPOUT NEAR ELCHO ISLAND, NORTHERN AUSTRALIA
+**1986 · A WATERSPOUT NEAR ELCHO ISLAND, NORTHERN AUSTRALIA**
 
-I. J. Butterworth; J. Kingwell · *Weather* · **journal** · `direct` · `bibliographic`
+I. J. Butterworth; J. Kingwell · *Weather* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/j.1477-8696.1986.tb03814.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1986.tb03814.x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1002/j.1477-8696.1986.tb03814.x) · [DOI](https://doi.org/10.1002/j.1477-8696.1986.tb03814.x) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1986.tb03814.x)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-90f4f73ee625"></a>
+**1986 · Clear-Air Mesocyclone during the JAWS Project**
+
+Roger M. Wakimoto · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281986%29114%3C0736%3Acamdtj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281986%29114%3C0736%3Acamdtj%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ab87e6d14dbb"></a>
+**1986 · Observations and Mechanisms of GATE Waterspouts**
+
+Joanne Simpson; Bruce R. Morton; Michael C. McCumber; Richard S. Penc · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281986%29043%3C0753%3Aoamogw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281986%29043%3C0753%3Aoamogw%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-133565b41c09"></a>
+**1986 · Observations of a Mountain Tornado**
+
+Wendell A. Nuss · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281986%29114%3C0233%3Aooamt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281986%29114%3C0233%3Aooamt%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5a38ffc73d14"></a>
+**1986 · THE INTERACTION OF A TORNADO WITH ROUGH TERRAIN**
+
+James B. Harrington; Michael J. Newark · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1986.tb03756.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1986.tb03756.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-15cff7bd0f0f"></a>
+**1986 · Tornadoes and Tornadogenesis**
+
+Richard Rotunno · *Mesoscale Meteorology and Forecasting* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-1-935704-20-1_18) · [Evidence](https://api.crossref.org/works/10.1007%2F978-1-935704-20-1_18)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3a1f66296fe0"></a>
+**1986 · Tornadogenesis by Nonprecipitation Induced Wind Shear Lines**
+
+James W. Wilson · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281986%29114%3C0270%3Atbniws%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281986%29114%3C0270%3Atbniws%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-262630c73309"></a>
-### 1985 · Effect of Viscosity on Inertial Instability in a Tornado Vortex
+**1985 · Effect of Viscosity on Inertial Instability in a Tornado Vortex**
 
-D. O. Staley · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+D. O. Staley · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281985%29042%3C0293%3Aeovoii%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281985%29042%3C0293%3Aeovoii%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281985%29042%3C0293%3Aeovoii%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281985%29042%3C0293%3Aeovoii%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281985%29042%3C0293%3Aeovoii%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-aced496c2350"></a>
+**1985 · Linear Dynamics of the Multiple-Vortex Phenomenon in Tornadoes**
+
+Robert L. Gall · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281985%29042%3C0761%3Aldotmv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281985%29042%3C0761%3Aldotmv%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2748,24 +7019,42 @@ Examines how environmental shear, storm-generated vorticity and pressure forces 
 - **Reading caution:** Parent-storm dynamics are context for tornado research, not tornado occurrence verification. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281985%29042%3C0271%3Aotrapo%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281985%29042%3C0271%3Aotrapo%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281985%29042%3C0271%3Aotrapo%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281985%29042%3C0271%3Aotrapo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281985%29042%3C0271%3Aotrapo%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-c29232630fcd"></a>
+**1984 · A Subsynoptic Analysis of the Denver Tornadoes of 3 June 1981**
+
+E. J. Szoke; M. L. Weisman; J. M. Brown; F. Caracena; T. W. Schlatter · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281984%29112%3C0790%3Aasaotd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281984%29112%3C0790%3Aasaotd%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a77663029409"></a>
+**1984 · Canadian tornadoes, 1950–1979**
+
+Michael J. Newark · *Atmosphere-Ocean* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/07055900.1984.9649203) · [Evidence](https://api.crossref.org/works/10.1080%2F07055900.1984.9649203)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-093ac96e2089"></a>
-### 1984 · Hydrodynamic Instability of Small Eddies in a Tornado Vortex
+**1984 · Hydrodynamic Instability of Small Eddies in a Tornado Vortex**
 
-D. O. Staley; R. L. Gall · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+D. O. Staley; R. L. Gall · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281984%29041%3C0422%3Ahiosei%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281984%29041%3C0422%3Ahiosei%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0469%281984%29041%3C0422%3Ahiosei%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281984%29041%3C0422%3Ahiosei%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281984%29041%3C0422%3Ahiosei%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
@@ -2783,99 +7072,284 @@ Relates streamwise environmental vorticity to rotation within a convective updra
 - **Reading caution:** Updraft rotation is a parent-storm process and does not alone establish tornadogenesis. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281984%29041%3C2991%3Asvtoou%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281984%29041%3C2991%3Asvtoou%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281984%29041%3C2991%3Asvtoou%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281984%29041%3C2991%3Asvtoou%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281984%29041%3C2991%3Asvtoou%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-9f91529e3e07"></a>
+**1984 · Vertical Vorticity Generation and Mesocyclone Sustenance in Tornadic Thunderstorms: The Observational Evidence**
+
+Edward A. Brandes · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281984%29112%3C2253%3Avvgams%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281984%29112%3C2253%3Avvgams%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8cd57f979223"></a>
+**1983 · A Linear Analysis of the Multiple Vortex Phenomenon in Simulated Tornadoes**
+
+Robert L. Gall · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281983%29040%3C2010%3Aalaotm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281983%29040%3C2010%3Aalaotm%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-0b607bffb225"></a>
-### 1983 · A Severe Frontal Rainband. Part II: Tornado Parent Vortex Circulation
+**1983 · A Severe Frontal Rainband. Part II: Tornado Parent Vortex Circulation**
 
-Richard E. Carbone · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Richard E. Carbone · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281983%29040%3C2639%3Aasfrpi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281983%29040%3C2639%3Aasfrpi%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281983%29040%3C2639%3Aasfrpi%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281983%29040%3C2639%3Aasfrpi%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281983%29040%3C2639%3Aasfrpi%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-820c402d6a2b"></a>
+**1983 · A Study of the Tornadic Region within a Supercell Thunderstorm**
+
+Joseph B. Klemp; Richard Rotunno · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281983%29040%3C0359%3Aasottr%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281983%29040%3C0359%3Aasottr%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-b836d251931f"></a>
-### 1983 · Numerical simulations of tornado-like vortices. Part 1: Vortex evolution
+**1983 · Numerical simulations of tornado-like vortices. Part 1: Vortex evolution**
 
-Peter Howells; Roger K. Smith · *Geophysical & Astrophysical Fluid Dynamics* · **journal** · `direct` · `bibliographic`
+Peter Howells; Roger K. Smith · *Geophysical & Astrophysical Fluid Dynamics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/03091928308210129) · [Evidence](https://api.crossref.org/works/10.1080%2F03091928308210129)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/03091928308210129) · [DOI](https://doi.org/10.1080/03091928308210129) · [Evidence 2](https://api.crossref.org/works/10.1080%2F03091928308210129)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-ac712a7e5f4c"></a>
+**1983 · Tornado 1982: A Near-Record Year**
+
+Edward W. Ferguson; Joseph T. Schaefer; Steven J. Weiss; Larry F. Wilson; Frederick P. Ostby · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281983%29111%3C1665%3Atanry%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281983%29111%3C1665%3Atanry%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-bfd7c88056ec"></a>
-### 1983 · WATERSPOUT OVER BUDE, NORTH CORNWALL
+**1983 · WATERSPOUT OVER BUDE, NORTH CORNWALL**
 
-G. S. Hunt · *Weather* · **journal** · `direct` · `bibliographic`
+G. S. Hunt · *Weather* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/j.1477-8696.1983.tb03645.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1983.tb03645.x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1002/j.1477-8696.1983.tb03645.x) · [DOI](https://doi.org/10.1002/j.1477-8696.1983.tb03645.x) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1983.tb03645.x)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-7ef76a699070"></a>
+**1982 · A tornado over Orissa in April 1978**
+
+ASHIM K. GHOSH · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v33i2.3167) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v33i2.3167)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-71d400658843"></a>
+**1982 · Cumulus Rotation: Model and Observations of a Waterspout-bearing Cloud System**
+
+J. Simpson · *Intense Atmospheric Vortices* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-642-81866-0_13) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-642-81866-0_13)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-71f72f1f8457"></a>
+**1982 · High Resolution Numerical Simulations of the Tornadic Region Within a Mature Thunderstorm**
+
+J. B. Klemp; R. Rotunno · *Intense Atmospheric Vortices* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-642-81866-0_15) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-642-81866-0_15)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-86c67609a6a6"></a>
+**1982 · HURRICANES, TORNADOES, FLOODS, VOLCANOES – AND AVALANCHES!**
+
+J. R. Starr · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1982.tb05432.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1982.tb05432.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-1501ab6b3e24"></a>
-### 1982 · Internal Dynamics of Tornado-Like Vortices
+**1982 · Internal Dynamics of Tornado-Like Vortices**
 
-Robert L. Gall · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Robert L. Gall · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281982%29039%3C2721%3Aidotlv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281982%29039%3C2721%3Aidotlv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0469%281982%29039%3C2721%3Aidotlv%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281982%29039%3C2721%3Aidotlv%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281982%29039%3C2721%3Aidotlv%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-1f3e65d5eaa6"></a>
-### 1982 · Laboratory simulation of the tornado
+**1982 · Laboratory simulation of the tornado**
 
-Nobutaka MONJI · *Journal of Wind Engineering* · **journal** · `direct` · `bibliographic`
+Nobutaka MONJI · *Journal of Wind Engineering* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.5359/jawe1980.1982.12_3) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe1980.1982.12_3)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.5359/jawe1980.1982.12_3) · [DOI](https://doi.org/10.5359/jawe1980.1982.12_3) · [Evidence 2](https://api.crossref.org/works/10.5359%2Fjawe1980.1982.12_3)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-49d47422e89c"></a>
+**1982 · Mesocyclone Passes over NSSL Surface Station**
+
+Edwin Kessler · *Bulletin of the American Meteorological Society* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-63.12.1380) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-63.12.1380)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5e2003b299ee"></a>
+**1982 · Modeling pollutant dispersion within a tornadic thunderstorm**
+
+D.W. Pepper · *Science of The Total Environment* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/0048-9697%2882%2990131-0) · [Evidence](https://api.crossref.org/works/10.1016%2F0048-9697%2882%2990131-0)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5cd0109d6e57"></a>
+**1982 · Numerical Studies of Tornado Structure and Genesis**
+
+L. M. Leslie; R. K. Smith · *Intense Atmospheric Vortices* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-642-81866-0_16) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-642-81866-0_16)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ac2b59e58297"></a>
+**1982 · Observational and Theoretical Aspects of Tornadogenesis**
+
+R. P. Davies-Jones · *Intense Atmospheric Vortices* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-642-81866-0_14) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-642-81866-0_14)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cb602dfb78fb"></a>
+**1982 · On the Relation between the Thunderstorm Updraft and Tornado Formation**
+
+Richard Rotunno · *Vortex Motion* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-3-663-13883-9_9) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-663-13883-9_9)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fbdd2aa6bdc4"></a>
+**1982 · Suppression and Dissipation of Weak Tornadoes in Metropolitan Areas: A Case Study of Greater London**
+
+Derek M. Elsom; G. Terence Meaden · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281982%29110%3C0745%3Asadowt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281982%29110%3C0745%3Asadowt%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7b806c9d05ce"></a>
+**1982 · Unusual Flow-Visualization in a South Florida Tornado**
+
+Joseph H. Golden · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281982%29110%3C1314%3Aufvias%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281982%29110%3C1314%3Aufvias%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-b493981808c3"></a>
-### 1981 · A Tropical Storm David Tornado in Fairfax County—September 1979
+**1981 · A Tropical Storm David Tornado in Fairfax County—September 1979**
 
-David K. Hoadley · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+David K. Hoadley · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0477-62.4.498) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-62.4.498)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0477-62.4.498) · [DOI](https://doi.org/10.1175/1520-0477-62.4.498) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0477-62.4.498)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1042dd6d2711"></a>
+**1981 · Finestructure of the Del City-Edmond Tornadic Mesocirculation**
+
+Edward A. Brandes · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281981%29109%3C0635%3Afotdce%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281981%29109%3C0635%3Afotdce%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9d1e407209ab"></a>
+**1981 · Horizontal Velocity Structure in Waterspouts**
+
+R. L. Schwiesow · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281981%29020%3C0349%3Ahvsiw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281981%29020%3C0349%3Ahvsiw%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-08cfa1cd5acf"></a>
+**1981 · Prairie tornadoes: Research note**
+
+Alec H. Paul · *Atmosphere-Ocean* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/07055900.1981.9649101) · [Evidence](https://api.crossref.org/works/10.1080%2F07055900.1981.9649101)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c1274bb704ab"></a>
+**1981 · The Morphology of Several Tornadic Storms on 20 May 1977**
+
+P.S. Ray; B.C. Johnson; K.W. Johnson; J.S. Bradberry; J.J. Stephens; K.K Wagner; R.B. Wilhelmson; J.B. Klemp · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281981%29038%3C1643%3Atmosts%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281981%29038%3C1643%3Atmosts%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2893,24 +7367,119 @@ Places tornadoes and downbursts in a hierarchy of atmospheric motion scales usin
 - **Reading caution:** A scale taxonomy does not make tornado and downburst labels interchangeable. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281981%29038%3C1511%3Ataditc%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281981%29038%3C1511%3Ataditc%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281981%29038%3C1511%3Ataditc%3E2.0.co%3B2) · [Evidence 3](https://ntrs.nasa.gov/api/citations/19820008786/downloads/19820008786.pdf)
+[DOI](https://doi.org/10.1175/1520-0469%281981%29038%3C1511%3Ataditc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281981%29038%3C1511%3Ataditc%3E2.0.co%3B2) · [Evidence](https://ntrs.nasa.gov/api/citations/19820008786/downloads/19820008786.pdf)
 
 Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-e1381b85528f"></a>
+**1980 · A Study of Tornadic Thunderstorm Interactions with Thermal Boundaries**
+
+Robert A. Maddox; L. Ray Hoxit; Charles F. Chappell · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281980%29108%3C0322%3Aasotti%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281980%29108%3C0322%3Aasotti%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d251af43aca7"></a>
+**1980 · An Investigation of the Surface Pressure Fields beneath Simulated Tornado Cyclones**
+
+J. T. Snow; C. R. Church; B. J. Barnhart · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281980%29037%3C1013%3Aaiotsp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281980%29037%3C1013%3Aaiotsp%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e39749cd5896"></a>
+**1980 · Characteristics of Australian tornadoes**
+
+J.E. Minor; R.E. Peterson; R.S. Lourensz · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es80007) · [Evidence](https://api.crossref.org/works/10.1071%2Fes80007)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cddc059924bb"></a>
+**1980 · Gravity Waves and GOES IR Data Study of an Isolated Tornadic Storm on 29 May 1977**
+
+R. J. Hung; T. Phan; D. C. Lin; R. E. Smith; R. R. Jayroe; S. West · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281980%29108%3C0456%3Agwagid%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281980%29108%3C0456%3Agwagid%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d43eca23d947"></a>
+**1980 · Hydro- and thermodynamics of tornadoes and oceanic waterspouts**
+
+M. V. Zavolzhenskii · *Journal of Applied Mechanics and Technical Physics* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/bf00916492) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf00916492)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
 <a id="ref-c21d14eb416c"></a>
-### 1980 · Interaction of a tornado-like vortex with solid boundaries
+**1980 · Interaction of a tornado-like vortex with solid boundaries**
 
-V. V. Nikulin · *Journal of Applied Mechanics and Technical Physics* · **journal** · `direct` · `bibliographic`
+V. V. Nikulin · *Journal of Applied Mechanics and Technical Physics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/bf00910141) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf00910141)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/bf00910141) · [DOI](https://doi.org/10.1007/bf00910141) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fbf00910141)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-dd3e5fc77405"></a>
+**1980 · The Iowa Cyclonic-Anticyclonic Tornado Pair and Its Parent Thunderstorm**
+
+John M. Brown; Kevin R. Knupp · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281980%29108%3C1626%3Aticatp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281980%29108%3C1626%3Aticatp%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9dd852ba052e"></a>
+**1980 · Tornado Formation from Downdraft Interaction In the FACE Mesonetwork**
+
+Ronald L. Holle; Michael W. Maier · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281980%29108%3C1010%3Atffdii%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281980%29108%3C1010%3Atffdii%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-519521955ea7"></a>
+**1979 · A Mini-Tornado in California**
+
+Howard B. Bluestein · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281979%29107%3C1227%3Aamtic%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281979%29107%3C1227%3Aamtic%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5421e141c832"></a>
+**1979 · A numerical study of tornadogenesis in a rotating thunderstorm**
+
+R. K. Smith; L. M. Leslie · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.49710544308) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49710544308)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2928,9 +7497,31 @@ Investigates tornado-like vortex dynamics numerically, forming part of the class
 - **Reading caution:** Interpret results within the model geometry and boundary conditions. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281979%29036%3C0140%3Aasitlv%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281979%29036%3C0140%3Aasitlv%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281979%29036%3C0140%3Aasitlv%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281979%29036%3C0140%3Aasitlv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281979%29036%3C0140%3Aasitlv%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-70ebe607640c"></a>
+**1979 · Barotropic Instability in a Tornado Vortex**
+
+D. O. Staley; R. L. Gall · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281979%29036%3C0973%3Abiiatv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281979%29036%3C0973%3Abiiatv%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1626939521)
+
+Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. The Crossref deposit lacks an author list. The linked OpenAlex record names D. O. Staley and R. L. Gall.
+
+---
+
+<a id="ref-a22ebbf01370"></a>
+**1979 · Case Studies of Gravity Waves Associated with Isolated Tornadic Storms on 13 January 1976**
+
+R. J. Hung; T. Phan; R. E. Smith · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281979%29018%3C0460%3Acsogwa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281979%29018%3C0460%3Acsogwa%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2948,9 +7539,53 @@ Examines changes in vortex structure as swirl ratio and other flow parameters va
 - **Reading caution:** Swirl-ratio definitions and simulator geometry matter when comparing studies. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281979%29036%3C1755%3Acotlva%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281979%29036%3C1755%3Acotlva%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281979%29036%3C1755%3Acotlva%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281979%29036%3C1755%3Acotlva%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281979%29036%3C1755%3Acotlva%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-2681fa4f612e"></a>
+**1979 · Development of the Wichita Falls Tornado**
+
+Douglas C. Pearson · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281979%29107%3C1673%3Adotwft%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281979%29107%3C1673%3Adotwft%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0bb51b7973d0"></a>
+**1979 · Diabatic Heating and Generation of Available Potential Energy in a Tornado-Producing Extratropical Cyclone**
+
+Song Chin Lin; Philip J. Smith · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281979%29107%3C1169%3Adhagoa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281979%29107%3C1169%3Adhagoa%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a626bf21f083"></a>
+**1979 · LIFE CYCLE OF A TORNADO**
+
+R. E. Peterson · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1979.tb03459.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1979.tb03459.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3d31d280bc50"></a>
+**1979 · POINT DELUGE AND TORNADO AT OXFORD, MAY 1682**
+
+G. T. Meaden · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1979.tb03467.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1979.tb03467.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -2968,114 +7603,339 @@ Connects the evolution of severe-thunderstorm airflow and mesocyclone structure 
 - **Reading caution:** A conceptual model should not be treated as a universal necessary-and-sufficient detection rule. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281979%29107%3C1184%3Asteams%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281979%29107%3C1184%3Asteams%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281979%29107%3C1184%3Asteams%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281979%29107%3C1184%3Asteams%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281979%29107%3C1184%3Asteams%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-39c66ed14404"></a>
+**1979 · Unusual Tornadic Storms in Eastern Oklahoma on 5 December 1975**
+
+D. W. Burgess; R. P. Davies-Jones · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281979%29107%3C0451%3Autsieo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281979%29107%3C0451%3Autsieo%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c098c6338ebd"></a>
+**1978 · Airflow Characteristics Around the Union City Tornado**
+
+Joseph H. Golden; Daniel Purcell · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C0022%3Aacatuc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281978%29106%3C0022%3Aacatuc%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ae35deb57737"></a>
+**1978 · Life Cycle of the Union City, Oklahoma Tornado and Comparison with Waterspouts**
+
+Joseph H. Golden; Daniel Purcell · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C0003%3Alcotuc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281978%29106%3C0003%3Alcotuc%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4c3787b00e8a"></a>
+**1978 · Mesocyclone Evolution and Tornadogenesis: Some Observations**
+
+Edward A. Brandes · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C0995%3Ameatso%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281978%29106%3C0995%3Ameatso%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-74a7a93594ba"></a>
+**1978 · Observations of the Union City Tornadic Storm by Plan Shear Indicator**
+
+Ralph J. Donaldson Jr. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C0039%3Aootuct%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281978%29106%3C0039%3Aootuct%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d73ed977dd47"></a>
+**1978 · Oklahoma Thunderstorms on 29–30 April 1970. Part I: Morphology of a Tornadic Storm**
+
+Stanley L. Barnes · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C0673%3Aotoapi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281978%29106%3C0673%3Aotoapi%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-290bcfa733fe"></a>
+**1978 · The Effect of Vertical Stability on Tornadogenesis**
+
+L. M. Leslie; R. K. Smith · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281978%29035%3C1281%3Ateovso%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281978%29035%3C1281%3Ateovso%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-634161bce78d"></a>
-### 1978 · Waterspout Statistics for Nassau, Bahamas
+**1978 · Waterspout Statistics for Nassau, Bahamas**
 
-Richard E. Peterson · *Journal of Applied Meteorology* · **journal** · `direct` · `bibliographic`
+Richard E. Peterson · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0450%281978%29017%3C0444%3Awsfnb%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281978%29017%3C0444%3Awsfnb%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0450%281978%29017%3C0444%3Awsfnb%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0450%281978%29017%3C0444%3Awsfnb%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0450%281978%29017%3C0444%3Awsfnb%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-4646c33ea438"></a>
-### 1977 · Continuation or breakdown in tornado-like vortices
+**1977 · Continuation or breakdown in tornado-like vortices**
 
-Odus R. Burggraf; M. R. Foster · *Journal of Fluid Mechanics* · **journal** · `direct` · `bibliographic`
+Odus R. Burggraf; M. R. Foster · *Journal of Fluid Mechanics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1017/s0022112077002420) · [Evidence](https://api.crossref.org/works/10.1017%2Fs0022112077002420)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1017/s0022112077002420) · [DOI](https://doi.org/10.1017/s0022112077002420) · [Evidence 2](https://api.crossref.org/works/10.1017%2Fs0022112077002420)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-824046d843dd"></a>
+**1977 · Hawaiian Waterspouts and Tornadoes**
+
+Thomas A. Schroeder · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281977%29105%3C1163%3Ahwat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281977%29105%3C1163%3Ahwat%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-6ad55b2d2d20"></a>
-### 1977 · Tornado Vortex Simulation at Purdue University
+**1977 · Tornado Vortex Simulation at Purdue University**
 
-C. R. Church; J. T. Snow; E. M. Agee · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+C. R. Church; J. T. Snow; E. M. Agee · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0477%281977%29058%3C0900%3Atvsapu%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281977%29058%3C0900%3Atvsapu%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0477%281977%29058%3C0900%3Atvsapu%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0477%281977%29058%3C0900%3Atvsapu%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0477%281977%29058%3C0900%3Atvsapu%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-14e19892d587"></a>
-### 1976 · A FUNNEL CLOUD AND WATERSPOUT IN THE ARCTIC
+**1976 · A FUNNEL CLOUD AND WATERSPOUT IN THE ARCTIC**
 
-S. Hattie · *Weather* · **journal** · `direct` · `bibliographic`
+S. Hattie · *Weather* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/j.1477-8696.1976.tb04433.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1976.tb04433.x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1002/j.1477-8696.1976.tb04433.x) · [DOI](https://doi.org/10.1002/j.1477-8696.1976.tb04433.x) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1976.tb04433.x)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1a033924fe74"></a>
+**1976 · AN ATYPICAL TORNADO‐PRODUCING CUMULONIMBUS**
+
+R. P. Davies‐Jones; D. W. Burgess; L. R. Lemon · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1976.tb07449.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1976.tb07449.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a98c54700891"></a>
+**1976 · Close-up View of 20 March 1976 Tornadoes: Sinking Cloud Tops to Suction Vortices**
+
+T. Theodore Fujita; Gregory S. Forbes; Thomas A. Umenhofer · *Weatherwise* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00431672.1976.10544142) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1976.10544142)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-721b8de61d9b"></a>
+**1976 · Effect of a Precipitation-Driven Downdraft on a Rotating Wind Field: A Possible Trigger Mechanism for Tornadoes?**
+
+Robert E. Eskridge; Phanindramohan Das · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281976%29033%3C0070%3Aeoapdd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281976%29033%3C0070%3Aeoapdd%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-34c2a8968318"></a>
+**1976 · Flight testing of the Tornado - The current situation /August 1976/**
+
+K. KNAUER · *Aircraft Systems and Technology Meeting* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2514/6.1976-887) · [Evidence](https://api.crossref.org/works/10.2514%2F6.1976-887)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-9d032bc07b4f"></a>
-### 1976 · Hawaiian Waterspout–Tornado of 26 November 1975
+**1976 · Hawaiian Waterspout–Tornado of 26 November 1975**
 
-Thomas A. Schroeder · *Weatherwise* · **journal** · `direct` · `bibliographic`
+Thomas A. Schroeder · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1976.10544151) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1976.10544151)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00431672.1976.10544151) · [DOI](https://doi.org/10.1080/00431672.1976.10544151) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1976.10544151)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-3888ae5f06d9"></a>
+**1976 · Mechanism of tornado funnel formation**
+
+C. T. Hsu; B. Fattahi · *The Physics of Fluids* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/1.861419) · [Evidence](https://api.crossref.org/works/10.1063%2F1.861419)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e7509df1a57b"></a>
+**1976 · My experience with a tornado**
+
+Brian M. McDevitt · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-57.6.695) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-57.6.695)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d344d355ad0e"></a>
+**1976 · SIGHTING OF WATERSPOUTS**
+
+H. L. Daw · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1976.tb04406.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1976.tb04406.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-561de9b8578a"></a>
+**1976 · The Synoptic and Physical Character of Oklahoma Tornadoes**
+
+Charles Notis; John L. Stanford · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281976%29104%3C0397%3Atsapco%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281976%29104%3C0397%3Atsapco%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1967441d3a38"></a>
+**1976 · WATERSPOUTS IN THE ENGLISH CHANNEL**
+
+L. P. Stevens · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1976.tb04404.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1976.tb04404.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cccd9eba81cd"></a>
+**1975 · A numerical study of boundary effects on concentrated vortices with application to tornadoes and waterspouts**
+
+L. Bode; L. M. Leslie; R. K. Smith · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.49710142813) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49710142813)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-95177ab96e63"></a>
+**1975 · A PICTORIAL SURVEY OF IOWA TORNADOES OVER THREE‐QUARTERS OF A CENTURY**
+
+J. L. Stanford · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1975.tb03335.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1975.tb03335.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-9a6d84458ff6"></a>
-### 1975 · Chicken Plucking as Measure of Tornado Wind Speed
+**1975 · Chicken Plucking as Measure of Tornado Wind Speed**
 
-B. Vonnegut · *Weatherwise* · **journal** · `direct` · `bibliographic`
+B. Vonnegut · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1975.9931768) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1975.9931768)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00431672.1975.9931768) · [DOI](https://doi.org/10.1080/00431672.1975.9931768) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1975.9931768)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-d73ae283e1e2"></a>
+**1975 · TORNADOES AT SCARBOROUGH AD 1975 AND 1165**
+
+G. T. Meaden · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1975.tb05321.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1975.tb05321.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-976f4c9cf963"></a>
+**1974 · Hurricane-Spawned Tornadoes**
+
+David J. Novlan; William M. Gray · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281974%29102%3C0476%3Ahst%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281974%29102%3C0476%3Ahst%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-4e79ca458852"></a>
-### 1974 · Laboratory Production of Tornado–Like Vortices
+**1974 · Laboratory Production of Tornado–Like Vortices**
 
-G. Gillies; G. Withnell; J. Glass · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+G. Gillies; G. Withnell; J. Glass · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281974%29031%3C2231%3Alpotv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281974%29031%3C2231%3Alpotv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281974%29031%3C2231%3Alpotv%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281974%29031%3C2231%3Alpotv%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281974%29031%3C2231%3Alpotv%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-3318654d9316"></a>
+**1974 · PICTURE OF THE MONTH: Vortex Look-Alikes: Juxtaposition of an Arizona Tornado and Dust Devil**
+
+Sherwood B. Idso · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281974%29102%3C0733%3Apotm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2321743988)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8e2bf8612130"></a>
+**1974 · Scale-Interaction Implications for the Waterspout Life Cycle. II**
+
+Joseph H. Golden · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281974%29013%3C0693%3Asiiftw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281974%29013%3C0693%3Asiiftw%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -3093,84 +7953,141 @@ Describes stages in the life cycle of Florida Keys waterspouts, providing an obs
 - **Reading caution:** Do not transfer one regional waterspout life cycle to every tornadic storm over water. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0450%281974%29013%3C0676%3Atlcofk%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0450%281974%29013%3C0676%3Atlcofk%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0450%281974%29013%3C0676%3Atlcofk%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0450%281974%29013%3C0676%3Atlcofk%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281974%29013%3C0676%3Atlcofk%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b16d0b514795"></a>
+**1974 · TORNADIC VORTICES SPAWNED BY A DESERT BRUSH FIRE**
+
+S. B. Idso · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1974.tb03310.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1974.tb03310.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1feb160e81ec"></a>
+**1974 · TORNADO AT CRANFIELD ‐ 26 JUNE 1973**
+
+J. R. Tagg · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1974.tb04339.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1974.tb04339.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a86df7ed5735"></a>
+**1973 · A TORNADO IN SOUTH YORKSHIRE AND OTHER TORNADOES IN BRITAIN**
+
+P. B. Wright · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1973.tb00794.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1973.tb00794.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-8322f5eeb43b"></a>
-### 1973 · An Electromagnetic Technique for Tornado Detection
+**1973 · An Electromagnetic Technique for Tornado Detection**
 
-W. L. Taylor · *Weatherwise* · **journal** · `direct` · `bibliographic`
+W. L. Taylor · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1973.9931635) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1973.9931635)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1080/00431672.1973.9931635) · [DOI](https://doi.org/10.1080/00431672.1973.9931635) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1973.9931635)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-552be049905e"></a>
-### 1973 · SIMULTANEOUS OBSERVATION OF TORNADO, WATERSPOUT AND FUNNEL CLOUD
+**1973 · SIMULTANEOUS OBSERVATION OF TORNADO, WATERSPOUT AND FUNNEL CLOUD**
 
-M. W. Maier; H. W. Brandli · *Weather* · **journal** · `direct` · `bibliographic`
+M. W. Maier; H. W. Brandli · *Weather* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/j.1477-8696.1973.tb00828.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1973.tb00828.x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1002/j.1477-8696.1973.tb00828.x) · [DOI](https://doi.org/10.1002/j.1477-8696.1973.tb00828.x) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1973.tb00828.x)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-35c8f1fe277c"></a>
-### 1973 · Some Statistical Aspects of Waterspout Formation
+**1973 · Some Statistical Aspects of Waterspout Formation**
 
-Joseph H. Golden · *Weatherwise* · **journal** · `direct` · `bibliographic`
+Joseph H. Golden · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1973.9931643) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1973.9931643)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00431672.1973.9931643) · [DOI](https://doi.org/10.1080/00431672.1973.9931643) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1973.9931643)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-ffc13fd4d16c"></a>
+**1973 · The Contrasting Synoptic and Physical Character of Northeast and Southeast Advancing Tornadoes in Iowa**
+
+Charles Notis; John L. Stanford · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281973%29012%3C1163%3Atcsapc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281973%29012%3C1163%3Atcsapc%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-fde1cc00285d"></a>
-### 1973 · The Dependence of Core Radius on Swirl Ratio in a Tornado Simulator
+**1973 · The Dependence of Core Radius on Swirl Ratio in a Tornado Simulator**
 
-Robert P. Davies-Jones · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+Robert P. Davies-Jones · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281973%29030%3C1427%3Atdocro%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281973%29030%3C1427%3Atdocro%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281973%29030%3C1427%3Atdocro%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281973%29030%3C1427%3Atdocro%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281973%29030%3C1427%3Atdocro%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-db995bc86d44"></a>
+**1972 · A Sferic Rate Azimuth-Profile of the 1955 Blackwell, Oklahoma, Tornado**
+
+Donald C. Scouten; David T. Stephenson; W. Gale Biggs · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281972%29029%3C0929%3Aasrapo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281972%29029%3C0929%3Aasrapo%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-478230b6c7d1"></a>
+**1972 · Damaging, Mischievous, and Interesting Whirlwinds and Waterspouts**
+
+JACK R. COOLEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8129dbbfe0e4"></a>
+**1972 · Influence of Ground Roughness on Tornadoes: A Laboratory Simulation**
+
+Jean Dessens Jr. · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281972%29011%3C0072%3Aiogrot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281972%29011%3C0072%3Aiogrot%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-a7440c5656ed"></a>
-### 1972 · Measurement of the Velocity Field in a Simulated Tornado-Like Vortex Using a Three-Dimensional Velocity Probe
+**1972 · Measurement of the Velocity Field in a Simulated Tornado-Like Vortex Using a Three-Dimensional Velocity Probe**
 
-C. A. Wan; C. C. Chang · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+C. A. Wan; C. C. Chang · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281972%29029%3C0116%3Amotvfi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281972%29029%3C0116%3Amotvfi%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0469%281972%29029%3C0116%3Amotvfi%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281972%29029%3C0116%3Amotvfi%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281972%29029%3C0116%3Amotvfi%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
@@ -3188,114 +8105,460 @@ Uses a laboratory vortex to investigate pressure profiles, core deformation and 
 - **Reading caution:** A laboratory vortex represents selected flow processes, not a complete parent thunderstorm. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281972%29029%3C1194%3Ateocfo%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281972%29029%3C1194%3Ateocfo%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281972%29029%3C1194%3Ateocfo%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281972%29029%3C1194%3Ateocfo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281972%29029%3C1194%3Ateocfo%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-f83d1fc8fc2c"></a>
-### 1971 · A WATERSPOUT AT SINGAPORE
+**1971 · A WATERSPOUT AT SINGAPORE**
 
-B. G. Wales‐Smith · *Weather* · **journal** · `direct` · `bibliographic`
+B. G. Wales‐Smith · *Weather* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/j.1477-8696.1971.tb04214.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1971.tb04214.x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1002/j.1477-8696.1971.tb04214.x) · [DOI](https://doi.org/10.1002/j.1477-8696.1971.tb04214.x) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1971.tb04214.x)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-79a167d1455d"></a>
+**1971 · Bemerkung zu H. Dahler's „Ein Beitrag zur Frage des Entstehens von Tornados"**
+
+B. Nestle · *Zeitschrift für Meteorologie Band 22, Heft 6-7* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1515/9783112557587-005) · [Evidence](https://api.crossref.org/works/10.1515%2F9783112557587-005)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cbb282f7139d"></a>
+**1971 · Dynamical Analysis of Outflow from Tornado-Producing Thunderstorms as Revealed by ATS III Pictures**
+
+K. Ninomiya · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281971%29010%3C0275%3Adaooft%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281971%29010%3C0275%3Adaooft%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ddde3853b029"></a>
+**1971 · TORNADOES IN SOUTH‐EAST ENGLAND, 25 JANUARY 1971**
+
+K. J. Eaton · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1971.tb04213.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1971.tb04213.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8b759da06ea0"></a>
+**1971 · UNUSUAL FEATURES OBSERVED WITHIN A SERIES OF TORNADO PICTURES**
+
+EARL L. KUEHNAST; DONALD A. HAINES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0545%3Aufowas%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0545%3Aufowas%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-729c097fc998"></a>
+**1971 · WATERSPOUTS AND TORNADOES OVER SOUTH FLORIDA**
+
+JOSEPH H. GOLDEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0146%3Awatosf%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0146%3Awatosf%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7550ebd22e38"></a>
+**1970 · ANTICYCLONIC ROTATION OF TORNADOES QUERIED**
+
+R. Vollprecht · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1970.tb06697.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1970.tb06697.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-40342fc0d251"></a>
+**1970 · Ein Beitrag zur Frage des Entstehens von Tornados**
+
+H. Datier · *Zeitschrift für Meteorologie Band 21, Heft 9/10* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1515/9783112557525-004) · [Evidence](https://api.crossref.org/works/10.1515%2F9783112557525-004)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-061505d331a8"></a>
+**1970 · Estimation of Maximum Wind Speeds in Tornadoes**
+
+PAUL DERGARABEDIAN; FRANCIS FENDELL · *Tellus* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1111/j.2153-3490.1970.tb00513.x) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.2153-3490.1970.tb00513.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-0b42717e22c2"></a>
-### 1970 · Exploratory Model Study of Tornado-Like Vortex Dynamics
+**1970 · Exploratory Model Study of Tornado-Like Vortex Dynamics**
 
-S. J. Ying; C. C. Chang · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+S. J. Ying; C. C. Chang · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281970%29027%3C0003%3Aemsotl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281970%29027%3C0003%3Aemsotl%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281970%29027%3C0003%3Aemsotl%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281970%29027%3C0003%3Aemsotl%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281970%29027%3C0003%3Aemsotl%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-e30fb2cd27dc"></a>
+**1970 · On modelling tornadoes**
+
+L. M. Leslie; B. R. Morton; R. K. Smith; F. Wippermann; L. Berkofsky; A. Szillinsky · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.49709640917) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49709640917)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-48b7bb185370"></a>
-### 1970 · The Lower Florida Keys Waterspout Project, May–September 1969
+**1970 · The Lower Florida Keys Waterspout Project, May–September 1969**
 
-Joseph H. Golden · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+Joseph H. Golden · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0477-51.3.235) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-51.3.235)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0477-51.3.235) · [DOI](https://doi.org/10.1175/1520-0477-51.3.235) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0477-51.3.235)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-c63d93f3cf99"></a>
+**1969 · La riviere Tornado, july 20, 1968**
+
+E. H. V. Dexter · *Atmosphere* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00046973.1969.9676564) · [Evidence](https://api.crossref.org/works/10.1080%2F00046973.1969.9676564)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-af9cbd879673"></a>
+**1969 · Numerical experiments on the formation of a tornado funnel under an intensifying vortex**
+
+F. Wippermann; L. Berkofsky; A. Szillinsky · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.49709540603) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49709540603)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1de6e4e33206"></a>
+**1969 · PICTURE OF THE MONTH: Early Summer Tornado Situation**
+
+FRANCES C. PARMENTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281969%29097%3C0730%3Aests%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281969%29097%3C0730%3Aests%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-ef7c3696a5ab"></a>
-### 1969 · The ground turbulent boundary layer of a stationary tornado-like vortex
+**1969 · The ground turbulent boundary layer of a stationary tornado-like vortex**
 
-S. W. CHI; S. J. YING; C. C. CHANG · *Tellus* · **journal** · `direct` · `bibliographic`
+S. W. CHI; S. J. YING; C. C. CHANG · *Tellus* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1111/j.2153-3490.1969.tb00477.x) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.2153-3490.1969.tb00477.x) · [Evidence](https://doi.org/10.3402/tellusa.v21i5.10120)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1111/j.2153-3490.1969.tb00477.x) · [DOI](https://doi.org/10.1111/j.2153-3490.1969.tb00477.x) · [Evidence 2](https://api.crossref.org/works/10.1111%2Fj.2153-3490.1969.tb00477.x)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-7eb27b315dd3"></a>
-### 1968 · Electrical heating of a tornado vortex
+**1968 · Electrical heating of a tornado vortex**
 
-Stirling A. Colgate · *Journal of Geophysical Research* · **journal** · `direct` · `bibliographic`
+Stirling A. Colgate · *Journal of Geophysical Research* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1029/jb073i018p06121) · [Evidence](https://api.crossref.org/works/10.1029%2Fjb073i018p06121)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1029/jb073i018p06121) · [DOI](https://doi.org/10.1029/jb073i018p06121) · [Evidence 2](https://api.crossref.org/works/10.1029%2Fjb073i018p06121)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-fb3012988ab8"></a>
+**1968 · TORNADOES IN BRITAIN DURING 1963–6**
+
+R. E. Lacy · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1968.tb07358.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1968.tb07358.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f25ff28aa507"></a>
+**1968 · WATERSPOUTS AT LOWER MATECUMBE KEY, FLORIDA, 2 SEPTEMBER 1967**
+
+Joseph H. Golden · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1968.tb07357.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1968.tb07357.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-35f7947a4a33"></a>
+**1967 · ON THE ASSOCIATION BETWEEN TORNADOES AND 500-MB. INDICATORS OF JET STREAMS**
+
+RICHARD H. SKAGGS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0107%3Aotabta%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0107%3Aotabta%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-6c720df916c7"></a>
-### 1967 · The Vineyard Sound Waterspout in 1896
+**1967 · The Vineyard Sound Waterspout in 1896**
 
-David M. Ludlum · *Weatherwise* · **journal** · `direct` · `bibliographic`
+David M. Ludlum · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1967.9932762) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1967.9932762)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00431672.1967.9932762) · [DOI](https://doi.org/10.1080/00431672.1967.9932762) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1967.9932762)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-e8ab69d86859"></a>
+**1967 · WEATHER NOTE: TORNADOES IN NORTHEASTERN COLORADO, 1965**
+
+AUGUST H. AUER JR. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0032%3Atinc%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0032%3Atinc%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-69af16bf0721"></a>
+**1966 · A Tornado over northwest Assam and adjoining West Bengal on 19 April 1963**
+
+J. NANDY; A. K. MUKHERJEE · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v17i3.5735) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v17i3.5735)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8d1a92bdf458"></a>
+**1966 · Dehydration and Burning Produced by the Tornado**
+
+P. A. Silberg · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281966%29023%3C0202%3Adabpbt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281966%29023%3C0202%3Adabpbt%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-99b4f737ed49"></a>
+**1966 · FORMATION OF THE WISLEY TORNADO**
+
+Jacqueline A. Radford · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1966.tb02857.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1966.tb02857.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-0daad5124600"></a>
-### 1966 · The constraints imposed on tornado-like vortices by the top and bottom boundary conditions
+**1966 · The constraints imposed on tornado-like vortices by the top and bottom boundary conditions**
 
-J. S. Turner · *Journal of Fluid Mechanics* · **journal** · `direct` · `bibliographic`
+J. S. Turner · *Journal of Fluid Mechanics* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1017/s002211206600171x) · [Evidence](https://api.crossref.org/works/10.1017%2Fs002211206600171x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1017/s002211206600171x) · [DOI](https://doi.org/10.1017/s002211206600171x) · [Evidence 2](https://api.crossref.org/works/10.1017%2Fs002211206600171x)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-db09efbdbc45"></a>
+**1966 · The electric field changes during tornadoes compared with other severe thunderstorms**
+
+F. J. Anderson; G. D. Freier; C. C. Liu; F. M. Tam · *Journal of Geophysical Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/jz071i018p04279) · [Evidence](https://api.crossref.org/works/10.1029%2Fjz071i018p04279)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-86c92c879167"></a>
+**1966 · THE “MUSICAL” SOUND EMITTED BY A TORNADO**
+
+ABDUL JABBAR ABDULLAH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281966%29094%3C0213%3Atmseba%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281966%29094%3C0213%3Atmseba%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-657fae856283"></a>
+**1966 · Tornadic squalls in Adelaide on 13th May 1965**
+
+R.S. Seaman · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es66003) · [Evidence](https://api.crossref.org/works/10.1071%2Fes66003)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-888fd2f82882"></a>
+**1966 · TORNADO AT THE ROYAL HORTICULTURAL SOCIETY'S GARDEN, WISLEY**
+
+E. G. Gilbert; Judith M. Walker · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1966.tb02856.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1966.tb02856.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-152691608bc3"></a>
+**1966 · Tornadoes Associated with Cyclones of Tropical Origin-Practical Features**
+
+E. L. Hill; William Malkin; W. A. Schulz Jr. · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281966%29005%3C0745%3Atawcot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281966%29005%3C0745%3Atawcot%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-32dde4773e31"></a>
+**1965 · HURRICANE-INDUCED TORNADOES AND THEIR DISTRIBUTION**
+
+A. D. PEARSON; A. F. SADOWSKI · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0461%3Ahitatd%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281965%29093%3C0461%3Ahitatd%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-de0a63d1639d"></a>
+**1965 · Report on tornado investigation - Smithtown (N.S.W.), August 1964**
+
+P. E. Carr · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es65004) · [Evidence](https://api.crossref.org/works/10.1071%2Fes65004)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6d5a6c9685e5"></a>
+**1965 · The Evolution of Tornadic Storms**
+
+Keith A. Browning · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281965%29022%3C0664%3Ateots%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281965%29022%3C0664%3Ateots%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b6789f470111"></a>
+**1965 · The role of wave motion in a tornado**
+
+F. J. Anderson; G. D. Freier · *Journal of Geophysical Research* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/jz070i012p02781) · [Evidence](https://api.crossref.org/works/10.1029%2Fjz070i012p02781)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ea2a861dd8bd"></a>
+**1965 · The tornado at Tarnagulla, Victoria - September 1964**
+
+D. J. Linforth · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es65012) · [Evidence](https://api.crossref.org/works/10.1071%2Fes65012)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e401e049c9a8"></a>
+**1965 · Tornado at Mandurah, 15th June 1964**
+
+R.R. Brook · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es65020) · [Evidence](https://api.crossref.org/works/10.1071%2Fes65020)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-91fc8866e202"></a>
+**1964 · Characteristics of a fire-induced tornado**
+
+A. R. King · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es64001) · [Evidence](https://api.crossref.org/works/10.1071%2Fes64001)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cfb1118b6ed0"></a>
+**1964 · RELATIONSHIP AMONG TORNADOES, VORTICITY ACCELERATION, AND AIR MASS STABILITY**
+
+DONALD S. FOSTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0339%3Aratvaa%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0339%3Aratvaa%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dd32ea6994f7"></a>
+**1964 · THE EARLIEST RECORDED TORNADO?**
+
+G. B. Bathurst · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1964.tb02502.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1964.tb02502.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fb97495486ec"></a>
+**1964 · TORNADOES DURING HURRICANE CARLA AT GALVESTON**
+
+MILTON I. RUDD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0251%3Atdhcag%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0251%3Atdhcag%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
@@ -3313,621 +8576,3020 @@ Reconstructs airflow and storm structure to connect the parent thunderstorm with
 - **Reading caution:** A storm-structure case study is not an automated detection benchmark. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[Primary source](https://doi.org/10.1175/1520-0469%281963%29020%3C0533%3Aaasoat%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281963%29020%3C0533%3Aaasoat%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281963%29020%3C0533%3Aaasoat%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0469%281963%29020%3C0533%3Aaasoat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281963%29020%3C0533%3Aaasoat%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-a5a4a05162eb"></a>
+**1963 · SOME TORNADOES, WATERSPOUTS, AND OTHER FUNNEL CLOUDS OF HAWAII**
+
+SAUL PRICE; RICHARD I. SASAKI · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281963%29091%3C0175%3Astwaof%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281963%29091%3C0175%3Astwaof%3E2.3.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-b4a24d800a27"></a>
-### 1963 · The Carbonated-water Tornado Vortex
+**1963 · The Carbonated-water Tornado Vortex**
 
-J. S. Turner; D. K. Lilly · *Journal of the Atmospheric Sciences* · **journal** · `direct` · `bibliographic`
+J. S. Turner; D. K. Lilly · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0469%281963%29020%3C0468%3Atcwtv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281963%29020%3C0468%3Atcwtv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0469%281963%29020%3C0468%3Atcwtv%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0469%281963%29020%3C0468%3Atcwtv%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0469%281963%29020%3C0468%3Atcwtv%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-cdcbd62c95c3"></a>
-### 1963 · Waterspout on the Aletsch Glacier
+**1963 · Waterspout on the Aletsch Glacier**
 
-M. L. Wiseman · *Journal of Glaciology* · **journal** · `direct` · `bibliographic`
+M. L. Wiseman · *Journal of Glaciology* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.3189/s0022143000028203) · [Evidence](https://api.crossref.org/works/10.3189%2Fs0022143000028203)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.3189/s0022143000028203) · [DOI](https://doi.org/10.3189/s0022143000028203) · [Evidence 2](https://api.crossref.org/works/10.3189%2Fs0022143000028203)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-7ebeb7f0ea27"></a>
-### 1962 · COMMENTS ON “THE FIRST WATERSPOUT DISCOVERED ON SATELLITE PHOTOGRAPHS”
+**1962 · COMMENTS ON “THE FIRST WATERSPOUT DISCOVERED ON SATELLITE PHOTOGRAPHS”**
 
-DONALD C. GABY · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+DONALD C. GABY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-b2069b3c5b2c"></a>
+**1962 · Report on tornado investigation - Port Macquarie, July 1962**
+
+J. W. Zillman · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es62025) · [Evidence](https://api.crossref.org/works/10.1071%2Fes62025)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b2fe8dce666f"></a>
+**1962 · Tornado Composite Charts for the Canadian Prairies**
+
+A. B. Lowe; G. A. McKay · *Journal of Applied Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281962%29001%3C0157%3Atccftc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281962%29001%3C0157%3Atccftc%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e893e9f5932b"></a>
+**1962 · TORNADOES IN NORTHEASTERN KANSAS, MAY 19, 1960**
+
+R. A. GARRETT; VAUGHN D. ROCKNEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0231%3Atinkm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0231%3Atinkm%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-8746637a21ed"></a>
-### 1962 · WEATHER NOTE: THE FIRST WATERSPOUT DISCOVERED ON SATELLITE PHOTOGRAPHS
+**1962 · WEATHER NOTE: THE FIRST WATERSPOUT DISCOVERED ON SATELLITE PHOTOGRAPHS**
 
-L. F. HUBERT · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+L. F. HUBERT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-8cd10eeb497a"></a>
+**1961 · A premonsoon thunderstorm with tornadic characteristics at Calcutta**
+
+S. N. SEN; J. R. SEN GUPTA · *MAUSAM* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54302/mausam.v12i1.4164) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v12i1.4164)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-23d497366ce9"></a>
+**1961 · A Tornado-Producing Cloud Pattern Seen from Tiros I**
+
+Linwood F. Whitney Jr.; Sigmund Fritz · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-42.9.603) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-42.9.603)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3b04b330a4d7"></a>
+**1961 · The Tornado-Research Airplane Project, 1958–1959**
+
+J. T. Lee; Clarence L. David · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-42.4.231) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-42.4.231)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-95f2ec3c0bae"></a>
+**1961 · THREE-DIMENSIONAL PRESSURE PATTERN OF THE DALLAS TORNADO AND SOME RESULTANT IMPLICATIONS**
+
+WALTER H. HOECKER JR. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281961%29089%3C0533%3Atppotd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281961%29089%3C0533%3Atppotd%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-52928b4aace8"></a>
+**1961 · WEATHER NOTE: TORNADOES NEAR NAGS HEAD, N.C., IN MAY AND JUNE 1960**
+
+FRANK B. DINWIDDIE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-33b161133c12"></a>
+**1960 · A tornado at Byford, Western Australia - January 1960**
+
+R.L. Southern · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es60010) · [Evidence](https://api.crossref.org/works/10.1071%2Fes60010)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-069b18df40b1"></a>
+**1960 · Spiral Cloud Band Associated with a Tornado**
+
+Alexander Sadowski · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.132.3429.736) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.132.3429.736)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-76a2caf34f29"></a>
-### 1960 · Study of a tornado situation in south-west Australia
+**1960 · Study of a tornado situation in south-west Australia**
 
-R.L. Southern · *Australian Meteorological Magazine* · **journal** · `direct` · `bibliographic`
+R.L. Southern · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1071/es60024) · [Evidence](https://api.crossref.org/works/10.1071%2Fes60024)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1071/es60024) · [DOI](https://doi.org/10.1071/es60024) · [Evidence 2](https://api.crossref.org/works/10.1071%2Fes60024)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-0c1f743c7e69"></a>
-### 1960 · The Tornado in Western Canada 1
+**1960 · The Tornado in Western Canada 1**
 
-G. A. McKay; A. B. Lowe · *Bulletin of the American Meteorological Society* · **journal** · `direct` · `bibliographic`
+G. A. McKay; A. B. Lowe · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0477-41.1.1) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-41.1.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0477-41.1.1) · [DOI](https://doi.org/10.1175/1520-0477-41.1.1) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0477-41.1.1)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-aa2a716789a4"></a>
-### 1960 · The vortex tube and the tornado
+**1960 · The vortex tube and the tornado**
 
-Robert Katz · *Geofisica pura e applicata* · **journal** · `direct` · `bibliographic`
+Robert Katz · *Geofisica pura e applicata* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1007/bf01992495) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf01992495)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1007/bf01992495) · [DOI](https://doi.org/10.1007/bf01992495) · [Evidence 2](https://api.crossref.org/works/10.1007%2Fbf01992495)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-db922a785561"></a>
+**1960 · TORNADOES AND MOUNTAIN-WAVE EFFECT**
+
+Hans J. aufm Kampe · *Journal of Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281960%29017%3C0089%3Atamwe%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281960%29017%3C0089%3Atamwe%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-391a2ed50500"></a>
+**1960 · WEATHER NOTE: UNUSUALLY WIDE TORNADO PATH**
+
+DANSY T. WILLIAMS; JOEL J. WOODSIDE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0227%3Awnuwtp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0227%3Awnuwtp%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-03a700078544"></a>
-### 1960 · WIND SPEED AND AIR FLOW PATTERNS IN THE DALLAS TORNADO OF APRIL 2, 1957
+**1960 · WIND SPEED AND AIR FLOW PATTERNS IN THE DALLAS TORNADO OF APRIL 2, 1957**
 
-WALTER H. HOECKER JR. · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+WALTER H. HOECKER JR. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1b1c75e901b3"></a>
+**1959 · Duration of Tornadoes**
+
+Louis J. Battan · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-40.7.340) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-40.7.340)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-60b8559e3c2f"></a>
+**1959 · History and Measurement of the Two Major Scottsbluff Tornadoes of 27 June 1955**
+
+Walter H. Hoecker Jr. · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-40.3.117) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-40.3.117)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-891c8edaa006"></a>
+**1959 · Mesoanalysis of a Tornado-Producing Situation in Texas, 25–26 May 1955 1**
+
+Warren Smith · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-40.3.134) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-40.3.134)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8c6c0c3677df"></a>
+**1959 · Notes on Scottsbluff, Nebraska, Tornadoes, 27 June 1955**
+
+Robert G. Beebe · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-40.3.109) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-40.3.109)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e9188c729ec0"></a>
+**1959 · SOME FURTHER REMARKS ON WATERSPOUTS**
+
+Fritz O. Rossmann · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1959.tb02443.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1959.tb02443.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5ef923dcd0c4"></a>
+**1959 · THE EARTH'S ELECTRIC FIELD DURING A TORNADO**
+
+George D. Freier · *Journal of Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281959%29016%3C0333%3Ateefda%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281959%29016%3C0333%3Ateefda%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5eef7a2b02e4"></a>
+**1959 · Tornado-Producing Synoptic Patterns**
+
+Robert C. Miller · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-40.9.465) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-40.9.465)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-94f2643dc532"></a>
+**1959 · WEATHER NOTE: LUMINOSITY ACCOMPANYING ST. LOUIS TORNADO—FEBRUARY 10, 1959**
+
+BERNARD VONNEGUT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0064%3Awnlasl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0064%3Awnlasl%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f38f54ce9843"></a>
+**1959 · WEATHER NOTE: TORNADOES NEAR NAGS HEAD, N.C. JULY 1959**
+
+FRANK B. DINWIDDIE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0346%3Awntnnh%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0346%3Awntnnh%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e6a6234284e1"></a>
+**1959 · WEATHER NOTE: TORNADOES OF JANUARY 21, 1959—A FEATURE OF A WEATHER SINGULARITY?**
+
+ROBERT R. DICKSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0040%3Awntoja%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0040%3Awntoja%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b7d7ec2dbd34"></a>
+**1958 · AN INSTABILITY LINE DEVELOPMENT AS OBSERVED BY THE TORNADO RESEARCH AIRPLANE**
+
+Robert G. Beebe · *Journal of Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281958%29015%3C0278%3Aaildao%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281958%29015%3C0278%3Aaildao%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ce3dd940f4c6"></a>
+**1958 · MESOANALYSIS OF THE ILLINOIS TORNADOES OF 9 APRIL 1953**
+
+Tetsuya Fujita · *Journal of Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281958%29015%3C0288%3Amotito%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281958%29015%3C0288%3Amotito%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8733ad81c6de"></a>
+**1958 · The Tornado as an Epidemiological Research Tool**
+
+Nicholas E. Manos · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-39.9.460) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-39.9.460)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-43341f036dff"></a>
-### 1958 · Waterspout sighted at Garbutt
+**1958 · Waterspout sighted at Garbutt**
 
-H. McCann · *Australian Meteorological Magazine* · **journal** · `direct` · `bibliographic`
+H. McCann · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1071/es58021) · [Evidence](https://api.crossref.org/works/10.1071%2Fes58021)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1071/es58021) · [DOI](https://doi.org/10.1071/es58021) · [Evidence 2](https://api.crossref.org/works/10.1071%2Fes58021)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-532ea802adfc"></a>
+**1957 · ELECTRIC ACTIVITY ASSOCIATED WITH THE BLACKWELL-UDALL TORNADO**
+
+Thomas R. Morris · *Journal of Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281957%29014%3C0284%3Aeaawtb%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281957%29014%3C0284%3Aeaawtb%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0f0f7885a9cb"></a>
+**1957 · The 1956 Tornado Research Airplane Project Data**
+
+Robert G. Beebe · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-38.10.575) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-38.10.575)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-80ea321c141b"></a>
+**1957 · Tornadoes in England: May 21, 1950**
+
+R.W. Neathery · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/0016-0032%2857%2990120-5) · [Evidence](https://api.crossref.org/works/10.1016%2F0016-0032%2857%2990120-5)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0f635992da5d"></a>
+**1956 · Destabilization by Differential Advection in the Tornado Situation of 8 June 1953**
+
+Linwood F. Whitney Jr.; James E. Miller · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-37.5.224) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-37.5.224)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-118931e37f21"></a>
+**1956 · ELECTRIC FIELD INTENSITY AT THE GROUND UNDER ACTIVE THUNDERSTORMS AND TORNADOES**
+
+Ross Gunn · *Journal of Meteorology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0469%281956%29013%3C0269%3Aefiatg%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281956%29013%3C0269%3Aefiatg%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6933c8bba33f"></a>
+**1956 · Some Observations on the Tornado at Blackwell, Oklahoma 25 May 1955**
+
+Floyd C. Montgomery A Weather · *Weatherwise* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/00431672.1956.9927211) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1956.9927211)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7d201d9ca8ef"></a>
+**1956 · Temperature Inversion as a Factor in Formation of Tornadoes**
+
+Neil B. Ward · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-37.4.145) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-37.4.145)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8afee05264f8"></a>
+**1956 · Tornado, North Richmond, 20th February, 1956**
+
+R. R. Dunstan · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1071/es56014) · [Evidence](https://api.crossref.org/works/10.1071%2Fes56014)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2f19c1ca999d"></a>
+**1956 · TORNADOES OF APRIL 2 AND 3, 1956**
+
+HOWARD H. HANKS JR.; GEORGINA M. NEUBRAND · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281956%29084%3C0155%3Atoaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281956%29084%3C0155%3Atoaa%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-87b3b3e90af6"></a>
+**1955 · SOME ASPECTS OF THE DYNAMICS OF TORNADOES**
+
+ABDUL JABBAR ABDULLAH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0083%3Asaotdo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0083%3Asaotdo%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-42badb9573a7"></a>
+**1955 · SOME LONGER TORNADO PATHS IN ARKANSAS ABOUT A CENTURY AGO**
+
+M. O. ASP · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0117%3Asltpia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0117%3Asltpia%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a40afb6b0125"></a>
+**1955 · The Squall Line and Massachusetts Tornadoes of June 9, 1953**
+
+Samuel Penn; Charles Pierce; James K. McGuire · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-36.3.109) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-36.3.109)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d8f4e123cff1"></a>
+**1955 · THE THUNDERSTORMS AND TORNADOES OF 8 DECEMBER 1954**
+
+S. G. Abbott · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1955.tb00179.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1955.tb00179.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7d5d77586319"></a>
+**1955 · THUNDERSTORMS AND TORNADOES OF FEBRUARY 1, 1955**
+
+JEAN T. LEE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0045%3Atatof%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0045%3Atatof%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-67e1fc8cf4ae"></a>
+**1954 · A PHYSICAL EXPLANATION OF THE HOLLOW STRUCTURE OF WATERSPOUT TUBES**
+
+PAUL C. KANGIESER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0147%3Aapeoth%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0147%3Aapeoth%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-46637525f1ed"></a>
+**1954 · OKLAHOMA TORNADOES, MAY 1, 1954**
+
+A. L. Sugg; D. S. Foster · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0131%3Aotm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0131%3Aotm%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-56cb21f32dd1"></a>
+**1954 · The South Platte Valley Tornadoes of June 7, 1953**
+
+Carl M. Reber · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-35.5.191) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-35.5.191)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8fe8cb6e75be"></a>
+**1954 · The Types of Airmasses in Which North American Tornadoes Form**
+
+Ernest J. Fawbush; Robert C. Miller · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-35.4.154) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-35.4.154)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e3160db5cbfa"></a>
+**1954 · TORNADO–PRESSURE JUMP LINE SITUATION OF MARCH 18, 1954**
+
+HERMAN NEWSTEIN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0255%3Atjlsom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0255%3Atjlsom%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-03b6754c66c3"></a>
-### 1953 · A waterspout of 1497
+**1953 · A waterspout of 1497**
 
-O.E. Hounam · *Australian Meteorological Magazine* · **journal** · `direct` · `bibliographic`
+O.E. Hounam · *Australian Meteorological Magazine* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1071/es53012) · [Evidence](https://api.crossref.org/works/10.1071%2Fes53012)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1071/es53012) · [DOI](https://doi.org/10.1071/es53012) · [Evidence 2](https://api.crossref.org/works/10.1071%2Fes53012)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-ea45cd149a15"></a>
-### 1953 · RECORDED PRESSURE DISTRIBUTION IN THE OUTER PORTION OF A TORNADO VORTEX
+**1953 · RECORDED PRESSURE DISTRIBUTION IN THE OUTER PORTION OF A TORNADO VORTEX**
 
-WILLIAM LEWIS; PORTER J. PERKINS · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+WILLIAM LEWIS; PORTER J. PERKINS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-3e951984f6d6"></a>
+**1953 · SUMMARY OF TORNADOES IN COLORADO, WYOMING, AND NEW MEXICO, 1916–51**
+
+A. W. COOK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0074%3Asoticw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0074%3Asoticw%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-698238472e16"></a>
+**1953 · The Tornado Situation of 17 March 1951**
+
+Ernest J. Fawbush; Robert C. Miller · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-34.4.139) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-34.4.139)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-212473558c55"></a>
+**1953 · THE WEATHER AND CIRCULATION OF MAY 19531—: One of the Worst Tornado Months on Record**
+
+JAY S. WINSTON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0135%3Atwacom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2013769723)
+
+OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e8739e9ddb9d"></a>
+**1952 · A PRELIMINARY REPORT ON THE TORNADOES OF MARCH 21–22, 1952**
+
+J. A. CARR · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0050%3Aaprott%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0050%3Aaprott%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2a8142b9901c"></a>
+**1952 · A TORNADO AT TIBSHELF, DERBYSHIRE**
+
+F. A. Barnes; C. A. M. King · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1952.tb01499.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1952.tb01499.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9b77ed38ae33"></a>
+**1952 · TORNADO CHARACTERISTICS IN OKLAHOMA**
+
+M. O. ASP · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0241%3Atcio%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0241%3Atcio%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-45f9f207c649"></a>
+**1951 · On the tornado which occurred near Shizuoka city, December 17, 1950**
+
+T. Kosaka · *The Journal of the Nautical Society of Japan* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.9749/jina.4.5.0_141) · [Evidence](https://api.crossref.org/works/10.9749%2Fjina.4.5.0_141)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9099c5727225"></a>
+**1951 · Some new ideas on the formation of windspouts and tornadoes**
+
+W. Bleeker; A. Delver · *Archiv für Meteorologie, Geophysik und Bioklimatologie Serie A* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/bf02246804) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf02246804)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-29fc3cb86334"></a>
-### 1951 · The Tornado and Severe Storm Project
+**1951 · The Tornado and Severe Storm Project**
 
-Morris Tepper · *Weatherwise* · **journal** · `direct` · `bibliographic`
+Morris Tepper · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1951.9932152) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1951.9932152)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00431672.1951.9932152) · [DOI](https://doi.org/10.1080/00431672.1951.9932152) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1951.9932152)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6dfce34224e4"></a>
+**1951 · Tornadoes and Related Phenomena**
+
+Edward M. Brooks · *Compendium of Meteorology* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-1-940033-70-9_55) · [Evidence](https://api.crossref.org/works/10.1007%2F978-1-940033-70-9_55)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6c2a79ad4f05"></a>
+**1950 · A DECEMBER STORM ACCOMPANIED BY TORNADOES**
+
+J. R. FULKS; CLARENCE D. SMITH Jr. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0220%3Aadsabt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0220%3Aadsabt%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-80e499c36b2b"></a>
+**1950 · On the Origin of Tornadoes**
+
+Morris Tepper · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-31.9.311) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-31.9.311)
+
+Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
 <a id="ref-d84cc2694d2b"></a>
-### 1950 · Some Phases of Waterspout Behavior
+**1950 · Some Phases of Waterspout Behavior**
 
-Willis Edwin Hurd USWB Retir · *Weatherwise* · **journal** · `direct` · `bibliographic`
+Willis Edwin Hurd USWB Retir · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1950.9925224) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1950.9925224)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00431672.1950.9925224) · [DOI](https://doi.org/10.1080/00431672.1950.9925224) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1950.9925224)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-44f9c94dbe16"></a>
+**1950 · THE ENGLISH TORNADOES OF 21 MAY 1950**
+
+J. Simmonds · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1950.tb01210.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1950.tb01210.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d25c25cd70e6"></a>
+**1950 · TORNADOES ACROSS ENGLAND: THE BUCKINGHAMSHIRE TORNADO**
+
+L. C. W. Bonacina · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1950.tb01209.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1950.tb01209.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-42414af5b2ae"></a>
+**1950 · TORNADOES IN OKLAHOMA, 1875–1949**
+
+M. O. ASP · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0023%3Atio%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0023%3Atio%3E2.0.co%3B2)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bb2820ed4143"></a>
+**1950 · WEATHER OVERSEAS: WATERSPOUTS ON LAKE VICTORIA, EAST AFRICA**
+
+J. P. Henderson · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1950.tb01240.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1950.tb01240.x)
+
+Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5618201a509e"></a>
+**1949 · On the occurrence of Waterspout in the Neighbourhood of Japan**
+
+H. Sekiya · *Journal of the Meteorological Society of Japan. Ser. II* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/jmsj1923.27.3_88) · [Evidence](https://api.crossref.org/works/10.2151%2Fjmsj1923.27.3_88)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-c79cab65039e"></a>
-### 1949 · The Tornado Cyclone
+**1949 · The Tornado Cyclone**
 
-Edward M. Brooks · *Weatherwise* · **journal** · `direct` · `bibliographic`
+Edward M. Brooks · *Weatherwise* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1080/00431672.1949.9930047) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1949.9930047)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1080/00431672.1949.9930047) · [DOI](https://doi.org/10.1080/00431672.1949.9930047) · [Evidence 2](https://api.crossref.org/works/10.1080%2F00431672.1949.9930047)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-988d61c20895"></a>
+**1946 · WATERSPOUTS IN THE NORTH SEA**
+
+H. W. T. Owen · *Weather* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1946.tb00092.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1946.tb00092.x)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d78e7b321146"></a>
+**1945 · An Investigation into Three Tornadoes in Sweden**
+
+Markus Båth · *Geografiska Annaler* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/20014422.1945.11880744) · [Evidence](https://api.crossref.org/works/10.1080%2F20014422.1945.11880744)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-94bbb628ffea"></a>
-### 1944 · The Structure of a Waterspout
+**1944 · The Structure of a Waterspout**
 
-N. K. Johnson · *Quarterly Journal of the Royal Meteorological Society* · **journal** · `direct` · `bibliographic`
+N. K. Johnson · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1002/qj.49707030405) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49707030405)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1002/qj.49707030405) · [DOI](https://doi.org/10.1002/qj.49707030405) · [Evidence 2](https://api.crossref.org/works/10.1002%2Fqj.49707030405)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-310d037960e4"></a>
+**1943 · Pressure Changes And “Tornadoes” (Squalls) On the West Coast Of Africa**
+
+H. Regula · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-24.8.311) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-24.8.311)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-588e34f92ece"></a>
+**1942 · THE DEVELOPMENT AND TRAJECTORIES OF TORNADOES**
+
+J. R. LLOYD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281942%29070%3C0065%3Atdatot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281942%29070%3C0065%3Atdatot%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-335dd7f8026e"></a>
+**1940 · Tornado Cloud Seen in Alaska**
+
+W. A. Rockie · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.91.2351.71) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.91.2351.71)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-ea5ad69ad812"></a>
+**1939 · THE CHAMPLIN-ANOKA, MINNESOTA, TORNADO**
+
+M. R. HOVDE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281939%2967%3C176%3Atcmt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281939%2967%3C176%3Atcmt%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8409759c0434"></a>
+**1938 · SOME METEOROLOGICAL ASPECTS OF NEBRASKA TORNADOES**
+
+HOYT LEMONS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281938%2966%3C205%3Asmaont%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281938%2966%3C205%3Asmaont%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-aa9cff682848"></a>
+**1935 · The Movements and Forces in Tornadoes**
+
+John T. Copley · *Transactions of the Kansas Academy of Science (1903-)* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2307/3624838) · [Evidence](https://api.crossref.org/works/10.2307%2F3624838)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-cb5a2cd6e7a4"></a>
+**1933 · TORNADO AT NASHVILLE, TENN., ON MARCH 14, 1933**
+
+R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281933%2961%3C84%3Atantom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281933%2961%3C84%3Atantom%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-025fcae863d5"></a>
+**1932 · THE TORNADOES OF THE LATTER PART OF MARCH, 1932**
+
+H. C. HUNTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281932%2960%3C89%3Attotlp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281932%2960%3C89%3Attotlp%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-46f4cb3b6465"></a>
+**1932 · Tornado occured in the District of Idu on Dec. 29, 1931**
+
+M. Kawano; G. Takata; S. Kitazawa · *Journal of the Meteorological Society of Japan. Ser. II* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2151/jmsj1923.10.5_303) · [Evidence](https://api.crossref.org/works/10.2151%2Fjmsj1923.10.5_303)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-e6a9e7cc9770"></a>
+**1931 · A TORNADO CLOUD IN THE FREE AIR**
+
+ALFRED C. HAWKINS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C482b%3Aatcitf%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C482b%3Aatcitf%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-f10bd60f4490"></a>
-### 1931 · A TORNADO IN NEW MEXICO
+**1931 · A TORNADO IN NEW MEXICO**
 
-C. E. LINNEY · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+C. E. LINNEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-9fd58e6a600f"></a>
+**1931 · THE GOTHENBURG, NEBR., TORNADOES JUNE 24, 1930**
+
+ALFRED RUSSELL OLIVER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C225%3Atgntj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C225%3Atgntj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d330f9f360d3"></a>
+**1931 · TORNADO IN WARREN COUNTY, N. C., JANUARY 5, 1931**
+
+CLARENCE E. SKILLMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C37b%3Atiwcnc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C37b%3Atiwcnc%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-b4c73b7b5cf3"></a>
+**1931 · TORNADO STRIKES SWIFTLY-MOVING TRAIN**
+
+R. J. McCLURG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C198%3Atsst%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C198%3Atsst%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-6cb9e1e03b27"></a>
+**1930 · On the mechanism of tornadoes**
+
+Gilbert. T. Walker · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.49705623306) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49705623306)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-9486be5f5b0f"></a>
+**1930 · SEEING THE INSIDE OF A TORNADO**
+
+ALONZO A. JUSTICE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C205%3Astioat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C205%3Astioat%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-7243902b78bb"></a>
+**1930 · TORNADO AT GRAND RAPIDS, MICH., MAY 2, 1930**
+
+WILLIAM H. TRACY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C206%3Atagrmm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C206%3Atagrmm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-bdf0ef52fe37"></a>
+**1930 · TORNADO AT VERNON, CALIF., MARCH 15, 1930**
+
+MARION E. DICE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C324%3Atavcm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C324%3Atavcm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8aa771dc5d8c"></a>
+**1930 · TORNADOES IN MICHIGAN IN MAY, 1930**
+
+DEWEY A. SEELEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C207%3Atimim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C207%3Atimim%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-5363069e6997"></a>
+**1930 · TORNADOES IN MISSOURI**
+
+W. S. BELDEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C208a%3Atim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C208a%3Atim%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-d696e0466313"></a>
-### 1929 · A WATERSPOUT IN MOBILE BAY, JULY 27, 1929
+**1929 · A WATERSPOUT IN MOBILE BAY, JULY 27, 1929**
 
-ALBERT ASHENBERGER · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+ALBERT ASHENBERGER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-8e91f9aa75cb"></a>
-### 1929 · PENSACOLA WATERSPOUT OF JUNE 14, 1929
+**1929 · PENSACOLA WATERSPOUT OF JUNE 14, 1929**
 
-P. G. HALE · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+P. G. HALE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-149e48d5037f"></a>
+**1929 · THE SEPTEMBER 28, 1929. TORNADO IN FORT LAUDERDALE, FLA.**
+
+GEORGE B. HILLS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C420%3Atstifl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C420%3Atstifl%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-0109e88f52ec"></a>
+**1929 · THE TORNADOES OF MAY 2 IN VIRGINIA**
+
+H. A. FRISE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C252%3Attomiv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C252%3Attomiv%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-822509a314d2"></a>
+**1929 · TORNADOES IN ARKANSAS, APRIL, 1929**
+
+H. S. COLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C155%3Atiaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C155%3Atiaa%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-67f269f2fdce"></a>
+**1929 · TORNADOES IN WISCONSIN, APRIL, 1929**
+
+W. P. STEWART · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C157a%3Atiwa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C157a%3Atiwa%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-624c575b5038"></a>
-### 1929 · WATERSPOUT ON HILLSBOROUGH BAY, TAMPA, FLA., APRIL 2, 1929
+**1929 · WATERSPOUT ON HILLSBOROUGH BAY, TAMPA, FLA., APRIL 2, 1929**
 
-WILLIS E. HURD · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+WILLIS E. HURD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-5d35b3b5c554"></a>
+**1928 · KANSAS TORNADOES, 1914–1928**
+
+S. D. FLORA · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C412%3Akt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C412%3Akt%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-57cc94d87788"></a>
+**1928 · THE MIDDLE MISSOURI VALLEY TORNADOES, SEPTEMBER 13, 1928**
+
+G. K. GREENING Jr. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C353%3Atmmvts%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C353%3Atmmvts%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-17884a1909da"></a>
+**1928 · THE ROCKFORD, ILL., TORNADO, SEPTEMBER 14, 1928**
+
+FRED H. WECK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C354%3Atrits%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C354%3Atrits%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-87b982847fbf"></a>
+**1928 · TORNADO AT CINCINNATI OHIO, JANUARY 19, 1928**
+
+W. B. SCHLOMER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C15a%3Atacoj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C15a%3Atacoj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-effb84e12f08"></a>
+**1928 · TORNADOES AT LOUISVILLE, KY., JANUARY 19, 1928**
+
+J. L. KENDALL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C15b%3Atalkj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C15b%3Atalkj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-93d9cf74f2c8"></a>
+**1927 · OBSERVING A TORNADO'S LIFE**
+
+T. G. SHIPMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C183%3Aoatl%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2042756690)
+
+OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-ff7c4b583219"></a>
+**1927 · THE ROCKSPRINGS, TEXAS, TORNADO, APRIL 12, 1927**
+
+J. H. JARBOE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C182%3Atrtta%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C182%3Atrtta%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-6d9b53634c35"></a>
+**1927 · TORNADO AT AUBURN, KANS., JUNE 3, 1927**
+
+EDWARD C. CORKILL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C270b%3Ataakj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C270b%3Ataakj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-7afa6efff3ff"></a>
+**1927 · TORNADOES IN ARKANSAS IN MARCH, 1927**
+
+W. C. HICKMON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C133a%3Atiaim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C133a%3Atiaim%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d3bb9ab1bc89"></a>
+**1927 · TORNADOES IN ARKANSAS, 1879–1926**
+
+HARVEY S. COLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C176%3Atia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C176%3Atia%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-678e7b4a2f15"></a>
+**1927 · TORNADOES IN VIRGINIA, 1814–1925**
+
+ALBERT W. GILES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C169%3Ativ%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C169%3Ativ%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-dc541f254efd"></a>
+**1927 · Water-spouts and Tornadoes**
+
+J. S. DINES · *Nature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/120515a0) · [Evidence](https://api.crossref.org/works/10.1038%2F120515a0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-94daf363c71c"></a>
-### 1927 · WATERSPOUT IN THE POTOMAC RIVER, WASHINGTON, D, C., NOVEMBER 17, 1927
+**1927 · WATERSPOUT IN THE POTOMAC RIVER, WASHINGTON, D, C., NOVEMBER 17, 1927**
 
-WILLIS E. HURD · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+WILLIS E. HURD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-926ec50a5da2"></a>
+**1926 · SOME OUTSTANDING TORNADOES**
+
+CLARENCE J. ROOT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-2b77f28fc055"></a>
+**1926 · THE TORNADO IN SOUTHERN MARYLAND, NOVEMBER 3, 1926**
+
+THOMAS R. BROOKS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C462%3Attismn%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C462%3Attismn%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f1909a0cae70"></a>
+**1926 · TORNADO CLOUDS AT TOPEKA, KANSAS, JUNE 16, 1926**
+
+S. D. FLORA · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C262a%3Atcatkj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C262a%3Atcatkj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-5fe05ee63aa3"></a>
+**1926 · TORNADOES OF THE MIDDLE WEST**
+
+S. D. Flora · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477-7.6-7.81) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-7.6-7.81)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-c51ed2a2f63c"></a>
+**1925 · Formation of Waterspouts**
+
+C. S. DURST · *Nature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/115676b0) · [Evidence](https://api.crossref.org/works/10.1038%2F115676b0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-703e27927d6b"></a>
+**1925 · INCIPIENT TORNADO IN IDAHO**
+
+F. P. HOLT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C314c%3Aitii%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C314c%3Aitii%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-ad316dbc5a55"></a>
+**1925 · THE TORNADOES OF MARCH 18, 1925**
+
+ALFRED J. HENRY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C141%3Attom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C141%3Attom%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-dee4a9be9c82"></a>
+**1925 · TWO WATERSPOUTS IN MOBILE BAY, JUNE 12, 1925**
+
+ALBERT ASHENBERGER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C309%3Atwimbj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C309%3Atwimbj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-887beed1d6bc"></a>
+**1924 · THE LORAIN, OHIO, TORNADO, JUNE 28, 1924**
+
+HERBERT C. HUNTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C309%3Atlotj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C309%3Atlotj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-b7bfb91ab4bb"></a>
+**1924 · TORNADO AT NORTHFIELD, MINN., MAY 3, 1922**
+
+U. G. PURSSELL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C261b%3Atanmm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C261b%3Atanmm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-e9201d27a21a"></a>
-### 1924 · TORNADO CLOUDS
+**1924 · TORNADO CLOUDS**
 
-CLARENCE J. ROOT · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+CLARENCE J. ROOT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-7212def6483d"></a>
+**1924 · TORNADO NEAR FITCHBURG, MASS., JULY 17, 1924**
+
+CHARLES F. BROOKS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C393%3Atnfmj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C393%3Atnfmj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-ea474ed60782"></a>
+**1924 · TORNADOES FROM ARKANSAS TO VIRGINIA, APRIL 29–30, 1924**
+
+HERBERT C. HUNTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C206b%3Atfatva%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C206b%3Atfatva%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-4aee871a5acb"></a>
+**1924 · TORNADOES IN WISCONSlN,1SEPTEMBER 21, 1924**
+
+W. P. STEWART · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C448%3Atiws%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C448%3Atiws%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-5af95c3cc91a"></a>
-### 1924 · WATERSPOUT AND TORNADO WITHIN A TYPHOON
+**1924 · WATERSPOUT AND TORNADO WITHIN A TYPHOON**
 
-GEORGE B. BARBOUR · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+GEORGE B. BARBOUR · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-dd3335ceabc2"></a>
+**1923 · SMALL TORNADO AT THRALL, TEXAS, MAY 14, 1923**
+
+W. D. FULLER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C263b%3Astattm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C263b%3Astattm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1174579dad95"></a>
+**1923 · SMALL TORNADOES NEAR CHEYENNE, WYO**
+
+GEO. W. PITMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C314a%3Astncw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C314a%3Astncw%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-b95233b8c378"></a>
+**1923 · TORNADO AT COUNCIL BLUFFS, IOWA, SEPTEMBER 28, 1923**
+
+M. V. ROBINS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C466%3Atacbis%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C466%3Atacbis%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-580e9e4c935b"></a>
+**1923 · TORNADO AT LITTLE ROCK, ARKANSAS, MAY 14, 1923**
+
+H. S. COLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C263a%3Atalram%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C263a%3Atalram%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1ad0600b9d62"></a>
+**1923 · TORNADO AT ROSWELL, N. MEX**
+
+CLEVE HALLENBECK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C315a%3Atarnm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C315a%3Atarnm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-df649d373464"></a>
+**1923 · TORNADO IN DAVIDSON COUNTY, TENNESSEE, MAY 12, 1923**
+
+R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C262%3Atidctm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C262%3Atidctm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-fe7b8bdc2a27"></a>
+**1923 · TORNADO IN TENNESSEE ON MARCH 11, 1923**
+
+R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C132%3Atitom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C132%3Atitom%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-a93a7e6a1e31"></a>
+**1923 · TORNADOES IN NEW MEXICO, JUNE, 1923**
+
+CHARLES E. LINNEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C314b%3Atinmj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C314b%3Atinmj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-2a000daeacea"></a>
+**1923 · WATERSPOUTS NEAR CORPUS CHRISTI, TEX**
+
+J. O. S. E. P. HP. McAULIFFE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C401%3Awncct%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C401%3Awncct%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-16a4a3d23744"></a>
+**1922 · RECORDS OF TORNADOES IN TENNESSEE, 1808–1921**
+
+ROSCOE NUNN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C485%3Arotit%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C485%3Arotit%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-a709c3b3f12d"></a>
+**1922 · SOME OBSERVATIONS MADE ON THE ORIGIN, GROWTH, AND DISAPPEARANCE OF THE TORNADO WHICH PASSED WEST OF AUSTIN MAY 4, 1922**
+
+PAUL T. SEASHORE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C253a%3Asomoto%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C253a%3Asomoto%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8b2661afafac"></a>
+**1922 · TORNADOES IN SOUTH DAKOTA, JULY 8, 1922**
+
+M. E. BLYSTONE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C362%3Atisdj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C362%3Atisdj%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-e277e19b379e"></a>
+**1922 · TORNADOES IN WISCONSIN**
+
+W. P. STEWART · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C310b%3Atiw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C310b%3Atiw%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f8a2c7ab45ed"></a>
+**1921 · ANOTHER OBSERVATION OF WATERSPOUTS**
+
+HOMER B. BENEDICT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C409b%3Aaoow%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C409b%3Aaoow%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-88fa6e93d3c9"></a>
+**1921 · TORNADOES IN TENNESSEE ON APRIL 16, 1921**
+
+R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C198b%3Atitoa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C198b%3Atitoa%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8862b84dbadc"></a>
+**1921 · TORNADOES OF APRIL 15, 1921, IN ARKANSAS AND TEXAS**
+
+W. C. HICKMON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C194%3Atoaiaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C194%3Atoaiaa%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-c58fd19687ba"></a>
+**1921 · TORNADOES OF NOVEMBER 17, 1921, IN ARKANSAS**
+
+W. C. HICKMON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C611%3Atonia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C611%3Atonia%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-941b02348ce2"></a>
-### 1921 · WATERSPOUT AT SAN JUAN, P. R.
+**1921 · WATERSPOUT AT SAN JUAN, P. R.**
 
-W. C. HAINES · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+W. C. HAINES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-812cee473b7e"></a>
+**1921 · WATERSPOUTS ON LAKE ONTARIO.**
+
+ELLIS GAY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C409a%3Awolo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C409a%3Awolo%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-936f4b7a258e"></a>
+**1920 · THE TORNADOES OF APRIL 20, 1920, IN ALABAMA**
+
+P. H. SMYTH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C205%3Attoaia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C205%3Attoaia%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-985aaf19138a"></a>
+**1920 · THE TORNADOES OF MARCH 28, 1920, IN EAST-CENTRAL ALABAMA**
+
+P. H. SMYTH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C200%3Attomie%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C200%3Attomie%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-94dc176fe827"></a>
+**1920 · TORNADO IN UNION COUNTY, N. C., APRIL 12, 1920**
+
+G. S. LINDGREN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C210%3Atiucnc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C210%3Atiucnc%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-2678c95a4f80"></a>
+**1920 · TORNADOES IN EASTERN MISSISSIPPI, APRIL 20, 1920**
+
+J. H. JAQUA · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C203b%3Atiema%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C203b%3Atiema%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-733192bd9c49"></a>
+**1920 · TORNADOES OF MARCH 28, IN NORTHEASTERN ILLINOIS**
+
+CHARLES L. MITCHELL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C191b%3Atomini%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C191b%3Atomini%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-98e779a31d8f"></a>
+**1919 · A TORNADO WITHIN A HURRICANE AREA**
+
+RICHARD W. GRAY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C639a%3Aatwaha%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C639a%3Aatwaha%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f908f6ebd519"></a>
+**1919 · SOME CHARACTERISTICS OF TORNADOES**
+
+ALFRED WEGENER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C728a%3Ascot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C728a%3Ascot%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-994026c39243"></a>
+**1919 · TORNADO AT PORTER, OKLAHOMA, MARCH 15, 1919**
+
+J. A. REIHLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C167%3Atapom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C167%3Atapom%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d56bc87f72e5"></a>
+**1919 · TORNADO IN SOUTHERN ALABAMA, MARCH 5, 1919**
+
+P. H. SMYTH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C237%3Atisam%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C237%3Atisam%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-e5232d669aed"></a>
+**1919 · TORNADO NEAR HOBBS, N. MEX., SEPTEMBER 19, 1919**
+
+E. H. BYERS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C639b%3Atnhnms%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C639b%3Atnhnms%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-9ef8a6c5716b"></a>
+**1919 · TORNADOES IN EASTERN NEBRASKA, APRIL 6, 1919**
+
+G. A. LOVELAND · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C234b%3Atiena%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C234b%3Atiena%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-a03f0fa48d83"></a>
+**1919 · TWO WATERSPOUTS OBSERVED AT RABAT, MOROCCO, ON DECEMBER 18, 1917**
+
+J. PEYRIGUEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C727b%3Atwoarm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C727b%3Atwoarm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-51a26b8aa46f"></a>
-### 1919 · WATERSPOUT OBSERVED AT SAN JUAN, PORTO RICO, SEPTEMBER 10, 1919
+**1919 · WATERSPOUT OBSERVED AT SAN JUAN, PORTO RICO, SEPTEMBER 10, 1919**
 
-WILLIAM C. HAINES · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+WILLIAM C. HAINES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-9599bfa7d347"></a>
+**1918 · CYCLONES, TORNADOES, THUNDERSTORMS, SQUALLS**
+
+ALFRED J. HENRY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C23b%3Actts%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281918%2946%3C23b%3Actts%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-5d4359aa8b35"></a>
+**1917 · THE TORNADOES AND WINDSTORMS OF MAY 25–JUNE 6, 1917**
+
+H. C. FRANKENFIELD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C291%3Attawom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C291%3Attawom%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-34aa5b05d229"></a>
+**1917 · TORNADO AT CINCINNATI, OHIO, MARCH 11, 1917**
+
+WILLIAM CHARLES DEVEREAUX · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C115%3Atacom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C115%3Atacom%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-a6af848760a9"></a>
+**1917 · TORNADOES OF MARCH 11, 1917, IN MONTGOMERY COUNTY OHIO**
+
+R. FRANK YOUNG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C117%3Atomimc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C117%3Atomimc%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-3971baaca060"></a>
+**1917 · WATERSPOUTS VISIT TATOOSH ISLAND, WASH.**
+
+R. C. MIZE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C601a%3Awvtiw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C601a%3Awvtiw%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-ef1a154ea53c"></a>
+**1915 · WATERSPOUTS OBSERVED OFF CAPE SAN LUCAS**
+
+WILLARD J. FISHER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C550%3Awoocsl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281915%2943%3C550%3Awoocsl%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-692d8d9836ca"></a>
+**1913 · IOWA-NEBRASKA TORNADOES OF MARCH 23, 1913**
+
+G. A. LOVELAND · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-57ef71f24479"></a>
+**1913 · TORNADO IN SOUTHERN ILLINOIS**
+
+F. H. COLYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C383a%3Atisi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C383a%3Atisi%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f4e4e1cc1228"></a>
+**1913 · TORNADO IN WESTERN MONTANA**
+
+R. F. YOUNG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C941%3Atiwm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C941%3Atiwm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-5cee1dd3a9ea"></a>
+**1913 · TORNADOES IN ARKANSAS, MARCH, 1913**
+
+H. F. ALCIATORE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C415b%3Atiam%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C415b%3Atiam%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1e78ba08815b"></a>
+**1913 · TORNADOES IN WISCONSIN ON OCTOBER 10, 1913**
+
+W. R. BORMANN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C1514%3Atiwoo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C1514%3Atiwoo%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-ddad5b603b6d"></a>
+**1912 · DISTRICT No. 4, THE LAKE REGION: TORNADO AT GRAND RAPIDS, MICH.**
+
+C. F. SCHNEIDER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1019%3Adntlr%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1606816860)
+
+OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-8af267f607f1"></a>
-### 1912 · TORNADIC STORMS IN ILLINOIS
+**1912 · TORNADIC STORMS IN ILLINOIS**
 
-CLARENCE J. ROOT · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+CLARENCE J. ROOT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2a69f60321a4"></a>
+**1912 · TORNADO AT BOONEVILLE, ARK**
+
+H. F. ALCIATORE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1220b%3Ataba%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C1220b%3Ataba%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1fb32dce6267"></a>
+**1912 · TORNADO AT MURPHYSBORO AND BUSH, ILL., APRIL 21, 1912**
+
+F. H. COLYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C540b%3Atamabi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C540b%3Atamabi%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-29e3473f2492"></a>
+**1912 · TORNADO IN SOUTHWEST MISSOURI, JUNE 15, 1912**
+
+GEORGE REEDER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493-40.6.875b) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-40.6.875b)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1e1dc334e9c7"></a>
+**1912 · TORNADO NEAR CARBONDALE, ILL**
+
+F. H. COLYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C541%3Atnci%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C541%3Atnci%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8cd934ba5e79"></a>
+**1912 · TORNADO NEAR SYRACUSE, N. Y**
+
+MORGAN R. SANFORD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1333%3Atnsny%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C1333%3Atnsny%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-0fa2e2536ac4"></a>
+**1911 · TORNADO NEAR CANTON, N. Y**
+
+W. J. BENNETT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1176%3Atncny%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1176%3Atncny%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-e30168ef7a08"></a>
+**1911 · TORNADO NEAR DAVENPORT, IOWA, ON NOVEMBER**
+
+J. M. SHERIER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1988784949)
+
+Crossref + OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8b1ff425515c"></a>
+**1911 · TORNADO NEAR HOWARD CITY, MICH.**
+
+C. F. SCHNEIDER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C688%3Atnhcm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C688%3Atnhcm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-55c122c8c9d8"></a>
+**1909 · TORNADO AT ANNISTON, ALA.**
+
+W. F. CLARK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B207d%3Ataaa%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B207d%3Ataaa%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-617838b6ab84"></a>
+**1909 · TORNADO AT SAVANNAH, GA**
+
+H. B. BOYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B177a%3Atasg%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B177a%3Atasg%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-4d186545d052"></a>
+**1909 · TORNADOES IN ARKANSAS**
+
+A. WIESNER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B154b%3Atia%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B154b%3Atia%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-7f8463aa48f8"></a>
+**1909 · TORNADOES IN MISSISSIPPI**
+
+W. S. BELDEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B153a%3Atim%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B153a%3Atim%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-00dc96d6f6f7"></a>
+**1908 · OBSERVATIONS OF A TORNADO NEAR FORT WORTH, TEX**
+
+D. S. LANDIS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C135a%3Aooatnf%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C135a%3Aooatnf%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-7b3f15aed576"></a>
+**1908 · TORNADO AT DORA AND BERGENS, ALA., APRIL 24, 1908**
+
+W. F. LEHMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C134%3Atadaba%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C134%3Atadaba%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-54c98e5a69f2"></a>
+**1908 · TORNADO AT PEKIN, ILL., MARCH 27, 1908**
+
+DEWEY A. SEELEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C137a%3Atapim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C137a%3Atapim%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1c4ad0a7cd2c"></a>
+**1908 · TORNADOES IN ALABAMA, APRIL 24 AND 30, 1908**
+
+FRANK P. CHAFFEE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C133%3Atiaaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C133%3Atiaaa%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-43f1952102b7"></a>
+**1908 · TORNADOES IN LOUISIANA, APRIL 24, 1908**
+
+I. M. CLINE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C131b%3Atila%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C131b%3Atila%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-54a19e79e32b"></a>
+**1908 · TORNADOES IN MISSISSIPPI, APRIL 24, 1908**
+
+W. S. BELDEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C132%3Atima%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C132%3Atima%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-bbc41871bbc6"></a>
-### 1908 · WATERSPOUT AT BEAUFORT, N. C.
+**1908 · WATERSPOUT AT BEAUFORT, N. C.**
 
-BARTGIS MCGLONE · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+BARTGIS MCGLONE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-10ee0e1ab3e5"></a>
-### 1907 · A WINTER WATERSPOUT
+**1907 · A WINTER WATERSPOUT**
 
-DAVID CUTHBERTSON · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+DAVID CUTHBERTSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-3a515691585f"></a>
+**1907 · WATERSPOUTS IN MARYLAND**
+
+WILLIAM L. MAYO · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493-35.1.14) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-35.1.14)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-80899c878135"></a>
+**1906 · STUDIES ON THE THERMODYNAMICS OF THE ATMOSPHERE: VI.—THE WATERSPOUT SEEN OFF COTTAGE CITY. MASS., IN VINEYARD SOUND, ON AUGUST 19, 1896.1**
+
+FRANK H. BIGELOW · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C307%3Asottot%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2314036209)
+
+OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d7d3c648cca0"></a>
+**1906 · THE TORNADO AT MERIDIAN, MISS., MARCH 2, 1906**
+
+LEE A. DENSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C118c%3Attammm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281906%2934%3C118c%3Attammm%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-01bb87799ccd"></a>
+**1906 · THE WATERSPOUT NEAR TARRYTOWN, N. Y., JULY 16, 1904.**
+
+MARSHAL L. BACON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C272%3Atwntny%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281906%2934%3C272%3Atwntny%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-7cecc2df47a9"></a>
+**1905 · The Origin of Cyclones, Tornadoes and Cold Waves**
+
+D. T. Smith · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.21.540.705) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.21.540.705)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d5abf05de61a"></a>
+**1905 · TORNADO IN EASTERN ALABAMA, MARCH 20, 1905**
+
+FRANK P. CHAFFEE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C92%3Atieam%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281905%2933%3C92%3Atieam%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8f7b574e6900"></a>
+**1905 · TORNADOES OF MARCH 17, 1905, IN WESTERN OKLAHOMA**
+
+C. M. STRONG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C153b%3Atomiwo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281905%2933%3C153b%3Atomiwo%3E2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-0f277a89815c"></a>
-### 1903 · A WATERSPOUT OFF HATTERAS
+**1903 · A WATERSPOUT OFF HATTERAS**
 
-THOMAS B. HARPER · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+THOMAS B. HARPER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-292f898d8da6"></a>
+**1903 · TORNADO AT GAINESVILLE, GA., JUNE 1, 1903**
+
+J. B. MARBURY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B268b%3Ataggj%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B268b%3Ataggj%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-36f4914f72ce"></a>
+**1903 · WATERSPOUTS AT CAPE MAY, N. J., AUGUST 24, 1902**
+
+C. Fontaine Maury Leidy · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B529%3Awacmnj%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B529%3Awacmnj%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-eb6e1af8d653"></a>
-### 1902 · A WATERSPOUT AT CLOSE RANGE.1
+**1902 · A WATERSPOUT AT CLOSE RANGE.1**
 
-O. L. FASSIG · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+O. L. FASSIG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-4cc056936fcf"></a>
+**1901 · THE TORNADO IN HUDSON COUNTY, N. J., ON AUGUST 24, 1901**
+
+John H. Eadie · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B355b%3Attihcn%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281901%2929%5B355b%3Attihcn%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-023fe396d130"></a>
+**1901 · TORNADO AND WATERSPOUT AT NORFOLK, VA., ON AUGUST 6, 1901**
+
+James J. Gray · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B372b%3Atawanv%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281901%2929%5B372b%3Atawanv%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-8864e277775d"></a>
+**1900 · TORNADOES IN TENNESSEE, MISSISSIPPI, AND ARKANSAS**
+
+S. C. Emery · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281900%2928%5B499%3Atitmaa%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281900%2928%5B499%3Atitmaa%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-de151b621ab1"></a>
+**1899 · DERECHO, NOT TORNADO, OF MAY 16 IN OHIO**
+
+J. Warren Smith · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B196b%3Adntomi%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B196b%3Adntomi%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-5a34d32b19bc"></a>
+**1899 · The tornado at camberwell, October 29, 1898**
+
+William Marriott · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.49702510903) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49702510903)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d16bdbb85f15"></a>
+**1899 · THE TORNADO AT NEW RICHMOND, WIS.**
+
+O. G. Libby · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B299b%3Attanrw%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B299b%3Attanrw%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-b20bae7c8026"></a>
-### 1899 · TORNADO OBSERVATIONS
+**1899 · TORNADO OBSERVATIONS**
 
-A. H. Gale · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+A. H. Gale · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1175/1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-aac4b26151c1"></a>
-### 1899 · TORNADO, HURRICANE, AND CYCLONE
+**1899 · TORNADO, HURRICANE, AND CYCLONE**
 
-Harvey M. Watts · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Harvey M. Watts · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-9ed29a84e1ae"></a>
+**1899 · WATERSPOUTS AT KEY WEST, FLA.**
+
+H. R. Boynton · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B351%3Awakwf%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B351%3Awakwf%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-0db4b43a027e"></a>
-### 1898 · THE SAN DIEGO WATERSPOUT
+**1898 · THE SAN DIEGO WATERSPOUT**
 
-Ford A. Carpenter · *Monthly Weather Review* · **journal** · `direct` · `bibliographic`
+Ford A. Carpenter · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1175/1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2) · [DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2) · [Evidence 2](https://api.crossref.org/works/10.1175%2F1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-6c99a3960ff1"></a>
+**1898 · TORNADO AT HAMPTON BEACH, N. H., JULY 4, 1898**
+
+Arthur E. Sweetland · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B308b%3Atahbnh%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281898%2926%5B308b%3Atahbnh%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-bd90853bfce4"></a>
+**1896 · Experiment illustrating the formation of the Tornado cloud**
+
+W. H. Dines · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.4970229707) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.4970229707)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-2d11a762755e"></a>
+**1896 · LOW PRESSURE IN ST. LOUIS TORNADO**
+
+Julius Baier · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B332%3Alpislt%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281896%2924%5B332%3Alpislt%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-a77b5a1c7105"></a>
+**1896 · REPORT ON THE TORNADOES OF MAY 25 IN THE STATE OF MICHIGAN**
+
+Norman B. Conger · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B156a%3Arottom%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281896%2924%5B156a%3Arottom%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-fbee2b5a5be8"></a>
-### 1896 · Waterspout off Cottage City, Martha's Vineyard
+**1896 · Waterspout off Cottage City, Martha's Vineyard**
 
-F. C. V. H. Vomsaal · *Scientific American* · **journal** · `direct` · `bibliographic`
+F. C. V. H. Vomsaal · *Scientific American* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/scientificamerican09261896-255) · [Evidence](https://api.crossref.org/works/10.1038%2Fscientificamerican09261896-255)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1038/scientificamerican09261896-255) · [DOI](https://doi.org/10.1038/scientificamerican09261896-255) · [Evidence 2](https://api.crossref.org/works/10.1038%2Fscientificamerican09261896-255)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-0866a92e20ab"></a>
+**1895 · Chart VIII. Path of tornado, Augusta, GA, March 20, 1895**
+
+D. Fisher · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281895%29233%5Bc8%3Acvpota%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281895%29233%5Bc8%3Acvpota%5D2.0.co%3B2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-01c73b88674f"></a>
+**1892 · Barographic Record in the Vicinity of a Tornado**
+
+John Anderson · *Proceedings of the Royal Society of Edinburgh* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1017/s0370164600007288) · [Evidence](https://api.crossref.org/works/10.1017%2Fs0370164600007288)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f6673fdcdd6d"></a>
+**1892 · Tornado-Whirls in the Upper Clouds**
+
+H. M. Stanley · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-20.499.124) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-20.499.124)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1d680a74756e"></a>
+**1892 · Waterspouts in East Yorkshire**
+
+J. LOVEL · *Nature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/046246e0) · [Evidence](https://api.crossref.org/works/10.1038%2F046246e0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-a0590f5a6790"></a>
-### 1891 · A cyclonic storm or tornado in the Gwydir district
+**1891 · A cyclonic storm or tornado in the Gwydir district**
 
-Henry Chamberlain Russell · *Journal and proceedings of the Royal Society of New South Wales* · **journal** · `direct` · `bibliographic`
+Henry Chamberlain Russell · *Journal and proceedings of the Royal Society of New South Wales* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.5962/p.359099) · [Evidence](https://api.crossref.org/works/10.5962%2Fp.359099)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.5962/p.359099) · [DOI](https://doi.org/10.5962/p.359099) · [Evidence 2](https://api.crossref.org/works/10.5962%2Fp.359099)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-1c5266e0eabf"></a>
+**1891 · Electric Storms and Tornadoes in France on Aug. 18 and 19, 1890**
+
+H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-17.434.304) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-17.434.304)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-62b98d10f679"></a>
-### 1891 · The Mexico, Mo, Tornado
+**1891 · The Mexico, Mo, Tornado**
 
-James Newton Baskett · *Scientific American* · **journal** · `direct` · `bibliographic`
+James Newton Baskett · *Scientific American* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/scientificamerican08151891-103) · [Evidence](https://api.crossref.org/works/10.1038%2Fscientificamerican08151891-103)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1038/scientificamerican08151891-103) · [DOI](https://doi.org/10.1038/scientificamerican08151891-103) · [Evidence 2](https://api.crossref.org/works/10.1038%2Fscientificamerican08151891-103)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2c8e415ca075"></a>
+**1890 · Facts About Tornadoes**
+
+H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-15.378.269) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-15.378.269)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-07673dd811ef"></a>
+**1890 · The Most Destructive Tornadoes Since 1872**
+
+H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-16.390.43) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-16.390.43)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-ffee61c9de29"></a>
-### 1890 · The Tornado
+**1890 · The Tornado**
 
-H. A. HAZEN · *Nature* · **journal** · `direct` · `bibliographic`
+H. A. HAZEN · *Nature* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/043128a0) · [Evidence](https://api.crossref.org/works/10.1038%2F043128a0)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1038/043128a0) · [DOI](https://doi.org/10.1038/043128a0) · [Evidence 2](https://api.crossref.org/works/10.1038%2F043128a0)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-3a8e5dbfcbe5"></a>
+**1890 · The Tornado: Appearances; Lieut. Finley's Views**
+
+H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-15.381.310) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-15.381.310)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-cc2bef5bcb5b"></a>
+**1890 · The Tornado: Espy's Experiments**
+
+H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-15.386.386) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-15.386.386)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-390c3321f61f"></a>
+**1890 · The Tornado: Theories; Objections**
+
+H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-15.384.351) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-15.384.351)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-c9ba46932088"></a>
+**1889 · Something About Tornadoes**
+
+J. P. Finley · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-13.313.83) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-13.313.83)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-5695c2df2321"></a>
+**1889 · Waterspouts in the Hughli 1**
+
+S. R. ELSON · *Nature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/039333a0) · [Evidence](https://api.crossref.org/works/10.1038%2F039333a0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-6fcb30acd244"></a>
+**1888 · Whirlwinds, Waterspouts, Storms, and Rotating Spheres 1**
+
+E. DOUGLAS ARCHIBALD · *Nature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/038104d0) · [Evidence](https://api.crossref.org/works/10.1038%2F038104d0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-84392be15052"></a>
-### 1887 · Tornado 'Power'
+**1887 · Tornado 'Power'**
 
-E. B. Garriatt · *Science* · **journal** · `direct` · `bibliographic`
+E. B. Garriatt · *Science* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1126/science.ns-10.233.48.a) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-10.233.48.a)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1126/science.ns-10.233.48.a) · [DOI](https://doi.org/10.1126/science.ns-10.233.48.a) · [Evidence 2](https://api.crossref.org/works/10.1126%2Fscience.ns-10.233.48.a)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-c3eac4984381"></a>
-### 1887 · Tornado Force
+**1887 · Tornado Force**
 
-W. W. Anderson · *Science* · **journal** · `direct` · `bibliographic`
+W. W. Anderson · *Science* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1126/science.ns-10.256.323.b) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-10.256.323.b)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1126/science.ns-10.256.323.b) · [DOI](https://doi.org/10.1126/science.ns-10.256.323.b) · [Evidence 2](https://api.crossref.org/works/10.1126%2Fscience.ns-10.256.323.b)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2bdb28f01df7"></a>
+**1886 · A Tornado Brood in Hampshire county, Mass**
+
+H. W. Parker · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-7.157.118-b) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-7.157.118-b)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-0986c81ea132"></a>
+**1886 · Festoon Clouds of a Tornado**
+
+H. W. P. · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-7.157.124-c) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-7.157.124-c)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f3a562827bdb"></a>
+**1886 · Tornado study—Its past, present and future**
+
+John P. Finley · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0016-0032%2886%2990296-6) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2886%2990296-6)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-987daac5bd1c"></a>
+**1884 · Evidence of Unrecorded Tornadoes**
+
+James MacFarlane · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-3.59.346-b) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-3.59.346-b)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-d5c6e7b10811"></a>
+**1884 · Tornadoes, and How to Escape Them**
+
+C. G. Rockwood Jun. · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-4.99.572) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-4.99.572)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1093f7c0b978"></a>
+**1884 · Whirlwinds, Cyclones, and Tornadoes.—IX**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-3.51.93) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-3.51.93)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-17fa991d1d03"></a>
+**1884 · Whirlwinds, Cyclones, and Tornadoes.—VII**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-3.49.40) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-3.49.40)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1ef47722743b"></a>
+**1884 · Whirlwinds, Cyclones, and Tornadoes.—VIII**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-3.50.63) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-3.50.63)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f0b3ad625c1e"></a>
+**1883 · Some notes on waterspouts; their occurrence and formation**
+
+George Attwood · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.4970094704) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.4970094704)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-057432566652"></a>
+**1883 · The Formation of Tornadoes**
+
+S. A. Maxwell · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-2.40.620) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.40.620)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-89604d7c532d"></a>
-### 1883 · Waterspout
+**1883 · Waterspout**
 
-D. PIDGEON · *Nature* · **journal** · `direct` · `bibliographic`
+D. PIDGEON · *Nature* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/028173d0) · [Evidence](https://api.crossref.org/works/10.1038%2F028173d0)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1038/028173d0) · [DOI](https://doi.org/10.1038/028173d0) · [Evidence 2](https://api.crossref.org/works/10.1038%2F028173d0)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-a02a83287412"></a>
+**1883 · Whirlwinds, Cyclones, and Tornadoes.—I**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-2.39.589) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.39.589)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-b79d1bc40ca0"></a>
+**1883 · Whirlwinds, Cyclones, and Tornadoes.—II**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-2.40.610) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.40.610)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-db932cb811fa"></a>
+**1883 · Whirlwinds, Cyclones, and Tornadoes.—III**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-2.41.639) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.41.639)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-56f41ee588ae"></a>
+**1883 · Whirlwinds, Cyclones, and Tornadoes.—IV**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-2.43.701) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.43.701)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-240676cfaddc"></a>
+**1883 · Whirlwinds, Cyclones, and Tornadoes.—V**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-2.44.729) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.44.729)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-c9d2eb597c2b"></a>
+**1883 · Whirlwinds, Cyclones, and Tornadoes.—VI**
+
+W. M. Davis · *Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-2.45.758) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.45.758)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-931f70524567"></a>
+**1883 · “Waterspouts” on the Little Bahama Bank—Whirlwind at Grand Cayman**
+
+MORRIS H. SMYTH · *Nature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/028269a0) · [Evidence](https://api.crossref.org/works/10.1038%2F028269a0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-673f1cb0d767"></a>
+**1882 · Observations on Tornadoes in Iowa**
+
+Samuel Storrs Howe · *The Annals of Iowa* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.17077/0003-4827.11931) · [Evidence](https://api.crossref.org/works/10.17077%2F0003-4827.11931)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-591143139f39"></a>
+**1881 · Meteorological researches; Part II; Cyclones, tornadoes and waterspouts**
+
+W. Ferrel · *American Journal of Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2475/ajs.s3-22.127.33) · [Evidence](https://api.crossref.org/works/10.2475%2Fajs.s3-22.127.33)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
 ---
 
 <a id="ref-c89f88a8d2e2"></a>
-### 1874 · A Waterspout at Milford Haven
+**1874 · A Waterspout at Milford Haven**
 
-ROBERT H. SCOTT · *Nature* · **journal** · `direct` · `bibliographic`
+ROBERT H. SCOTT · *Nature* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/010263b0) · [Evidence](https://api.crossref.org/works/10.1038%2F010263b0)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
-[Primary source](https://doi.org/10.1038/010263b0) · [DOI](https://doi.org/10.1038/010263b0) · [Evidence 2](https://api.crossref.org/works/10.1038%2F010263b0)
-
-Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-c57326cc08ff"></a>
-### 1872 · A Waterspout
+**1872 · A Waterspout**
 
-J. GRAY · *Nature* · **journal** · `direct` · `bibliographic`
+J. GRAY · *Nature* · `journal` · `direct` · `bibliographic`
 
-书目与主题已核对；方法、输入、时间窗及结果待阅读原文。Bibliographic record; detailed study annotation pending.
+[DOI](https://doi.org/10.1038/005501b0) · [Evidence](https://api.crossref.org/works/10.1038%2F005501b0)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
-[Primary source](https://doi.org/10.1038/005501b0) · [DOI](https://doi.org/10.1038/005501b0) · [Evidence 2](https://api.crossref.org/works/10.1038%2F005501b0)
+---
 
-Code availability: not verified in this snapshot.
+<a id="ref-2acbf58b6ef9"></a>
+**1872 · Waterspouts in the Fen-land**
+
+SYDNEY B. J. SKERTCHLY · *Nature* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/006044c0) · [Evidence](https://api.crossref.org/works/10.1038%2F006044c0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-5a4dd21edd4f"></a>
+**1871 · Tornadoes of the southern states**
+
+H. S. Whitfield · *American Journal of Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2475/ajs.s3-2.8.96) · [Evidence](https://api.crossref.org/works/10.2475%2Fajs.s3-2.8.96)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-2834589c36aa"></a>
+**1844 · XXXVI. Observations on waterspouts**
+
+Edward Rigby · *The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/14786444408644974) · [Evidence](https://api.crossref.org/works/10.1080%2F14786444408644974)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-1dcbb3f5fec8"></a>
+**1842 · On the evidence of a general whirling action in the Providence Tornado**
+
+W.C. Redfield · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0016-0032%2842%2990985-2) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2842%2990985-2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-2d809e32de27"></a>
+**1841 · Notes and diagrams, illustrative of the directions of the forces acting at and near the surface of the earth, in different parts of the Brunswick Tornado, of June 19th, 1835**
+
+A.D. Bache · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0016-0032%2841%2990863-3) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2841%2990863-3)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-3d4b82b8942d"></a>
+**1841 · Remarks relating to the tornado which visited New Brunswick, in the state of New Jersey, June 19, 1835, with a plan and schedule of the prostrations observed on a section of its track**
+
+W.C. Redfield · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0016-0032%2841%2990899-2) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2841%2990899-2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-009bd7251d20"></a>
+**1840 · Observations on the tornado which desolated Natchez, on the 7th of May**
+
+H. Tooley · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0016-0032%2840%2991328-x) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2840%2991328-x)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-7d520a1b03b2"></a>
+**1837 · Facts and observations respecting the tornado which occurred at New Brunswick, New Jersey, in June 1885**
+
+R. Hare · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0016-0032%2837%2991507-2) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2837%2991507-2)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-fc905fe2337a"></a>
+**1837 · On the causes of the tornado, or water spout**
+
+R. Hare · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/s0016-0032%2837%2991506-0) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2837%2991506-0)
+
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="perkins1786"></a>
+**1786 · Conjectures concerning Wind and Water Spouts, Tornados and Hurricanes. Communicated by Dr. John Perkins, of Boston, to John Morgan, M. D. &c. &c.**
+
+John Perkins · *Transactions of the American Philosophical Society* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2307/1005202) · [Evidence](https://api.crossref.org/works/10.2307%2F1005202) · [Evidence](https://openalex.org/W4252798810) · [Evidence](https://www.jstor.org/stable/1005202)
+
+Crossref + OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence. Publication year from OpenAlex. The original article appears in volume 2 (1786), pages 335–347. The historical terms include water spouts and tornados.
