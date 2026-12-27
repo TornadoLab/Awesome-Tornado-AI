@@ -1,6 +1,6 @@
 # Curation and search protocol
 
-**Edition 0.6.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.7.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
 
 ## Sources and retrieval
 
@@ -44,6 +44,14 @@ Edition 0.6.0 rechecks every one of the 5,064 `screened_out` rows in the origina
 [Data, software and other releases](../papers/RESOURCES.md) have their own index. Match each release to a paper only when the evidence supports it. A NOAA report, an article describing a dataset and an archive containing that dataset can have three different identifiers. Treat a DOI registration as an identifier check. Check download conditions and version before using a file.
 
 For a record lacking a working source page use its stable index link and set `index_only` when the fallback is OpenAlex. The [audit](../data/curation/2026-12-27-r2-search.json) records the search and the limits on link verification. The [PDF ledger](../data/curation/2026-12-27-r2-pdf-checks.csv) gives a document fingerprint, page count and origin for new file links. Keep conference slides and supplemental PDFs under `materials_url`. Use `related_code_url` for a relevant dependency or a separate implementation whose correspondence to the work is uncertain. Neither field contributes to the paper-code total.
+
+### NOAA publications and storm case reports
+
+In edition 0.7.0 we queried six [NOAA Institutional Repository](https://repository.library.noaa.gov/welcome) collections using the [export interface](https://github.com/NOAA-Central-Library-NCL/NOAA_IR/). The [manifest](../data/curation/2026-12-27-r3-search.json) lists the completed batches and the case-insensitive expression applied to their metadata. To keep large exports complete we split them by archive date from 2000 through 2026, including a one-day bulk export. Other collections fit in a single response. The date filter refers to archive activity. Older publications are eligible.
+
+Count a NOAA identifier once across collections. Match journal articles using DOIs, titles, authors and source identities. Check similar titles for separate reports or editions. The [screen](../data/curation/2026-12-27-r3-screen.csv) records the NOAA identifier, the decision and the retained work where applicable. Inspect relevant passages when the metadata alone do not establish the role of tornadoes. Distinguish observed tornadoes and comparisons of warnings with reports from broader work on storm rotation, sensors and environments. Exclude matches confined to reference lists, unrelated applications and general hazard lists without supporting analysis.
+
+Keep the landing page in the source list even when the primary link is a journal DOI. Link a public file after checking its structure and correspondence to that item. Keep known manuscript labels. Export institutional bylines as literal names to protect organizations containing “and” in BibTeX.
 
 ## Identity, time and relevance
 

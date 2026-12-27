@@ -1,6 +1,6 @@
 # Warnings, health & social response
 
-预警传播、健康与社会响应 · 898 records · snapshot 2026-12-27
+预警传播、健康与社会响应 · 931 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -535,6 +535,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-bf9f4d82cbf9"></a>
+**2026 · While You Were Sleeping: Public Confidence in Rapid-Onset Hazard Warning Reception During Overnight Hours**
+
+Jennifer M. First; Kelsey Ellis; J. Brian Houston · *Disaster Medicine and Public Health Preparedness · vol. 20 · p. e195* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1017/dmp.2026.10467) · [Open PDF](https://repository.library.noaa.gov/view/noaa/77849/noaa_77849_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/77849)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-c11b4c88a557"></a>
 **2026 · ‘Recovering from Tornado Brain’: A Qualitative Analysis of Long-Term Needs after One of the Deadliest Tornadoes in U.S. History**
 
@@ -579,12 +590,23 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-accacd465308"></a>
+**2025 · Emergency Manager Preferences for Rapidly Updating Severe Weather Warnings**
+
+Taylor A. Maciag; Holly Obermeier; Kodi Berry; Makenzie J. Krocak; Kim Klockow McClain; David Hogg · *Weather and Forecasting · vol. 40 · no. 1 · pp. 173–185* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0029.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70230/noaa_70230_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70230)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-b3ee0dc1d3b6"></a>
 **2025 · Examining Intraethnic Disparities in Tornado Hazard Understanding, Reception, and Response in Latinx/e Communities in the Southeast United States**
 
 Jennifer M. First; Andrea Castillo; Eliza Galvez; Sangwon Lee; Mary Lehman Held; Kelsey Ellis · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-24-0010.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71103/noaa_71103_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-24-0010.1)
+[DOI](https://doi.org/10.1175/wcas-d-24-0010.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71103/noaa_71103_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71103) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-24-0010.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -645,6 +667,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-e0f459dba18e"></a>
+**2025 · Investigating How NWS Meteorologists, Emergency Managers, and the Public Interpret Conditional Intensity Forecasts for Severe Weather**
+
+Sean Ernst; Benjamin J. Fellman; Zoey Rosen; Makenzie J. Krocak; Israel L. Jirak; Joseph Ripberger; Hank Jenkins-Smith · *Weather and Forecasting · vol. 40 · no. 3 · pp. 507–524* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0109.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70231/noaa_70231_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70231)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-519e1494810d"></a>
 **2025 · Invisible wounds of the Ohio tornadoes: The mental health crisis after the storm**
 
@@ -656,6 +689,37 @@ Repository manuscript. No peer-reviewed edition verified. The repository attribu
 
 ---
 
+<a id="ref-a0b3dff51108"></a>
+### 2025 · Linguistic Challenges in Severe Weather Communication: Comparing English- and Spanish-Speaking Populations
+
+América R. Gaviria Pabón; Makenzie J. Krocak; Joseph T. Ripberger; Joseph E. Trujillo-Falcón · *Bulletin of the American Meteorological Society · vol. 106 · no. 9 · pp. E1940–E1954* · **journal** · `direct` · `annotated`
+
+The study compares how English- and Spanish-speaking residents receive, interpret and respond to tornado forecasts and warnings in the United States.
+
+作者用 2018 至 2023 年共 14,341 人的调查数据，比较美国英语和西班牙语受访者如何接收、理解龙卷预报预警并采取行动。
+
+- **Method / input:** Comparison of English and Spanish survey responses / Severe Weather and Society Survey, 2018–2023, with 14,341 respondents.
+- **Target & horizon:** Receipt, comprehension and response to tornado information.
+- **Reading caution:** The study uses survey responses. Language group differences alone cannot establish the causal effect of a translation.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/bams-d-24-0199.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75202/noaa_75202_DS1.pdf) · [Related software](https://github.com/ippra/wxsurveypubs) · [Evidence](https://repository.library.noaa.gov/view/noaa/75202)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-a3d036bb7118"></a>
+**2025 · Message Design Matters: An Experiment on Portrayal of Protective Action Guidance in Warning Messages for Three Hazards**
+
+Ginger Orton; Laura Morgan Fischer; Jeannette Sutton; David Huntsman · *Journal of Applied Communications · vol. 109 · no. 1* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.4148/1051-0834.2550) · [Open PDF](https://repository.library.noaa.gov/view/noaa/73142/noaa_73142_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/73142)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-ae72b3085bae"></a>
 **2025 · Mewlen, tornados y trombas en Chile: una lectura geomitológica situada**
 
@@ -664,6 +728,17 @@ Roberto Rondanelli Rojas; Cristian Andrés Bastías Curivil; María Ignacia Silv
 [Primary source](https://repositorio.uchile.cl/handle/2250/208108) · [Evidence](https://openalex.org/W7126827166)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3df324214a6a"></a>
+**2025 · Modeling the Predictors of Extreme Weather Affective Experience and Its Influence on Extreme Weather Decision-Making**
+
+Sean Ernst; Jinan N. Allan; Wesley Wehde; Joseph Ripberger; Makenzie Krocak; Zoey Rosen · *Weather, Climate, and Society · vol. 17 · no. 2 · pp. 193–203* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-24-0086.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/74823/noaa_74823_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/74823)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -697,6 +772,17 @@ Riffat Islam; Steven Jones; Jun Liu; Emmanuel Kofi Adanu; Xinwu Qian · *Transpo
 [DOI](https://doi.org/10.1080/03081060.2024.2445646) · [Evidence](https://api.crossref.org/works/10.1080%2F03081060.2024.2445646)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1ee0fd5e5b0d"></a>
+**2025 · Preparing for the Next Storm: The Intersection of Consistent Weather Messages and Relational Risk Communication in Predicting Publics’ Protective Actions**
+
+Anita Atwell Seate; Brooke Fisher Liu; Ji Youn Kim; Saymin Lee; Daniel Hawblitzel · *Weather, Climate, and Society · vol. 17 · no. 3 · pp. 541–553* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-23-0139.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75020/noaa_75020_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75020)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -865,6 +951,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-877973e32804"></a>
+### 2025 · Tornado Tales: 2025 Survey Reference Report
+
+Taylor Maciag; Makenzie Krocak; Holly Obermeier; David Hogg; Miranda Silcott · *National Severe Storms Laboratory* · **report** · `direct` · `annotated`
+
+Documents the 2025 Tornado Tales survey and its 480 responses. The response count describes participants’ reports rather than a count of tornadoes.
+
+介绍 2025 年 Tornado Tales 调查。2024 年 5 月至 2025 年 6 月共收到 480 份匿名答卷，数量按问卷统计，同一事件可有多份答卷。
+
+- **Method / input:** Post-event survey / Anonymous reports collected from May 2024 through June 2025.
+- **Target & horizon:** Individual experiences of tornado events.
+- **Reading caution:** Voluntary, retrospective survey. Reporting and recall may vary across events.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.25923/emke-w063) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71567/noaa_71567_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71567)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-de83c9914468"></a>
 ### 2025 · Tornado Watch Probabilities in Practice: Performance, Trust, and Use Among Emergency Managers
 
@@ -918,6 +1024,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-e2e2b15f5192"></a>
+**2025 · “This Isn’t a Hurricane, This is a Flood Event”: A Qualitative Analysis of National Weather Service Forecaster Messaging during Hurricane Florence**
+
+Hannah O’Reilly; Jennifer Henderson; Erik R. Nielsen; Jennifer Spinney; Melissa Bica · *Weather and Forecasting · vol. 40 · no. 5 · pp. 645–668* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0072.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/74995/noaa_74995_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/74995)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-0ba6db8cade3"></a>
 **2024 · 11 Disaster Mitigation, Preparedness, Response and Recovery: Lessons from Trains, Fires, Tornados and Floods**
 
@@ -934,7 +1051,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Sean R. Ernst; Joseph T. Ripberger; Julie Krutz; Carol Silva; Hank Jenkins-Smith; Anna Wanless; David Nowicki; Kimberly E. Klockow-McClain; Kodi L. Berry; Holly B. Obermeier; Makenzie J. Krocak · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2024.1201) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/a%20tale%20of%20two%20hazards%20studying%20broadcast%20meteorologist%20communication%20of%20simultaneous%20tornado%20and%20flash%20flood%20torff%20events) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67829/noaa_67829_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2024.1201) · [Evidence](https://github.com/ippra/wxsurveypubs)
+[DOI](https://doi.org/10.15191/nwajom.2024.1201) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/a%20tale%20of%20two%20hazards%20studying%20broadcast%20meteorologist%20communication%20of%20simultaneous%20tornado%20and%20flash%20flood%20torff%20events) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67829/noaa_67829_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67829) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2024.1201) · [Evidence](https://github.com/ippra/wxsurveypubs)
 
 Crossref metadata. Study design, results and code execution remain unverified. Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs.
 
@@ -1011,7 +1128,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Jawata A. Saba; Christopher L. Williams; Michael J. Egnoto; Stephen M. Strader; Kim E. Klockow-McClain; Kevin D. Ash · *International Journal of Disaster Risk Reduction* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.ijdrr.2024.104580) · [Open PDF](https://repository.library.noaa.gov/view/noaa/68328/noaa_68328_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2024.104580)
+[DOI](https://doi.org/10.1016/j.ijdrr.2024.104580) · [Open PDF](https://repository.library.noaa.gov/view/noaa/68328/noaa_68328_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/68328) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2024.104580)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1248,6 +1365,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-fe955d48bcc5"></a>
+**2023 · Combining Probabilistic Hazard Information Forecast Graphics with Wireless Emergency Alert Messages: An Exploratory, Qualitative Study**
+
+Hamilton Bean; Kensuke Takenouchi; Ana Maria Cruz · *Weather, Climate, and Society · vol. 15 · no. 4 · pp. 843–861* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-22-0140.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60080/noaa_60080_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60080)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-1d24ecda117b"></a>
 **2023 · Community resilience, governance, and [in]justice in the context of informal housing after an F3 tornado**
 
@@ -1256,6 +1384,17 @@ Diego Thompson; Maria S. Lopez Barrera · *Local Development & Society · vol. 4
 [DOI](https://doi.org/10.1080/26883597.2022.2082881)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-0423dfc73460"></a>
+**2023 · Conceptualizing Confidence: A Multisited Qualitative Analysis in a Severe Weather Context**
+
+Jen Henderson; Jennifer Spinney; Julie L. Demuth · *Bulletin of the American Meteorological Society · vol. 104 · no. 2 · pp. E459–E479* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-22-0137.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60569/noaa_60569_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60569)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1435,6 +1574,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-223db82fab40"></a>
+**2023 · Understanding Broadcast Meteorologists’ Current and Future Use of Severe Weather Watches, Warnings, and Probabilistic Hazard Information**
+
+Holly B. Obermeier; Kodi L. Berry; Joseph E. Trujillo-Falcón · *Weather, Climate, and Society · vol. 15 · no. 4 · pp. 893–907* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-23-0013.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55784/noaa_55784_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/55784)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f9464f0d7074"></a>
 **2023 · Using Extreme Value Theory to Assess the Mortality Risk of Tornado Outbreaks**
 
@@ -1454,6 +1604,17 @@ Venny Mulyana; Desnita Desnita · *Jurnal Ilmiah Pendidikan Fisika Al-Biruni · 
 [DOI](https://doi.org/10.24042/jipfalbiruni.v12i1.15934) · [Evidence](https://ejournal.radenintan.ac.id/index.php/al-biruni/article/view/15934)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-7f5e5877bf4c"></a>
+**2023 · You Have to Send the Right Message: Examining the Influence of Protective Action Guidance on Message Perception Outcomes across Prior Hazard Warning Experience to Three Hazards**
+
+Laura Fischer; David Huntsman; Ginger Orton; Jeannette Sutton · *Weather, Climate, and Society · vol. 15 · no. 2 · pp. 307–326* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-22-0092.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60568/noaa_60568_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60568)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1512,6 +1673,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-0b40f0fbf233"></a>
+**2022 · Business Behavior in the Face of Severe Weather: Studying the Effects of Deterministic and Probabilistic Warning Systems**
+
+Seth P. Howard; Alison P. Boehmer; Kevin M. Simmons; Kim E. Klockow-Mcclain · *Weather, Climate, and Society · vol. 14 · no. 1 · pp. 39–50* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-21-0029.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60095/noaa_60095_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60095)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-4313f72b1ce6"></a>
 **2022 · Cognitive therapy and supportive therapy to reduce anxiety, psychological preparedness, and anticipation of tornado disasters**
 
@@ -1534,6 +1706,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-af53f7232e6d"></a>
+**2022 · Communicating Uncertainty Information in a Dynamic Decision Environment**
+
+Gala Gulacsik; Susan L. Joslyn; John Robinson; Chao Qin · *Weather, Climate, and Society · vol. 14 · no. 4 · pp. 1201–1216* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-21-0186.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/51141/noaa_51141_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/51141) · [Evidence](https://osf.io/4uc67/)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-e2e322b9e1ee"></a>
+**2022 · Creating a Communication Framework for FACETs: How Probabilistic Hazard Information Affected Warning Operations in NOAA’s Hazardous Weather Testbed**
+
+Joseph E. Trujillo-Falcón; Justin Reedy; Kimberly E. Klockow-McClain; Kodi L. Berry; Gregory J. Stumpf; Alyssa V. Bates; James G. LaDue · *Weather, Climate, and Society · vol. 14 · no. 3 · pp. 881–892* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-21-0136.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45574/noaa_45574_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45574)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-a63f589f5be9"></a>
 **2022 · Deadly tornadoes and racial disparities in energy consumption: Implications for energy poverty**
 
@@ -1550,7 +1744,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Cory L. Armstrong; Anna Grace Usery · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-22-0017.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65122/noaa_65122_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0017.1)
+[DOI](https://doi.org/10.1175/wcas-d-22-0017.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65122/noaa_65122_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/65122) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0017.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1597,6 +1791,17 @@ Graciela Loarche; Virginia Dutra; Mariana Pereira et al. (author metadata incomp
 [Primary source](https://revistas.udelar.edu.uy/OJS/index.php/revista-it/article/view/949) · [Evidence](https://openalex.org/W7216834750)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-da3d6b98ac63"></a>
+**2022 · Exploring southeast US mobile and manufactured home residents’ anchoring decisions**
+
+Cassandra A. Shivers-Williams; Daphne S. LaDue · *International Journal of Disaster Risk Reduction · vol. 82 · p. 103383* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.ijdrr.2022.103383) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/47894/noaa_47894_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/47894)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1710,6 +1915,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-cb3644b8f68b"></a>
+**2022 · The Creation of a Research Television Studio to Test Probabilistic Hazard Information with Broadcast Meteorologists in NOAA’s Hazardous Weather Testbed**
+
+Holly B. Obermeier; Kodi L. Berry; Kimberly E. Klockow-McClain; Adrian Campbell; Caroline Carithers; Alan Gerard; Joseph E. Trujillo-Falcón · *Weather, Climate, and Society · vol. 14 · no. 3 · pp. 949–963* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-21-0171.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45575/noaa_45575_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45575)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f8061c7fd364"></a>
 **2022 · The Effects of Tornadoes on Housing Prices in Moore, Oklahoma**
 
@@ -1759,7 +1975,7 @@ The article links the authors’ shared repository for tables and figures. Open 
 
 Jason C. Senkbeil; Kathleen Sherman-Morris; Walker Skeeter; Cole Vaughn · *Bulletin of the American Meteorological Society · vol. 103 · no. 7 · pp. E1669–E1683* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/bams-d-21-0204.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45080/noaa_45080_DS1.pdf) · [Evidence](https://journals.ametsoc.org/view/journals/bams/103/7/BAMS-D-21-0204.1.xml) · [Evidence](https://repository.library.noaa.gov/view/noaa/45080) · [Evidence](https://openalex.org/W4224283066) · [Evidence](https://doi.org/10.1175/bams-d-21-0204) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-21-0204)
+[DOI](https://doi.org/10.1175/bams-d-21-0204.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45080/noaa_45080_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45080) · [Evidence](https://journals.ametsoc.org/view/journals/bams/103/7/BAMS-D-21-0204.1.xml) · [Evidence](https://openalex.org/W4224283066) · [Evidence](https://doi.org/10.1175/bams-d-21-0204) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-21-0204)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1814,7 +2030,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Makenzie J. Krocak; Jinan N. Allan; Joseph T. Ripberger; Carol L. Silva; Hank C. Jenkins-Smith · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-20-0207.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/an%20analysis%20of%20tornado%20warning%20reception%20and%20response%20across%20time%20leveraging%20respondents%20confidence%20and%20a%20nocturnal%20tornado%20climatology) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53708/noaa_53708_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0207.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
+[DOI](https://doi.org/10.1175/waf-d-20-0207.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/an%20analysis%20of%20tornado%20warning%20reception%20and%20response%20across%20time%20leveraging%20respondents%20confidence%20and%20a%20nocturnal%20tornado%20climatology) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53708/noaa_53708_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/53708) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0207.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs.
 
@@ -1839,6 +2055,17 @@ Sosten Staphiel Chiotha; Donald Reuben Kamdonyo; Patrick Jeremy Likongwe · *Sus
 [DOI](https://doi.org/10.1007/978-3-030-74192-1_14) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-74192-1_14)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0da990e2a5c2"></a>
+**2021 · Colorful Language: Investigating Public Interpretation of the Storm Prediction Center Convective Outlook**
+
+Sean Ernst; Joe Ripberger; Makenzie J. Krocak; Hank Jenkins-Smith; Carol Silva · *Weather and Forecasting* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-21-0001.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/47650/noaa_47650_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/47650)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1921,6 +2148,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-54340f8159a4"></a>
+**2021 · Firm Behavior in the Face of Severe Weather: Economic Analysis between Probabilistic and Deterministic Warnings**
+
+Seth P. Howard; Kim E. Klockow-McClain; Alison P. Boehmer; Kevin M. Simmons · *Weather and Forecasting · vol. 36 · no. 3 · pp. 757–767* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-20-0107.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31668/noaa_31668_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31668)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-7136685eb7d7"></a>
+**2021 · Geographic scale and probabilistic forecasts: a trade-off for protective decisions?**
+
+Cassandra A. Shivers-Williams; Kimberly E. Klockow-McClain · *Natural Hazards · vol. 105 · no. 2 · pp. 2283–2306* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/s11069-020-04400-2) · [Open PDF](https://repository.library.noaa.gov/view/noaa/47895/noaa_47895_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/47895)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-c6bc214b794f"></a>
 **2021 · Identifying Risk and Resilience Factors Impacting Mental Health among Black and Latinx Adults following Nocturnal Tornadoes in the U.S. Southeast**
 
@@ -1937,7 +2186,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jason C. Senkbeil; Darrin J. Griffin; Kathleen Sherman-Morris; Jennifer Saari; Kimberly Brothers · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2021.0902) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45081/noaa_45081_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2021.0902)
+[DOI](https://doi.org/10.15191/nwajom.2021.0902) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45081/noaa_45081_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45081) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2021.0902)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1976,6 +2225,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-6e20b87507a2"></a>
+**2021 · Public Willingness to Pay for Continuous and Probabilistic Hazard Information**
+
+Wesley Wehde; Joseph T. Ripberger; Hank Jenkins-Smith; Benjamin A. Jones; Jinan N. Allan; Carol L. Silva · *Natural Hazards Review · vol. 22 · no. 2 · p. 04021004* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000444) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71979/noaa_71979_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71979)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-2e6f22a3dfd9"></a>
 **2021 · The Effect of Self-Evacuation Drill on The Preparedness Level of Children with Disabilities in Facing Tornado Disaster**
 
@@ -1984,6 +2244,17 @@ Serly Sani Mahoklory; Ferdinandus Suban Hoda · *Jurnal Obsesi: Jurnal Pendidika
 [DOI](https://doi.org/10.31004/obsesi.v6i3.1636) · [Open PDF](https://zenodo.org/records/24001777/files/obsesi-1636-The-Effect-of-Self-Evacuation-Drill-on-The-Preparedness-Leve.pdf) · [Evidence](https://api.crossref.org/works/10.31004%2Fobsesi.v6i3.1636)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-36d8e31bbadd"></a>
+**2021 · The Evolving Weather Service: Forecasters’ Perceptions of Their Relationships with Core Partners**
+
+Brooke Fisher Liu; Anita Atwell Seate · *Weather, Climate, and Society · vol. 13 · no. 3 · pp. 437–448* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-20-0097.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52388/noaa_52388_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52388)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2190,7 +2461,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Stephen B. Broomell; Gabrielle Wong-Parodi; Rebecca E. Morss; Julie L. Demuth · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-20-0030.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60332/noaa_60332_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-20-0030.1)
+[DOI](https://doi.org/10.1175/wcas-d-20-0030.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60332/noaa_60332_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60332) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-20-0030.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2223,7 +2494,7 @@ Crossref metadata. Study design, results and code execution remain unverified. R
 
 Joseph T. Ripberger; Carol L. Silva; Hank C. Jenkins-Smith; Jinan Allan; Makenzie Krocak; Wesley Wehde; Sean Ernst · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/bams-d-19-0064.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/exploring%20community%20differences%20in%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31648/noaa_31648_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-19-0064.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
+[DOI](https://doi.org/10.1175/bams-d-19-0064.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/exploring%20community%20differences%20in%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31648/noaa_31648_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31648) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-19-0064.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
 
 Crossref metadata. Study design, results and code execution remain unverified. Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs.
 
@@ -2383,6 +2654,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-9ce6db60a480"></a>
+**2020 · Severe Weather Forecasts and Public Perceptions: An Analysis of the 2011 Super Outbreak in Tuscaloosa, Alabama**
+
+Shadya Sanders; Terri Adams; Everette Joseph · *Weather, Climate, and Society · vol. 12 · no. 3 · pp. 473–485* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-18-0090.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54561/noaa_54561_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54561)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-e6c97e2ce289"></a>
 **2020 · Structural Forces: Perception and Vulnerability Factors for Tornado Sheltering within Mobile and Manufactured Housing in Alabama and Mississippi**
 
@@ -2478,7 +2760,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Kathleen Sherman-Morris; Taylor Pechacek; Darrin J. Griffin; Jason Senkbeil · *International Journal of Disaster Risk Reduction* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.ijdrr.2020.101709) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45059/noaa_45059_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2020.101709)
+[DOI](https://doi.org/10.1016/j.ijdrr.2020.101709) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45059/noaa_45059_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45059) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2020.101709)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -2698,7 +2980,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Brooke Fisher Liu; Sifan Xu; JungKyu Rhys Lim; Michael Egnoto · *Public Relations Review · vol. 45 · no. 4 · p. 101831* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.pubrev.2019.101831) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55430/noaa_55430_DS1.pdf) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0363811119300645)
+[DOI](https://doi.org/10.1016/j.pubrev.2019.101831) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55430/noaa_55430_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/55430) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0363811119300645)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -2712,6 +2994,17 @@ Kenneth E. Christopher; Panagiota Kitsantas; Kiara K. Spooner; Joseph F. Robare;
 [DOI](https://doi.org/10.1017/dmp.2018.55) · [Evidence](https://api.crossref.org/works/10.1017%2Fdmp.2018.55)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-001ae969f741"></a>
+**2019 · Individuals’ religiosity and emotional coping in response to disasters**
+
+Jungkyu Rhys Lim; Brooke Fisher Liu; Michael Egnoto; Holly A. Roberts · *Journal of Contingencies and Crisis Management · vol. 27 · no. 4 · pp. 331–345* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1111/1468-5973.12263) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/64068/noaa_64068_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/64068)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2742,7 +3035,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Joseph T. Ripberger; Makenzie J. Krocak; Wesley W. Wehde; Jinan N. Allan; Carol Silva; Hank Jenkins-Smith · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-19-0015.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/measuring%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54489/noaa_54489_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-19-0015.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
+[DOI](https://doi.org/10.1175/wcas-d-19-0015.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/measuring%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54489/noaa_54489_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54489) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-19-0015.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
 
 Crossref metadata. Study design, results and code execution remain unverified. Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs.
 
@@ -2786,7 +3079,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Kelsey N. Ellis; Lisa Reyes Mason; Kelly N. Gassert · *PLOS ONE · vol. 14 · no. 7 · p. e0219897* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1371/journal.pone.0219897) · [Open PDF](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0219897&type=printable) · [Evidence](https://dx.plos.org/10.1371/journal.pone.0219897)
+[DOI](https://doi.org/10.1371/journal.pone.0219897) · [Open PDF](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0219897&type=printable) · [Evidence](https://repository.library.noaa.gov/view/noaa/24447) · [Evidence](https://dx.plos.org/10.1371/journal.pone.0219897)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -2819,7 +3112,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Makenzie J. Krocak; Joseph T. Ripberger; Hank Jenkins-Smith; Carol Silva · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-19-0023.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/the%20impact%20of%20hours%20of%20advance%20notice%20on%20protective%20action%20in%20response%20to%20tornadoes) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53709/noaa_53709_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-19-0023.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
+[DOI](https://doi.org/10.1175/wcas-d-19-0023.1) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/the%20impact%20of%20hours%20of%20advance%20notice%20on%20protective%20action%20in%20response%20to%20tornadoes) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53709/noaa_53709_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/53709) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-19-0023.1) · [Evidence](https://github.com/ippra/wxsurveypubs)
 
 Crossref metadata. Study design, results and code execution remain unverified. Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs.
 
@@ -2888,6 +3181,28 @@ Melissa A. Wagner; R. K. Doe · *99th American Meteorological Society Annual Mee
 [Meeting record](https://ams.confex.com/ams/2019Annual/webprogram/Paper353000.html) · [Evidence](https://openalex.org/W2972216459)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-70959e472f7d"></a>
+### 2019 · Uncertainty/Probability: Office of Weather & Air Quality Bibliography
+
+Also indexed as *Uncertainty/Probability: Office of Weather & Air Quality*
+
+Katie Rowley · *NOAA Central Library · NCRL Subject Guide 2019-06* · **report** · `direct` · `annotated`
+
+Separate sections index evidence on how people interpret tornado probabilities and how warnings influence behavior.
+
+按预警信息的理解和收到预警后的行动分列龙卷研究，可据此追查概率预报与避险决策的原始文献。
+
+- **Method / input:** Annotated bibliography / Research on communicating probabilistic weather forecasts.
+- **Target & horizon:** Interpretation of tornado warnings and protective decisions.
+- **Reading caution:** This is a multi-hazard literature guide. Consult the underlying studies for sample sizes and causal claims.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.25923/pvv9-6p72) · [Open PDF](https://repository.library.noaa.gov/view/noaa/20727/noaa_20727_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/20727)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -3133,6 +3448,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c5bc48f9a910"></a>
+**2018 · Multihazard Weather Risk Perception and Preparedness in Eight Countries**
+
+Alexander G. Keul; Bernhard Brunner; John Allen; Katie A. Wilson; Mateusz Taszarek; Colin Price; Gary Soleiman; Sanjay Sharma; Partha Roy; Mat Said Aini; Abu Bakar Elistina; Mohd Zainal Abidin Ab Kadir; Chandima Gomes · *Weather, Climate, and Society · vol. 10 · no. 3 · pp. 501–520* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-16-0064.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25679/noaa_25679_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25679)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f60ce6368640"></a>
 **2018 · National Weather Service Tornado Warning Policy: Is It Time to Account for Weak and Short-Lived EF-0 Tornadoes?**
 
@@ -3248,7 +3574,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Kelsey N. Ellis; Lisa Reyes Mason; Kelly N. Gassert; James B. Elsner; Tyler Fricker · *International Journal of Biometeorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s00484-018-1547-x) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55432/noaa_55432_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00484-018-1547-x)
+[DOI](https://doi.org/10.1007/s00484-018-1547-x) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55432/noaa_55432_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/55432) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00484-018-1547-x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -3897,7 +4223,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Seyed M. Miran; Chen Ling; Joseph J. James; Alan Gerard; Lans Rothfusz · *Applied Ergonomics · vol. 65 · pp. 277–285* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.apergo.2017.06.016) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32637/noaa_32637_DS1.pdf) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0003687017301497)
+[DOI](https://doi.org/10.1016/j.apergo.2017.06.016) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32637/noaa_32637_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32637) · [Evidence](https://linkinghub.elsevier.com/retrieve/pii/S0003687017301497)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -3919,7 +4245,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Randall S. Cerveny; Pierre Bessemoulin; Christopher C. Burt; Mary Ann Cooper; Zhang Cunjie; Ashraf Dewan; Jonathan Finch; Ronald L. Holle; Laurence Kalkstein; Andries Kruger; Tsz-cheung Lee; Rodney Martínez; M. Mohapatra; D. R. Pattanaik; Thomas C. Peterson; Scott Sheridan; Blair Trewin; Andrew Tait; M. M. Abdel Wahab · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-16-0120.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52787/noaa_52787_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-16-0120.1)
+[DOI](https://doi.org/10.1175/wcas-d-16-0120.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52787/noaa_52787_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52787) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-16-0120.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3969,6 +4295,17 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 ---
 
+<a id="ref-f75e022011ff"></a>
+**2016 · A Qualitative Analysis of NWS Forecasters’ Use of Phased-Array Radar Data during Severe Hail and Wind Events**
+
+Katie A. Bowden; Pamela L. Heinselman · *Weather and Forecasting · vol. 31 · no. 1 · pp. 43–55* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-15-0089.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32149/noaa_32149_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32149)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-a0b3cda6d22f"></a>
 **2016 · A Qualitative Analysis of Public Compliance to Severe Weather and Tornado Warnings**
 
@@ -4007,7 +4344,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Matthew J. Bunkers; Charles A. Doswell III · *Weather and Forecasting · vol. 31 · no. 5 · pp. 1715–1721* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-16-0116.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52732/noaa_52732_DS1.pdf) · [Evidence](https://openalex.org/W2519444528)
+[DOI](https://doi.org/10.1175/waf-d-16-0116.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52732/noaa_52732_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52732) · [Evidence](https://openalex.org/W2519444528)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4040,7 +4377,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Dennis Cavanaugh; Melissa Huffman; Jennifer Dunn; Mark Fox · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-15-0047.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/15290/noaa_15290_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-15-0047.1)
+[DOI](https://doi.org/10.1175/wcas-d-15-0047.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/15290/noaa_15290_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/15290) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-15-0047.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4219,6 +4556,17 @@ Erik R. Nielsen; Gregory R. Herman; Robert C. Tournay; John M. Peters; Russ S. S
 [DOI](https://doi.org/10.1175/waf-d-16-0151.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65099/noaa_65099_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/65099) · [Evidence](https://openalex.org/W2519518966)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-2c299d31cc13"></a>
+**2016 · Risk Communication and Behavior: Best Practices and Research Findings**
+
+National Weather Service; National Ocean Service; National Oceanic and Atmospheric Administration. Office of Oceanic and Atmospheric Research · *National Weather Service* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/29484) · [Open PDF](https://repository.library.noaa.gov/view/noaa/29484/noaa_29484_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -4673,6 +5021,26 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-adb3e5e94687"></a>
+### 2015 · SSWR Grant Final Report
+
+Renee A. McPherson; Rick P. Thomas; Kimberly E. Klockow · *National Weather Service* · **report** · `direct` · `annotated`
+
+Tests how the design and extent of warning areas affect risk interpretation for people represented inside or outside a polygon.
+
+研究龙卷预警多边形的大小、提前量和下游概率标注如何影响范围内外公众对风险的判断。
+
+- **Method / input:** Research on warning-map design / Tornado warning polygons, lead-time scenarios and downstream probabilities.
+- **Target & horizon:** Perceived risk and intended protective decisions.
+- **Reading caution:** Final research report. Intentions elicited with maps may differ from behavior during a real warning.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/29014) · [Open PDF](https://repository.library.noaa.gov/view/noaa/29014/noaa_29014_DS1.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-c8c4e7cd662c"></a>
 **2015 · Supported command activity report of one local fire department suffering from Tornado occurred in the east Saitama area**
 
@@ -4791,6 +5159,17 @@ Guy Paul Cooper Jr.; Violet Yeager; Frederick M. Burkle Jr.; Italo Subbarao · *
 [DOI](https://doi.org/10.1371/currents.dis.b305fe1b479528fda724c6f84f546471) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/26203397/) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC4494727/) · [Evidence](https://openalex.org/W2289071471) · [Evidence](https://api.crossref.org/works/10.1371%2F10.1371%2Fcurrents.dis.b305fe1b479528fda724c6f84f546471)
 
 The journal and Europe PMC give the shorter DOI. The duplicated prefix was a registration variant.
+
+---
+
+<a id="ref-6abe6ff1a16b"></a>
+**2015 · Utilization of Real-Time Social Media Data in Severe Weather Events**
+
+Carol L. Silva; Joseph Ripberger; Hank C. Jenkins-Smith; Jack Friedman; Paul Spicer; Peter J. Lamb · *Naitonal Weather Service* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/29017) · [Open PDF](https://repository.library.noaa.gov/view/noaa/29017/noaa_29017_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -5548,6 +5927,17 @@ Sammy Zahran; Daniele Tavani; Stephan Weiler · *Risk Analysis* · `journal` · 
 [DOI](https://doi.org/10.1111/j.1539-6924.2012.01920.x) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.1539-6924.2012.01920.x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-ad1a926ea7d1"></a>
+**2013 · Evaluation of the Effectiveness of the Central Region Impact-Based Warning Demonstration Conducted by Weather for Emergency Management Decision Support**
+
+Ken Galluppi; Jessica Losego; Burrell Montz · *National Weather Service* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/28893) · [Open PDF](https://repository.library.noaa.gov/view/noaa/28893/noaa_28893_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -9431,6 +9821,17 @@ John H. Sims; Duane D. Baumann · *Science · vol. 180 · no. 4086 · pp. 546–
 [DOI](https://doi.org/10.1126/science.180.4086.546.d)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-419aeb371b41"></a>
+**1973 · Tornado preparedness planning**
+
+National Weather Service · *National Weather Service* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/30517) · [Open PDF](https://repository.library.noaa.gov/view/noaa/30517/noaa_30517_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 

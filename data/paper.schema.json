@@ -189,6 +189,9 @@
       "minItems": 1,
       "uniqueItems": true
     },
+    "institutional_byline": {
+      "type": "boolean"
+    },
     "editor_byline": {
       "type": "boolean"
     },

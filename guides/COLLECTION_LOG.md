@@ -1,5 +1,23 @@
 # Collection log / 检索与搜集记录
 
+## 2026-12-27 · 0.7.0 · 8,476 records
+
+[本轮新增 455 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.7.0)，包括 305 篇期刊文章、149 份报告和 1 部会议文集。243 条直接研究龙卷，212 条提供相关背景。[查看附有可读 PDF 的新增文献](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.7.0&pdf=1)。
+
+Six collections from the [NOAA archive](https://repository.library.noaa.gov/welcome) returned 47,747 collection memberships in [complete export batches](../data/curation/2026-12-27-r3-search.json). Metadata screening found 1,410 matching memberships and 950 distinct archive identifiers. A paper or report can belong to several collections. The [screening ledger](../data/curation/2026-12-27-r3-screen.csv) records one decision per identifier and keeps the link to the retained work.
+
+| First signal | Reviewed | Added | Version | Companion | Excluded |
+|---|---:|---:|---:|---:|---:|
+| Title | 423 | 58 | 362 | 0 | 3 |
+| Abstract | 327 | 283 | 7 | 1 | 36 |
+| Keywords | 30 | 29 | 0 | 0 | 1 |
+| Other metadata | 170 | 85 | 1 | 0 | 84 |
+| Total | 950 | 455 | 370 | 1 | 124 |
+
+A broad report can contain a tornado case even when the title names a larger event. Document checks covered 753 deposits, including 182 targeted text searches. Examples include [severe weather forecast parameters](https://repository.library.noaa.gov/view/noaa/6666) and an [Oklahoma predictability experiment](https://repository.library.noaa.gov/view/noaa/73128). Exclusions include incidental mentions, non-meteorological names, test records and grant notices. This search cannot detect every relevant chapter in image-only scans or unindexed collections.
+
+A further 54 GitHub queries returned 451 distinct projects. Article statements, repository descriptions and file listings establish the link between a paper and [its code](../papers/NEW_CODE_LINKS.csv). See [data and tools](../papers/RESOURCES.md) for data archives, notebooks and protocols. The [PDF log](../data/curation/2026-12-27-r3-pdf-checks.csv) records page counts and hashes for the 460 newly linked documents. No archive files are redistributed here.
+
 ## 2026-12-27 · 0.6.0 · 8,021 records
 
 [本轮新增 475 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.6.0)，其中 394 条直接研究龙卷，81 条提供背景。可[排除会议摘要和展示材料](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.6.0&status=nonabstract)查看其余 393 条。[数据和工具](https://tornadolab.github.io/Awesome-Tornado-AI/#resources)单列，点击关联文献即可打开对应论文。

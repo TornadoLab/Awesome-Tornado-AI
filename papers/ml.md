@@ -1,8 +1,19 @@
 # Statistical & classical ML
 
-统计学习与传统机器学习 · 80 records · snapshot 2026-12-27
+统计学习与传统机器学习 · 94 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-5971077c42e0"></a>
+**2026 · Evaluating the Skill of Medium-Range Machine Learning–Based Convective Hazard Forecasts Derived from Convection-Allowing Ensembles**
+
+Ryan A. Sobash; Craig S. Schwartz; David A. Ahijevych · *Weather and Forecasting · vol. 41 · no. 8 · pp. 1719–1736* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-25-0243.1) · [Evidence](https://repository.library.noaa.gov/view/noaa/74051)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
 
 <a id="ref-7c34f1fa8952"></a>
 **2026 · Prediction of Supercell Storms and Tornadoes using Machine Learning**
@@ -47,9 +58,9 @@ Tests how training on spatially and temporally expanded storm reports versus wea
 - **Method / input:** Random forests trained on alternative event labels / WoFS, ProbSevere v3 and Tornado Probability Algorithm predictors.
 - **Target & horizon:** One-hour severe-hazard probabilities at 0–3 h lead.
 - **Reading caution:** A warning encodes a human decision. A storm report also reflects where observers were present. Use the paper-specific martz_latest branch identified by the NSSL project README.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/aies-d-26-0004.1) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-26-0004.1)
+[DOI](https://doi.org/10.1175/aies-d-26-0004.1) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi) · [Evidence](https://repository.library.noaa.gov/view/noaa/76708) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-26-0004.1)
 
 Code availability: author-linked release above.
 
@@ -108,6 +119,46 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1f62019b4f01"></a>
+### 2025 · Can Ingredients-Based Forecasting Be Learned? Disentangling a Random Forest’s Severe Weather Predictions
+
+Alexandra C. Mazurek; Aaron J. Hill; Russ S. Schumacher; Hanna J. McDaniel · *Weather and Forecasting · vol. 40 · no. 2 · pp. 237–258* · **journal** · `direct` · `annotated`
+
+Maps how different atmospheric ingredients contribute to random-forest guidance and compares the contributions across time and space.
+
+分解随机森林中各气象因子对预报概率的贡献，比较第 2、3 天的龙卷、风和冰雹分项预报，以及第 4 天的综合强天气预报。
+
+- **Method / input:** Tree interpreter decomposition of random-forest probabilities / CSU-MLP forecasts driven by GEFS environmental predictors.
+- **Target & horizon:** Individual hazards on days 2 and 3 and aggregate severe weather on day 4.
+- **Reading caution:** Feature contributions describe a model prediction. They do not establish causal effects.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/waf-d-23-0193.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70212/noaa_70212_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70212)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-2a24ba407775"></a>
+### 2025 · Combining Model and Observational Data Using Machine Learning for Short-Term Severe Weather Hazard Prediction
+
+Eric D. Loken; Adam J. Clark; Kristin M. Calhoun; Thea N. Sandmael; Patrick Skinner; Patrick C. Burke; Pamela Heinselman; John L. Cintineo; Anthony Reinhart · *Artificial Intelligence for the Earth Systems · vol. 4 · no. 4* · **journal** · `direct` · `annotated`
+
+Compares a random forest using both systems with models using each alone. The authors report the greatest gains at lead times below 90 minutes.
+
+把 WoFS 集合预报与 ProbSevere 第 2 版融合，按预报时效和空间半径与单一来源模型比较。论文报告在提前量不足 90 分钟时改进最大。
+
+- **Method / input:** Random-forest fusion of model guidance and observations / Warn-on-Forecast System ensembles and ProbSevere version 2 predictors.
+- **Target & horizon:** Short-lead tornado, hail and wind probabilities over different radii and lead times.
+- **Reading caution:** Results vary by hazard and forecast window. The linked operational implementation may differ from the experiments.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/aies-d-24-0102.1) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71974/noaa_71974_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71974)
+
+Code availability: author-linked release above.
+
+---
+
 <a id="ref-1da72b294652"></a>
 **2025 · Prediction of possible tornado strike using complex m-polar fuzzy information based on Dombi operators**
 
@@ -130,6 +181,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ce5fb0d3a05a"></a>
+**2024 · Airborne Radar Quality Control with Machine Learning**
+
+Alexander J. DesRosiers; Michael M. Bell · *Artificial Intelligence for the Earth Systems · vol. 3 · no. 1* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/aies-d-23-0064.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64095/noaa_64095_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/64095)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-4738aaebf895"></a>
+**2024 · Evaluating Machine Learning–Based Probabilistic Convective Hazard Forecasts Using The HRRR: Quantifying Hazard Predictability and Sensitivity to Training Choices**
+
+Ryan A. Sobash; David A. Ahijevych · *Weather and Forecasting · vol. 39 · no. 10 · pp. 1399–1415* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-23-0221.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70213/noaa_70213_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70213)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-38e22c90a79e"></a>
 ### 2024 · Event detection from novel data sources: Leveraging satellite imagery alongside GPS traces
 
@@ -145,6 +218,37 @@ The paper tests the proposed detector on an EF1 tornado near Muskogee, Oklahoma.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
 [Primary source](https://arxiv.org/abs/2401.10890) · [Code](https://github.com/ekinugurel/SatMobFusion) · [Preprint PDF](https://arxiv.org/pdf/2401.10890)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-ba321ae314cc"></a>
+**2024 · Exploring the Usefulness of Machine Learning Severe Weather Guidance in the Warn-on-Forecast System: Results from the 2022 NOAA Hazardous Weather Testbed Spring Forecasting Experiment**
+
+Montgomery L. Flora; Burkely Gallo; Corey K. Potvin; Adam J. Clark; Katie Wilson · *Weather and Forecasting · vol. 39 · no. 7 · pp. 1023–1044* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0038.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67983/noaa_67983_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67983)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-5f43a0924b34"></a>
+### 2024 · Machine Learning Estimation of Maximum Vertical Velocity from Radar
+
+Randy J. Chase; Amy McGovern; Cameron R. Homeyer; Peter J. Marinescu; Corey K. Potvin · *Artificial Intelligence for the Earth Systems · vol. 3 · no. 2* · **journal** · `context` · `annotated`
+
+The model retrieves storm updraft structure from reflectivity. The study examines radar-based proxies for storm intensity that can complement mesocyclone diagnostics.
+
+研究用三维雷达反射率估计最大上升速度及上升气流的覆盖面积，可与中气旋等风暴强度指标结合分析。
+
+- **Method / input:** U-Net regression / Gridded three-dimensional radar reflectivity and simulated vertical motion for training.
+- **Target & horizon:** Maximum updraft speed and its spatial extent.
+- **Reading caution:** These predictions concern vertical velocity. Tornado detection accuracy cannot be inferred from the retrieval metrics.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/aies-d-23-0095.1) · [Code](https://github.com/ai2es/hradar2updraft) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60688/noaa_60688_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60688)
 
 Code availability: author-linked release above.
 
@@ -169,6 +273,26 @@ O. V. Kalmykova · *Russian Meteorology and Hydrology* · `journal` · `direct` 
 [DOI](https://doi.org/10.3103/s1068373924040101) · [Evidence](https://doi.org/10.52002/0130-2906-2024-4-116-125) · [Evidence](https://openalex.org/W4400085245) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373924040101)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7217084a3049"></a>
+### 2024 · Using Machine Learning to Predict Convection-Allowing Ensemble Forecast Skill: Evaluation with the NSSL Warn-on-Forecast System
+
+Corey K. Potvin; Montgomery L. Flora; Patrick S. Skinner; Anthony E. Reinhart; Brian C. Matilla · *Artificial Intelligence for the Earth Systems · vol. 3 · no. 3* · **journal** · `context` · `annotated`
+
+Estimates how much confidence to place in short-range storm forecasts. The candidate predictors include the significant tornado parameter.
+
+用 106 个个例评估未来 1 至 3 小时的组合反射率预报，把预报技巧分为三档。显著龙卷参数（STP）是初选因子之一。
+
+- **Method / input:** Logistic regression and random forests / WoFS ensembles and MRMS observations for 106 cases. STP appears in the full predictor table..
+- **Target & horizon:** Three skill categories for 1–3 h composite reflectivity forecasts.
+- **Reading caution:** Background. Labels describe reflectivity forecast skill. They carry no tornado occurrence labels.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/aies-d-23-0106.1) · [Code](https://github.com/coreypotvin/wofs_fcst_skill) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67920/noaa_67920_DS1.pdf) · [Related software](https://github.com/leeprevost/OrdinalClassifier) · [Evidence](https://repository.library.noaa.gov/view/noaa/67920)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -294,6 +418,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-f25041e5c2d6"></a>
+**2022 · Machine Learning–Derived Severe Weather Probabilities from a Warn-on-Forecast System**
+
+Adam J. Clark; Eric D. Loken · *Weather and Forecasting · vol. 37 · no. 10 · pp. 1721–1740* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-22-0056.1) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/45383/noaa_45383_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45383)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="coccomini2022"></a>
 ### 2022 · Predicting Tornadoes days ahead with Machine Learning
 
@@ -345,6 +480,30 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e8c995c38613"></a>
+**2021 · Random Forest Model to Assess Predictor Importance and Nowcast Severe Storms using High-Resolution Radar–GOES Satellite–Lightning Observations**
+
+Also indexed as *A Random-Forest Model to Assess Predictor Importance and Nowcast Severe Storms Using High-Resolution Radar–GOES Satellite–Lightning Observations*
+
+John R. Mecikalski; Thea N. Sandmæl; Elisa M. Murillo; Cameron R. Homeyer; Kristopher M. Bedka; Jason M. Apke; Chris P. Jewett · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-19-0274.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31706/noaa_31706_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31706)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-01eaeb7477d2"></a>
+**2020 · A Comparison of Neural-Network and Surrogate-Severe Probabilistic Convective Hazard Guidance Derived from a Convection-Allowing Model**
+
+Ryan A. Sobash; Glen S. Romine; Craig S. Schwartz · *Weather and Forecasting · vol. 35 · no. 5 · pp. 1981–2000* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-20-0036.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60435/noaa_60435_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60435)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-c49f7dc93f22"></a>
 ### 2020 · A New Machine Learning–Based Tornado Detection Algorithm for the WSR-88D Network
 
@@ -384,6 +543,26 @@ Fuad Aleskerov; Sergey Demin; Michael B. Richman; Sergey Shvydun; Theodore B. Tr
 [DOI](https://doi.org/10.1142/s0219622020500261) · [arXiv](https://arxiv.org/abs/1806.05857) · [arXiv PDF](https://arxiv.org/pdf/1806.05857) · [Evidence](https://doi.org/10.2139/ssrn.3196968) · [Evidence](https://api.crossref.org/works/10.1142%2Fs0219622020500261)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-fd30a77ca9bb"></a>
+### 2020 · Forecasting Severe Weather with Random Forests
+
+Aaron J. Hill; Gregory R. Herman; Russ S. Schumacher · *Monthly Weather Review · vol. 148 · no. 5 · pp. 2135–2161* · **journal** · `direct` · `annotated`
+
+Fits national and regional ensembles and evaluates forecasts on later years against corresponding Storm Prediction Center outlooks.
+
+利用 GEFS 历史回报资料训练全国和区域随机森林，在较晚年份检验预报。第 1 天单独预测龙卷、风和冰雹，第 1 至 3 天还评估综合强天气概率。
+
+- **Method / input:** Random forests on ensemble reforecasts / GEFS reforecasts, including instability, inhibition and wind shear.
+- **Target & horizon:** Day 1 tornado, wind and hail forecasts and days 1–3 severe-weather probabilities.
+- **Reading caution:** The day-one tornado target is distinct from the longer-range combined hazard. The reforecast system and observation period constrain transfer.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-19-0344.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55526/noaa_55526_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/55526)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -466,6 +645,17 @@ Junghwa Choi; Scott Robinson; Romit Maulik; Wesley Wehde · *Natural Hazards* ·
 [DOI](https://doi.org/10.1007/s11069-020-04029-1) · [Open PDF](https://www.osti.gov/servlets/purl/1658916) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-020-04029-1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-553366c51982"></a>
+**2019 · Classifying Convective Storms Using Machine Learning**
+
+G. Eli Jergensen; Amy McGovern; Ryan Lagerquist; Travis Smith · *Weather and Forecasting · vol. 35 · no. 2 · pp. 537–559* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-19-0170.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60125/noaa_60125_DS1.pdf) · [Related software](https://github.com/gelijergensen/PermutationImportance) · [Evidence](https://repository.library.noaa.gov/view/noaa/60125)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -667,6 +857,17 @@ Alexandra Anderson-Frey; Y. Richardson; A. R. Dean; R. L. Thompson; B. T. Smith 
 [Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301665.html) · [Evidence](https://openalex.org/W2790916390)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-51edc1e7a172"></a>
+**2016 · The Statistical Severe Convective Risk Assessment Model**
+
+John A. Hart; Ariel E. Cohen · *Weather and Forecasting · vol. 31 · no. 5 · pp. 1697–1714* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-16-0004.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53371/noaa_53371_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/53371)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 

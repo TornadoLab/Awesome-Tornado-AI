@@ -2,6 +2,18 @@
 
 The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
 
+## Edition 0.7.0
+
+| Check | Observed result |
+|---|---|
+| Coverage | 8,476 records in 15 categories. 7,847 direct, 618 context and 11 transferable. 5,547 DOI fields and 139 arXiv IDs can overlap. |
+| Review | The [ledger](../data/curation/2026-12-27-r3-screen.csv) accounts for 950 NOAA identifiers across six collections. It adds 455 works and links 370 versions and one companion. 124 entries were excluded. |
+| Metadata | 381 annotated and 8,095 bibliographic records. All 455 additions have a byline, including 51 institutional bylines. 452 have abstract metadata. The full collection retains 225 records without a confirmed byline and 95 index-only links. |
+| Full text | [460 PDF checks](../data/curation/2026-12-27-r3-pdf-checks.csv) cover 453 additions and seven earlier records. The two remaining additions have DOI links and scheduled NOAA releases in January 2027. 2,093 open PDF links overall. |
+| Code | [115 records with code](../papers/CODE_INDEX.md), including 100 pointing to 93 distinct GitHub repositories. Supporting material on 104 records and related software on 39 are counted separately. |
+| Resources | 128 separate entries, 74 linked to publications. The validation checks publication IDs, URL structure and available DOI evidence. |
+| Limitations | Archive dates may differ from publication dates. Scans can impede text extraction. Code attribution does not guarantee complete training data or reproduction. |
+
 ## Edition 0.6.0
 
 | Check | Observed result |

@@ -1,6 +1,6 @@
 # Wind engineering & structural resilience
 
-风工程、结构荷载与抗灾设计 · 942 records · snapshot 2026-12-27
+风工程、结构荷载与抗灾设计 · 944 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -185,7 +185,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Sung Min Moon; Franklin T. Lombardo; Daniel M. Rhee; David Roueche; Leigh Orf · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.jweia.2026.106662) · [Open PDF](https://repository.library.noaa.gov/view/noaa/78013/noaa_78013_DS1.pdf) · [Evidence](https://openalex.org/W7225374543)
+[DOI](https://doi.org/10.1016/j.jweia.2026.106662) · [Open PDF](https://repository.library.noaa.gov/view/noaa/78013/noaa_78013_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/78013) · [Evidence](https://openalex.org/W7225374543)
 
 OpenAlex metadata. Study design, results and code execution remain unverified.
 
@@ -273,7 +273,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Franklin T. Lombardo; Sung Min Moon; David Bodine; Zachary B. Wienhoff; Anthony Reinhart; Alex Schueth; Dilan Yusgiantoro · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/bams-d-24-0261.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-24-0261.1)
+[DOI](https://doi.org/10.1175/bams-d-24-0261.1) · [Evidence](https://repository.library.noaa.gov/view/noaa/74037) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-24-0261.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1560,7 +1560,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Yi Zhao; Guirong Yan; Ruoqiang Feng; Houjun Kang; Zhongdong Duan · *Advances in Structural Engineering* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1177/13694332221119867) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67898/noaa_67898_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1177%2F13694332221119867)
+[DOI](https://doi.org/10.1177/13694332221119867) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67898/noaa_67898_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67898) · [Evidence](https://api.crossref.org/works/10.1177%2F13694332221119867)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1778,7 +1778,7 @@ Code availability: not verified in this snapshot.
 
 Yi Zhao; Guirong Yan; Jiamin Dang; John W. van de Lindt; Ji Yun Lee; Daphne S. LaDue; Cassandra A. Shivers-Williams · *Journal of Structural Engineering* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1061/jsendh.steng-12325) · [Open PDF](https://repository.library.noaa.gov/view/noaa/61891/noaa_61891_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1061%2Fjsendh.steng-12325)
+[DOI](https://doi.org/10.1061/jsendh.steng-12325) · [Open PDF](https://repository.library.noaa.gov/view/noaa/61891/noaa_61891_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/61891) · [Evidence](https://api.crossref.org/works/10.1061%2Fjsendh.steng-12325)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3687,6 +3687,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-241fbcbb44b6"></a>
+**2018 · Improved near-surface wind speed characterization using damage patterns**
+
+Daniel M. Rhee; Franklin T. Lombardo · *Journal of Wind Engineering and Industrial Aerodynamics · vol. 180 · pp. 288–297* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.jweia.2018.07.017) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/49470/noaa_49470_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/49470)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-011c6e47f509"></a>
 **2018 · Laboratory investigation of the effects of translation on the near-ground tornado flow field**
 
@@ -3706,6 +3717,17 @@ Alireza Razavi · *Iowa State University Digital Repository (Iowa State Universi
 [Primary source](https://lib.dr.iastate.edu/etd/16660) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/7b798d6b-5685-4d5d-955a-f0f193eac81a/content) · [Evidence](https://openalex.org/W2910314601)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-440426c9d472"></a>
+**2018 · Leveraging Remote-Sensing Data to Assess Garage Door Damage and Associated Roof Damage**
+
+Rachel N. Kovar; Tanya M. Brown-Giammanco; Franklin T. Lombardo · *Frontiers in Built Environment · vol. 4 · p. 61* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3389/fbuil.2018.00061) · [Open PDF](https://repository.library.noaa.gov/view/noaa/23801/noaa_23801_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/23801)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -9472,7 +9494,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Joseph E. Minor; James R. McDonald; Kishor C. Mehta · *U.S. Department of Energy, Office of Scientific and Technical Information* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.2172/6624980) · [Open PDF](https://www.osti.gov/servlets/purl/6624980) · [Evidence](https://repository.library.noaa.gov/view/noaa/19281) · [Evidence](https://openalex.org/W3111679118) · [Evidence](https://www.osti.gov/biblio/6624980)
+[DOI](https://doi.org/10.2172/6624980) · [Open PDF](https://www.osti.gov/servlets/purl/6624980) · [Evidence](https://repository.library.noaa.gov/view/noaa/19281) · [Evidence](https://repository.library.noaa.gov/view/noaa/7227) · [Evidence](https://openalex.org/W3111679118) · [Evidence](https://www.osti.gov/biblio/6624980)
 
 Metadata and topic checked. Results and code execution remain unverified.
 

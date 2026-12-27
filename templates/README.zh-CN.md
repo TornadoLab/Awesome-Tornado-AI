@@ -25,7 +25,7 @@ python -m http.server 8000 --directory docs
 
 龙卷图包含旋转流线、漏斗摆动和尘粒动画，支持播放、暂停及离屏暂停。系统开启“减少动态效果”时默认暂停，仍可点击 **Play tornado** 主动播放。README 的 SVG 横幅也包含动画；不支持 SVG 动画的阅读器仍能显示静态图。
 
-**第 {{EDITION}} 版** · [复核初筛排除的 {{REVIEW_COUNT}} 条记录](data/curation/{{CURATION_PREFIX}}-screen.csv)，[补收 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})，合并 {{VERSION_COUNT}} 个版本，关联 {{COMPANION_COUNT}} 条配套记录，排除 {{EXCLUDED_COUNT}} 条。[新增清单 CSV](papers/NEW_PAPERS.csv) · [1,742 条候选的去向](data/curation/2026-12-26-r2-screen.csv) · [4,325 条搁置及无 DOI 记录的去向](data/curation/2026-12-27-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
+**第 {{EDITION}} 版** · [核对 NOAA 馆藏的 {{REVIEW_COUNT}} 条候选](data/curation/{{CURATION_PREFIX}}-screen.csv)，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})，合并 {{VERSION_COUNT}} 个版本，关联 {{COMPANION_COUNT}} 条配套记录，排除 {{EXCLUDED_COUNT}} 条。[新增清单 CSV](papers/NEW_PAPERS.csv) · [1,742 条候选的去向](data/curation/2026-12-26-r2-screen.csv) · [4,325 条搁置及无 DOI 记录](data/curation/2026-12-27-screen.csv) · [5,064 条复核记录](data/curation/2026-12-27-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
 
 [检索 {{RESOURCE_COUNT}} 份数据、软件与配套资料]({{WEBSITE_URL}}#resources) · [按用途浏览](papers/RESOURCES.md) · [下载资源目录](papers/RESOURCES.csv)。资源与文献分开计数。可用旧题名、arXiv 编号和 DOI 搜索合并后的论文。
 

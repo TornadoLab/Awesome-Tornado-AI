@@ -1,6 +1,6 @@
 # Datasets & benchmarks
 
-数据集与基准 · 60 records · snapshot 2026-12-27
+数据集与基准 · 67 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -52,6 +52,17 @@ Melissa Mokry; Jordan Dale; Emily Laidlaw; Pam Heinselman; Kodi Berry; Michael C
 [DOI](https://doi.org/10.25923/z3g0-gv59) · [Open PDF](https://repository.library.noaa.gov/view/noaa/74212/noaa_74212_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/74212) · [Evidence](https://openalex.org/W7204143967)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-fc62fc6151e5"></a>
+**2026 · Targeted Observation by Radars and UAS of Supercells: TORUS**
+
+Adam L. Houston; Christopher C. Weiss; Erik N. Rasmussen; Michael C. Coniglio; Conrad L. Ziegler; Brian M. Argrow; Eric W. Frew · *Bulletin of the American Meteorological Society · vol. 107 · no. 2 · pp. E249–E276* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-23-0265.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/74942/noaa_74942_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/74942)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -230,6 +241,28 @@ Code availability: author-linked release above.
 
 ---
 
+<a id="ref-b6f85e5b86da"></a>
+**2023 · All-hazards dataset mined from the US National Incident Management System 1999–2020**
+
+Lise A. St. Denis; Karen C. Short; Kathryn McConnell; Maxwell C. Cook; Nathan P. Mietkiewicz; Mollie Buckland; Jennifer K. Balch · *Scientific Data · vol. 10 · no. 1 · p. 112* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/s41597-023-01955-0) · [Code](https://github.com/lisestdenis/ics209plus) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/68765/noaa_68765_DS1.pdf) · [Evidence](https://github.com/lisestdenis/ics209plus/releases) · [Evidence](https://repository.library.noaa.gov/view/noaa/68765)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-73f37f3d0ece"></a>
+**2023 · Development and Investigation of GridRad-Severe, a Multiyear Severe Event Radar Dataset**
+
+Amanda M. Murphy; Cameron R. Homeyer; Kiley Q. Allen · *Monthly Weather Review · vol. 151 · no. 9 · pp. 2257–2277* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0017.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60509/noaa_60509_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60509)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-30125d1a71eb"></a>
 ### 2023 · Incidents1M: a large-scale dataset of images with natural disasters, damage, and incidents
 
@@ -294,6 +327,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-28e507090f20"></a>
+**2022 · Comprehensive Radar Data for the Contiguous United States: Multi-Year Reanalysis of Remotely Sensed Storms**
+
+Skylar S. Williams; Kiel L. Ortega; Travis M. Smith; Anthony E. Reinhart · *Bulletin of the American Meteorological Society · vol. 103 · no. 3 · pp. E838–E854* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-20-0316.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/39052/noaa_39052_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/39052) · [Evidence](https://registry.opendata.aws/noaa-oar-myrorss-pds/)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-42eaed762433"></a>
 **2022 · Northern Tornadoes Project. Annual Report 2021**
 
@@ -302,6 +346,28 @@ David Sills · *Western University* · `report` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.5206/ntpar1003) · [Open PDF](https://uwo.scholaris.ca/bitstreams/58fa588c-6d3b-4e64-a16a-b06d280aa939/download) · [Evidence](https://uwo.scholaris.ca/items/af807dbf-3ff5-4272-8e2a-bdc768333736)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-726a5ccded4e"></a>
+**2021 · Data Stewardship Maturity Report for NOAA Next Generation Radar (NEXRAD) Level II Base Data**
+
+Lori Hager; Paul Lemieux · *NOAA Technical Information Series NESDIS DSMR-00260* · `report` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.25923/b0k6-8z36) · [Open PDF](https://repository.library.noaa.gov/view/noaa/34355/noaa_34355_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/34355)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-b86fb579c62e"></a>
+**2021 · Data Stewardship Maturity Report for NOAA Next Generation Radar (NEXRAD) Level III Products**
+
+Lori Hager; Paul Lemieux · *NOAA Technical Information Series NESDIS DSMR-00259* · `report` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.25923/cqck-0915) · [Open PDF](https://repository.library.noaa.gov/view/noaa/34356/noaa_34356_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/34356)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -498,6 +564,17 @@ Sam Shamburger · *28th Conference on Severe Local Storms* · `abstract` · `dir
 [Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301090.html) · [Evidence](https://openalex.org/W2806438464)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-77eb91145286"></a>
+**2015 · The Mesoscale Predictability Experiment (MPEX)**
+
+Morris L. Weisman; Robert J. Trapp; Glen S. Romine; Chris Davis; Ryan Torn; Michael Baldwin; Lance Bosart; John Brown; Michael Coniglio; David Dowell; A. Clark Evans; Thomas J. Galarneau Jr.; Julie Haggerty; Terry Hock; Kevin Manning; Paul Roebber; Pavel Romashkin; Russ Schumacher; Craig S. Schwartz; Ryan Sobash; David Stensrud; Stanley B. Trier · *Bulletin of the American Meteorological Society · vol. 96 · no. 12 · pp. 2127–2149* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-13-00281.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/20854/noaa_20854_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/20854)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 

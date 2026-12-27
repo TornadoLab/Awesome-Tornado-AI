@@ -1,6 +1,6 @@
 # Radar signatures & tracking
 
-雷达特征、识别与追踪 · 669 records · snapshot 2026-12-27
+雷达特征、识别与追踪 · 732 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -132,12 +132,34 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e8d7a748948d"></a>
+**2026 · Hydrometeorological Analysis of the July 2025 Texas Hill Country Flash Flood Disaster**
+
+Thomas J. Galarneau; Jacob T. Carlin; Robert A. Clark; Jonathan J. Gourley; Jian Zhang · *Bulletin of the American Meteorological Society · vol. 107 · no. 11 · pp. E2752–E2777* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-25-0227.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76031/noaa_76031_DS1.pdf) · [Related software](https://github.com/Unidata/gempak) · [Evidence](https://repository.library.noaa.gov/view/noaa/76031)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-cb4d8fdf5ae7"></a>
+**2026 · Meteorological Benefits and Operational Applications of S-Band, Rapid-Scanning, Dual-Polarization Radar for Hail-Producing Storms**
+
+Laura Shedd; David Bodine; Anthony Reinhart; David Schvartzman; Jeffrey Snyder · *Weather and Forecasting · vol. 41 · no. 4 · pp. 821–842* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-25-0089.1) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/72591/noaa_72591_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/72591)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-50d747df2d34"></a>
 **2026 · Observations and Analysis of a Tornadic Quasi‐Linear Convective System (QLCS) With Bistatic Weather Radar**
 
 Samuel Emmerson; David Bodine; Patrick Skinner; Robert Palmer; David Schvartzman; Pierre Kirstetter · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2025gl118447) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75988/noaa_75988_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1029%2F2025gl118447)
+[DOI](https://doi.org/10.1029/2025gl118447) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75988/noaa_75988_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75988) · [Evidence](https://api.crossref.org/works/10.1029%2F2025gl118447)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -151,6 +173,92 @@ Chao Yuan; Deqin Li; Pengfei Sun; Xue Yang; Lei Yang · *Journal of Meteorologic
 [DOI](https://doi.org/10.1007/s13351-026-4202-1) · [Evidence](https://api.crossref.org/works/10.1007%2Fs13351-026-4202-1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-78eb1ebaaec6"></a>
+**2026 · Optimizing Dual-Doppler Mobile Radar Deployment With an Obstacle-Aware Backup Coverage Location Model for Strategic Storm Data Collection**
+
+Chenchun Wang; Xin Feng; A. Addison Alford · *IEEE Transactions on Radar Systems · vol. 4 · pp. 841–854* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/trs.2026.3682657) · [Open PDF](https://repository.library.noaa.gov/view/noaa/73862/noaa_73862_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/73862)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-65cd229cdb5e"></a>
+### 2026 · Path-CVP (pCVP) – polarimetric radar data snapshot along the predefined path based on Columnar Vertical Profiles
+
+Petar Bukovčić; John Krause · *Atmospheric Measurement Techniques · vol. 19 · no. 3 · pp. 775–791* · **journal** · `direct` · `annotated`
+
+Constructs a height–distance view of polarimetric fields along a selected path. A case near Cole, Oklahoma, demonstrates its use for interpreting a tornado signature.
+
+沿指定路径提取单次双偏振雷达体扫，生成高度与距离剖面。以俄克拉何马州 Cole 附近的龙卷为例，展示如何借助剖面判断位置。
+
+- **Method / input:** Path-based columnar vertical profiles / Single-volume polarimetric WSR-88D radar data sampled along a path.
+- **Target & horizon:** Spatial diagnosis along a selected transect, including tornado localization.
+- **Reading caution:** Results depend on radar range, the path chosen and the spatial averaging area.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.5194/amt-19-775-2026) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75101/noaa_75101_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75101) · [Evidence](https://amt.copernicus.org/articles/19/775/2026/amt-19-775-2026.html)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-14e5547740ce"></a>
+**2026 · Polarimetric Radar Signatures in Significant Severe Left-Moving Supercells**
+
+Raychel E. Nelson; Matthew S. Van Den Broeke · *Atmosphere · vol. 17 · no. 12 · p. 1238* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos17121238) · [Open PDF](https://repository.library.noaa.gov/view/noaa/78308/noaa_78308_DS1.pdf) · [Related software](https://github.com/mwilson14/SPORK-SPIN) · [Evidence](https://repository.library.noaa.gov/view/noaa/78308) · [Evidence](https://doi.org/10.5281/zenodo.10655321)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-6638e74913c7"></a>
+**2026 · Polarimetric Signals in Southeastern Thunderstorms: An Objective Tracking and Polarimetric Column Analysis**
+
+Kelcy Brunner; Eric Bruning; Vanna Chmielewski; Christopher Weiss; Christopher J. Schultz · *Journal of the Atmospheric Sciences · vol. 83 · no. 7 · pp. 1137–1153* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-24-0029.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75983/noaa_75983_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75983) · [Evidence](https://doi.org/10.5281/zenodo.8141113)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-6546ebab2b88"></a>
+**2026 · Potential Benefits of Assimilating Phased Array Radar Data for Convective‐Scale Analysis and Prediction of Supercell Storms: A Proof‐of‐Concept OSSE Study**
+
+Jidong Gao; Derek R. Stratman · *Geophysical Research Letters · vol. 53 · no. 20 · p. e2026GL125172* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2026gl125172) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76866/noaa_76866_DS1.pdf) · [Related software](https://github.com/NCAR/DART) · [Evidence](https://repository.library.noaa.gov/view/noaa/76866)
+
+Background research. The simulated radar scenarios test forecasts of supercell structure and motion. No tornado prediction skill was reported for this comparison.
+
+---
+
+<a id="ref-8d294bf2bddc"></a>
+**2026 · Probable Maximum Precipitation: The Smethport Challenge**
+
+James A. Smith; Mary Lynn Baeck; John F. England Jr.; Long Yang; Russ S. Schumacher; Kelly Mahoney · *Water Resources Research · vol. 62 · no. 10 · p. e2026WR044045* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2026wr044045) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76883/noaa_76883_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/76883)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-be7011ebadf0"></a>
+**2026 · Process-Oriented Vertical Profile (POVP) Technique for Polarimetric Radar Data Processing**
+
+Jiaxi Hu; Pengfei Zhang; Alexander Ryzhkov · *Journal of Atmospheric and Oceanic Technology · vol. 43 · no. 7 · pp. 877–889* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-25-0016.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75900/noaa_75900_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75900)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -234,7 +342,7 @@ Code availability: not verified in this snapshot.
 
 Douglas A. Speheger; Richard D. Smith · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2026.1417) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76853/noaa_76853_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2026.1417)
+[DOI](https://doi.org/10.15191/nwajom.2026.1417) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76853/noaa_76853_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/76853) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2026.1417)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -356,7 +464,7 @@ Code availability: not verified in this snapshot.
 
 Tyler J. Pardun; Anthony E. Reinhart; Michael C. Coniglio · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-24-0050.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75338/noaa_75338_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0050.1)
+[DOI](https://doi.org/10.1175/waf-d-24-0050.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75338/noaa_75338_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75338) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0050.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -431,7 +539,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Michaela J. Wood; Matthew S. Van Den Broeke · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-24-0080.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70187/noaa_70187_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0080.1)
+[DOI](https://doi.org/10.1175/mwr-d-24-0080.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70187/noaa_70187_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70187) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0080.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -442,7 +550,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 A. Addison Alford; Rachel L. Miller; Charles M. Kuster · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2025gl115283) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/atd-wx-scripts) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75519/noaa_75519_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1029%2F2025gl115283)
+[DOI](https://doi.org/10.1029/2025gl115283) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/atd-wx-scripts) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75519/noaa_75519_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75519) · [Evidence](https://api.crossref.org/works/10.1029%2F2025gl115283)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. NSSL Advanced Technology Demonstrator phased-array data analysis. See the alford-grl-qlcs directory for this paper.
 
@@ -547,6 +655,17 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-239e4da34e0f"></a>
+**2025 · Retrieval and Quantitative Evaluation of Three-Dimensional Winds in Severe Convection with Multistatic Radar**
+
+Samuel Emmerson; Robert Palmer; David Bodine; David Schvartzman; Pierre Kirstetter; Patrick Skinner; Caleb Fulton · *Journal of Atmospheric and Oceanic Technology · vol. 42 · no. 9 · pp. 1167–1183* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-24-0155.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71916/noaa_71916_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71916)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-4109ac47efeb"></a>
 **2025 · Validating the Swiss automatic mesocyclone detection algorithm over the Highveld of South Africa: A case study event**
 
@@ -609,6 +728,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-11f24f7a1cf6"></a>
+**2024 · Ice Crystal Alignment: A Concept for High-Temporal-Resolution Monitoring Using Polarimetric Phased Array Radar**
+
+Mark Weber; Dusan Zrnic; Pengfei Zhang; Edward Mansell · *Journal of Applied Meteorology and Climatology · vol. 63 · no. 3 · pp. 455–469* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jamc-d-23-0028.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60681/noaa_60681_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60681)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-8c7d1c5d382c"></a>
+**2024 · Improving Estimation of Specific Differential Phase and Assessing Differential Backscattering Phase**
+
+Reese Mishler; Guifu Zhang; Vivek N. Mahale · *Journal of Applied Meteorology and Climatology · vol. 63 · no. 7 · pp. 803–819* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jamc-d-23-0204.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69285/noaa_69285_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69285)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-2c229a728bd5"></a>
+**2024 · Investigating Temporal Characteristics of Polarimetric and Electrical Signatures in Three Severe Storms: Insights from the VORTEX-Southeast Field Campaign**
+
+Milind Sharma; Robin L. Tanamachi; Eric C. Bruning · *Monthly Weather Review · vol. 152 · no. 7 · pp. 1511–1536* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0144.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70846/noaa_70846_DS1.pdf) · [Related software](https://github.com/deeplycloudy/lmatools) · [Evidence](https://repository.library.noaa.gov/view/noaa/70846)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-56e2931e3ccb"></a>
+**2024 · Meteorological Research Enabled by Rapid-Scan Radar Technology**
+
+David J. Bodine; Casey B. Griffin · *Monthly Weather Review · vol. 152 · no. 1 · pp. 3–37* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0324.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64170/noaa_64170_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/64170)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-936d78a113aa"></a>
 **2024 · Microphysical Insights into a Tornadic Supercell from Dual-Polarization Radar Observations in Jiangsu, China on 14 May 2021**
 
@@ -628,6 +791,50 @@ Matthew D. Flournoy; Anthony W. Lyza; Andrew R. Wade; Jannick Fischer · *Monthl
 [DOI](https://doi.org/10.1175/mwr-d-23-0199.1) · [Code](https://github.com/mdflournoy/supercell-environment-analysis) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67932/noaa_67932_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67932) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0199.1) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/aop/MWR-D-23-0199.1/MWR-D-23-0199.1.xml)
 
 Crossref metadata. Study design, results and code execution remain unverified. Mesocyclone and merger analysis notebook with storm data.
+
+---
+
+<a id="ref-401d3ef15749"></a>
+**2024 · Radar Characteristics of Supercell Thunderstorms Traversing the Appalachian Mountains**
+
+Katherine E. McKeown; Casey E. Davenport; Matthew D. Eastin; Sarah M. Purpura; Roger R. Riggin · *Weather and Forecasting · vol. 39 · no. 4 · pp. 639–654* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-23-0110.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63666/noaa_63666_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/63666)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-1d86617c25c2"></a>
+**2024 · Radar Signatures Associated with Quasi-Linear Convective System Mesovortices**
+
+Charles M. Kuster; Keith D. Sherburn; Vivek N. Mahale; Terry J. Schuur; Olivia F. McCauley; Jason S. Schaumann · *Weather and Forecasting · vol. 39 · no. 8 · pp. 1143–1161* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-23-0144.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67934/noaa_67934_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67934)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-926fad230831"></a>
+**2024 · Simulated WSR-88D Observations of the Streamwise Vorticity Current**
+
+Austin Dixon; Patrick Skinner; Leigh Orf · *Journal of Operational Meteorology · pp. 27–39* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.15191/nwajom.2024.1203) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67937/noaa_67937_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67937)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-135e1b5944c7"></a>
+**2024 · Temporal Associations Between Polarimetric Updraft Proxies and Signatures of Inflow and Hail in Supercells**
+
+Matthew S. Van Den Broeke; Erik R. Green · *Remote Sensing · vol. 16 · no. 22 · p. 4314* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/rs16224314) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69673/noaa_69673_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69673)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -653,6 +860,17 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-17d9239f62ff"></a>
+**2023 · A Space-Time Variational Method for Retrieving Upper-Level Vortex Winds from GOES-16 Rapid Scans over Hurricanes**
+
+Qin Xu; Li Wei; Kang Nai; Huanhuan Zhang; Robert Rabin · *Remote Sensing · vol. 16 · no. 1 · p. 32* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/rs16010032) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56470/noaa_56470_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/56470)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-5f82e67ba412"></a>
 **2023 · Analysis of Tornadic Storm in Southern Moravia on 24th June 2021 Based on Polarimetric Doppler Weather Radar and Lightning Detection Data**
 
@@ -669,9 +887,29 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Jannick Fischer; Matthew D. Flournoy; Anthony W. Lyza · *Monthly Weather Review · vol. 151 · no. 9 · pp. 2541–2545* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-23-0120.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55774/noaa_55774_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/55774) · [Evidence](https://openalex.org/W4386547051)
+[DOI](https://doi.org/10.1175/mwr-d-23-0120.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55774/noaa_55774_DS1.pdf) · [Evidence](https://osf.io/9gzp2/) · [Evidence](https://repository.library.noaa.gov/view/noaa/55774) · [Evidence](https://openalex.org/W4386547051)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-bee8c069a4e5"></a>
+### 2023 · Comparing Polarimetric Signatures of Proximate Pretornadic and Nontornadic Supercells in Similar Environments
+
+Devon J. Healey; Matthew S. Van Den Broeke · *Weather and Forecasting · vol. 38 · no. 10 · pp. 2011–2027* · **journal** · `direct` · `annotated`
+
+Supercells with larger differential reflectivity column areas were more likely to produce a tornado in the next 30 minutes than a matched nearby storm with a smaller area.
+
+研究在邻近且环境相似的超级单体间配对，发现差分反射率柱面积较大的风暴在随后 30 分钟内更可能产生龙卷。
+
+- **Method / input:** Matched supercell comparison and automatic polarimetric tracking / Nearby supercells in similar environments and polarimetric radar measurements.
+- **Target & horizon:** Which neighboring storm produces a tornado within 30 minutes.
+- **Reading caution:** The comparison is conditional on the selected storm pairs. It does not yield an unconditional warning threshold.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/waf-d-23-0013.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60497/noaa_60497_DS1.pdf) · [Related software](https://github.com/mwilson14/SPORK) · [Evidence](https://repository.library.noaa.gov/view/noaa/60497)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -702,7 +940,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Rachael N. Cross; David J. Bodine; Robert D. Palmer; Casey Griffin; Boonleng Cheong; Sebastian Torres; Caleb Fulton; Javier Lujan; Takashi Maruyama · *Journal of Atmospheric and Oceanic Technology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jtech-d-22-0141.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjtech-d-22-0141.1)
+[DOI](https://doi.org/10.1175/jtech-d-22-0141.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60241/noaa_60241_DS1.pdf) · [Related software](https://github.com/ouradar/SimRadar) · [Evidence](https://repository.library.noaa.gov/view/noaa/60241) · [Evidence](https://api.crossref.org/works/10.1175%2Fjtech-d-22-0141.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -761,6 +999,17 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-6e6be6cf8c65"></a>
+**2023 · Quantifying the Relationship between Embedded Rotation and Extreme Rainfall Rates in Observations of Tropical Storm Imelda (2019)**
+
+Alexandra C. Mazurek; Russ S. Schumacher · *Monthly Weather Review · vol. 151 · no. 5 · pp. 1109–1128* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0115.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/55530/noaa_55530_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/55530)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-98d6f545bb3e"></a>
 **2023 · Radar Characteristics and Causal Analysis of Two Consecutive Tornado Events Associated with Heavy Precipitation during the Mei-Yu Season**
 
@@ -769,6 +1018,28 @@ Shuya Cao; Yi Wang; Guangxin He; Peifeng Shen; Yan He; Yue Wu · *Remote Sensing
 [DOI](https://doi.org/10.3390/rs15235470) · [Evidence](https://api.crossref.org/works/10.3390%2Frs15235470)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-132df889928a"></a>
+**2023 · Relationships between 10 Years of Radar-Observed Supercell Characteristics and Hail Potential**
+
+Cameron R. Homeyer; Elisa M. Murillo; Matthew R. Kumjian · *Monthly Weather Review · vol. 151 · no. 10 · pp. 2609–2632* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0019.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60508/noaa_60508_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60508)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-d91120909ee5"></a>
+**2023 · The Effects of Spatial Interpolation on a Novel, Dual-Doppler 3D Wind Retrieval Technique**
+
+Jordan P. Brook; Alain Protat; Corey K. Potvin; Joshua S. Soderholm; Hamish McGowan · *Journal of Atmospheric and Oceanic Technology · vol. 40 · no. 10 · pp. 1325–1347* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-23-0004.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60252/noaa_60252_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60252)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -814,6 +1085,26 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-7012bca623c8"></a>
+### 2022 · A Method for Correcting Staggered Pulse Repetition Time (PRT) and Dual Pulse Repetition Frequency (PRF) Processor Errors in Research Radar Datasets
+
+A. Addison Alford; Michael I. Biggerstaff; Conrad L. Ziegler; David P. Jorgensen; Gordon D. Carrie · *Journal of Atmospheric and Oceanic Technology · vol. 39 · no. 11 · pp. 1763–1780* · **journal** · `context` · `annotated`
+
+Uses the two Nyquist velocities to identify and correct processor errors, including clusters in high-shear regions of a tornadic supercell.
+
+依据交错脉冲重复时间对应的两个奈奎斯特速度，识别并修正径向速度处理误差，试验包括龙卷超级单体的强切变区。
+
+- **Method / input:** Correction of staggered pulse-repetition-time velocity errors / Three mobile Doppler radars observing different storm types.
+- **Target & horizon:** Quality control of velocity fields before storm analysis.
+- **Reading caution:** A radar quality-control method validated on selected storms. The output remains a velocity field.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/jtech-d-21-0176.1) · [Code](https://github.com/aaddisonalford/processorCorrect) · [Open PDF](https://repository.library.noaa.gov/view/noaa/47757/noaa_47757_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/47757)
+
+Code availability: author-linked release above.
+
+---
+
 <a id="ref-3f0918fffa2d"></a>
 **2022 · A Variational Method for Analyzing Vortex Flows in Radar-Scanned Tornadic Mesocyclones. Part III: Sensitivities to Vortex Center Location Errors**
 
@@ -841,7 +1132,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jana Lesak Houser; Howard B. Bluestein; Kyle Thiem; Jeffrey Snyder; Dylan Reif; Zachary Wienhoff · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-21-0227.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/43768/noaa_43768_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0227.1)
+[DOI](https://doi.org/10.1175/mwr-d-21-0227.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/43768/noaa_43768_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/43768) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0227.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -855,6 +1146,26 @@ Vanessa Ferreira; Vitor Goede; Ernani de Lima Nascimento · *Meteorology and Atm
 [DOI](https://doi.org/10.1007/s00703-022-00922-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00703-022-00922-5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-46b66b141a2b"></a>
+### 2022 · An Iterative Storm Segmentation and Classification Algorithm for Convection-Allowing Models and Gridded Radar Analyses
+
+Corey K. Potvin; Burkely T. Gallo; Anthony E. Reinhart; Brett Roberts; Patrick S. Skinner; Ryan A. Sobash; Katie A. Wilson; Kelsey C. Britt; Chris Broyles; Montgomery L. Flora; William J. S. Miller; Clarice N. Satrio · *Journal of Atmospheric and Oceanic Technology · vol. 39 · no. 7 · pp. 999–1013* · **journal** · `context` · `annotated`
+
+Separates embedded cells from surrounding convective systems before classifying their structure. Compares classifications with expert labels.
+
+先从成团风暴和准线状对流系统中分离嵌入单体，再按形态分类。使用 400 个专家标注样本比较自动分类与人工判断。
+
+- **Method / input:** Iterative segmentation and storm classification / Simulated WoFS storms and MRMS radar analyses with 400 expert-labeled examples.
+- **Target & horizon:** Storm objects and morphology in gridded fields.
+- **Reading caution:** Storm morphology is a precursor variable. Skill against expert classifications cannot be read as tornado detection skill.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/jtech-d-21-0141.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45427/noaa_45427_DS1.pdf) · [Related software](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python) · [Evidence](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python#readme) · [Evidence](https://repository.library.noaa.gov/view/noaa/45427)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -874,7 +1185,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Anthony W. Lyza; Barrett T. Goudeau; Kevin R. Knupp · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-21-0281.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45064/noaa_45064_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0281.1)
+[DOI](https://doi.org/10.1175/mwr-d-21-0281.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45064/noaa_45064_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45064) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0281.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -938,9 +1249,20 @@ Compares motion departures of tornadic and nontornadic supercells that occurred 
 - **Reading caution:** Storm motion is a diagnostic clue. Direct detection requires additional evidence. Storm-motion analysis code for the concurrent-supercell comparison.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/waf-d-21-0153.1) · [Code](https://github.com/mwilson14/StormMotionDeltas) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52735/noaa_52735_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0153.1)
+[DOI](https://doi.org/10.1175/waf-d-21-0153.1) · [Code](https://github.com/mwilson14/StormMotionDeltas) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52735/noaa_52735_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52735) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0153.1)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="ref-74da995afe1b"></a>
+**2022 · WSR-88D Sidelobe Contamination: From a Conceptual Model to Diagnostic Strategies for Improving NWS Warning Performance**
+
+Jami B. Boettcher; Evan S. Bentley · *Weather and Forecasting · vol. 37 · no. 6 · pp. 853–869* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-21-0155.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/41915/noaa_41915_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/41915)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1021,6 +1343,48 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-9d387174cdad"></a>
+**2021 · A Variational Method for Filling in Missing Data in Doppler Velocity Fields**
+
+VINCENT T. WOOD; ROBERT P. DAVIES-JONES; ALAN SHAPIRO · *Journal of Atmospheric and Oceanic Technology* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-20-0151.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32023/noaa_32023_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32023)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-d57c0148296e"></a>
+### 2021 · An Automated Python Algorithm to Quantify ZDR Arc and KDP–ZDR Separation Signatures in Supercells
+
+Matthew B. Wilson; Matthew S. Van Den Broeke · *Journal of Atmospheric and Oceanic Technology · vol. 38 · no. 2 · pp. 371–386* · **journal** · `context` · `annotated`
+
+Tracks arc and separation features in radar volumes and compares their evolution with manually measured time series.
+
+自动跟踪超级单体中的差分反射率弧及比差分相移与差分反射率之间的空间分离，并与人工测量序列比较。
+
+- **Method / input:** Automated dual-polarization signature tracking / WSR-88D differential reflectivity and specific differential phase fields.
+- **Target & horizon:** Detection of ZDR arcs and KDP–ZDR separation within supercells.
+- **Reading caution:** The algorithm measures storm signatures. Confirmation of a surface tornado requires other evidence.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/jtech-d-20-0056.1) · [Code](https://github.com/mwilson14/ZDRArcAlgorithm) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65034/noaa_65034_DS1.pdf) · [Evidence](https://journals.ametsoc.org/view/journals/atot/38/2/JTECH-D-20-0056.1.xml) · [Evidence](https://repository.library.noaa.gov/view/noaa/65034)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-b053a7166e22"></a>
+**2021 · Analysis of Mesovortex Characteristics, Behavior, and Interactions during the Second 30 June-1 July 2014 Midwestern Derecho Event**
+
+Anthony W. Lyza; Adam W. Clayton; Kevin R. Knupp; Eric Lenning; Matthew T. Friedlein; Richard L. Castro; Evan S. Bentley · *E-Journal of Severe Storms Meteorology · vol. 12 · no. 2 · pp. 1–33* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v12i2.67) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63747/noaa_63747_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/63747)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-3560c12b54a9"></a>
 **2021 · Analysis of the Campinas tornado (Brazil) in June 2016: damage track, radar characteristics and lightning observations of the supercell**
 
@@ -1065,6 +1429,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8b3f99b854f1"></a>
+**2021 · Mean storms: Composites of radar reflectivity images during two decades of severe thunderstorm events**
+
+Alex M. Haberlie; Walker S. Ashley; Marisa R. Karpinski · *International Journal of Climatology · vol. 41 · no. S1* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/joc.6804) · [Code](https://github.com/ahaberlie/SVRIMG) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/57152/noaa_57152_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/57152)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-fda0742bcdea"></a>
 **2021 · Multi-Radar Analysis of the 20 May 2013 Moore, Oklahoma Supercell through Tornadogenesis and Intensification**
 
@@ -1092,9 +1467,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Matthew Van Den Broeke · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos12050581) · [Open PDF](https://repository.library.noaa.gov/view/noaa/58754/noaa_58754_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos12050581)
+[DOI](https://doi.org/10.3390/atmos12050581) · [Open PDF](https://repository.library.noaa.gov/view/noaa/58754/noaa_58754_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/58754) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos12050581)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-be600c09d2fc"></a>
+**2021 · Radar Signatures and Near Storm Environmental Parameters of Severe Thunderstorms across Northern New York and Vermont**
+
+Brooke Taber; Rebecca Duell; John Goff; Andrea LaRocca · *NWS Eastern Region Technical Attachment 2021-02* · `report` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.25923/s605-he81) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67501/noaa_67501_DS1.pdf) · [Related software](https://github.com/sharppy/SHARPpy) · [Evidence](https://sharppy.github.io/SHARPpy/index.html) · [Evidence](https://repository.library.noaa.gov/view/noaa/67501)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -1103,7 +1489,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Bryan M. Baerg; William P. Gargan; Ariel E. Cohen; Richard L. Thompson; Bryan T. Smith; Alan E. Gerard; Chauncy J. Schultz; Lawrence A. Kelly; Heather V. Nepaul · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v15i3.77) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/77/75) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v15i3.77)
+[DOI](https://doi.org/10.55599/ejssm.v15i3.77) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/77/75) · [Evidence](https://repository.library.noaa.gov/view/noaa/63764) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v15i3.77)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1120,6 +1506,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-4589dd6c9a0e"></a>
+**2021 · Spatially Variable Advection Correction of Doppler Radial Velocity Data**
+
+Alan Shapiro; Joshua G. Gebauer; Nathan A. Dahl; David J. Bodine; Andrew Mahre; Corey K. Potvin · *Journal of the Atmospheric Sciences · vol. 78 · no. 1 · pp. 167–188* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jas-d-20-0048.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54640/noaa_54640_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54640)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-e7549b23d476"></a>
+**2021 · Supercell Spectrum. Part II: A Semi-Objective Method for Radar Classification of Supercell Type**
+
+Kyle Beatty; Erik N. Rasmussen; Jerry M. Straka; Leslie R. Lemon · *E-Journal of Severe Storms Meteorology · vol. 4 · no. 1 · pp. 1–30* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v4i1.18) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69850/noaa_69850_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69850)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f7150fbd65aa"></a>
 **2021 · The tornado signature on radar images for 2015 occurrence in Marechal Cândido Rondon and Quatro Pontes, PR, Brazil**
 
@@ -1131,6 +1539,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-4a9cddad8acb"></a>
+**2021 · Visual Observation of the 6 June 2005 Descending Reflectivity Core**
+
+Aaron D. Kennedy; Erik N. Rasmussen; Jerry M. Straka · *E-Journal of Severe Storms Meteorology · vol. 2 · no. 6 · pp. 1–12* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v2i6.11) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69847/noaa_69847_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69847)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-e3684f8ebc02"></a>
 **2021 · 华南一次非中气旋海面龙卷的大气条件和雷达特征分析**
 
@@ -1139,6 +1558,28 @@ Bibliographic metadata only. Methods and results have not been independently eva
 [Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.052)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d3e04cea16ab"></a>
+**2020 · A Comparison of Scan Speedup Strategies and Their Effect on Rapid-Scan Weather Radar Data Quality**
+
+Andrew Mahre; Tian-You Yu; David J. Bodine · *Journal of Atmospheric and Oceanic Technology · vol. 37 · no. 11 · pp. 1955–1972* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-19-0216.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31696/noaa_31696_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31696)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-c07d12c35dc3"></a>
+**2020 · A Preliminary Polarimetric Radar Comparison of Pretornadic and Nontornadic Supercell Storms**
+
+Matthew S. Van Den Broeke · *Monthly Weather Review · vol. 148 · no. 4 · pp. 1567–1584* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-19-0296.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60477/noaa_60477_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60477)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1172,6 +1613,17 @@ Kefeng Zhu; Ming Xue; Kun Ouyang; Youngsun Jung · *Quarterly Journal of the Roy
 [DOI](https://doi.org/10.1002/qj.3772) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.3772)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3da1359a08b4"></a>
+**2020 · Disdrometer, Polarimetric Radar, and Condensation Nuclei Observations of Supercell and Multicell Storms on 11 June 2018 in Eastern Nebraska**
+
+Matthew Van Den Broeke · *Atmosphere · vol. 11 · no. 7 · p. 770* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos11070770) · [Open PDF](https://repository.library.noaa.gov/view/noaa/51216/noaa_51216_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/51216)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1230,6 +1682,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b88f9abe1cc1"></a>
+**2020 · Mitigating the Impact of Azimuthal Sampling on the Strength of Radar-Observed Circulations**
+
+Feng Nai; Sebastián Torres; Christopher Curtis · *Journal of Atmospheric and Oceanic Technology · vol. 37 · no. 6 · pp. 1103–1116* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-19-0152.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26148/noaa_26148_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/26148)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-39d6403ce760"></a>
 **2020 · Observational analysis of two waterspouts in northwestern Italy using an OPERA Doppler radar**
 
@@ -1271,6 +1734,26 @@ Katherine E. McKeown; Michael M. French; Kristofer S. Tuftedal; Darrel M. Kingfi
 [DOI](https://doi.org/10.1175/mwr-d-20-0033.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31982/noaa_31982_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31982) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0033.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3e3c061d16ca"></a>
+### 2020 · Report to Congress: Gaps in NEXRAD Radar Coverage
+
+National Weather Service · *National Weather Service · Report to Congress* · **report** · `direct` · `annotated`
+
+Summarizes findings on radar coverage gaps and their implications for warning services. The separate 2019 study contains more detail on the verification approach.
+
+汇总美国天气雷达网的低层覆盖缺口及其对龙卷、山洪预警的影响。相关的 2019 年研究另有更完整的核验方法。
+
+- **Method / input:** Operational assessment of the weather radar network / NEXRAD coverage and tornado and flash-flood warning assessments.
+- **Target & horizon:** Reporting on gaps in low-altitude coverage.
+- **Reading caution:** A policy report based on the same project as the technical study. These two records do not constitute independent replications.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.25923/kmy7-7q82) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25628/noaa_25628_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25911) · [Evidence](https://repository.library.noaa.gov/view/noaa/25628)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1371,6 +1854,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-fbfcac7db346"></a>
+**2019 · Doppler Radar Observations of Horizontal Shearing Instability in Quasi-Linear Convective Systems**
+
+Dustin M. Conrad; Kevin R. Knupp · *Monthly Weather Review · vol. 147 · no. 4 · pp. 1297–1318* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0257.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25500/noaa_25500_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25500)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="mahalik2019"></a>
 ### 2019 · Estimates of Gradients in Radar Moments Using a Linear Least Squares Derivative Technique
 
@@ -1388,6 +1882,17 @@ A feature-engineering reference for physically interpretable radar gradients.
 [Primary source](https://journals.ametsoc.org/view/journals/wefo/34/2/waf-d-18-0095_1.xml) · [DOI](https://doi.org/10.1175/WAF-D-18-0095.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25111/noaa_25111_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25111)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-1d9cc454b5b8"></a>
+**2019 · High-Resolution, Rapid-Scan Dual-Doppler Retrievals of Vertical Velocity in a Simulated Supercell**
+
+Nathan A. Dahl; Alan Shapiro; Corey K. Potvin; Adam Theisen; Joshua G. Gebauer; Alexander D. Schenkman; Ming Xue · *Journal of Atmospheric and Oceanic Technology · vol. 36 · no. 8 · pp. 1477–1500* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-18-0211.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26106/noaa_26106_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/26106)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1413,6 +1918,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-9b6f1d3d9e79"></a>
+**2019 · Phased-Array Radar System Simulator (PASIM): Development and Simulation Result Assessment**
+
+Zhe Li; Sudantha Perera; Yan Zhang; Guifu Zhang; Richard Doviak · *Remote Sensing · vol. 11 · no. 4 · p. 422* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/rs11040422) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64239/noaa_64239_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/64239)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-94a2fb3d4796"></a>
+**2019 · Rapid-Update Radar Observations of ZDR Column Depth and Its Use in the Warning Decision Process**
+
+Charles M. Kuster; Jeffrey C. Snyder; Terry J. Schuur; T. Todd Lindley; Pamela L. Heinselman; Jason C. Furtado; Jeff W. Brogden; Robert Toomey · *Weather and Forecasting · vol. 34 · no. 4 · pp. 1173–1188* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-19-0024.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25681/noaa_25681_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25681)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-c40c8929a0d7"></a>
+**2019 · Ray Curvature on a Flat Earth for Computing Virtual WSR-88D Signatures of Simulated Supercell Storms**
+
+Robert Davies-Jones; Vincent T. Wood; Mark A. Askelson · *Monthly Weather Review · vol. 147 · no. 3 · pp. 1065–1075* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0356.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32209/noaa_32209_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32209)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-9afa0564432f"></a>
 **2019 · Research on the Networking Strategy of Tornado Observation Network in Northern Jiangsu Based on X-band Weather Radar**
 
@@ -1421,6 +1959,26 @@ Liu Jun; Zhou Honggen; Lu Jianbing; Liu Xinan · *2019 International Conference 
 [DOI](https://doi.org/10.1109/icmo49322.2019.9026077) · [Evidence](https://api.crossref.org/works/10.1109%2Ficmo49322.2019.9026077)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fc4bfc79df92"></a>
+### 2019 · Study: Gaps in NEXRAD Radar Coverage
+
+National Weather Service · *National Weather Service* · **report** · `direct` · `annotated`
+
+Groups events by the height of the bottom of the radar beam and examines how coverage relates to tornado warning verification.
+
+把 2006—2017 年预警核验资料与 NEXRAD 雷达波束底部高度对照，分析低层覆盖与龙卷预警表现的关系。
+
+- **Method / input:** Radar coverage and warning verification / US warning verification data from 2006–17 and estimated NEXRAD beam geometry.
+- **Target & horizon:** Associations between low-level radar coverage and warning performance.
+- **Reading caution:** The 2019 technical study and the 2020 congressional report differ in detail and purpose. Coverage and population exposure can covary.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/25911) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25911/noaa_25911_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25628)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1449,7 +2007,7 @@ Two nearby Doppler radars sampled a long-track Maryland tornado. The authors tra
 - **Reading caution:** Single event. A reflectivity debris ball alone cannot establish the performance of a dual-polarization debris detector.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.3390/geosciences9100452) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64588/noaa_64588_DS1.pdf) · [Evidence](https://openalex.org/W2946925586) · [Evidence](https://doi.org/10.20944/preprints201905.0363.v2) · [Evidence](https://doi.org/10.20944/preprints201905.0363.v1) · [Evidence](https://doi.org/10.20944/preprints201905.0363.v3) · [Evidence](https://www.mdpi.com/2076-3263/9/10/452) · [Evidence](https://repository.library.noaa.gov/view/noaa/64588)
+[DOI](https://doi.org/10.3390/geosciences9100452) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64588/noaa_64588_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/64588) · [Evidence](https://openalex.org/W2946925586) · [Evidence](https://doi.org/10.20944/preprints201905.0363.v2) · [Evidence](https://doi.org/10.20944/preprints201905.0363.v1) · [Evidence](https://doi.org/10.20944/preprints201905.0363.v3) · [Evidence](https://www.mdpi.com/2076-3263/9/10/452)
 
 Code availability: not verified in this snapshot.
 
@@ -1713,6 +2271,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b49bc53683af"></a>
+**2018 · In Situ and Radar Observations of the Low Reflectivity Ribbon in Supercells during VORTEX2**
+
+Casey B. Griffin; Christopher C. Weiss; Anthony E. Reinhart; Jeffrey C. Snyder; Howard B. Bluestein; Joshua Wurman; Karen A. Kosiba · *Monthly Weather Review · vol. 146 · no. 1 · pp. 307–327* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-17-0201.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32228/noaa_32228_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32228)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-be6ab0156624"></a>
 **2018 · Radar Network–Based Detection of Mesocyclones at the German Weather Service**
 
@@ -1823,6 +2392,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-4be85874546f"></a>
+**2018 · Utilization of a C-band Polarimetric Radar for Severe Rainfall Event Analysis in Complex Terrain over Eastern China**
+
+Yabin Gou; Yingzhao Ma; Haonan Chen; Jiapeng Yin · *Remote Sensing · vol. 11 · no. 1 · p. 22* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/rs11010022) · [Open PDF](https://repository.library.noaa.gov/view/noaa/28134/noaa_28134_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/28134)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-770fdf915caa"></a>
 **2018 · Utilizing the Divergent Component of Doppler Velocity Shear to Examine Tornadic Supercells**
 
@@ -1905,7 +2485,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Qin Xu; Li Wei; Kang Nai · *Journal of Atmospheric and Oceanic Technology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jtech-d-17-0123.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59926/noaa_59926_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fjtech-d-17-0123.1)
+[DOI](https://doi.org/10.1175/jtech-d-17-0123.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59926/noaa_59926_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/59926) · [Evidence](https://api.crossref.org/works/10.1175%2Fjtech-d-17-0123.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2117,6 +2697,28 @@ B. L. Cheong; D. J. Bodine; C. J. Fulton; S. M. Torres; T. Maruyama; R. D. Palme
 [Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper306414.html) · [Evidence](https://openalex.org/W2794847108)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3701081165c0"></a>
+**2017 · Simulations of Polarimetric, X-Band Radar Signatures in Supercells. Part I: Description of Experiment and Simulated ρhv Rings**
+
+Jeffrey C. Snyder; Howard B. Bluestein; Daniel T. Dawson II; Youngsun Jung · *Journal of Applied Meteorology and Climatology · vol. 56 · no. 7 · pp. 1977–1999* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jamc-d-16-0138.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59923/noaa_59923_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/59923)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-b62a5789ac2c"></a>
+**2017 · Simulations of Polarimetric, X-Band Radar Signatures in Supercells. Part II: ZDR Columns and Rings and KDP Columns**
+
+Jeffrey C. Snyder; Howard B. Bluestein; Daniel T. Dawson II; Youngsun Jung · *Journal of Applied Meteorology and Climatology · vol. 56 · no. 7 · pp. 2001–2026* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jamc-d-16-0139.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59962/noaa_59962_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/59962)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2448,6 +3050,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-acebb4f4e332"></a>
+**2016 · Multi-Radar Multi-Sensor (MRMS) Severe Weather and Aviation Products: Initial Operating Capabilities**
+
+Travis M. Smith; Valliappa Lakshmanan; Gregory J. Stumpf; Kiel L. Ortega; Kurt Hondl; Karen Cooper; Kristin M. Calhoun; Darrel M. Kingfield; Kevin L. Manross; Robert Toomey; Jeff Brogden · *Bulletin of the American Meteorological Society · vol. 97 · no. 9 · pp. 1617–1630* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-14-00173.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32168/noaa_32168_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32168)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-90e63cb435ac"></a>
 **2016 · Multiple-Scattering-Induced “Ghost Echoes” in GPM DPR Observations of a Tornadic Supercell**
 
@@ -2542,6 +3155,17 @@ Louis J. Wicker; C. K. Potvin; P. S. Skinner; Z. B. Wienhoff; J. C. Snyder; H. B
 [Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301838.html) · [Evidence](https://openalex.org/W2785181297)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bb7ad76521ba"></a>
+**2016 · Rapid-Scan, Polarimetric Observations of Central Oklahoma Severe Storms on 31 May 2013**
+
+Robin L. Tanamachi; Pamela L. Heinselman · *Weather and Forecasting · vol. 31 · no. 1 · pp. 19–42* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-15-0111.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32157/noaa_32157_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32157)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -6408,6 +7032,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-0c051d9a9f30"></a>
+**1998 · Modifying the mesocyclone detection algorithm: the missing Lake Cobbosseecontee Maine tornado**
+
+John W. Cannon · *NWS Eastern Region Technical Attachment no. 1998-03* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6680) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6680/noaa_6680_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-49630075c073"></a>
 **1998 · Nomogram for Aiding the Interpretation of Tornadic Vortex Signatures Measured by Doppler Radar**
 
@@ -6545,6 +7180,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e7bd52c1e03d"></a>
+**1997 · Nomogram For evaluating tornadic vortex signatures: example using KDDC WSR-88D data collected In The 1995 Garden City Tornadic Storm**
+
+Rodger A. Brown · *NWS Central Region Technical Attachment 97-2* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/30335) · [Open PDF](https://repository.library.noaa.gov/view/noaa/30335/noaa_30335_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-b233b872c740"></a>
 **1997 · Techniques for issuing severe thunderstorm and tornado warnings with the WSR-88D Doppler radar**
 
@@ -6633,6 +7279,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-fb1bbce1085c"></a>
+**1995 · Detection of severe local storm phenomena by automated interpretation of radar and storm environment**
+
+David H. Kitzmiller; Jay P. Breidenbach · *NOAA Technical Memorandum NWS TDL 82* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/13616) · [Open PDF](https://repository.library.noaa.gov/view/noaa/13616/noaa_13616_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-1f9933f3fe33"></a>
 **1995 · Dual polarization pulse pair technique for high unambiguous Doppler and range measurements of tornadoes with a 95 GHz radar**
 
@@ -6655,6 +7312,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-f727545872a1"></a>
+**1995 · Five WSR-88D radar studies**
+
+Peter L Wolf; Brian LaMarre; Joseph C. Lowery; Richard D. Smith; Mark Richards; Timothy W. Troutman; Wayne Presnell; Jeff Borzilleri · *NOAA Technical Memorandum NWS SR 170* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/7292) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7292/noaa_7292_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-fd5639ec796a"></a>
 **1995 · Mesocyclone evolution as seen by airborne pseudo-dual Doppler radar during vortex**
 
@@ -6663,6 +7331,26 @@ Andrew I. Watson; Tom R. Shepherd; Erik N. Rasmussen; Conrad L. Ziegler; Robert 
 [Primary source](https://experts.illinois.edu/en/publications/mesocyclone-evolution-as-seen-by-airborne-pseudo-dual-doppler-rad) · [Evidence](https://openalex.org/W2599665913)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-58b8571b311a"></a>
+### 1995 · Synoptic, mesoscale and radar aspects of the Northeast Kansas supercell of September 21, 1993
+
+Kenneth M. Labas; Brian P. Walawender · *NOAA Technical Memorandum NWS CR 109* · **report** · `direct` · `annotated`
+
+The report maps tornado locations along the storm track and follows changes in low-level rotation as the main hazard shifts from tornadoes to heavy rain, hail and damaging wind.
+
+报告将龙卷位置与堪萨斯州东北部超级单体的移动路径对照，分析主要灾害从龙卷转为暴雨、冰雹和大风时低层旋转的变化。
+
+- **Method / input:** Synoptic and radar case analysis / Topeka WSR-88D reflectivity, storm-relative velocity and surface reports.
+- **Target & horizon:** Evolution of the 21 September 1993 Kansas supercell.
+- **Reading caution:** The opening account lists six F0 tornadoes. A later discussion mentions four brief F0 tornadoes. Check the time windows before using either count.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/30344) · [Open PDF](https://repository.library.noaa.gov/view/noaa/30344/noaa_30344_DS1.pdf)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -6798,6 +7486,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4f8005b0c345"></a>
+**1992 · The NEXRAD Severe Weather Potential algorithm**
+
+David H. Kitzmiller; Wayne E. McGovern; Robert E. Saffle · *NOAA Technical Memorandum NWS TDL 81* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/13642) · [Open PDF](https://repository.library.noaa.gov/view/noaa/13642/noaa_13642_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-33970ff633ec"></a>
 **1991 · Doppler radarobservation of tornado and microburst around Chitose Airport, Preprints**
 
@@ -6817,6 +7516,17 @@ H. B. Bluestein; W. P. Unruh et al. (author metadata incomplete) · *University 
 [Primary source](https://digital.library.unt.edu/ark:/67531/metadc1112661/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc1112661/m2/1/high_res_d/6096554.pdf) · [Evidence](https://openalex.org/W101436847)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5560cbd6c94e"></a>
+**1990 · DOPLIGHT '87 project summary**
+
+Douglas E. Forsyth; D. W. Burgess; Charles A. Doswell; Michael H. Jain; Larry E. Mooney; Robert M. Rabin · *NOAA Technical Memorandum ERL NSSL 101* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/19279) · [Open PDF](https://repository.library.noaa.gov/view/noaa/19279/noaa_19279_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -6886,6 +7596,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-48b7d98d1263"></a>
+**1987 · Doppler data at Denver (1987)**
+
+Lawrence Dunn; Brian Heckman · *NWS Central Region Technical Attachment 87-28* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/33780) · [Open PDF](https://repository.library.noaa.gov/view/noaa/33780/noaa_33780_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-29128e27a9f4"></a>
 **1986 · Real-Time Automated Detection of Mesocyclones and Tornadic Vortex Signatures**
 
@@ -6952,6 +7673,26 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-20518d40f48a"></a>
+### 1984 · Automatic Detection of Mesocyclonic Shear Test Results
+
+Dušan S. Zrnić; D. W. Burgess; Y. Gal-Chen · *National Severe Storms Laboratory · NEXRAD Joint System Program Office* · **report** · `direct` · `annotated`
+
+Tests how radar range changes the apparent geometry of a circulation and adjusts the comparison between radial and azimuthal extent.
+
+检验 16 个中气旋样本，研究远距离雷达观测如何拉长方位向特征，据此调整切变区径向和方位向尺度的判据。
+
+- **Method / input:** Range-dependent thresholding of Doppler shear / Radar observations of sixteen mesocyclones.
+- **Target & horizon:** Mesocyclonic shear detection at storm-cell scale.
+- **Reading caution:** The detection statistics concern mesocyclonic shear. A ground tornado requires separate confirmation.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/49966) · [Open PDF](https://repository.library.noaa.gov/view/noaa/49966/noaa_49966_DS1.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-23854412cafb"></a>
 **1984 · Relationships Between Radar-Derived Thermodynamic Variables and Tornadogenesis**
 
@@ -7002,6 +7743,26 @@ A. B. Bhattacharya; R. Bhattacharya · *Archives for Meteorology, Geophysics, an
 [DOI](https://doi.org/10.1007/bf02272722) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf02272722)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3bcab8101562"></a>
+### 1983 · RHI Photos of "WER" (Weak Echo Regions) and "BWER" (Bounded Weak Echo Regions) with a Verified Tornado
+
+National Weather Service, Eastern Region · *NWS Eastern Region Technical Attachment 83-16* · **report** · `direct` · `annotated`
+
+Compares two scans 22 minutes apart and relates the evolving echo overhang to the warning and observed tornado.
+
+对照相隔 22 分钟的两幅雷达垂直剖面，追踪弱回波区如何演变为有界弱回波区，并核对预警和龙卷触地时刻。
+
+- **Method / input:** Range–height indicator cross sections / Two vertical radar scans from Pittsburgh on 20 July 1983 and a tornado report.
+- **Target & horizon:** Evolution of weak and bounded weak echo regions before touchdown.
+- **Reading caution:** One storm. An echo overhang is an indirect indication of storm structure.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/70477) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70477/noaa_70477_DS1.pdf)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -7060,6 +7821,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-4332b44b6212"></a>
+**1981 · Final report, doppler radar data analysis during fiscal year 1980**
+
+W. R. Moninger; R. Dineen; T. Becker · *NOAA Technical Memorandum ERL WPL 70* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/32488) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32488/noaa_32488_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-d5eea0907238"></a>
 **1981 · On the Reliability of Hook Echoes as Tornado Indicators**
 
@@ -7101,6 +7873,26 @@ Dusan Zrnic; Michael Istok · *Journal of Applied Meteorology* · `journal` · `
 [DOI](https://doi.org/10.1175/1520-0450%281980%29019%3C1405%3Awsitts%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0450%281980%29019%3C1405%3Awsitts%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a903d87b93e4"></a>
+### 1979 · Final report on the Joint Doppler Operational Project (JDOP) 1976-1978
+
+National Severe Storms Laboratory; Weather Radar Branch, Air Force Geophysics Laboratory; Equipment Development Laboratory, National Weather Service; Air Weather Service, United States Air Force · *NOAA Technical Memorandum ERL NSSL 86* · **report** · `direct` · `annotated`
+
+Reports a multi-agency radar evaluation. Case material compares mesocyclone and tornado tracks with radar echo evolution.
+
+汇总 1976—1978 年多机构多普勒雷达业务试验，结合具体过程比较中气旋、龙卷路径与雷达回波演变。
+
+- **Method / input:** Joint operational evaluation of Doppler weather radar / Field reports, Doppler storm tracks and radar observations from 1976–78.
+- **Target & horizon:** Use of Doppler radar in severe-weather operations.
+- **Reading caution:** The report covers the radar technology and operational procedures of the late 1970s.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/17635) · [Open PDF](https://repository.library.noaa.gov/view/noaa/17635/noaa_17635_DS1.pdf)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -7228,7 +8020,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Philippe Waldteufel et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/17628) · [Evidence](https://openalex.org/W2921842266)
+[Primary source](https://repository.library.noaa.gov/view/noaa/17628) · [Open PDF](https://repository.library.noaa.gov/view/noaa/17628/noaa_17628_DS1.pdf) · [Evidence](https://openalex.org/W2921842266)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 

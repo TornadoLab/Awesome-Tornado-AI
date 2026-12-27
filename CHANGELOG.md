@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 — 2026-12-27
+
+- Screened [950 NOAA records](data/curation/2026-12-27-r3-screen.csv). Added 455 publications, linked 370 versions and one companion, and excluded 124 records. The catalog now contains 8,476 works.
+- Added [460 public PDF links](data/curation/2026-12-27-r3-pdf-checks.csv) and 44 bilingual annotations. Preserved institutional authors as literal names in BibTeX.
+- Linked 15 more studies to code and expanded the [resource index](papers/RESOURCES.md) to 128 datasets, software projects, protocols and supplements. Related software carries a separate label.
+
 ## 0.6.0 — 2026-12-27
 
 - Reconsidered the [5,064 records excluded during initial screening](data/curation/2026-12-27-r2-screen.csv). Added 475 publications, matched 152 versions and 79 companions, and confirmed 4,358 exclusions. The catalog now holds 8,021 entries.

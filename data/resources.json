@@ -926,6 +926,303 @@
       "zh": "多标签灾害图像和场景基准的项目仓库。",
       "url": "https://github.com/ethanweber/IncidentsDataset",
       "paper_id": "ref-30125d1a71eb"
+    },
+    {
+      "id": "myrorss-archive",
+      "topic": "radar",
+      "kind": "dataset",
+      "title": "MYRORSS · multi-year radar reanalysis",
+      "zh": "美国本土雷达再分析资料，含多种三维雷达与强风暴诊断产品。",
+      "url": "https://registry.opendata.aws/noaa-oar-myrorss-pds/",
+      "paper_id": "ref-28e507090f20"
+    },
+    {
+      "id": "lm-supercells",
+      "topic": "radar",
+      "kind": "dataset",
+      "title": "Left-moving supercells · 2011–2022",
+      "zh": "可获得双偏振雷达资料的左移超级单体样本清单，适合复查风暴运动。",
+      "url": "https://doi.org/10.5281/zenodo.10551964",
+      "paper_id": "ref-9e10aff71954"
+    },
+    {
+      "id": "wofs-soundings",
+      "topic": "models",
+      "kind": "dataset",
+      "title": "WoFS, NWS and NSSL soundings",
+      "zh": "登陆热带气旋环境研究使用的预报和观测探空资料。",
+      "url": "https://doi.org/10.5281/zenodo.10689798",
+      "paper_id": "ref-ed4ea0d56da7"
+    },
+    {
+      "id": "nssl-hurricane",
+      "topic": "models",
+      "kind": "dataset",
+      "title": "NSSL mobile hurricane soundings",
+      "zh": "美国国家强风暴实验室的飓风移动探空观测，论文同时引用了另一份对照数据。",
+      "url": "https://doi.org/10.5281/zenodo.10067475",
+      "paper_id": "ref-ed4ea0d56da7"
+    },
+    {
+      "id": "zdr-arc",
+      "topic": "radar",
+      "kind": "software",
+      "title": "ZDR arc and KDP–ZDR separation",
+      "zh": "定量提取超级单体差分反射率弧和双偏振特征间距，含示例文件。",
+      "url": "https://github.com/mwilson14/ZDRArcAlgorithm",
+      "paper_id": "ref-d57c0148296e"
+    },
+    {
+      "id": "staggered-prt",
+      "topic": "radar",
+      "kind": "software",
+      "title": "processorCorrect · radar velocity correction",
+      "zh": "订正交错脉冲重复时间和双脉冲重复频率雷达的速度误差。",
+      "url": "https://github.com/aaddisonalford/processorCorrect",
+      "paper_id": "ref-7012bca623c8"
+    },
+    {
+      "id": "wofs-phi",
+      "topic": "models",
+      "kind": "software",
+      "title": "WoFS-PHI · short-term severe weather probabilities",
+      "zh": "结合预报和观测生成强天气概率的业务代码。训练配置可能与论文不同。",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi",
+      "paper_id": "ref-2a24ba407775"
+    },
+    {
+      "id": "ncar-vapor",
+      "topic": "models",
+      "kind": "software",
+      "title": "VAPOR · three-dimensional visualization",
+      "zh": "地球系统模拟数据的三维可视化工具，可用于检查风暴数值模拟。",
+      "url": "https://github.com/NCAR/VAPOR",
+      "paper_id": "ref-5d6dffd8d2ba"
+    },
+    {
+      "id": "monte-python",
+      "topic": "models",
+      "kind": "software",
+      "title": "MontePython · storm objects",
+      "zh": "风暴分割、分类、匹配和追踪工具，含相关论文中的分类方法。",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python",
+      "paper_id": "ref-46b66b141a2b"
+    },
+    {
+      "id": "spork-spin",
+      "topic": "radar",
+      "kind": "software",
+      "title": "SPORK-SPIN · polarimetric signatures",
+      "zh": "论文引用的双偏振雷达特征提取软件，研究数据另行获取。",
+      "url": "https://github.com/mwilson14/SPORK-SPIN",
+      "paper_id": "ref-14e5547740ce"
+    },
+    {
+      "id": "ics209plus",
+      "topic": "damage",
+      "kind": "software",
+      "title": "ICS-209-PLUS · incident data pipeline",
+      "zh": "整理美国多灾种应急事件的脚本。研究使用覆盖 1999–2020 年的第 2 版。",
+      "url": "https://github.com/lisestdenis/ics209plus",
+      "paper_id": "ref-b6f85e5b86da"
+    },
+    {
+      "id": "fronts-ai2es",
+      "topic": "models",
+      "kind": "software",
+      "title": "AI2ES · frontal boundary detection",
+      "zh": "训练和评估天气锋面机器学习模型的代码，用于干线与强对流气候研究。",
+      "url": "https://github.com/ai2es/fronts",
+      "paper_id": "ref-2d208e35ef8f"
+    },
+    {
+      "id": "mwr-24-0108",
+      "topic": "models",
+      "kind": "software",
+      "title": "Heterogeneous terrain and boundary layer flow",
+      "zh": "地形和边界层气流研究的分析与制图脚本。",
+      "url": "https://github.com/mattammon/MWR-D-24-0108",
+      "paper_id": "ref-8b2f6be9da60"
+    },
+    {
+      "id": "permutation-importance",
+      "topic": "models",
+      "kind": "software",
+      "title": "PermutationImportance · model interpretation",
+      "zh": "用特征置换等方法解释机器学习预报，包含教学示例。",
+      "url": "https://github.com/gelijergensen/PermutationImportance",
+      "paper_id": "ref-d61a189b3cf8"
+    },
+    {
+      "id": "cm1-cold-blobs",
+      "topic": "models",
+      "kind": "supplement",
+      "title": "CM1 · vortex sensitivity experiment inputs",
+      "zh": "控制试验和前侧下沉气流试验的 CM1 参数与探空文件。仓库仅提供选定的输入文件。",
+      "url": "https://github.com/mdflournoy/tornado-cold-blobs",
+      "paper_id": "ref-5978fdbf74ce"
+    },
+    {
+      "id": "pper-climo",
+      "topic": "climate",
+      "kind": "software",
+      "title": "Practically perfect hindcasts",
+      "zh": "按阈值统计美国强对流事件频率、空间分布和累积日数的资料与分析笔记本。",
+      "url": "https://github.com/ahaberlie/PPer_Climo",
+      "paper_id": "ref-03a08333e381"
+    },
+    {
+      "id": "mls-research",
+      "topic": "models",
+      "kind": "software",
+      "title": "Midlevel shear and parcel analysis",
+      "zh": "中层风切变模拟研究的诊断和气块分析笔记本。",
+      "url": "https://github.com/andrewtornado11/MLSResearch",
+      "paper_id": "ref-919306a998a7"
+    },
+    {
+      "id": "windoe",
+      "topic": "radar",
+      "kind": "software",
+      "title": "WINDoe · wind profile retrieval",
+      "zh": "风廓线最优估计反演软件，论文用其处理多普勒测风激光雷达观测。",
+      "url": "https://github.com/OAR-atmospheric-observations/WINDoe",
+      "paper_id": "ref-81be11192f31"
+    },
+    {
+      "id": "nasa-multidop",
+      "topic": "radar",
+      "kind": "software",
+      "title": "MultiDop · multiple-Doppler radar analysis",
+      "zh": "从多部雷达资料反演三维风场，含示例工作流程。",
+      "url": "https://github.com/nasa/MultiDop",
+      "paper_id": "ref-15ed9da5038e"
+    },
+    {
+      "id": "spork",
+      "topic": "radar",
+      "kind": "software",
+      "title": "SPORK · polarimetric signature tracking",
+      "zh": "超级单体双偏振特征提取与追踪工具，含示例笔记本。",
+      "url": "https://github.com/mwilson14/SPORK",
+      "paper_id": "ref-bee8c069a4e5"
+    },
+    {
+      "id": "glmtools",
+      "topic": "radar",
+      "kind": "software",
+      "title": "glmtools · GOES-R lightning data",
+      "zh": "GOES-R 静止卫星闪电成像仪数据处理工具，可用于将闪电观测映射到模式网格。",
+      "url": "https://github.com/deeplycloudy/glmtools",
+      "paper_id": "ref-14910cf234bb"
+    },
+    {
+      "id": "py-art",
+      "topic": "radar",
+      "kind": "software",
+      "title": "Py-ART · radar processing",
+      "zh": "天气雷达数据读写、处理与可视化工具，强降雨与龙卷共同发生的个例研究引用此工具。",
+      "url": "https://github.com/ARM-DOE/pyart",
+      "paper_id": "ref-1aac0f59c34d"
+    },
+    {
+      "id": "qlcs-osse",
+      "topic": "models",
+      "kind": "software",
+      "title": "QLCS observing system experiments",
+      "zh": "美国东南部产龙卷准线状对流系统的观测系统模拟实验脚本，包含资料同化和预报后处理。",
+      "url": "https://doi.org/10.5281/zenodo.7109050",
+      "paper_id": "ref-17e247051553"
+    },
+    {
+      "id": "qlcs-osse-data",
+      "topic": "models",
+      "kind": "dataset",
+      "title": "QLCS experiment initialization and observations",
+      "zh": "模拟实验初始场与准备好的观测数据。对应脚本另有独立的存档版本。",
+      "url": "https://doi.org/10.5281/zenodo.7126769",
+      "paper_id": "ref-17e247051553"
+    },
+    {
+      "id": "brunner-tobac",
+      "topic": "radar",
+      "kind": "dataset",
+      "title": "TOBAC tracks and polarimetric columns · VORTEX-SE & PERiLS",
+      "zh": "美国东南部风暴的目标跟踪与双偏振雷达分析资料。",
+      "url": "https://doi.org/10.5281/zenodo.8141113",
+      "paper_id": "ref-6638e74913c7"
+    },
+    {
+      "id": "warning-uncertainty",
+      "topic": "warning",
+      "kind": "protocol",
+      "title": "Color-coded uncertainty in warning decisions",
+      "zh": "动态龙卷预警情境下的决策实验。OSF 项目记录了研究假设。",
+      "url": "https://osf.io/4uc67/",
+      "paper_id": "ref-af53f7232e6d"
+    },
+    {
+      "id": "myrorss-osf-data",
+      "topic": "radar",
+      "kind": "dataset",
+      "title": "MYRORSS data on OSF",
+      "zh": "用于超级单体与其他对流单体合并研究的雷达再分析资料。",
+      "url": "https://osf.io/9gzp2/",
+      "paper_id": "ref-bdb129432604"
+    },
+    {
+      "id": "myrorss-osf-project",
+      "topic": "radar",
+      "kind": "supplement",
+      "title": "MYRORSS project on OSF",
+      "zh": "雷达再分析项目档案，2011 年 4 月美国龙卷爆发研究引用了此项目。",
+      "url": "https://osf.io/8f4v2/",
+      "paper_id": "ref-cd7d43b20c57"
+    },
+    {
+      "id": "updraft-unet",
+      "topic": "radar",
+      "kind": "software",
+      "title": "U-Net updraft retrieval from radar",
+      "zh": "从雷达资料反演上升气流，含模型评估脚本。训练数据另行获取。",
+      "url": "https://github.com/ai2es/hradar2updraft",
+      "paper_id": "ref-5f43a0924b34"
+    },
+    {
+      "id": "svrimg",
+      "topic": "radar",
+      "kind": "software",
+      "title": "SVRIMG · severe storm radar composites",
+      "zh": "获取强天气报告附近的雷达组合反射率资料，含龙卷个例分析。",
+      "url": "https://github.com/ahaberlie/SVRIMG",
+      "paper_id": "ref-8b3f99b854f1"
+    },
+    {
+      "id": "wofs-skill",
+      "topic": "models",
+      "kind": "software",
+      "title": "WoFS forecast skill models",
+      "zh": "训练与解释雷达反射率预报技巧模型，含因子筛选和验证脚本。",
+      "url": "https://github.com/coreypotvin/wofs_fcst_skill",
+      "paper_id": "ref-7217084a3049"
+    },
+    {
+      "id": "appalachian-supercells",
+      "topic": "models",
+      "kind": "software",
+      "title": "Appalachian supercell simulation and processing",
+      "zh": "模拟超级单体穿越阿巴拉契亚山脉，跟踪中气旋随地形的变化。",
+      "url": "https://github.com/riotrogerriot/CSTAR_Supercell_Appalachians_Modeling",
+      "paper_id": "ref-f49339efe4f9"
+    },
+    {
+      "id": "england-2022-mcs",
+      "topic": "radar",
+      "kind": "software",
+      "title": "Southern England storm notebooks · 23 October 2022",
+      "zh": "英格兰南部强风和龙卷个例的卫星、探空和降水分析笔记本。",
+      "url": "https://github.com/kenpryor67/RMETS_WXCONF_MCS",
+      "paper_id": "ref-72831afb0ef2"
     }
   ]
 }

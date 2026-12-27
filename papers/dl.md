@@ -1,6 +1,6 @@
 # Deep tornado detection & prediction
 
-深度学习检测与发生预测 · 31 records · snapshot 2026-12-27
+深度学习检测与发生预测 · 32 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -336,6 +336,26 @@ Mitra Nasimi; Richard L. Wood · *Remote Sensing* · `journal` · `direct` · `b
 [DOI](https://doi.org/10.3390/rs16071130) · [Evidence](https://api.crossref.org/works/10.3390%2Frs16071130)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-d98da7d5c3d4"></a>
+### 2023 · Diagnosing Storm Mode with Deep Learning in Convection-Allowing Models
+
+Ryan A. Sobash; David John Gagne; Charlie L. Becker; David Ahijevych; Gabrielle N. Gantos; Craig S. Schwartz · *Monthly Weather Review · vol. 151 · no. 8 · pp. 2009–2027* · **journal** · `context` · `annotated`
+
+Compares four classifiers for recognizing storm mode in forecast fields. The results provide a benchmark for testing whether added model complexity improves this task.
+
+比较逻辑回归、全连接神经网络、卷积神经网络和半监督混合模型，区分超级单体、准线状对流系统与无组织对流。
+
+- **Method / input:** Comparison of logistic regression, dense and convolutional networks and a semisupervised mixture model / Storms identified in convection-allowing model output and human storm-mode labels.
+- **Target & horizon:** Supercell, quasi-linear system and disorganized convection probabilities.
+- **Reading caution:** Labels describe storm mode. Tornado occurrence requires separate event-level evaluation.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0342.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60434/noaa_60434_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60434)
+
+Code availability: not verified in this snapshot.
 
 ---
 

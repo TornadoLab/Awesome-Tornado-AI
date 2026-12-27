@@ -1,6 +1,6 @@
 # Intensity & damage-based rating
 
-强度估计与灾损分级 · 161 records · snapshot 2026-12-27
+强度估计与灾损分级 · 166 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -73,7 +73,7 @@ First identifies tornadic storm clusters. A second classifier compares different
 - **Reading caution:** The labels and cluster units belong to a retrospective climatology. Operational lead time requires a separate test.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1029/2026jh001490) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76713/noaa_76713_DS1.pdf) · [Evidence](https://doi.org/10.22541/essoar.173161752.25549117/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2026jh001490)
+[DOI](https://doi.org/10.1029/2026jh001490) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76713/noaa_76713_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/76713) · [Evidence](https://doi.org/10.22541/essoar.173161752.25549117/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2026jh001490)
 
 Code availability: not verified in this snapshot.
 
@@ -84,7 +84,7 @@ Code availability: not verified in this snapshot.
 
 Anthony W. Lyza; Matthew D. Flournoy · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jamc-d-25-0244.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-25-0244.1)
+[DOI](https://doi.org/10.1175/jamc-d-25-0244.1) · [Evidence](https://repository.library.noaa.gov/view/noaa/74039) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-25-0244.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -147,6 +147,26 @@ Combines mobile Doppler scans and surveys to compare inferred winds with damage,
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
 [DOI](https://doi.org/10.1175/bams-d-25-0235.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-25-0235.1)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-0d8f536fa4d5"></a>
+### 2026 · The Relationship between Instantaneous and 3-Second Wind Gust Periods as a Function of a Modified Rankine Vortex
+
+Anthony W. Lyza; Franklin T. Lombardo; A. Addison Alford; Matthew D. Flournoy; Elizabeth A. Tirone · *Monthly Weather Review · vol. 154 · no. 9 · pp. 1893–1907* · **journal** · `direct` · `annotated`
+
+Shows why the conversion between instantaneous maxima and 3-second averages depends on vortex properties, with consequences for comparisons across rating techniques.
+
+在修正的兰金涡模型中改变强度、尺度、移动速度和入流比例，考察瞬时峰值与 3 秒平均阵风之间的换算为何随涡旋特征变化。
+
+- **Method / input:** Modified Rankine vortex sensitivity experiments / Vortex size, intensity, translation speed and radial-to-rotational flow ratio.
+- **Target & horizon:** Comparison of peak instantaneous wind with a 3-second gust.
+- **Reading caution:** Idealized vortices. The relationship cannot be assumed constant across field events.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0211.1) · [Evidence](https://repository.library.noaa.gov/view/noaa/74034)
 
 Code availability: not verified in this snapshot.
 
@@ -223,7 +243,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Anthony W. Lyza · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-24-0265.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75380/noaa_75380_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0265.1)
+[DOI](https://doi.org/10.1175/mwr-d-24-0265.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75380/noaa_75380_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75380) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0265.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -298,7 +318,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Franklin T. Lombardo; Zachary B. Wienhoff; Daniel M. Rhee; Justin B. Nevill; Charlotte A. Poole · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jamc-d-22-0197.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60493/noaa_60493_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-22-0197.1)
+[DOI](https://doi.org/10.1175/jamc-d-22-0197.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60493/noaa_60493_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60493) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-22-0197.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -320,7 +340,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Michael Sessa; Robert Trapp · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2023.1105) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70229/noaa_70229_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2023.1105)
+[DOI](https://doi.org/10.15191/nwajom.2023.1105) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70229/noaa_70229_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70229) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2023.1105)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -333,7 +353,7 @@ Also indexed as *The impact of human-induced climate change on potential tornado
 
 Matthew J. Woods; Robert J. Trapp; Holly M. Mallinson · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2023gl104796) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63578/noaa_63578_DS1.pdf) · [Evidence](https://doi.org/10.22541/essoar.168626398.81098928/v1) · [Evidence](https://doi.org/10.22541/essoar.167397443.39838795/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl104796)
+[DOI](https://doi.org/10.1029/2023gl104796) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63578/noaa_63578_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/63578) · [Evidence](https://doi.org/10.22541/essoar.168626398.81098928/v1) · [Evidence](https://doi.org/10.22541/essoar.167397443.39838795/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl104796)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -386,7 +406,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Geoffrey R. Marion; Robert J. Trapp · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-20-0164.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60122/noaa_60122_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-20-0164.1)
+[DOI](https://doi.org/10.1175/jas-d-20-0164.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60122/noaa_60122_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60122) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-20-0164.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -424,9 +444,29 @@ Reviews tornado wind-field characteristics across observations and simulations, 
 - **Method / input:** Observation and wind-engineering review / Measured, laboratory and simulated tornadic wind fields.
 - **Target & horizon:** Interpretation of wind-field structure and intensity.
 - **Reading caution:** Simulation fidelity and damage-based wind inference carry different uncertainties. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.jweia.2020.104195) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32640/noaa_32640_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2020.104195)
+[DOI](https://doi.org/10.1016/j.jweia.2020.104195) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32640/noaa_32640_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32640) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2020.104195)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-5bd72591e609"></a>
+### 2020 · Incorporation and Use of Earth Remote Sensing Imagery within the NOAA/NWS Damage Assessment Toolkit
+
+Andrew L. Molthan; Lori A. Schultz; Kevin M. McGrath; Jason E. Burks; J. Parks Camp; Kelsey Angle; Jordan R. Bell; Gary J. Jedlovec · *Bulletin of the American Meteorological Society · vol. 101 · no. 3 · pp. E323–E340* · **journal** · `direct` · `annotated`
+
+Examines how imagery supports survey teams tracing damage in difficult-to-access areas. Cases include the Albany, Georgia, tornado and tracks in central Iowa.
+
+用卫星影像辅助地面灾损调查，识别难以进入区域的受损带。案例包括佐治亚州奥尔巴尼龙卷和艾奥瓦州中部的龙卷路径。
+
+- **Method / input:** Satellite interpretation for post-event damage mapping / Visible, infrared and other remote sensing imagery in the NWS Damage Assessment Toolkit.
+- **Target & horizon:** Delineation of storm damage tracks after an event.
+- **Reading caution:** Image evidence depends on surface type, resolution and the time of observation. A track alone cannot establish an EF rating.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/bams-d-19-0097.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69245/noaa_69245_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69245) · [Evidence](https://journals.ametsoc.org/view/journals/bams/101/3/bams-d-19-0097.1.xml)
 
 Code availability: not verified in this snapshot.
 
@@ -643,6 +683,26 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-65d9401234e4"></a>
+### 2017 · Estimating Enhanced Fujita Scale Levels Based on Forest Damage Severity
+
+Christopher M. Godfrey; Chris J. Peterson · *Weather and Forecasting · vol. 32 · no. 1 · pp. 243–252* · **journal** · `direct` · `annotated`
+
+Compares the observed fraction of fallen trees with simulated distributions at different winds to infer damage intensity where building surveys are sparse.
+
+把航拍识别的倒木比例与不同风速下的模拟分布比较，结合树种和直径调查，估计缺少建筑物损伤指标的林区龙卷 EF 等级。
+
+- **Method / input:** Treefall resampling and coupled wind–tree resistance modeling / Geolocated trees from aerial images plus field observations of species and diameter.
+- **Target & horizon:** Enhanced Fujita category estimates along forested tornado tracks.
+- **Reading caution:** Estimates depend on tree resistance, species composition and the sampling model. They are indirect wind estimates.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/waf-d-16-0104.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65098/noaa_65098_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/65098)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-2351d41f419a"></a>
 **2017 · Estudio de los rastros de un tornado**
 
@@ -714,7 +774,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Richard L. Thompson; Bryan T. Smith; Jeremy S. Grams; Andrew R. Dean; Joseph C. Picca; Ariel E. Cohen; Elizabeth M. Leitman; Aaron M. Gleason; Patrick T. Marsh · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-17-0004.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54858/noaa_54858_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0004.1)
+[DOI](https://doi.org/10.1175/waf-d-17-0004.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54858/noaa_54858_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54858) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0004.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1522,6 +1582,26 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b892d76a54b3"></a>
+### 2003 · A Guide to F-Scale Damage Assessment
+
+National Weather Service · *National Weather Service · Manuals & Handbooks* · **report** · `direct` · `annotated`
+
+Explains how surveyors assess damage, compare examples and assign an intensity rating using the historical Fujita scale.
+
+介绍风暴过后如何依据受损结构和现场示例进行藤田级数（F 级）评定，可用于理解旧灾情记录。
+
+- **Method / input:** Post-event field survey guidance / Observed damage patterns and structural examples.
+- **Target & horizon:** Fujita scale rating after a storm.
+- **Reading caution:** Historical F-scale guidance published in 2003. Later Enhanced Fujita procedures use different indicators.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/26750) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26750/noaa_26750_DS1.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-acee16965aaa"></a>
 **2003 · Statistical modeling of tornado intensity distributions**
 
@@ -1671,6 +1751,17 @@ John R. Colquhoun; Philip A. Riley · *Weather and Forecasting* · `journal` · 
 [DOI](https://doi.org/10.1175/1520-0434%281996%29011%3C0360%3Arbtiav%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281996%29011%3C0360%3Arbtiav%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cb38e8a7010b"></a>
+**1993 · A guide for conducting convective windstorm surveys**
+
+William F. Bunting; Brian E. Smith · *NOAA Technical Memorandum NWS SR 146* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/7317) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7317/noaa_7317_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 

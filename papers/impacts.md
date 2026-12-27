@@ -1,6 +1,6 @@
 # Damage recognition & impacts
 
-灾后视觉识别与影响评估 · 450 records · snapshot 2026-12-27
+灾后视觉识别与影响评估 · 455 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -107,6 +107,17 @@ Tuan Tran; Abdullah M. Braik; Maria Koliou · *Resilient Cities and Structures* 
 [DOI](https://doi.org/10.1016/j.rcns.2026.11.006) · [Code](https://github.com/tuan-tran-24/tornadoNET) · [Evidence](https://doi.org/10.17603/ds2-p294-gg97) · [Evidence](https://openalex.org/W7250351974) · [Evidence](https://doi.org/10.17603/ds2-fzhk-0j35) · [Evidence](https://doi.org/10.17603/ds2-9fq1-am39)
 
 OpenAlex metadata. Study design, results and code execution remain unverified. TornadoNET workflow for street-view housing recovery assessment. The project includes GIS tools, model notebooks and checkpoint files.
+
+---
+
+<a id="ref-2048afb0df03"></a>
+**2026 · Changing storms, changing fields: Future supercell risk across US cropland**
+
+Logan R. Bundy; Kyle D. Pittman; Alex M. Haberlie; Vittorio A. Gensini; Walker S. Ashley · *Agricultural & Environmental Letters · vol. 11 · no. 2 · p. e70113* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/ael2.70113) · [Open PDF](https://repository.library.noaa.gov/view/noaa/78443/noaa_78443_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/78443)
+
+Background research. The exposure buffer covers multiple hazards. It cannot be interpreted as a tornado path.
 
 ---
 
@@ -536,6 +547,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-fb19e49dd22f"></a>
+**2025 · Detecting and Interpreting Wind Damage at Multiple Scales in the 10 August 2020 Derecho Using UAS, Satellite, and Radar**
+
+Melissa A. Wagner; Erik N. Rasmussen; Thomas J. Galarneau; Dominic Candela; Michael Coniglio; Richard L. Wood; Frank Lombardo · *Weather and Forecasting · vol. 40 · no. 10 · pp. 1877–1894* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0198.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71446/noaa_71446_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71446)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-a0b6e78c94a6"></a>
 **2025 · Harnessing UAS and High-Resolution Satellite Imagery to Better Characterize Wind Damage and Understand Tornado Behavior**
 
@@ -957,6 +979,17 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-f39349968190"></a>
+**2023 · A Framework to Predict Community Risk from Severe Weather Threats Using Probabilistic Hazard Information (PHI)**
+
+Jooho Kim; Patrick A. Campbell; Kristin Calhoun · *Atmosphere · vol. 14 · no. 5 · p. 767* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos14050767) · [Open PDF](https://repository.library.noaa.gov/view/noaa/50515/noaa_50515_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/50515)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-2e093e56fbc7"></a>
 **2023 · APPLICATION OF MACHINE LEARNING TO ESTIMATION OF DEATHS, INJURY AND PROPERTY DAMAGE FROM TORNADOS IN DIFFERENT COMMUNITIES**
 
@@ -1180,7 +1213,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Stephen M. Strader; Walker S. Ashley; Alex M. Haberlie; Kristie Kaminski · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-22-0020.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56080/noaa_56080_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0020.1)
+[DOI](https://doi.org/10.1175/wcas-d-22-0020.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56080/noaa_56080_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/56080) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0020.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1264,9 +1297,9 @@ Uses high-resolution images collected after the Eureka tornado to locate and qua
 - **Method / input:** Image classification and instance segmentation / Drone imagery and photogrammetric orthomosaics after the 26 June 2018 tornado.
 - **Target & horizon:** Post-event damage estimation.
 - **Reading caution:** One post-event survey provides limited information about generalization to different building types. Research code includes classification, segmentation and postprocessing components.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.3390/rs13091669) · [Code](https://github.com/ZhiangChen/tornado_ML) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31642/noaa_31642_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Frs13091669)
+[DOI](https://doi.org/10.3390/rs13091669) · [Code](https://github.com/ZhiangChen/tornado_ML) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31642/noaa_31642_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31642) · [Evidence](https://api.crossref.org/works/10.3390%2Frs13091669)
 
 Code availability: author-linked release above.
 
@@ -1291,6 +1324,17 @@ Mark D. Zenoble; Chris J. Peterson · *E-Journal of Severe Storms Meteorology* �
 [DOI](https://doi.org/10.55599/ejssm.v12i1.66) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/66/65) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v12i1.66)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-30b23ad9e5e5"></a>
+**2021 · Risky Development: Increasing Exposure to Natural Hazards in the United States**
+
+Virginia Iglesias; Anna E. Braswell; Matthew W. Rossi; Maxwell B. Joseph; Caitlin McShane; Megan Cattau; Michael J. Koontz; Joe McGlinchy; R. Chelsea Nagy; Jennifer Balch; Stefan Leyk; William R. Travis · *Earth's Future · vol. 9 · no. 7 · p. e2020EF001795* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2020ef001795) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53509/noaa_53509_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/53509)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1352,7 +1396,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Stephen M. Strader; David B. Roueche; Brett M. Davis · *Natural Hazards Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000436) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56123/noaa_56123_DS1.pdf) · [Evidence](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000479) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29nh.1527-6996.0000436)
+[DOI](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000436) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56123/noaa_56123_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/56123) · [Evidence](https://doi.org/10.1061/%28asce%29nh.1527-6996.0000479) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29nh.1527-6996.0000436)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1755,7 +1799,7 @@ Separates economic-impact modeling from tornado occurrence prediction.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The authors provide the damage-analysis workflow and revisions.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.wace.2019.100216) · [arXiv](https://arxiv.org/abs/1807.03456) · [Code](https://github.com/jdiaz4302/tornadoesr) · [Open PDF](https://repository.library.noaa.gov/view/noaa/28015/noaa_28015_DS1.pdf) · [Evidence](https://doi.org/10.6084/m9.figshare.6792206) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.wace.2019.100216)
+[DOI](https://doi.org/10.1016/j.wace.2019.100216) · [arXiv](https://arxiv.org/abs/1807.03456) · [Code](https://github.com/jdiaz4302/tornadoesr) · [Open PDF](https://repository.library.noaa.gov/view/noaa/28015/noaa_28015_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/28015) · [Evidence](https://doi.org/10.6084/m9.figshare.6792206) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.wace.2019.100216)
 
 Code availability: author-linked release above.
 
@@ -1954,6 +1998,17 @@ Samuel J. Childs; R. S. Schumacher · *29th Conference on Severe Local Storms* �
 [Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348303.html) · [Evidence](https://openalex.org/W3169115630)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-22d6abc7810e"></a>
+**2017 · A High-Resolution Aerial Survey and Radar Analysis of Quasi-Linear Convective System Surface Vortex Damage Paths from 31 August 2014**
+
+Kevin D. Skow; Craig Cogil · *Weather and Forecasting · vol. 32 · no. 2 · pp. 441–467* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-16-0136.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/16158/noaa_16158_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/16158)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 

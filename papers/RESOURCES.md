@@ -1,6 +1,6 @@
 # Datasets and software / 数据与工具
 
-[Search 95 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
+[Search 128 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
 
 Entries describe releases, including distinct versions. They are separate from publication totals. Follow the provider for access, licensing and changes. A GitHub link can point to data, a demo or a dependency.
 
@@ -23,6 +23,22 @@ Entries describe releases, including distinct versions. They are separate from p
 | Supporting material | [An improved U-Net deep learning model for automatic tornado detection using weather radar data](https://doi.org/10.5281/zenodo.25182965) | 雷达龙卷自动检测研究的 CLA-U-Net 补充材料。尚未确认公开训练代码。 | — |
 | Dataset | [NOAA NEXRAD Level II radar archive](https://registry.opendata.aws/noaa-nexrad/) | 美国 NEXRAD 二级雷达资料，须另配事件标签。 | — |
 | Dataset | [RadarQA · analysis of forecast quality](https://github.com/hexmSeeU/RadarQA) | 天气雷达预报质量多模态分析，评估对象是回波预报。 | [Paper](agents.md#radarqa2025) |
+| Dataset | [MYRORSS · multi-year radar reanalysis](https://registry.opendata.aws/noaa-oar-myrorss-pds/) | 美国本土雷达再分析资料，含多种三维雷达与强风暴诊断产品。 | [Paper](data.md#ref-28e507090f20) |
+| Dataset | [Left-moving supercells · 2011–2022](https://doi.org/10.5281/zenodo.10551964) | 可获得双偏振雷达资料的左移超级单体样本清单，适合复查风暴运动。 | [Paper](forecast.md#ref-9e10aff71954) |
+| Software | [ZDR arc and KDP–ZDR separation](https://github.com/mwilson14/ZDRArcAlgorithm) | 定量提取超级单体差分反射率弧和双偏振特征间距，含示例文件。 | [Paper](radar.md#ref-d57c0148296e) |
+| Software | [processorCorrect · radar velocity correction](https://github.com/aaddisonalford/processorCorrect) | 订正交错脉冲重复时间和双脉冲重复频率雷达的速度误差。 | [Paper](radar.md#ref-7012bca623c8) |
+| Software | [SPORK-SPIN · polarimetric signatures](https://github.com/mwilson14/SPORK-SPIN) | 论文引用的双偏振雷达特征提取软件，研究数据另行获取。 | [Paper](radar.md#ref-14e5547740ce) |
+| Software | [WINDoe · wind profile retrieval](https://github.com/OAR-atmospheric-observations/WINDoe) | 风廓线最优估计反演软件，论文用其处理多普勒测风激光雷达观测。 | [Paper](climatology.md#ref-81be11192f31) |
+| Software | [MultiDop · multiple-Doppler radar analysis](https://github.com/nasa/MultiDop) | 从多部雷达资料反演三维风场，含示例工作流程。 | [Paper](sensing.md#ref-15ed9da5038e) |
+| Software | [SPORK · polarimetric signature tracking](https://github.com/mwilson14/SPORK) | 超级单体双偏振特征提取与追踪工具，含示例笔记本。 | [Paper](radar.md#ref-bee8c069a4e5) |
+| Software | [glmtools · GOES-R lightning data](https://github.com/deeplycloudy/glmtools) | GOES-R 静止卫星闪电成像仪数据处理工具，可用于将闪电观测映射到模式网格。 | [Paper](forecast.md#ref-14910cf234bb) |
+| Software | [Py-ART · radar processing](https://github.com/ARM-DOE/pyart) | 天气雷达数据读写、处理与可视化工具，强降雨与龙卷共同发生的个例研究引用此工具。 | [Paper](foundations.md#ref-1aac0f59c34d) |
+| Dataset | [TOBAC tracks and polarimetric columns · VORTEX-SE & PERiLS](https://doi.org/10.5281/zenodo.8141113) | 美国东南部风暴的目标跟踪与双偏振雷达分析资料。 | [Paper](radar.md#ref-6638e74913c7) |
+| Dataset | [MYRORSS data on OSF](https://osf.io/9gzp2/) | 用于超级单体与其他对流单体合并研究的雷达再分析资料。 | [Paper](climatology.md#ref-bdb129432604) |
+| Supporting material | [MYRORSS project on OSF](https://osf.io/8f4v2/) | 雷达再分析项目档案，2011 年 4 月美国龙卷爆发研究引用了此项目。 | [Paper](foundations.md#ref-cd7d43b20c57) |
+| Software | [U-Net updraft retrieval from radar](https://github.com/ai2es/hradar2updraft) | 从雷达资料反演上升气流，含模型评估脚本。训练数据另行获取。 | [Paper](ml.md#ref-5f43a0924b34) |
+| Software | [SVRIMG · severe storm radar composites](https://github.com/ahaberlie/SVRIMG) | 获取强天气报告附近的雷达组合反射率资料，含龙卷个例分析。 | [Paper](radar.md#ref-8b3f99b854f1) |
+| Software | [Southern England storm notebooks · 23 October 2022](https://github.com/kenpryor67/RMETS_WXCONF_MCS) | 英格兰南部强风和龙卷个例的卫星、探空和降水分析笔记本。 | [Paper](foundations.md#ref-72831afb0ef2) |
 
 ## Modeling & prediction / 模拟与预测
 
@@ -49,6 +65,20 @@ Entries describe releases, including distinct versions. They are separate from p
 | Supporting material | [Supplemental Materials for "Projected Changes in U.S. Tornado Occurrence Using a Nonlinear STP-Based Statistical Model"](https://doi.org/10.5281/zenodo.22967381) | 用非线性显著龙卷参数模型预估美国龙卷变化的补充材料。 | — |
 | Dataset | [WeatherQA · multimodal severe-weather reasoning](https://github.com/chengqianma/WeatherQA) | 多模态强天气推理基准，含龙卷相关问题。 | [Paper](agents.md#weatherqa2024) |
 | Dataset | [Windstorm, flood and tornado outbreak cases](https://github.com/davidath/severe-weather-dataset) | 无监督多模态强天气识别研究的事件数据，代码另存于作者仓库。 | [GitHub](https://github.com/davidath/severe-weather-detect) · [Paper](ml.md#ref-a03d70ecd379) |
+| Dataset | [WoFS, NWS and NSSL soundings](https://doi.org/10.5281/zenodo.10689798) | 登陆热带气旋环境研究使用的预报和观测探空资料。 | [Paper](forecast.md#ref-ed4ea0d56da7) |
+| Dataset | [NSSL mobile hurricane soundings](https://doi.org/10.5281/zenodo.10067475) | 美国国家强风暴实验室的飓风移动探空观测，论文同时引用了另一份对照数据。 | [Paper](forecast.md#ref-ed4ea0d56da7) |
+| Software | [WoFS-PHI · short-term severe weather probabilities](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi) | 结合预报和观测生成强天气概率的业务代码。训练配置可能与论文不同。 | [Paper](ml.md#ref-2a24ba407775) |
+| Software | [VAPOR · three-dimensional visualization](https://github.com/NCAR/VAPOR) | 地球系统模拟数据的三维可视化工具，可用于检查风暴数值模拟。 | [Paper](sensing.md#ref-5d6dffd8d2ba) |
+| Software | [MontePython · storm objects](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python) | 风暴分割、分类、匹配和追踪工具，含相关论文中的分类方法。 | [Paper](radar.md#ref-46b66b141a2b) |
+| Software | [AI2ES · frontal boundary detection](https://github.com/ai2es/fronts) | 训练和评估天气锋面机器学习模型的代码，用于干线与强对流气候研究。 | [Paper](climatology.md#ref-2d208e35ef8f) |
+| Software | [Heterogeneous terrain and boundary layer flow](https://github.com/mattammon/MWR-D-24-0108) | 地形和边界层气流研究的分析与制图脚本。 | [Paper](foundations.md#ref-8b2f6be9da60) |
+| Software | [PermutationImportance · model interpretation](https://github.com/gelijergensen/PermutationImportance) | 用特征置换等方法解释机器学习预报，包含教学示例。 | [Paper](evaluation.md#ref-d61a189b3cf8) |
+| Supporting material | [CM1 · vortex sensitivity experiment inputs](https://github.com/mdflournoy/tornado-cold-blobs) | 控制试验和前侧下沉气流试验的 CM1 参数与探空文件。仓库仅提供选定的输入文件。 | [Paper](foundations.md#ref-5978fdbf74ce) |
+| Software | [Midlevel shear and parcel analysis](https://github.com/andrewtornado11/MLSResearch) | 中层风切变模拟研究的诊断和气块分析笔记本。 | [Paper](foundations.md#ref-919306a998a7) |
+| Software | [QLCS observing system experiments](https://doi.org/10.5281/zenodo.7109050) | 美国东南部产龙卷准线状对流系统的观测系统模拟实验脚本，包含资料同化和预报后处理。 | [Paper](foundations.md#ref-17e247051553) |
+| Dataset | [QLCS experiment initialization and observations](https://doi.org/10.5281/zenodo.7126769) | 模拟实验初始场与准备好的观测数据。对应脚本另有独立的存档版本。 | [Paper](foundations.md#ref-17e247051553) |
+| Software | [WoFS forecast skill models](https://github.com/coreypotvin/wofs_fcst_skill) | 训练与解释雷达反射率预报技巧模型，含因子筛选和验证脚本。 | [Paper](ml.md#ref-7217084a3049) |
+| Software | [Appalachian supercell simulation and processing](https://github.com/riotrogerriot/CSTAR_Supercell_Appalachians_Modeling) | 模拟超级单体穿越阿巴拉契亚山脉，跟踪中气旋随地形的变化。 | [Paper](foundations.md#ref-f49339efe4f9) |
 
 ## Climatology & environments / 气候与环境
 
@@ -88,6 +118,7 @@ Entries describe releases, including distinct versions. They are separate from p
 | Dataset | [Tornado Archive public data](https://github.com/malcolmmaas/tornadoarchive-pub) | 全球历史龙卷数据库论文的配套数据。 | [Paper](data.md#maas2024) |
 | Dataset | [Northern Tornadoes Project · Canada](https://www.uwo.ca/ntp/blog/2022/How_to_download_ntp_datasets_Updated.html) | 加拿大北方龙卷项目数据的获取说明。 | — |
 | Dataset | [China tornado reports, 1961–2013](https://doi.org/10.5281/zenodo.5644416) | 中国龙卷历史个例与空间分布资料。 | — |
+| Software | [Practically perfect hindcasts](https://github.com/ahaberlie/PPer_Climo) | 按阈值统计美国强对流事件频率、空间分布和累积日数的资料与分析笔记本。 | [Paper](evaluation.md#ref-03a08333e381) |
 
 ## Damage & recovery / 灾损与恢复
 
@@ -111,6 +142,7 @@ Entries describe releases, including distinct versions. They are separate from p
 | Supporting material | [Supplemental Materials for "Tornado Loading on a Hyperbolic Paraboloid Tensile Membrane Using Large Eddy Simulation: Pressure Coefficients, Effect of Curvature, Translating Speed, and Comparison with ASCE 7-22"](https://doi.org/10.5281/zenodo.25536438) | 双曲抛物面膜结构龙卷荷载大涡模拟研究的补充材料。 | — |
 | Supporting material | [DisasterWorld · simulation environments](https://disasterworld.github.io/) | 包含龙卷场景的多灾种搜救模拟基准项目页。 | [Paper](data.md#ref-ea3bec7bd372) |
 | Dataset | [Incidents1M · disaster imagery](https://github.com/ethanweber/IncidentsDataset) | 多标签灾害图像和场景基准的项目仓库。 | [Paper](data.md#ref-30125d1a71eb) |
+| Software | [ICS-209-PLUS · incident data pipeline](https://github.com/lisestdenis/ics209plus) | 整理美国多灾种应急事件的脚本。研究使用覆盖 1999–2020 年的第 2 版。 | [Paper](data.md#ref-b6f85e5b86da) |
 
 ## Warnings & society / 预警与社会影响
 
@@ -125,3 +157,4 @@ Entries describe releases, including distinct versions. They are separate from p
 | Dataset | [Tornado Alley Map: 50,464 Tornado Warnings by State](https://doi.org/10.5281/zenodo.24663421) | 美国各州龙卷预警的汇总地图。预警次数与确认事件数需分别统计。 | — |
 | Dataset | [Research Data and Code for Empirical Diagnostics of Tornado Warning Records (2008–2025)](https://doi.org/10.5281/zenodo.24934435) | 美国 2008 至 2025 年龙卷预警覆盖分析数据和代码。 | — |
 | Dataset | [Natural Hazards Twitter Dataset](https://github.com/Dong-UTIL/Natural-Hazards-Twitter-Dataset) | 多灾种社交媒体文本数据。数据仓库未计入论文代码量。 | [Paper](data.md#ref-3577d431d5d5) |
+| Protocol | [Color-coded uncertainty in warning decisions](https://osf.io/4uc67/) | 动态龙卷预警情境下的决策实验。OSF 项目记录了研究假设。 | [Paper](social.md#ref-af53f7232e6d) |

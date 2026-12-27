@@ -1,6 +1,6 @@
 # Novel sensing & observation
 
-新型观测与传感 · 397 records · snapshot 2026-12-27
+新型观测与传感 · 427 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -362,7 +362,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Roger Waxler; Wm. Garth Frazier; Carrick L. Talmadge; Bin Liang; Claus Hetzer; Hank Buchanan; William E. Audette · *The Journal of the Acoustical Society of America* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1121/10.0028815) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70622/noaa_70622_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0028815)
+[DOI](https://doi.org/10.1121/10.0028815) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70622/noaa_70622_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70622) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0028815)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -387,6 +387,17 @@ Roger WAXLER; Garth FRAZIER; Carrick TALMADGE; Bin LIANG; Hank BUCHANAN; Claus H
 [DOI](https://doi.org/10.3397/in_2024_3396) · [Evidence](https://api.crossref.org/works/10.3397%2Fin_2024_3396)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-af0febb283fa"></a>
+**2024 · Inter-Comparison of Lightning Measurements in Quasi-Linear Convective Systems**
+
+Jacquelyn Ringhausen; Vanna Chmielewski; Kristin Calhoun · *Atmosphere · vol. 15 · no. 3 · p. 309* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos15030309) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60793/noaa_60793_DS1.pdf) · [Related software](https://github.com/deeplycloudy/lmatools) · [Evidence](https://doi.org/10.5281/zenodo.32510) · [Evidence](https://repository.library.noaa.gov/view/noaa/60793)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -426,7 +437,7 @@ Code availability: not verified in this snapshot.
 
 Bin Liang; Roger Waxler; Paul Markowski · *The Journal of the Acoustical Society of America* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1121/10.0028326) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70625/noaa_70625_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0028326)
+[DOI](https://doi.org/10.1121/10.0028326) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70625/noaa_70625_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70625) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0028326)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -516,6 +527,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c5a3ce60e37c"></a>
+**2023 · A simplified semi-empirical model for long-range low-frequency noise propagation in the turbulent atmosphere**
+
+Tianshu Zhang; Steven A.E. Miller · *Applied Acoustics · vol. 205 · p. 109256* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.apacoust.2023.109256) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/67828/noaa_67828_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67828)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-7d7e6fe8bd0a"></a>
 ### 2023 · Application of multi-source data in a tornado process in Jiangsu province
 
@@ -578,6 +600,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-c040d430a20a"></a>
+**2023 · Forecast Applications of GLM Gridded Products: A Data Fusion Perspective**
+
+Kevin C. Thiel; Kristin M. Calhoun; Anthony E. Reinhart · *Weather and Forecasting · vol. 38 · no. 11 · pp. 2253–2270* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-23-0078.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56063/noaa_56063_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/56063)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-3d9dfcfd909a"></a>
 **2023 · Hurricanes and Tornados**
 
@@ -586,6 +619,17 @@ Jay Gao · *Remote Sensing of Natural Hazards* · `chapter` · `direct` · `bibl
 [DOI](https://doi.org/10.1201/9781003354321-9) · [Evidence](https://api.crossref.org/works/10.1201%2F9781003354321-9)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-58a887ff290a"></a>
+**2023 · Infrasound and Low-Audible Acoustic Detections from a Long-Term Microphone Array Deployment in Oklahoma**
+
+Trevor C. Wilson; Christopher E. Petrin; Brian R. Elbing · *Remote Sensing · vol. 15 · no. 5 · p. 1455* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/rs15051455) · [Open PDF](https://repository.library.noaa.gov/view/noaa/58769/noaa_58769_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/58769)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -644,6 +688,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-14ed3ddee6b0"></a>
+**2022 · Doppler Lidar and Mobile Radiosonde Observation-Based Evaluation of Warn-on-Forecast System Predicted Near-Supercell Environments during TORUS 2019**
+
+Jordan J. Laser; Michael C. Coniglio; Patrick S. Skinner; Elizabeth N. Smith · *Weather and Forecasting · vol. 37 · no. 10 · pp. 1783–1804* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-21-0190.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/46558/noaa_46558_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/46558)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-0bc754305e9c"></a>
 **2022 · Estimation of Convective Atmospheric Instability during Squalls, Tornadoes, and Large Hail Events from Satellite Observations and ERA5 Reanalysis Data**
 
@@ -682,7 +737,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Brandon C. White; Brian R. Elbing; Imraan A. Faruque · *Atmospheric Measurement Techniques* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/amt-15-2923-2022) · [Open PDF](https://repository.library.noaa.gov/view/noaa/58423/noaa_58423_DS1.pdf) · [Evidence](https://doi.org/10.5194/amt-2021-155) · [Evidence](https://amt.copernicus.org/articles/15/2923/2022/amt-15-2923-2022-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Famt-15-2923-2022)
+[DOI](https://doi.org/10.5194/amt-15-2923-2022) · [Open PDF](https://repository.library.noaa.gov/view/noaa/58423/noaa_58423_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/58423) · [Evidence](https://doi.org/10.5194/amt-2021-155) · [Evidence](https://amt.copernicus.org/articles/15/2923/2022/amt-15-2923-2022-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Famt-15-2923-2022)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -704,7 +759,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Brice E. Coffer; Matthew D. Parker · *The Journal of the Acoustical Society of America* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1121/10.0009400) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71911/noaa_71911_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0009400)
+[DOI](https://doi.org/10.1121/10.0009400) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71911/noaa_71911_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71911) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0009400)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -746,7 +801,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Brandon C. White; Ujjval Patel · *AIAA SCITECH 2022 Forum* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.2514/6.2022-2615) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70610/noaa_70610_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.2514%2F6.2022-2615)
+[DOI](https://doi.org/10.2514/6.2022-2615) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70610/noaa_70610_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70610) · [Evidence](https://api.crossref.org/works/10.2514%2F6.2022-2615)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -774,6 +829,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-181765c0bf44"></a>
+**2022 · Tracking Atmospheric Moisture Changes in Convective Storm Environments Using GEO ABI and LEO CrIS Data Fusion**
+
+Elisabeth Weisz; W. Paul Menzel · *Remote Sensing · vol. 14 · no. 21 · p. 5327* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/rs14215327) · [Open PDF](https://repository.library.noaa.gov/view/noaa/50414/noaa_50414_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/50414)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-77625e63207c"></a>
 **2021 · Frugal Learning for Interactive Satellite Image Change Detection**
 
@@ -795,6 +861,50 @@ Scott F. Blair; Derek R. Deroche; Albert E. Pietrycha · *E-Journal of Severe St
 [DOI](https://doi.org/10.55599/ejssm.v3i3.16) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/16/15) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v3i3.16)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4b14748c6bce"></a>
+**2021 · Influence of a portable near-surface observing network on experimental ensemble forecasts of deep convection hazards during VORTEX-SE**
+
+Aaron J. Hill; Christopher C. Weiss; David C. Dowell · *Weather and Forecasting* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-20-0237.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31476/noaa_31476_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31476)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-f069e895dca2"></a>
+**2021 · Lightning and Secondary Convection in the Anvil of the May 29, 2012 Oklahoma Supercell Storm Observed by DC3**
+
+E. A. DiGangi; C. L. Ziegler; D. R. MacGorman · *Journal of Geophysical Research: Atmospheres · vol. 126 · no. 3 · p. e2020JD033114* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2020jd033114) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53007/noaa_53007_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/53007)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-276e8af39343"></a>
+**2021 · On the Origin of Rotation Derived from Super Rapid Scan Satellite Imagery at the Cloud-Tops of Severe Deep Convection**
+
+Jason M. Apke; John R. Mecikalski · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0209.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67692/noaa_67692_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67692)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-8dd2db83771f"></a>
+**2021 · The “U-Tube”: An improved aspirated temperature system for mobile meteorological observations, especially in severe weather**
+
+Sean M. Waugh · *Journal of Atmospheric and Oceanic Technology* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-21-0008.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32056/noaa_32056_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32056)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -906,6 +1016,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-15ed9da5038e"></a>
+**2020 · Microphysical and Transportive Contributions to Normal and Anomalous Polarity Subregions in the 29–30 May 2012 Kingfisher Storm**
+
+Vanna C. Chmielewski; Donald R. MacGorman; Conrad L. Ziegler; Elizabeth DiGangi; Daniel Betten; Michael Biggerstaff · *Journal of Geophysical Research: Atmospheres · vol. 125 · no. 16 · p. e2020JD032384* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2020jd032384) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31658/noaa_31658_DS1.pdf) · [Related software](https://github.com/nasa/MultiDop) · [Evidence](https://repository.library.noaa.gov/view/noaa/31658)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-da5f6d0a621b"></a>
 **2020 · Micropulse Lidar Observation and Analysis of the Development of the McCook, Nebraska, Tornado**
 
@@ -980,6 +1101,17 @@ Brian Elbing; Christopher Petrin · *ESS Open Archive* · `abstract` · `direct`
 [DOI](https://doi.org/10.1002/essoar.10504829.1) · [Evidence](https://openalex.org/W3197608908)
 
 Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-000a15ef9cbc"></a>
+**2019 · An Evaluation of the GOES-16 Rapid Scan for Nowcasting in Southeastern Brazil: Analysis of a Severe Hailstorm Case**
+
+Bruno Z. Ribeiro; Luiz A. T. Machado; Joao H. Huamán Ch.; Thiago S. Biscaro; Edmilson D. Freitas; Kathryn W. Mozer; Steven J. Goodman · *Weather and Forecasting · vol. 34 · no. 6 · pp. 1829–1848* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-19-0070.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54481/noaa_54481_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54481)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1125,7 +1257,7 @@ Characterizes acoustic signals associated with a tornado-producing storm while e
 - **Reading caution:** A storm-associated acoustic signal is not automatically a unique tornado signature. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1121/1.5124486) · [arXiv](https://arxiv.org/abs/1809.00038) · [arXiv PDF](https://arxiv.org/pdf/1809.00038) · [Evidence](https://api.crossref.org/works/10.1121%2F1.5124486)
+[DOI](https://doi.org/10.1121/1.5124486) · [arXiv](https://arxiv.org/abs/1809.00038) · [arXiv PDF](https://arxiv.org/pdf/1809.00038) · [Evidence](https://repository.library.noaa.gov/view/noaa/27461) · [Evidence](https://api.crossref.org/works/10.1121%2F1.5124486)
 
 Code availability: not verified in this snapshot.
 
@@ -1142,6 +1274,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-135a3e9983ff"></a>
+**2019 · Partnering Research, Education, and Operations via a Cool Season Severe Weather Soundings Program**
+
+Keith D. Sherburn; Matthew D. Parker; Casey E. Davenport; Richard A. Sirico; Jonathan L. Blaes; Brandon Black; Shaelyn E. McLamb; Michael C. Mugrage; Ryan M. Rackliffe · *Bulletin of the American Meteorological Society · vol. 100 · no. 2 · pp. 307–320* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-17-0186.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54661/noaa_54661_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54661)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-8b2d830a08e1"></a>
 **2019 · Potential Fluid Mechanisms for Low Frequency Sound from Tornadoes**
 
@@ -1150,6 +1293,17 @@ Brian R. Elbing; C Petrin; Matthew S. Van Den Broeke et al. (author metadata inc
 [Meeting record](https://meetings-archive.aps.org/dfd/2019/m02/12/) · [Evidence](https://openalex.org/W2991552758)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c2c4ee5ffdf8"></a>
+**2019 · Progress toward Characterization of the Atmospheric Boundary Layer over Northern Alabama Using Observations by a Vertically Pointing, S-Band Profiling Radar during VORTEX-Southeast**
+
+Robin L. Tanamachi; Stephen J. Frasier; Joseph Waldinger; Allison LaFleur; David D. Turner; Francesc Rocadenbosch · *Journal of Atmospheric and Oceanic Technology · vol. 36 · no. 11 · pp. 2221–2246* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-18-0224.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/27159/noaa_27159_DS1.pdf) · [Related software](https://github.com/peterkuma/cl2nc) · [Evidence](https://repository.library.noaa.gov/view/noaa/27159)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1183,6 +1337,17 @@ G. R. Marion; R. J. Trapp; S. W. Nesbitt · *Geophysical Research Letters* · `j
 [DOI](https://doi.org/10.1029/2019gl084099) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59752/noaa_59752_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/59752) · [Evidence](https://api.crossref.org/works/10.1029%2F2019gl084099)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5d6dffd8d2ba"></a>
+**2019 · VAPOR: A Visualization Package Tailored to Analyze Simulation Data in Earth System Science**
+
+Shaomeng Li; Stanislaw Jaroszynski; Scott Pearse; Leigh Orf; John Clyne · *Atmosphere · vol. 10 · no. 9 · p. 488* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos10090488) · [Code](https://github.com/NCAR/VAPOR) · [Open PDF](https://repository.library.noaa.gov/view/noaa/27376/noaa_27376_DS1.pdf) · [Evidence](https://github.com/NCAR/VAPOR#readme) · [Evidence](https://repository.library.noaa.gov/view/noaa/27376)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1260,6 +1425,17 @@ Brian R. Elbing; Christopher Petrin; Matthew S. Van Den Broeke · *The Journal o
 [DOI](https://doi.org/10.1121/1.5035924) · [Evidence](https://api.crossref.org/works/10.1121%2F1.5035924)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-7d86e04751f7"></a>
+**2018 · On the Use of Rotary-Wing Aircraft to Sample Near-Surface Thermodynamic Fields: Results from Recent Field Campaigns**
+
+Temple R. Lee; Michael Buban; Edward Dumas; C. Bruce Baker · *Sensors · vol. 19 · no. 1 · p. 10* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/s19010010) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25623/noaa_25623_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25623)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1391,6 +1567,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-b4bec2b84a45"></a>
+**2017 · Electrical discharges in the overshooting tops of thunderstorms**
+
+Donald R. MacGorman; Matthew S. Elliott; Elizabeth DiGangi · *Journal of Geophysical Research: Atmospheres · vol. 122 · no. 5 · pp. 2929–2957* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/2016jd025933) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32319/noaa_32319_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32319)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-70207c1ea0a8"></a>
 **2017 · Infrasonic Emissions From A Tornado**
 
@@ -1466,6 +1653,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-016863eb66f1"></a>
+**2017 · Multisensor Characterization of Mammatus**
+
+Silke Trömel; Alexander V. Ryzhkov; Malte Diederich; Kai Mühlbauer; Stefan Kneifel; Jeffrey Snyder; Clemens Simmer · *Monthly Weather Review · vol. 145 · no. 1 · pp. 235–251* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-16-0187.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32306/noaa_32306_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32306)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-2a3faefa7f6a"></a>
 **2017 · Numerical simulation of 23 June 2016 Yancheng City EF4 tornadic supercell and analysis of lightning activity**
 
@@ -1488,12 +1686,23 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-7ff993c53e1e"></a>
+**2017 · Significant Variations of Radiosonde Ascent Rates Observed Above a Severe Tornadic Thunderstorm**
+
+W.H. Blackmore · *Upper Air Observations Program technical report 2017-1* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.25923/ed9n-dy59) · [Open PDF](https://repository.library.noaa.gov/view/noaa/61808/noaa_61808_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/61808)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-3d5cd940ed4d"></a>
 **2017 · Small Unmanned Aircraft System (sUAS) measurements during the 2017 Verifications of the Origins of Rotation in Tornadoes Experiment Southeast (VORTEX-SE)**
 
 E. J. Dumas; T. R. Lee; M. Buban; B. Baker · *NOAA Technical Memorandum OAR ARL-274* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.7289/v5/tm-oar-arl-274) · [Open PDF](https://repository.library.noaa.gov/view/noaa/16950/noaa_16950_DS1.pdf) · [Evidence](https://openalex.org/W2725180220)
+[DOI](https://doi.org/10.7289/v5/tm-oar-arl-274) · [Open PDF](https://repository.library.noaa.gov/view/noaa/16950/noaa_16950_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/16950) · [Evidence](https://openalex.org/W2725180220)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -1563,6 +1772,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-33e8e1563826"></a>
+**2016 · An overview of the 29 May 2012 Kingfisher supercell during DC3**
+
+E. A. DiGangi; D. R. MacGorman; C. L. Ziegler; D. Betten; M. Biggerstaff; M. Bowlan; C. K. Potvin · *Journal of Geophysical Research: Atmospheres · vol. 121 · no. 24* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/2016jd025690) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32177/noaa_32177_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32177)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f574f7a9d03e"></a>
 **2016 · Causes and Implications of the Negative Lightning Jump Prior to the 31 March 2016 EF-2 Tornado during VORTEX-SE**
 
@@ -1612,7 +1832,7 @@ Followed the supplementary notes to the original article by C. Talmadge and R. W
 
 E. J. Dumas; T. R. Lee; M. Buban; B. Baker · *NOAA Technical Memorandum OAR ARL-273* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.7289/v5/tm-oar-arl-273) · [Open PDF](https://repository.library.noaa.gov/view/noaa/12030/noaa_12030_DS1.pdf) · [Evidence](https://openalex.org/W2915353024)
+[DOI](https://doi.org/10.7289/v5/tm-oar-arl-273) · [Open PDF](https://repository.library.noaa.gov/view/noaa/12030/noaa_12030_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/12030) · [Evidence](https://openalex.org/W2915353024)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -2543,6 +2763,26 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-544f6c1aa675"></a>
+### 2009 · Advanced spotters' field guide, [Rev. ed.]
+
+National Weather Service · *National Weather Service · Manuals & Handbooks* · **report** · `direct` · `annotated`
+
+Explains how trained spotters report features that a radar operator may need to interpret a developing storm.
+
+修订版观测员手册介绍地面目视识别与报告流程，说明业务人员如何结合现场报告判断风暴演化。
+
+- **Method / input:** Revised observer training guide / Visual storm structure and organized reporting networks.
+- **Target & horizon:** Recognition and reporting of severe storms and tornadoes.
+- **Reading caution:** The archive identifies this edition as a revision. It is distinct from the 1993 field guide.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/26823) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26823/noaa_26823_DS1.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-02b16cb2d3dc"></a>
 **2009 · Cloud-to-Ground Lightning Characteristics of the Tornadic Storm over Hokkaido on November 7, 2006**
 
@@ -3300,6 +3540,26 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3eee9813ae1d"></a>
+### 1993 · Advanced spotters' field guide.
+
+National Weather Service · *National Weather Service · Manuals & Handbooks* · **report** · `direct` · `annotated`
+
+Describes the role of trained observers and how field reports supplement remote sensing during severe storms.
+
+介绍现场观测员如何识别风暴特征、报告龙卷等天气现象，并用现场信息补充雷达观测。
+
+- **Method / input:** Training manual for ground-based storm observers / Visual observations of cloud features and severe weather.
+- **Target & horizon:** Storm identification, communication and verification in real time.
+- **Reading caution:** The 1993 manual is an archival training reference. Reporting procedures may have changed.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/66424) · [Open PDF](https://repository.library.noaa.gov/view/noaa/66424/noaa_66424_DS1.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-e67a3c84b9ce"></a>
 **1993 · Anomalous Cloud-to-Ground Lightning in an F5-Tornado-Producing Supercell Thunderstorm on 28 August 1990**
 
@@ -3355,6 +3615,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-0f4a37969efa"></a>
+**1991 · A Look at the Lightning Characteristics of the Northern Illinois Tornadic Supercell of August 28, 1990**
+
+Richard J. Kane; Kenneth D. LaPenta · *NWS Eastern Region Technical Attachment 91-2B* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/70002) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70002/noaa_70002_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-0cf536bb5df2"></a>
 **1991 · Cloud-to-Ground Lightning in a Tornadic Storm on 8 May 1986**
 
@@ -3399,6 +3670,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-7b0f7498dd53"></a>
+**1989 · ON THE OPERATIONAL USE OF THE AUDIO SPECTRUM ANALYZATION OF SFERICS IN RELATION TO SEVERE WEATHER: 530 KHZ**
+
+Mark E. Ewens · *NWS Central Region Technical Attachment 89-23* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/26805) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26805/noaa_26805_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-749fde768671"></a>
 **1987 · Better understanding of intense and tornadic thunderstorms through research using geostationary satellite data**
 
@@ -3407,6 +3689,37 @@ James F. W. Purdom et al. (author metadata incomplete) · *International Symposi
 [Meeting record](https://ntrs.nasa.gov/citations/19890023563) · [Evidence](https://openalex.org/W277176113)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d1b6a92528bd"></a>
+### 1987 · Warm spot IR signatures of severe weather in early spring thunderstorms
+
+Steven F. Byrd · *NWS Central Region Technical Attachment 87-5* · **report** · `direct` · `annotated`
+
+The authors compare warm regions in infrared cloud-top imagery with reports at Cook and St. Paul, including an F3 tornado at St. Paul.
+
+作者对照红外云图中的云顶暖区和内布拉斯加州两地的龙卷发生时刻，包含圣保罗的一次 F3 级龙卷。
+
+- **Method / input:** Retrospective infrared case analysis / Satellite cloud-top temperature patterns and reports from Nebraska.
+- **Target & horizon:** Timing of warm spots and severe weather in early spring.
+- **Reading caution:** The cases also include other wind hazards. The signature is not specific to tornadoes.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/33758) · [Open PDF](https://repository.library.noaa.gov/view/noaa/33758/noaa_33758_DS1.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-cbcb87942d21"></a>
+**1986 · Using a locally developed SFERICS unit as a complement for weather radar test results spring/summer 1985**
+
+Mark Ewens · *NWS Central Region Technical Attachment 86-2* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/33727) · [Open PDF](https://repository.library.noaa.gov/view/noaa/33727/noaa_33727_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -3817,6 +4130,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-dc4119591af3"></a>
+**1976 · A Satellite View of a Positive Vorticity Advection Induced Squall Line**
+
+Allan A. Fisher · *NWS Eastern Region Technical Attachment 76-11* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/70673) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70673/noaa_70673_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-ebce2c102ecd"></a>
 **1976 · A Study of the Applicability of Lasers to the Measurement of Tornado Wind Speeds**
 
@@ -3902,6 +4226,17 @@ Randall Allan Zipser et al. (author metadata incomplete) · *University of Oklah
 [Primary source](https://hdl.handle.net/11244/340940) · [Evidence](https://openalex.org/W7137444635)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-05312cd90096"></a>
+**1976 · Relationship Between Tropopause Height and Severe Thunderstorm Tops**
+
+Roy P. Darrah · *NWS Eastern Region Technical Attachment 76-26* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/70664) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70664/noaa_70664_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -4036,6 +4371,17 @@ Mike Smith · *Weatherwise* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1080/00431672.1974.9931722) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1974.9931722)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-42292b9be3c6"></a>
+**1974 · What are you looking at when you say this area is a suspect area for severe weather**
+
+Arthur H. Smith · *NOAA Technical Memorandum NESS 56* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/18511) · [Open PDF](https://repository.library.noaa.gov/view/noaa/18511/noaa_18511_DS1.pdf)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -4179,6 +4525,17 @@ K. Ninomiya et al. (author metadata incomplete) · *THUNDERSTORMS AND THUNDERSTO
 [Meeting record](https://ntrs.nasa.gov/citations/19700042467) · [Evidence](https://openalex.org/W756116221)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ef5a9a11ddcb"></a>
+**1968 · Instruction manual for pressure jump indicator**
+
+Weather Bureau · *Weather Bureau · Manuals & Handbooks* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/61057) · [Open PDF](https://repository.library.noaa.gov/view/noaa/61057/noaa_61057_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 

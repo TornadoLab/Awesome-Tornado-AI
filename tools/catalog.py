@@ -45,7 +45,7 @@ def source_ids(p: dict) -> set[str]:
     if not isinstance(urls, list):
         return set()
     return {url.rstrip('/') for url in urls if isinstance(url, str) and re.fullmatch(
-        r'https://(?:openalex\.org/W\d+|pubmed\.ncbi\.nlm\.nih\.gov/\d+|pmc\.ncbi\.nlm\.nih\.gov/articles/PMC\d+)/?',url)}
+        r'https://(?:openalex\.org/W\d+|pubmed\.ncbi\.nlm\.nih\.gov/\d+|pmc\.ncbi\.nlm\.nih\.gov/articles/PMC\d+|repository\.library\.noaa\.gov/view/noaa/\d+)/?',url)}
 
 def byline_reference(p: dict) -> bool:
     if p.get('doi'):
@@ -128,6 +128,8 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
                 errors.append(f'{name}: invalid or duplicate alternate title')
         if 'pdf_version' in p and (not p.get('open_pdf_url') or p['pdf_version'] not in ('arxiv','preprint','proceedings','manuscript','report')):
             errors.append(f'{name}: pdf_version needs a document and a supported version')
+        if 'institutional_byline' in p and (type(p['institutional_byline']) is not bool or not p['authors'] or p.get('editor_byline')):
+            errors.append(f'{name}: institutional_byline requires an organization and no editor byline')
         if 'editor_byline' in p and (type(p['editor_byline']) is not bool or p['publication_status']!='book' or not p['authors']):
             errors.append(f'{name}: editor_byline needs named book editors')
         for field in ('open_pdf_url', 'materials_url', 'related_code_url'):
@@ -198,7 +200,11 @@ def bibtex(p: dict) -> str:
     kind={'journal':'article','conference':'inproceedings','report':'techreport','chapter':'incollection','book':'book'}.get(p['publication_status'],'misc')
     fields={'title':bib_escape(p['title'])}
     if p['authors']:
-        fields['editor' if p.get('editor_byline') else 'author']=' and '.join(bib_escape(a) for a in p['authors'])+(' and others' if not p['authors_complete'] else '')
+        names = [bib_escape(a) for a in p['authors']]
+        if p.get('institutional_byline'):
+            # Protect agency names, especially those containing "and", as literal BibTeX authors.
+            names = ['{' + name + '}' for name in names]
+        fields['editor' if p.get('editor_byline') else 'author']=' and '.join(names)+(' and others' if not p['authors_complete'] else '')
     fields['year']=str(p['year'])
     if p.get('citation_locator'):
         for item in p['citation_locator'].split(' · '):
@@ -257,7 +263,7 @@ def resource_csv(data: dict) -> str:
 
 def csv_text(papers: list[dict]) -> str:
     buf=io.StringIO(newline='')
-    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat','related_code_url','index_only','pdf_version','editor_byline','alternate_titles']
+    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat','related_code_url','index_only','pdf_version','editor_byline','alternate_titles','institutional_byline']
     out=csv.DictWriter(buf,fieldnames=fields,lineterminator='\n');out.writeheader()
     for p in papers:
         row={k:p.get(k,'') for k in fields}

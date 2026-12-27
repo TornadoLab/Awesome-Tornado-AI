@@ -289,6 +289,67 @@ class CatalogTests(unittest.TestCase):
             else:
                 self.assertIn(r['source_url'],p['sources'])
 
+    def test_noaa_membership_screen_and_references(self):
+        folder = ROOT/'data'/'curation'
+        audit = json.loads((folder/'2026-12-27-r3-search.json').read_text(encoding='utf-8'))
+        count,query = audit['screening'],audit['discovery']
+        snapshots=query['snapshots']
+        self.assertEqual(sum(x['rows'] for x in snapshots),query['rows'])
+        self.assertEqual(query['rows'],47747)
+        self.assertEqual(sum(x['hits'] for x in snapshots),query['matches'])
+        expected=Counter()
+        for batch in snapshots:
+            self.assertTrue(batch['url'].startswith('https://repository.library.noaa.gov/fedora/export/'))
+            expected[str(batch['collection'])]+=batch['hits']
+        self.assertEqual(len(expected),6)
+        path=folder/count['manifest']
+        self.assertEqual(hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),count['sha256_lf'])
+        with path.open(encoding='utf-8',newline='') as f:
+            rows=list(csv.DictReader(f))
+        self.assertEqual(len(rows),query['unique_pids'])
+        self.assertEqual(len({r['source_key'] for r in rows}),950)
+        self.assertEqual(len(rows),950)
+        self.assertEqual(Counter(c for r in rows for c in r['collection_ids'].split('|')),expected)
+        self.assertEqual(Counter(r['decision'] for r in rows),count['decisions'])
+        index=self.index_at_release(audit)
+        self.assertCountEqual([r['catalog_id'] for r in rows if r['decision']=='added'],
+                              [k for k,p in index.items() if p.get('added_in')==audit['edition']])
+        for n,r in enumerate(rows,1):
+            self.assertEqual(int(r['number']),n)
+            self.assertRegex(r['source_key'],r'^noaa:\d+$')
+            self.assertEqual(r['source_url'],'https://repository.library.noaa.gov/view/noaa/'+r['source_key'][5:])
+            self.assertTrue(r['reason'] and r['title'] and r['metadata'])
+            self.assertFalse(any(v.startswith(('=','+','-','@')) for v in r.values()))
+            self.assertEqual(bool(r['catalog_id']),r['decision']!='excluded')
+            if r['catalog_id']:
+                p=index[r['catalog_id']]
+                self.assertIn(r['source_url'],p['sources'])
+                self.assertEqual(r['catalog_url'],p['url'])
+                for field in ('open_pdf_url','materials_url','code_url','related_code_url'):
+                    self.assertEqual(r[field],p.get(field) or '')
+        by_pid={r['source_key']:r for r in rows}
+        self.assertEqual(by_pid['noaa:30344']['decision'],'added')
+        self.assertEqual(by_pid['noaa:43112']['decision'],'excluded')
+        self.assertEqual(by_pid['noaa:23640']['catalog_id'],by_pid['noaa:22035']['catalog_id'])
+
+    def test_cm1_inputs_are_materials(self):
+        item = next(p for p in self.data[0] if p['id']=='ref-5978fdbf74ce')
+        self.assertIsNone(item['code_url'])
+        self.assertEqual(item['materials_url'],'https://github.com/mdflournoy/tornado-cold-blobs')
+        self.assertEqual(item['pdf_version'],'manuscript')
+        report=json.loads((ROOT/'data'/'curation'/'2026-12-27-r3-search.json').read_text(encoding='utf-8'))
+        check=next(c for c in report['materials_checks'] if c['catalog_id']==item['id'])
+        self.assertRegex(check['commit'],r'^[0-9a-f]{40}$')
+        self.assertEqual(check['evidence'],item['open_pdf_url'])
+
+    def test_group_authors_in_bibtex(self):
+        papers,categories,config,_=self.data
+        item=next(p for p in papers if p.get('institutional_byline'))
+        literal=dict(item,authors=['National Oceanic and Atmospheric Administration','NWS'])
+        self.assertIn('author = {{National Oceanic and Atmospheric Administration} and {NWS}}',bibtex(literal))
+        self.assertTrue(any('institutional_byline' in error for error in
+                            validate([dict(item,editor_byline=True)],categories,config,[])))
+
     def test_repository_copy_does_not_change_journal_authorship_or_date(self):
         index={p['id']:p for p in self.data[0]}
         for key,year,pid in [('ward1972',1972,31332),('ref-843363053a36',1986,14121),('ref-669c85cc2239',1994,14477)]:
@@ -354,10 +415,12 @@ class CatalogTests(unittest.TestCase):
                          audit['open_pdfs']['sha256_lf'])
         with path.open(encoding='utf-8',newline='') as f:
             checks=list(csv.DictReader(f))
+        # Confirmed repository inputs have a file listing and commit in the materials ledger.
+        repos = {r['url'] for r in audit['materials_checks'] if r.get('commit') and r['url'].startswith('https://github.com/')}
         expected=[(p['id'],field,p[field]) for p in papers if p.get('added_in')==audit['edition']
-                  for field in ('open_pdf_url','materials_url') if p.get(field)]
+                  for field in ('open_pdf_url','materials_url') if p.get(field) and p[field] not in repos]
         expected.extend((d['catalog_id'],d['field'],d['new']) for d in audit['link_changes']
-                        if d['new'] and d['field'] in ('open_pdf_url','materials_url'))
+                        if d['new'] and d['new'] not in repos and d['field'] in ('open_pdf_url','materials_url'))
         self.assertCountEqual([(r['catalog_id'],r['field'],r['url']) for r in checks],expected)
         for r in checks:
             self.assertRegex(r['sha256'],r'^[0-9a-f]{64}$')

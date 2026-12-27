@@ -1,6 +1,6 @@
 # Climatology & environments
 
-气候统计、环境与区域研究 · 1086 records · snapshot 2026-12-27
+气候统计、环境与区域研究 · 1124 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -21,6 +21,28 @@ Synthesizes multiple observation sources into an annual account of Chinese land 
 [Primary source](https://qxkz.cbpt.cnki.net/portal/journal/portal/client/paper/956e32bdc857af8ba60c44ac0c041d5b)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-5f81b38db5c3"></a>
+**2026 · A Climatology of Mesoscale Convective System Hazards in the United States and Their Representation in a Convection‐Permitting Model**
+
+Wenjun Cui; Kimberly A. Hoogewind; Thomas J. Galarneau Jr. · *Journal of Geophysical Research: Atmospheres · vol. 131 · no. 5 · p. e2025JD045335* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2025jd045335) · [Open PDF](https://repository.library.noaa.gov/view/noaa/72708/noaa_72708_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/72708)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-7794066d72df"></a>
+**2026 · A Climatology of the conditional probability of significant severe hazards and its operational implications**
+
+David R. Harrison; Israel L. Jirak; Patrick T. Marsh · *Cooperative Institute for Severe and High-Impact Weather Research and Operations* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.25923/cckr-7v25) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76799/noaa_76799_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/76799)
+
+Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -90,6 +112,17 @@ Publication type follows the repository deposit. External peer review was not ve
 
 ---
 
+<a id="ref-fdcbdc7629f6"></a>
+**2026 · Atmospheric Rivers Are a Frequent Source of Moisture Transport in Severe Convective Storm Environments**
+
+S. M. Bartlett; J. M. Cordeira; J. B. Houser; C. A. Davis · *Geophysical Research Letters · vol. 53 · no. 8 · p. e2025GL120738* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2025gl120738) · [Open PDF](https://repository.library.noaa.gov/view/noaa/78562/noaa_78562_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/78562)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="capuli2026climate"></a>
 ### 2026 · Baseline Climatology of Tornadoes and Waterspouts in the Philippine Archipelago
 
@@ -128,7 +161,7 @@ Also indexed as *A Data-Driven Explainable Framework for Diagnosing Cluster Assi
 
 Zhanxiang Hua; Alexandra Anderson‐Frey; Qin Jiang; Matthew C. Brown · *Journal of Geophysical Research: Atmospheres* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2026jd046496) · [Code](https://doi.org/10.5281/zenodo.22733029) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75302/noaa_75302_DS1.pdf) · [Evidence](https://doi.org/10.22541/essoar.172493944.45591213/v2) · [Evidence](https://doi.org/10.22541/essoar.172493944.45591213/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2026jd046496) · [Evidence](https://zenodo.org/records/22733029)
+[DOI](https://doi.org/10.1029/2026jd046496) · [Code](https://doi.org/10.5281/zenodo.22733029) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75302/noaa_75302_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75302) · [Evidence](https://doi.org/10.22541/essoar.172493944.45591213/v2) · [Evidence](https://doi.org/10.22541/essoar.172493944.45591213/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2026jd046496) · [Evidence](https://zenodo.org/records/22733029)
 
 Crossref metadata. Study design, results and code execution remain unverified. Version 2 includes figure scripts, processed soundings, self-organizing map checkpoints and feature selection results.
 
@@ -296,6 +329,17 @@ Kanglong Cai; Lanqiang Bai; Qian Liu; Guixing Chen; Zeyu Zhang; Wenxiu Zhong · 
 [DOI](https://doi.org/10.1029/2026gl122312) · [Evidence](https://api.crossref.org/works/10.1029%2F2026gl122312)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-81be11192f31"></a>
+**2026 · Examining Right-Moving Supercell Environments in the Great Plains with Composite Doppler Wind Lidar Observations**
+
+Robert A. Saba; Michael C. Coniglio; Joshua G. Gebauer; Tyler M. Bell; Elizabeth N. Smith; Sean Waugh · *Monthly Weather Review · vol. 154 · no. 4 · pp. 767–789* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0177.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75702/noaa_75702_DS1.pdf) · [Related software](https://github.com/OAR-atmospheric-observations/WINDoe) · [Evidence](https://repository.library.noaa.gov/view/noaa/75702)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -476,7 +520,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Paulina Ćwik; Renee A. McPherson; Funing Li; Jason C. Furtado; Harold E. Brooks; Hugo K. Lee · *npj Climate and Atmospheric Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1038/s41612-026-01474-w) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76677/noaa_76677_DS1.pdf) · [Evidence](https://doi.org/10.21203/rs.3.rs-8867096/v1) · [Evidence](https://www.researchsquare.com/article/rs-8867096/v1) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-026-01474-w)
+[DOI](https://doi.org/10.1038/s41612-026-01474-w) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76677/noaa_76677_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/76677) · [Evidence](https://doi.org/10.21203/rs.3.rs-8867096/v1) · [Evidence](https://www.researchsquare.com/article/rs-8867096/v1) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-026-01474-w)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -517,6 +561,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d7b6ecf6a477"></a>
+**2026 · Spatiotemporal Characteristics of a Manually Derived Left-Moving Supercell Dataset in the Contiguous United States**
+
+Matthew Van Den Broeke; Cynthia Van Den Broeke; Benjamin Schweigert · *Journal of Applied Meteorology and Climatology · vol. 65 · no. 8 · pp. 1385–1403* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jamc-d-25-0256.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76323/noaa_76323_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/76323)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-0d3bbc580136"></a>
 **2026 · Synergistic modulation of PDO and QBO on the interannual fluctuation of U.S. spring significant tornadoes**
 
@@ -525,6 +580,17 @@ Yang Zhao; Kangkang Zhuang; Xiangzhen Kong; Qilin Zhang; Ruoxuan Li; Yijian Chen
 [DOI](https://doi.org/10.1016/j.atmosres.2026.109066) · [Evidence](https://doi.org/10.2139/ssrn.6097770) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2026.109066)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f241ebe1ee49"></a>
+**2026 · Synoptic Characteristics of Derechos and Other Widespread Significant Severe Wind Events**
+
+Andrew R. Wade; Brian J. Squitieri; Israel L. Jirak · *Weather and Forecasting · vol. 41 · no. 12 · pp. 2579–2592* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-25-0038.1) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/75524/noaa_75524_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75524)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -621,9 +687,29 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 Mateusz Taszarek; Tomáš Púčik; John T. Allen; Cameron Nixon; Andrew Dowdy; Hernán Bechis; John M. Peters; Pieter Groenemeijer; Bruno Ribeiro; Francesco Battaglioli; Harold E. Brooks · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/bams-d-25-0268.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75394/noaa_75394_DS1.pdf) · [Evidence](https://doi.org/10.5194/ecss2025-224) · [Evidence](https://doi.org/10.6084/m9.figshare.34037019) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-25-0268.1)
+[DOI](https://doi.org/10.1175/bams-d-25-0268.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75394/noaa_75394_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75394) · [Evidence](https://doi.org/10.5194/ecss2025-224) · [Evidence](https://doi.org/10.6084/m9.figshare.34037019) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-25-0268.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-2d208e35ef8f"></a>
+### 2025 · A 16-Year Climatology of WPC-Analyzed Drylines and Their Association with Severe Convection
+
+Michael J. Hosek; Kimberly A. Hoogewind; Adam J. Clark; Andrew D. Justin; John T. Allen · *Journal of Applied Meteorology and Climatology · vol. 64 · no. 4 · pp. 383–399* · **journal** · `context` · `annotated`
+
+Relates dryline positions to severe-weather observations and warnings across a 16-year archive, including tornado warnings.
+
+在 16 年地面天气分析档案中，按三小时间隔追踪干线，结合实况报告及龙卷和强雷暴预警分析日变化和季节变化。
+
+- **Method / input:** Climatological association of analyzed drylines and severe convection / Three-hourly WPC surface analyses, severe-weather reports and warning records.
+- **Target & horizon:** Seasonal and diurnal dryline occurrence and associated storm hazards.
+- **Reading caution:** A warning is a decision by a forecaster. It does not in itself verify an observed tornado.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/jamc-d-24-0124.1) · [Code](https://github.com/ai2es/fronts) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70617/noaa_70617_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70617)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -913,7 +999,7 @@ Crossref metadata. Study design, results and code execution remain unverified. R
 
 Kimberly A. Hoogewind; Vittorio A. Gensini; Harold E. Brooks · *npj Climate and Atmospheric Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1038/s41612-025-00993-2) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67535/noaa_67535_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-025-00993-2)
+[DOI](https://doi.org/10.1038/s41612-025-00993-2) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67535/noaa_67535_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67535) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-025-00993-2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -935,7 +1021,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Brice E. Coffer; Matthew D. Parker; Michael C. Coniglio; Cameron R. Homeyer · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-24-0251.1) · [arXiv](https://arxiv.org/abs/2503.15466) · [arXiv PDF](https://arxiv.org/pdf/2503.15466) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0251.1)
+[DOI](https://doi.org/10.1175/waf-d-24-0251.1) · [arXiv](https://arxiv.org/abs/2503.15466) · [arXiv PDF](https://arxiv.org/pdf/2503.15466) · [Evidence](https://repository.library.noaa.gov/view/noaa/75352) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0251.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1069,7 +1155,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Anthony W. Lyza; Harold E. Brooks; Makenzie J. Krocak · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/bams-d-24-0066.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75312/noaa_75312_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-24-0066.1)
+[DOI](https://doi.org/10.1175/bams-d-24-0066.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75312/noaa_75312_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75312) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-24-0066.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1148,7 +1234,7 @@ Also indexed as *An unusually prolonged Pacific-North American pattern promoted 
 
 Dongmin Kim; Sang-Ki Lee; Hosmay Lopez; Jong-Hoon Jeong; Jin-Sil Hong · *npj Climate and Atmospheric Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1038/s41612-024-00688-0) · [Open PDF](https://repository.library.noaa.gov/view/noaa/61547/noaa_61547_DS1.pdf) · [Evidence](https://doi.org/10.21203/rs.3.rs-3934404/v1) · [Evidence](https://www.researchsquare.com/article/rs-3934404/v1) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-024-00688-0)
+[DOI](https://doi.org/10.1038/s41612-024-00688-0) · [Open PDF](https://repository.library.noaa.gov/view/noaa/61547/noaa_61547_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/61547) · [Evidence](https://doi.org/10.21203/rs.3.rs-3934404/v1) · [Evidence](https://www.researchsquare.com/article/rs-3934404/v1) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-024-00688-0)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1361,6 +1447,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-14ac34b88541"></a>
+**2024 · Quasi-Linear Convective Systems and Derechos across Europe: Climatology, Accompanying Hazards, and Societal Impacts**
+
+Artur Surowiecki; Natalia Pilguj; Mateusz Taszarek; Krzysztof Piasecki; Tomáš Púčik; Harold E. Brooks · *Bulletin of the American Meteorological Society · vol. 105 · no. 8 · pp. E1619–E1643* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-23-0257.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69268/noaa_69268_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69268)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-5815a8611787"></a>
 **2024 · Retrospect: March 12, 1976: Tornado Misses President Ford’s Motorcade**
 
@@ -1391,6 +1488,17 @@ Shishir Kumar Das; Mohammad Moniruzzaman; Eshmi Rai; Mosharef Hossain et al. (au
 [DOI](https://doi.org/10.69593/ajsteme.v4i04.150) · [Evidence](https://api.crossref.org/works/10.69593%2Fajsteme.v4i04.150)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-77ab5365bb42"></a>
+**2024 · Supercell precipitation contribution to the United States hydroclimate**
+
+Aaron W. Zeeb; Walker S. Ashley; Alex M. Haberlie; Vittorio A. Gensini; Allison C. Michaelis · *International Journal of Climatology · vol. 44 · no. 5 · pp. 1489–1512* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/joc.8395) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70176/noaa_70176_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70176)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1490,6 +1598,17 @@ Dragana Zovko-Rajak; Kevin J. Tory; Jeffrey D. Kepert · *Journal of Southern He
 [DOI](https://doi.org/10.1071/es22006) · [Evidence](https://api.crossref.org/works/10.1071%2Fes22006)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-aee70e5ecb9b"></a>
+**2023 · A Comparison of Convective Storm Inflow Moisture Variability between the Great Plains and the Southeastern United States Using Multiplatform Field Campaign Observations**
+
+Guo Lin; Zhien Wang; Conrad Ziegler; Xiao-Ming Hu; Ming Xue; Bart Geerts; Yufei Chu · *Journal of Atmospheric and Oceanic Technology · vol. 40 · no. 5 · pp. 539–556* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/jtech-d-22-0037.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53854/noaa_53854_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/53854)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1599,7 +1718,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Stanley B. Trier; David A. Ahijevych; Dereka Carroll-Smith; George H. Bryan; Roger Edwards · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-22-0227.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60228/noaa_60228_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0227.1)
+[DOI](https://doi.org/10.1175/waf-d-22-0227.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60228/noaa_60228_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60228) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0227.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1751,7 +1870,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Jingyu Wang; Yun Lin; Greg M. McFarquhar; Edward Park; Yu Gu; Qiong Su; Rong Fu; Kee Wei Lee; Tianhao Zhang · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2023gl102984) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54979/noaa_54979_DS1.pdf) · [Evidence](https://doi.org/10.5281/zenodo.7648805) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl102984)
+[DOI](https://doi.org/10.1029/2023gl102984) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54979/noaa_54979_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54979) · [Evidence](https://doi.org/10.5281/zenodo.7648805) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl102984)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1865,6 +1984,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-903beec6a2dc"></a>
+**2023 · Why are severe weather and anomalous climate events often associated with the orthogonal convergence of airflows?**
+
+Weihong Qian; Jun Du; Jeremy Cheuk-Hin Leung; Weijing Li; Fangfang Wu; Banglin Zhang · *Weather and Climate Extremes · vol. 42 · p. 100633* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.wace.2023.100633) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63568/noaa_63568_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/63568)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-33091a09aa07"></a>
 **2022 · A 10-Year Statistic Study on the Tornadoes That Occurred in Jiangsu and Zhejiang Province: Composite Background Environment and Linear Trends**
 
@@ -1892,7 +2022,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Matthew D. Flournoy; Anthony W. Lyza; Martin A. Satrio; Madeline R. Diedrichsen; Michael C. Coniglio; Sean Waugh · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-21-0204.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/37581/noaa_37581_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/37581) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0204.1)
+[DOI](https://doi.org/10.1175/mwr-d-21-0204.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/37581/noaa_37581_DS1.pdf) · [Evidence](https://osf.io/9gzp2/) · [Evidence](https://repository.library.noaa.gov/view/noaa/37581) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0204.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1997,6 +2127,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1532d7bf07a4"></a>
+**2022 · Diurnal and Seasonal Variability of ERA5 Convective Parameters in Relation to Lightning Flash Rates in Poland**
+
+Szymon Poręba; Mateusz Taszarek; Zbigniew Ustrnul · *Weather and Forecasting · vol. 37 · no. 8 · pp. 1447–1470* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-21-0099.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64178/noaa_64178_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/64178)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-91b71a537039"></a>
 **2022 · Environmental Controls on Tornadoes and Tornado Outbreaks**
 
@@ -2079,7 +2220,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Manda B. Chasteen; Steven E. Koch · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-21-0013.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0013.1)
+[DOI](https://doi.org/10.1175/mwr-d-21-0013.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52814/noaa_52814_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52814) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0013.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2131,6 +2272,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-7c47fba7d7f6"></a>
+**2022 · SPC Mesoscale Analysis Compared to Field-Project Soundings: Implications for Supercell Environment Studies**
+
+Michael C. Coniglio; Ryan E. Jewell · *Monthly Weather Review · vol. 150 · no. 3 · pp. 567–588* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-21-0222.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/45382/noaa_45382_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/45382)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f3c364ed0267"></a>
 **2022 · Squalls and Tornadoes over the European Territory of Russia on May 15, 2021: Diagnosis and Modeling**
 
@@ -2158,7 +2310,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Kathleen Sherman-Morris; Cole Vaughn; Jason C. Senkbeil; Stephen Wooten · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-22-0073.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56064/noaa_56064_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0073.1)
+[DOI](https://doi.org/10.1175/wcas-d-22-0073.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56064/noaa_56064_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/56064) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0073.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2288,7 +2440,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Timothy A. Coleman; Anthony W. Lyza; Wes Wyatt · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v13i2.70) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/70/69) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v13i2.70)
+[DOI](https://doi.org/10.55599/ejssm.v13i2.70) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/70/69) · [Evidence](https://repository.library.noaa.gov/view/noaa/25498) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v13i2.70)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -2332,7 +2484,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Bart Geerts; Thomas Andretta; S. J. Luberda; J. Vogt; Y. Wang; L. D. Oolman; Daniel Bikos; Jonathan Finch · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v4i3.20) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/20/19) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v4i3.20)
+[DOI](https://doi.org/10.55599/ejssm.v4i3.20) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/20/19) · [Evidence](https://repository.library.noaa.gov/view/noaa/69851) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v4i3.20)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2401,6 +2553,17 @@ Todd W. Moore · *International Journal of Climatology* · `journal` · `direct`
 [DOI](https://doi.org/10.1002/joc.7210) · [Evidence](https://api.crossref.org/works/10.1002%2Fjoc.7210)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9b3609505dba"></a>
+**2021 · Differing Trends in United States and European Severe Thunderstorm Environments in a Warming Climate**
+
+Mateusz Taszarek; John T. Allen; Harold E. Brooks; Natalia Pilguj; Bartosz Czernecki · *Bulletin of the American Meteorological Society · vol. 102 · no. 2 · pp. E296–E322* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-20-0004.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31651/noaa_31651_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31651)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2536,6 +2699,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-103c96e7b683"></a>
+**2021 · Global climatology and trends in convective environments from ERA5 and rawinsonde data**
+
+Mateusz Taszarek; John T. Allen; Mattia Marchio; Harold E. Brooks · *npj Climate and Atmospheric Science · vol. 4 · no. 1 · p. 35* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/s41612-021-00190-x) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31650/noaa_31650_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31650)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-7031d07645fb"></a>
 **2021 · How Does the Relationship between Ambient Deep-Tropospheric Vertical Wind Shear and Tropical Cyclone Tornadoes Change between Coastal and Inland Environments?**
 
@@ -2596,7 +2770,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Jonathan D. Finch; Daniel Bikos · *E-Journal of Severe Storms Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.55599/ejssm.v7i4.40) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/40/39) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v7i4.40)
+[DOI](https://doi.org/10.55599/ejssm.v7i4.40) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/40/39) · [Evidence](https://repository.library.noaa.gov/view/noaa/69852) · [Evidence](https://api.crossref.org/works/10.55599%2Fejssm.v7i4.40)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2643,6 +2817,17 @@ Semerhei-Chumachenko A. B.; Agayar E. V.; Zhuk D. O. · *World Science* · `jour
 [DOI](https://doi.org/10.31435/rsglobal_ws/30122021/7718) · [Evidence](https://api.crossref.org/works/10.31435%2Frsglobal_ws%2F30122021%2F7718)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3d70efd159ca"></a>
+**2021 · Spectrum of Near-Storm Environments for Significant Severe Right-Moving Supercells in the Contiguous United States**
+
+Robert A. Warren; Harald Richter; Richard L. Thompson · *Monthly Weather Review · vol. 149 · no. 10 · pp. 3299–3323* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-21-0006.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65082/noaa_65082_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/65082)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2717,7 +2902,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Matthew C. Brown; Christopher J. Nowotarski; Andrew R. Dean; Bryan T. Smith; Richard L. Thompson; John M. Peters · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-20-0191.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65103/noaa_65103_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0191.1)
+[DOI](https://doi.org/10.1175/waf-d-20-0191.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65103/noaa_65103_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/65103) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0191.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2805,7 +2990,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Christopher J. Nowotarski; Justin Spotts; Roger Edwards; Scott Overpeck; Gary R. Woodall · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-20-0196.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60146/noaa_60146_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0196.1)
+[DOI](https://doi.org/10.1175/waf-d-20-0196.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60146/noaa_60146_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60146) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0196.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2974,6 +3159,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8bfc08bf585f"></a>
+**2020 · Geographic Distributions of Extreme Weather Risk Perceptions in the United States**
+
+Jinan N. Allan; Joseph T. Ripberger; Wesley Wehde; Makenzie Krocak; Carol L. Silva; Hank C. Jenkins‐Smith · *Risk Analysis · vol. 40 · no. 12 · pp. 2498–2508* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1111/risa.13569) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56257/noaa_56257_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/56257)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-814b6405cebb"></a>
 **2020 · Gênese e probabilidade ocorrência de tornados no Rio Grande do Sul, Brasil**
 
@@ -3059,6 +3255,17 @@ Damián González Pérez · *Relaciones Estudios de Historia y Sociedad · vol. 
 [DOI](https://doi.org/10.24901/rehs.v40i159.631) · [Evidence](https://revistarelaciones.colmich.edu.mx/index.php/relaciones/article/view/631)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-0b22aa03a928"></a>
+**2020 · Observed Near-Storm Environment Variations across the Southern Cumberland Plateau System in Northeastern Alabama**
+
+Anthony W. Lyza; Todd A. Murphy; Barrett T. Goudeau; Preston T. Pangle; Kevin R. Knupp; Ryan A. Wade · *Monthly Weather Review · vol. 148 · no. 4 · pp. 1465–1482* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-19-0190.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/27450/noaa_27450_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/27450)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3186,7 +3393,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Rudolf Brázdil; Kateřina Chromá; Tomáš Púčik; Zbyněk Černoch; Petr Dobrovolný; Lukáš Dolák; Oldřich Kotyza; Ladislava Řezníčková; Mateusz Taszarek · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos11070689) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32187/noaa_32187_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11070689)
+[DOI](https://doi.org/10.3390/atmos11070689) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32187/noaa_32187_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32187) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11070689)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4159,7 +4366,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Alexandra K. Anderson-Frey; Yvette P. Richardson; Andrew R. Dean; Richard L. Thompson; Bryan T. Smith · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-18-0057.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59891/noaa_59891_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0057.1)
+[DOI](https://doi.org/10.1175/waf-d-18-0057.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59891/noaa_59891_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/59891) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0057.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4936,6 +5143,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-44372db5cd11"></a>
+**2016 · Climatology of storm data events for the NWS Mount Holly forecast area**
+
+Alan M. Cope · *NOAA Technical Memorandum NWS ER 106* · `report` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.7289/V5/TM-NWS-ER-106) · [Open PDF](https://repository.library.noaa.gov/view/noaa/13491/noaa_13491_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/13491)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-5ab746ea4b2a"></a>
 **2016 · Climatology of thunderstorms and tornadoes in Poland**
 
@@ -4944,6 +5162,17 @@ Mateusz Taszarek · *Repozytorium Uniwersytetu im. Adama Mickiewicza (Adam Micki
 [Primary source](https://repozytorium.amu.edu.pl/bitstreams/d2ffb7c9-e3f1-4f78-9733-4e518d97996a/download) · [Evidence](https://openalex.org/W7165066925)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-58dd30baabc7"></a>
+**2016 · Composite Environments of Severe and Nonsevere High-Shear, Low-CAPE Convective Events**
+
+Keith D. Sherburn; Matthew D. Parker; Jessica R. King; Gary M. Lackmann · *Weather and Forecasting · vol. 31 · no. 6 · pp. 1899–1927* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-16-0086.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65096/noaa_65096_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/65096)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -4974,7 +5203,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Alexandra K. Anderson-Frey; Yvette P. Richardson; Andrew R. Dean; Richard L. Thompson; Bryan T. Smith · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-16-0046.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65093/noaa_65093_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-16-0046.1)
+[DOI](https://doi.org/10.1175/waf-d-16-0046.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/65093/noaa_65093_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/65093) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-16-0046.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -5082,7 +5311,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Bruce D. Malamud; Donald L. Turcotte; Harold E. Brooks · *Natural Hazards and Earth System Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/nhess-16-2823-2016) · [Open PDF](https://kclpure.kcl.ac.uk/ws/files/63270570/Spatial_temporal_clustering_of_tornadoes_MALAMUD_Published21December2016_GOLD_VoR_CC_BY_.pdf) · [Evidence](https://doi.org/10.5194/nhess-2016-71) · [Evidence](https://nhess.copernicus.org/articles/16/2823/2016/nhess-16-2823-2016-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-16-2823-2016)
+[DOI](https://doi.org/10.5194/nhess-16-2823-2016) · [Open PDF](https://kclpure.kcl.ac.uk/ws/files/63270570/Spatial_temporal_clustering_of_tornadoes_MALAMUD_Published21December2016_GOLD_VoR_CC_BY_.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32184) · [Evidence](https://doi.org/10.5194/nhess-2016-71) · [Evidence](https://nhess.copernicus.org/articles/16/2823/2016/nhess-16-2823-2016-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-16-2823-2016)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5269,7 +5498,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Sang-Ki Lee; Andrew T Wittenberg; David B Enfield; Scott J Weaver; Chunzai Wang; Robert Atlas · *Environmental Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1088/1748-9326/11/4/044008) · [Open PDF](https://iopscience.iop.org/article/10.1088/1748-9326/11/4/044008/pdf) · [Evidence](https://api.crossref.org/works/10.1088%2F1748-9326%2F11%2F4%2F044008)
+[DOI](https://doi.org/10.1088/1748-9326/11/4/044008) · [Open PDF](https://iopscience.iop.org/article/10.1088/1748-9326/11/4/044008/pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/20584) · [Evidence](https://api.crossref.org/works/10.1088%2F1748-9326%2F11%2F4%2F044008)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -7393,6 +7622,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-4e46f0141e74"></a>
+**2010 · A severe weather climatology for the WFO Greenville-Spartanburg, South Carolina County warning area**
+
+Justin D. Lane · *NWS Eastern Region Technical Attachment no. 2010-02* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6626) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6626/noaa_6626_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-c9bd2a32cd42"></a>
 **2010 · A synoptic-scale environment associated with significant nocturnal tornado events in the Great Plains**
 
@@ -7976,6 +8216,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-0b68973631eb"></a>
+**2008 · Hazardous weather climatology for Arizona**
+
+Craig Shoemaker; Jeffrey T. Davis · *NOAA Technical Memorandum NWS WR 282* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6548) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6548/noaa_6548_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-d1858879751d"></a>
 **2008 · Nocturnal tornadoes and low-level static stability**
 
@@ -8281,6 +8532,17 @@ Andrew R. Dean; D. A. Imy · *23rd Conference on Severe Local Storms* · `confer
 [Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115113.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115113.pdf) · [Evidence](https://openalex.org/W2885360613)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-851a5c46e10d"></a>
+**2006 · A severe weather climatology for the WFO Blacksburg, Virginia, county warning area**
+
+Robert C. Stonefield; James E. Hudgins · *NOAA Technical Memorandum NWS ER 99* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6595) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6595/noaa_6595_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -9158,6 +9420,28 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-198e949e9a3e"></a>
+**2001 · A severe weather and flood climatology of West Central Texas**
+
+Patrick McCullough; Amy McCullough · *NOAA Technical Memorandum NWS SR 213* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6474) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6474/noaa_6474_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-436fd29597eb"></a>
+**2001 · A severe weather climatology for the Birmingham, Alabama County Warning Area**
+
+Patricia A. Hart; Mark A. Linhares; Ron A. Murphy · *NOAA Technical Memorandum NWS SR 214* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6926) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6926/noaa_6926_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-69a3da5c6f23"></a>
 **2001 · A synoptic and mesoscale diagnosis of a tornado outbreak in the Balearic Islands**
 
@@ -9576,6 +9860,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-1c2a45a0ec4b"></a>
+**1998 · A severe weather climatology for NWSFO Fort Worth's modernized warning area**
+
+Edward J. Calianese; Douglas R. Cain · *NOAA Technical Memorandum NWS SR 195* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6372) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6372/noaa_6372_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-d1bc12a68929"></a>
 **1998 · Global warming and tornadoes : does global warming increase the frequency of tornadoes in Southern Ontario**
 
@@ -9606,6 +9901,28 @@ Steven E. Koch; David Hamilton; Devin Kramer; Adam Langmaid · *Monthly Weather 
 [DOI](https://doi.org/10.1175/1520-0493%281998%29126%3C2031%3Amditps%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281998%29126%3C2031%3Amditps%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-ca24a1c04d77"></a>
+**1998 · NWSO Morristown, Tennessee severe weather climatology**
+
+David G. Hotz; Joanne Labounty · *NOAA Technical Memorandum NWS SR 197* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6379) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6379/noaa_6379_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-a09883c09edf"></a>
+**1998 · Severe weather climatology (1950-1995) for the NWSO Lake Charles Parish/County warning area**
+
+Ronald A. Perkins; David S. Wally · *NOAA Technical Memorandum NWS SR 196* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6380) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6380/noaa_6380_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -9672,6 +9989,17 @@ Nikolai Dotzek; R. Hannesen; K.D. Beheng; Randy Peterson et al. (author metadata
 [Primary source](https://publikationen.bibliothek.kit.edu/240044321) · [Evidence](https://openalex.org/W2918377922)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0c51ca623860"></a>
+**1997 · A severe weather climatology for the NWSO Midland, Texas, County warning area**
+
+Corey Mead; Greg Murdoch; Thomas James Turnage · *NOAA Technical Memorandum NWS SR 191* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6367) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6367/noaa_6367_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -9752,6 +10080,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c1e1f7e9d803"></a>
+**1997 · Severe weather statistics for the warning area of the modernized weather forecast office at Little Rock, Arkansas**
+
+Nelson A. De Villiers · *NOAA Technical Memorandum NWS SR 182* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6361) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6361/noaa_6361_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-5453af1a42d1"></a>
 **1997 · Tornadoes and Severe Storms in Russia**
 
@@ -9785,6 +10124,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-1bc11127042a"></a>
+**1996 · A severe weather climatology for NWSFO Peachtree City's County Warning Area**
+
+Terry W. Murphy; Michael D. Vescio · *NOAA Technical Memorandum NWS SR 173* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6362) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6362/noaa_6362_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-62b0a7f0745d"></a>
+**1996 · Severe weather climatology (1950-1994) for the new NWSFO Jackson, Mississippi, county/parish warning and forecast area**
+
+Mark R. Cunningham; Jeff Garmon; Nicolle Koch · *NOAA Technical Memorandum NWS SR 178* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6352) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6352/noaa_6352_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-fe8aee2d79e0"></a>
 **1996 · Storm-Relative Winds and Helicity in the Tornadic Thunderstorm Environment**
 
@@ -9804,6 +10165,17 @@ Daniel W. McCarthy; Frederick P. Ostby · *Weatherwise · vol. 49 · no. 1 · pp
 [DOI](https://doi.org/10.1080/00431672.1996.9925379)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-b52c06ddada8"></a>
+**1995 · A Severe weather, hurricane, and flood climatology for the Austin/San Antonio WFO County Warning Area**
+
+Perry L. Martin; Roger Edwards · *NOAA Technical Memorandum NWS SR 167* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/7281) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7281/noaa_7281_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -9829,6 +10201,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-6b9ddf33d332"></a>
+**1995 · Severe weather climatology for the NWSFO Memphis County Warning Area**
+
+David Morris Gaffin; Richard Smith · *NOAA Technical Memorandum NWS SR 169* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6374) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6374/noaa_6374_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-3934f34229cb"></a>
+**1995 · Some climatological and synoptic aspects of severe weather development in the northwestern United States**
+
+Eric C. Evenson; Robert H. Johns · *NOAA Technical Memorandum NWS WR 234* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/7289) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7289/noaa_7289_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-a96c528733d0"></a>
 **1995 · Tornadoes**
 
@@ -9848,6 +10242,17 @@ Tresté Huse et al. (author metadata incomplete) · *National Oceanic and Atmos
 [Primary source](https://repository.library.noaa.gov/view/noaa/14485) · [Open PDF](https://repository.library.noaa.gov/view/noaa/14485/noaa_14485_DS1.pdf) · [Evidence](https://openalex.org/W2791786942)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4444ce85f12c"></a>
+**1994 · A Severe weather climatology of the county warning area of the Houston area National Weather Service office**
+
+Michael Edmund Buchanan · *NOAA Technical Memorandum NWS SR 157* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/7265) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7265/noaa_7265_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
@@ -10430,6 +10835,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-163b17a72c7f"></a>
+**1986 · The MCC, an overview and case study on it's impact in the western United States**
+
+Glenn R. Lussky · *NOAA Technical Memorandum NWS WR 193* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/14457) · [Open PDF](https://repository.library.noaa.gov/view/noaa/14457/noaa_14457_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
+
+---
+
 <a id="ref-f0c14ee3096e"></a>
 **1986 · The Tornado Season of 1984**
 
@@ -10667,6 +11083,17 @@ R. E. Peterson; K. C. Mehta · *Archives for Meteorology, Geophysics, and Biocli
 [DOI](https://doi.org/10.1007/bf02263310) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf02263310)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d6699e5dbc5e"></a>
+**1981 · Meteorological settings associated with significant convective storms in Colorado**
+
+R. A. Maddox; D. M. Rodgers; W. Deitrich; D. L. Bartels · *NOAA Technical Memorandum ERL OWRM 4* · `report` · `context` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/32758) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32758/noaa_32758_DS1.pdf)
+
+Background research. Institutional publication. Consult the archived report for methods and results.
 
 ---
 
