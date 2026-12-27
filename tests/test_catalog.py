@@ -108,6 +108,28 @@ class CatalogTests(unittest.TestCase):
         for path,text in outputs().items():self.assertEqual((ROOT/path).read_text(encoding='utf-8'),text,path)
     def test_no_unreplaced_template_tokens(self):
         for path in ['README.md','README.zh-CN.md','docs/index.html']:self.assertNotRegex((ROOT/path).read_text(encoding='utf-8'),r'\{\{[A-Z_]+\}\}')
+    def test_historical_downloads_stay_with_their_edition(self):
+        config = self.data[2]
+        # The current edition can use relative links until it has a commit.
+        # Older numbers must stay paired with the actual historical download.
+        base = config['repository_url'] + '/blob/'
+        pinned = {}
+        for name in ('CHANGELOG.md', 'guides/COLLECTION_LOG.md', 'guides/QUALITY_REPORT.md'):
+            doc = (ROOT / name).read_text(encoding='utf-8')
+            for section in re.split(r'(?m)^## ', doc)[1:]:
+                heading, _, body = section.partition('\n')
+                version = re.search(r'\b\d+\.\d+\.\d+\b', heading)
+                if not version or version[0] == config['edition']:
+                    continue
+                for link in re.findall(r'\]\(([^)\s]+)\)', body):
+                    if not re.search(r'(?:^|/)papers/(?:NEW_PAPERS\.csv|NEW_CODE_LINKS\.csv|CODE_INDEX\.md|RESOURCES\.md)$',link):
+                        continue
+                    self.assertRegex(link, '^' + re.escape(base) + r'[a-f0-9]{40}/papers/', heading)
+                    commit = link[len(base):].split('/')[0]
+                    self.assertEqual(pinned.setdefault(version[0], commit), commit, heading)
+        self.assertEqual(len(pinned), len(set(pinned.values())))
+        self.assertIn('0.4.0', pinned)
+
     def test_local_markdown_links_and_explicit_anchors(self):
         anchors={}
         for file in list(ROOT.glob('*.md'))+list((ROOT/'guides').glob('*.md'))+list((ROOT/'papers').glob('*.md')):

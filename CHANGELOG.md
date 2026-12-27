@@ -2,48 +2,48 @@
 
 ## 0.9.0 — 2026-12-27
 
-- Added [193 Monthly Weather Review records](papers/NEW_PAPERS.csv) from 245 candidates. Checked 400 earlier [NOAA scans](data/curation/2026-12-27-r5-archive.csv) and recovered 25 bylines. The catalog now contains 8,826 entries, including 2,625 with open PDFs.
-- Published [all 1,742 original decisions with current links](papers/REVIEW_1742.csv) and [GitHub file checks](data/curation/2026-12-27-r5-github.csv) for 1,118 linked records. Added three author code links and 84 related software links.
+- Added [193 Monthly Weather Review records](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/ef0a7aed0443e8691616bcb85754930757786753/papers/NEW_PAPERS.csv) from 245 candidates. Checked 400 earlier [NOAA scans](data/curation/2026-12-27-r5-archive.csv) and recovered 25 bylines. The catalog now contains 8,826 entries, including 2,625 with open PDFs.
+- Published [all 1,742 original decisions with current links](papers/REVIEW_1742.csv) and [GitHub file checks](data/curation/2026-12-27-r5-github.csv) for 1,118 linked records. Added [three author code links](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/ef0a7aed0443e8691616bcb85754930757786753/papers/NEW_CODE_LINKS.csv) and 84 related software links.
 - Added reading routes for [historical evidence](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=archive) and [papers with GitHub code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=code). The site supports a separate [related software filter](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?related=1) and searches the publication year.
 
 ## 0.8.0 — 2026-12-27
 
-- Reviewed [226 Chinese-language candidates](data/curation/2026-12-27-r4-screen.csv). Added 157 publications and linked 69 references to matching studies. Updated 94 earlier entries. The catalog contains 8,633 works.
+- Reviewed [226 Chinese-language candidates](data/curation/2026-12-27-r4-screen.csv). Added [157 publications](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/45b53b1703a31b5fc3e699b36b7778495801f7c0/papers/NEW_PAPERS.csv) and linked 69 references to matching studies. Updated 94 earlier entries. The catalog contains 8,633 works.
 - Created a [reading route for China’s annual tornado studies](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=china-annual). Added 36 bilingual reading notes and [64 open PDF links](data/curation/2026-12-27-r4-pdf-checks.csv). Preserved old identifiers across translations and restored missing author names and page ranges.
 - Made index-only and secondary citations separately filterable. Marked the seven secondary citations on cards, in dialogs and in reference exports.
-- Added two standalone GitHub projects to the [130-entry resource directory](papers/RESOURCES.md). Found no new confirmed paper-to-code association in this pass.
+- Added two standalone GitHub projects to the [130-entry resource directory](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/45b53b1703a31b5fc3e699b36b7778495801f7c0/papers/RESOURCES.md). Found no new confirmed paper-to-code association in this pass.
 
 ## 0.7.0 — 2026-12-27
 
-- Screened [950 NOAA records](data/curation/2026-12-27-r3-screen.csv). Added 455 publications, linked 370 versions and one companion, and excluded 124 records. The catalog now contains 8,476 works.
+- Screened [950 NOAA records](data/curation/2026-12-27-r3-screen.csv). Added [455 publications](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/87d559d787122ea8ad54533a1037f16adccdf794/papers/NEW_PAPERS.csv), linked 370 versions and one companion, and excluded 124 records. The catalog now contains 8,476 works.
 - Added [460 public PDF links](data/curation/2026-12-27-r3-pdf-checks.csv) and 44 bilingual annotations. Preserved institutional authors as literal names in BibTeX.
-- Linked 15 more studies to code and expanded the [resource index](papers/RESOURCES.md) to 128 datasets, software projects, protocols and supplements. Related software carries a separate label.
+- Linked [15 more studies to code](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/87d559d787122ea8ad54533a1037f16adccdf794/papers/NEW_CODE_LINKS.csv) and expanded the [resource index](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/87d559d787122ea8ad54533a1037f16adccdf794/papers/RESOURCES.md) to 128 datasets, software projects, protocols and supplements. Related software carries a separate label.
 
 ## 0.6.0 — 2026-12-27
 
-- Reconsidered the [5,064 records excluded during initial screening](data/curation/2026-12-27-r2-screen.csv). Added 475 publications, matched 152 versions and 79 companions, and confirmed 4,358 exclusions. The catalog now holds 8,021 entries.
+- Reconsidered the [5,064 records excluded during initial screening](data/curation/2026-12-27-r2-screen.csv). Added [475 publications](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/42bd24514d2df99f32a339243a6c7d9a88c9cc92/papers/NEW_PAPERS.csv), matched 152 versions and 79 companions, and confirmed 4,358 exclusions. The catalog now holds 8,021 entries.
 - Linked [389 open documents and nine supporting files](data/curation/2026-12-27-r2-pdf-checks.csv). Document labels distinguish known report, manuscript, preprint, proceedings and arXiv copies. Updated bylines and added alternate-title search.
-- Verified 12 additional publication-to-code links. Separated the [95 data, software and archive resources](papers/RESOURCES.md) from publications and connected 41 of them to their corresponding papers.
+- Verified [12 additional publication-to-code links](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/42bd24514d2df99f32a339243a6c7d9a88c9cc92/papers/NEW_CODE_LINKS.csv). Separated the [95 data, software and archive resources](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/42bd24514d2df99f32a339243a6c7d9a88c9cc92/papers/RESOURCES.md) from publications and connected 41 of them to their corresponding papers.
 - Added resource search, shareable filters, paper-to-resource navigation, resource CSV export and offline support. Discovery now flags possible alternate titles and ambiguous keywords for review.
 
 ## 0.5.0 — 2026-12-27
 
-- Screened [4,325 additional records](data/curation/2026-12-27-screen.csv) from the same discovery snapshot. Added 2,754, linked 155 versions and 126 companions, and excluded 1,290. The collection reached 7,546 entries.
-- Added [533 open PDFs and 84 supporting files](data/curation/2026-12-27-pdf-checks.csv), four paper-code links and a revised repository for the tornado power study. Recorded release scope and separated related implementations from author-linked code.
+- Screened [4,325 additional records](data/curation/2026-12-27-screen.csv) from the same discovery snapshot. Added [2,754 records](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/3a36c38501cf2f5e47f4b4f6460d8619b0e20218/papers/NEW_PAPERS.csv), linked 155 versions and 126 companions, and excluded 1,290. The collection reached 7,546 entries.
+- Added [533 open PDFs and 84 supporting files](data/curation/2026-12-27-pdf-checks.csv), [four paper-code links and a revised repository](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/3a36c38501cf2f5e47f4b4f6460d8619b0e20218/papers/NEW_CODE_LINKS.csv) for the tornado power study. Recorded release scope and separated related implementations from author-linked code.
 - Added 16 bilingual annotations. Labeled meeting abstracts, whole books and OpenAlex fallback links. The website can filter by publication type, exact catalog ID, GitHub and the update in which an entry appeared.
 - Preserved earlier ledgers and category links. Added checks for version history, PDF provenance, repository attribution, filtered exports and browser behavior.
 
 ## 0.4.0 — 2026-12-26
 
-- Screened all [1,742 deferred identifiers](data/curation/2026-12-26-r2-screen.csv). Added [1,021 records](papers/NEW_PAPERS.csv), linked 63 versions and 34 companion items, and recorded 624 exclusions. Retired two earlier homonyms and updated 664 records, including 91 category corrections. The catalog now holds 4,792 records.
-- Added 91 bilingual annotations and 711 public PDF links. Added [39 paper and code links](papers/NEW_CODE_LINKS.csv) and separate materials links. The [index](papers/CODE_INDEX.md) describes each release and distinguishes 73 GitHub paper links from 68 unique repositories.
+- Screened all [1,742 deferred identifiers](data/curation/2026-12-26-r2-screen.csv). Added [1,021 records](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/NEW_PAPERS.csv), linked 63 versions and 34 companion items, and recorded 624 exclusions. Retired two earlier homonyms and updated 664 records, including 91 category corrections. The catalog now holds 4,792 records.
+- Added 91 bilingual annotations and 711 public PDF links. Added [39 paper and code links](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/NEW_CODE_LINKS.csv) and separate materials links. The [index](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/CODE_INDEX.md) describes each release and distinguishes 73 GitHub paper links from 68 unique repositories.
 - Added shareable filters for the latest additions and open PDFs. Improved search for alternate identifiers, missing-author display, title disambiguation, exports and older category links.
 - Added regression checks for the [screening manifest](data/curation/2026-12-26-r2-search.json), new CSV downloads and reference links. The original screening ledger remains available for comparison.
 
 ## 0.3.0 — 2026-12-26
 
 - Added 2,843 records and updated 27 existing records, preserving all 930 previous IDs. The 3,773 entries span 1786–2026, with 201 annotated and 3,572 bibliographic entries. Included 17 theses and two additional NOAA technical reports.
-- Published [search counts and code checks](data/curation/2026-12-26-search.json) and [identifier decisions](data/curation/2026-12-26-screen.csv). Reconciled preprint versions, journal records, renamed projects and alternate identifiers. The [code index](papers/CODE_INDEX.md) now links 44 GitHub releases and one Code Ocean archive.
+- Published [search counts and code checks](data/curation/2026-12-26-search.json) and [identifier decisions](data/curation/2026-12-26-screen.csv). Reconciled preprint versions, journal records, renamed projects and alternate identifiers. The [code index](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/3b49496e3731f6e5a10c838fea9591073303b102/papers/CODE_INDEX.md) now links 44 GitHub releases and one Code Ocean archive.
 - Added DOI, arXiv, source and repository search, thesis filtering and annotated-first ordering within each year. Updated the compact paper index and versioned the web data. The standalone builder now embeds versioned local scripts and checks that each required resource was included.
 
 ## GitHub Pages publication — 2026-09-29

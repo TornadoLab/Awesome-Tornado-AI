@@ -59,7 +59,7 @@ Six collections from the [NOAA archive](https://repository.library.noaa.gov/welc
 
 A broad report can contain a tornado case even when the title names a larger event. Document checks covered 753 deposits, including 182 targeted text searches. Examples include [severe weather forecast parameters](https://repository.library.noaa.gov/view/noaa/6666) and an [Oklahoma predictability experiment](https://repository.library.noaa.gov/view/noaa/73128). Exclusions include incidental mentions, non-meteorological names, test records and grant notices. This search cannot detect every relevant chapter in image-only scans or unindexed collections.
 
-A further 54 GitHub queries returned 451 distinct projects. Article statements, repository descriptions and file listings establish the link between a paper and [its code](../papers/NEW_CODE_LINKS.csv). See [data and tools](../papers/RESOURCES.md) for data archives, notebooks and protocols. The [PDF log](../data/curation/2026-12-27-r3-pdf-checks.csv) records page counts and hashes for the 460 newly linked documents. No archive files are redistributed here.
+A further 54 GitHub queries returned 451 distinct projects. Article statements, repository descriptions and file listings establish the link between a paper and [its code](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/87d559d787122ea8ad54533a1037f16adccdf794/papers/NEW_CODE_LINKS.csv). See [data and tools](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/87d559d787122ea8ad54533a1037f16adccdf794/papers/RESOURCES.md) for data archives, notebooks and protocols. The [PDF log](../data/curation/2026-12-27-r3-pdf-checks.csv) records page counts and hashes for the 460 newly linked documents. No archive files are redistributed here.
 
 ## 2026-12-27 · 0.6.0 · 8,021 records
 
@@ -136,9 +136,9 @@ Metadata sources overlap. Of the 1,742 identifiers, 1,598 had Crossref metadata,
 
 ### Paper and software matches
 
-The [39 new links](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/NEW_CODE_LINKS.csv) comprise 29 GitHub matches across 24 additional repositories, nine archived software releases and one GitLab project. Of these, 38 links enrich earlier records. The new GitLab link is on the [TwisterForge author's site](https://jiongchen.github.io/). We could not inspect its source tree. We found no verified primary GitHub software release for the 1,021 additions in the searches recorded here. The author-cited TorU repository returned 404 and stays outside the count.
+The [39 new links](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/NEW_CODE_LINKS.csv) comprise 29 GitHub matches across 24 additional repositories, nine archived software releases and one GitLab project. Of these, 38 links enrich earlier records. The new GitLab link is on the [TwisterForge author's site](https://jiongchen.github.io/). We could not inspect its source tree. The original search did not confirm a GitHub release for the 1,021 additions. The [0.9.0 follow-up](../data/curation/2026-12-27-r5-github.csv) linked the [UMBC team’s implementation](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8) to its report. The author-cited TorU repository returned 404 and stays outside the count.
 
-Across 189 GitHub searches, up to 100 results per query returned 2,013 unique public repository names. Another 34 DataCite queries returned 145 distinct records. The [code index](../papers/CODE_INDEX.md) gives the scope of each release and lists ten materials links separately. It includes 73 paper links to 68 GitHub repositories, one GitLab link, nine archived releases and one Code Ocean capsule. Multiple survey papers share one repository with separate folders. No software was run to reproduce the studies.
+Across 189 GitHub searches, up to 100 results per query returned 2,013 unique public repository names. Another 34 DataCite queries returned 145 distinct records. The [code index](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/CODE_INDEX.md) gives the scope of each release and lists ten materials links separately. It includes 73 paper links to 68 GitHub repositories, one GitLab link, nine archived releases and one Code Ocean capsule. Multiple survey papers share one repository with separate folders. No software was run to reproduce the studies.
 
 ### Corrections to earlier records
 
@@ -162,7 +162,7 @@ The [search manifest](../data/curation/2026-12-26-search.json) records query str
 - The 2,843 additions comprise 2,503 journal records, 169 chapters, 137 conference items, 17 theses, 15 preprints and two reports. Of these additions, 2,789 directly address tornadoes, 53 supply context and one describes a transferable weather model.
 - 37 additions have original method notes. The annotated total rose by 38 because an existing record was also upgraded. Topic and geographic tags for bibliography-only records are provisional and often reflect wording in the title.
 - Of 86 candidates held in September, three entered the catalog, one links to a companion record, one remains withheld and 81 remain deferred. The full ledger includes 1,742 deferred and 75 withheld identifiers across all sources. These queues may contain further duplicates or unrelated material.
-- In 0.3.0 the [paper and code index](../papers/CODE_INDEX.md) had 45 links, including 44 GitHub destinations. Release scope varies from demonstration notebooks and inference code to larger research pipelines. Separate [data and software resources](../RESOURCES.md) are outside that count.
+- In 0.3.0 the [paper and code index](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/3b49496e3731f6e5a10c838fea9591073303b102/papers/CODE_INDEX.md) had 45 links, including 44 GitHub destinations. Release scope varies from demonstration notebooks and inference code to larger research pipelines. Separate [data and software resources](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/3b49496e3731f6e5a10c838fea9591073303b102/RESOURCES.md) are outside that count.
 
 ### Examples to explore
 
@@ -179,7 +179,7 @@ This release covers selected databases, languages and publication types. Source 
 
 ## Archived snapshot · September 2026
 
-Snapshot: **2026-09-29**. The collection contains **930 records**, spanning **1872–2026** and **15 directions**: **163 annotated** and **767 bibliographic**. Each entry links to a primary publication or institutional record. **20 entries have verified code links: 19 GitHub links and one Code Ocean archive.** See the generated [code index](../papers/CODE_INDEX.md) and [statistics](../data/stats.json).
+Snapshot: **2026-09-29**. The collection contains **930 records**, spanning **1872–2026** and **15 directions**: **163 annotated** and **767 bibliographic**. Each entry links to a primary publication or institutional record. **20 entries have verified code links: 19 GitHub links and one Code Ocean archive.** See the generated [code index](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/e8ebf6f01f7545d408e30c1b9738eaba39b29573/papers/CODE_INDEX.md) and [statistics](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/e8ebf6f01f7545d408e30c1b9738eaba39b29573/data/stats.json).
 
 “Annotated” means that an original description of the task, method and inputs is present. It does not mean full-text audit or independent reproduction. “Bibliographic” means that identity and topical relevance were screened from the title, venue and deposited metadata; methods and findings remain unextracted. These labels can be filtered in the web explorer and are exported in CSV.
 
