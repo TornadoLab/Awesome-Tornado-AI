@@ -19,7 +19,7 @@
   taskSets.set('all', new Set(taskIndex.keys()));
   $('ai').add(new Option(`All selections / 全部选读 (${taskIndex.size})`, 'all'));
   for (const t of ai_tasks) $('ai').add(new Option(`${t.name} / ${t.name_zh} (${t.papers.length})`, t.id));
-  const defaults = {q:'', ai:'', category:'', scope:'', year:'', status:'', curation:'', edition:'', sort:'newest', code:false,github:false,related:false, recent:false, pdf:false, materials:false, saved:false, route:'', limit:12};
+  const defaults = {q:'', ai:'', category:'', scope:'', year:'', status:'', curation:'', edition:'', sort:'newest', code:false,github:false,related:false, recent:false, pdf:false, materials:false, saved:false, route:'', page:1, size:12};
   const state = {...defaults};
   const storageKey = 'tornadolab-reading-list-v1';
   let saved = new Set();
@@ -132,13 +132,19 @@
     if (state.sort !== 'newest') params.set('sort',state.sort);
     for (const key of ['code','github','materials','related','recent','pdf']) if (state[key]) params.set(key,'1');
     if (state.saved) params.set('saved','1');
+    if (state.page>1) params.set('page',state.page);
+    if (state.size!==defaults.size) params.set('size',state.size);
     try { history.replaceState(null,'',location.pathname + location.search + '#collection' + (params.size ? '?' + params.toString() : '')); }
     catch (_) { /* file:// history policy varies between browsers. */ }
   }
   function readHash() {
-    const query = location.hash.split('?')[1];
-    if (!query || !location.hash.startsWith('#collection?')) return;
-    const params = new URLSearchParams(query);
+    // A fragment is a complete view. A bare #collection has no filters.
+    Object.assign(state,defaults);
+    if (!location.hash.startsWith('#collection?')) return;
+    const params = new URLSearchParams(location.hash.slice('#collection?'.length));
+    const page = Number(params.get('page'));
+    if (Number.isSafeInteger(page) && page>0) state.page=page;
+    if ([...$('page-size').options].some(o=>o.value===params.get('size'))) state.size=Number(params.get('size'));
     for (const key of ['q','ai','category','scope','year','status','curation','edition','route']) state[key] = params.get(key) || '';
     for (const key of ['code','github','materials','related','saved','recent','pdf']) state[key] = params.get(key) === '1';
     state.sort = ['newest','oldest','title'].includes(params.get('sort')) ? params.get('sort') : 'newest';
@@ -158,9 +164,89 @@
     $('saved-toggle').setAttribute('aria-pressed',String(state.saved));
     $('saved-count').textContent = saved.size;
   }
-  function renderCategories() {
-    const rows = [{id:'',name:'All directions',name_zh:'全部方向'},...categories];
-    $('category-list').innerHTML = rows.map(c => `<button class="category-button ${state.category===c.id ? 'active':''}" data-category="${escape(c.id)}" title="${escape(c.name_zh)}" aria-pressed="${state.category===c.id}"><span>${escape(c.name)}</span><small>${c.id ? papers.filter(p=>p.category===c.id).length : papers.length}</small></button>`).join('');
+  const directions = [{id:'',name:'All directions',name_zh:'全部方向'},...categories];
+  const totals = new Map(directions.map(c=>[c.id,c.id ? papers.filter(p=>p.category===c.id).length : papers.length]));
+  // Keep the buttons in place so focus and the mobile scroll position survive a filter change.
+  $('category-list').innerHTML = directions.map(c =>
+    `<button class="category-button" data-category="${escape(c.id)}" title="${escape(c.name_zh)}"><span>${escape(c.name)}</span><small></small></button>`).join('');
+  const directionButtons = [...$('category-list').children];
+  function renderCategories(matches) {
+    const counts = new Map([['',matches.length]]);
+    for (const paper of matches) counts.set(paper.category, (counts.get(paper.category)||0)+1);
+    const narrowed = matches.length!==papers.length;
+    $('direction-info').textContent = narrowed ? 'Counts with current filters' : 'Records in each direction';
+    for (const button of directionButtons) {
+      const id=button.dataset.category;
+      const count=counts.get(id)||0;
+      const selected=state.category===id;
+      button.classList.toggle('active',selected);
+      button.setAttribute('aria-pressed',String(selected));
+      button.querySelector('small').textContent=String(count);
+      button.title=`${directions.find(c=>c.id===id).name_zh} · ${count} of ${totals.get(id)}`;
+    }
+  }
+  function showFilters(route) {
+    const chips=[];
+    const chip=(key,label)=>chips.push(`<button data-clear="${key}" aria-label="Remove filter · ${escape(label)}">${escape(label)} <span aria-hidden="true">×</span></button>`);
+    if (state.saved) chip('saved','Reading list ('+saved.size+')');
+    if (route) chip('route',route.name);
+    if (state.q.trim()) chip('q','“'+state.q.trim()+'”');
+    if (state.category) chip('category',categoryNames.get(state.category));
+    for (const key of ['ai','scope','year','status','curation','edition']) {
+      if (state[key]) chip(key,$(key).selectedOptions[0].textContent);
+    }
+    for (const key of ['recent','code','github','related','pdf','materials']) {
+      if (state[key]) chip(key,$(key+'-only').parentElement.textContent.trim());
+    }
+    $('active-filters').innerHTML=chips.join('');
+    $('active-filters').hidden=!chips.length;
+    $('clear-filters').textContent=chips.length ? `View all ${papers.length} / 查看全部` : 'Reset';
+    $('clear-filters').classList.toggle('view-all',!!chips.length);
+    $('clear-filters').classList.toggle('text-button',!chips.length);
+  }
+  function noMatches() {
+    const emptyList=state.saved && !saved.size;
+    const action=state.category ?
+      `<button class="button primary" data-only-direction>View all ${totals.get(state.category)} in ${escape(categoryNames.get(state.category))}</button>` : '';
+    return `<div class="empty-state"><strong>${emptyList ? 'Your reading list is empty.' : 'No records match all the selected filters.'}</strong>
+      <p>${emptyList ? 'Use the star on a paper to save it to this browser.' : 'Remove a filter above or return to the full collection.'}</p>
+      <div class="empty-actions">${action}<button class="button ${action ? 'ghost':'primary'}" data-show-all>View all ${papers.length} / 查看全部</button></div></div>`;
+  }
+  const pageCount = () => Math.max(1,Math.ceil(filtered.length/state.size));
+  function showPage() {
+    const last=pageCount();
+    state.page=Math.max(1,Math.min(state.page,last));
+    const start=(state.page-1)*state.size;
+    const end=Math.min(start+state.size,filtered.length);
+    $('papers').innerHTML = filtered.length ? filtered.slice(start,end).map(card).join('') : noMatches();
+    $('pager-top').hidden=!filtered.length;
+    $('pager-bottom').hidden=last===1;
+    $('page-range').textContent=filtered.length ? `Showing ${start+1}–${end} of ${filtered.length}` : '';
+    $('page-size').value=String(state.size);
+    $('page-number').max=last;
+    $('page-number').value=state.page;
+    $('page-total').textContent='/ '+last;
+    $('page-jump').hidden=last===1;
+    $('back-page').textContent=`Page ${state.page} / ${last} ↑`;
+    for (const button of document.querySelectorAll('[data-page]')) {
+      const action=button.dataset.page;
+      button.disabled=action==='top' ? false : (['first','prev'].includes(action) ? state.page===1 : state.page===last);
+    }
+  }
+  function focusResults() {
+    $('matches').focus({preventScroll:true});
+    $('matches').scrollIntoView({behavior:'instant',block:'start'});
+  }
+  function goToPage(page) {
+    if (!Number.isSafeInteger(page)) return;
+    state.page=page;
+    showPage();
+    syncHash();
+    focusResults();
+  }
+  function applyFilters(changes) {
+    Object.assign(state,changes,{page:1});
+    render();
   }
   function card(p) {
     const shortAuthor = p.authors.length ? p.authors[0] + ((p.authors.length>1 || !p.authors_complete) ? ' et al.' : '') : 'Byline unavailable';
@@ -183,9 +269,9 @@
     $('task-info').textContent = activeTask ? activeTask.description : 'Selected readings from radar methods to AI. A study can appear in several groups.';
     $('task-zh').textContent = activeTask ? activeTask.description_zh : '按研究任务选读，可叠加年份、PDF、GitHub 等条件。';
     const exactId = tokens.length===1 && exactIds.has(tokens[0]) ? tokens[0] : '';
-    filtered = papers.filter(p => (exactId ? p.id.toLowerCase()===exactId : tokens.every(t=>searchIndex.get(p.id).includes(t))) &&
+    const matches = papers.filter(p => (exactId ? p.id.toLowerCase()===exactId : tokens.every(t=>searchIndex.get(p.id).includes(t))) &&
       (!allowed || allowed.has(p.id)) && (!state.materials || p.materials_url) &&
-      (!state.category || p.category===state.category) && (!state.scope || p.scope===state.scope) &&
+      (!state.scope || p.scope===state.scope) &&
       (!state.year || String(p.year)===state.year) && (!state.status || (state.status==='nonabstract' ? p.publication_status!=='abstract' : p.publication_status===state.status)) &&
       (!state.curation || p.record_type===state.curation ||
         (state.curation==='index' && p.index_only) ||
@@ -195,14 +281,13 @@
       (!state.recent || p.added_in===config.edition) && (!state.pdf || p.open_pdf_url) &&
       (!state.code || p.code_url) && (!state.github || isGitHub(p)) && (!state.related || p.related_code_url) &&
       (!state.saved || saved.has(p.id)) && (!route || route.papers.includes(p.id)));
+    filtered = state.category ? matches.filter(p=>p.category===state.category) : matches;
     filtered.sort((a,b) => state.sort==='title' ? a.title.localeCompare(b.title) :
       (state.sort==='oldest' ? a.year-b.year : b.year-a.year) ||
       Number(b.record_type==='annotated')-Number(a.record_type==='annotated') || a.title.localeCompare(b.title));
-    if (route && !state.q) filtered.sort((a,b)=>route.papers.indexOf(a.id)-route.papers.indexOf(b.id));
-    $('papers').innerHTML = filtered.length ? filtered.slice(0,state.limit).map(card).join('') : '<div class="empty-state"><strong>No signals in this slice.</strong><br>Try a broader term, another scope, or Reset.</div>';
+    if (route && state.sort==='newest') filtered.sort((a,b)=>route.papers.indexOf(a.id)-route.papers.indexOf(b.id));
     $('result-count').textContent = `${filtered.length} ${filtered.length===1?'record':'records'} / ${papers.length} in the atlas`;
-    $('load-more').hidden = filtered.length <= state.limit;
-    $('load-more').textContent = `More signals (${Math.min(12,Math.max(0,filtered.length-state.limit))}) ↓`;
+    showPage();
     $('active-route').hidden = !route;
     $('active-route').textContent = route ? `Reading route: ${route.name} / ${route.name_zh} · route order; other filters still apply` : '';
     const resourceMatches = tokens.length && !exactId ? findResources(tokens).length : 0;
@@ -211,7 +296,9 @@
     hint.textContent = resourceMatches ? `See ${resourceMatches} matching ${resourceMatches===1?'resource':'resources'} ↓` : '';
     hint.href='#resources?'+new URLSearchParams({q:state.q.trim()});
     $('export-bib').disabled = $('export-csv').disabled = !filtered.length;
-    renderCategories(); syncControls();
+    renderCategories(matches);
+    syncControls();
+    showFilters(route);
     if (updateHash) syncHash();
   }
   function reset() {
@@ -223,7 +310,7 @@
     if (saved.has(id)) saved.delete(id); else saved.add(id);
     try {localStorage.setItem(storageKey,JSON.stringify([...saved]));}
     catch (_) {notify('Saved for this session. Browser storage is unavailable.');}
-    render(false);
+    render();
   }
   function openPaper(id) {
     const p = byId.get(id); if (!p) return;
@@ -279,15 +366,67 @@
     const open=event.target.closest('[data-open]'); if(open){openPaper(open.dataset.open);return;}
     const save=event.target.closest('[data-save]'); if(save){savePaper(save.dataset.save);return;}
     const copy=event.target.closest('[data-copy]'); if(copy){copyCitation(copy.dataset.copy);return;}
-    const cat=event.target.closest('[data-category]'); if(cat){state.category=cat.dataset.category;state.route='';state.limit=12;render();return;}
-    const route=event.target.closest('[data-route]'); if(route){reset();state.route=route.dataset.route;render();$('collection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
+    const cat=event.target.closest('[data-category]');
+    if (cat) {
+      applyFilters({category:cat.dataset.category});
+      if ($('matches').getBoundingClientRect().top<0) focusResults();
+      return;
+    }
+    const clear=event.target.closest('[data-clear]');
+    if (clear) {
+      const key=clear.dataset.clear;
+      applyFilters({[key]:defaults[key]});
+      focusResults();
+      return;
+    }
+    if (event.target.closest('[data-show-all]')) {reset();focusResults();return;}
+    if (event.target.closest('[data-only-direction]')) {
+      applyFilters({...defaults,category:state.category,sort:state.sort,size:state.size});
+      focusResults();
+      return;
+    }
+    const page=event.target.closest('[data-page]');
+    if (page) {
+      const target=page.dataset.page;
+      if (target==='top') focusResults();
+      else goToPage({first:1,prev:state.page-1,next:state.page+1,last:pageCount()}[target]);
+      return;
+    }
+    const route=event.target.closest('[data-route]');
+    if (route) {
+      applyFilters({...defaults,route:route.dataset.route});
+      $('collection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+    }
   });
-  $('search').addEventListener('input',e=>{state.q=e.target.value;state.limit=12;render();});
-  for(const key of ['ai','scope','year','status','curation','edition','sort']) $(key).addEventListener('change',e=>{state[key]=e.target.value;if (key==='edition' && state.edition) state.recent=false;state.limit=12;render();});
-  for (const key of ['code','github','materials','related','recent','pdf']) $(key+'-only').addEventListener('change',e=>{state[key]=e.target.checked;if (key==='recent' && state.recent) state.edition='';state.limit=12;render();});
-  $('saved-toggle').addEventListener('click',()=>{state.saved=!state.saved;state.limit=12;render();});
+  $('search').addEventListener('input',e=>applyFilters({q:e.target.value}));
+  for (const key of ['ai','scope','year','status','curation','edition','sort']) {
+    $(key).addEventListener('change',e=>{
+      const value=e.target.value;
+      if (key==='edition' && value) state.recent=false;
+      if (key==='sort') state.route='';
+      applyFilters({[key]:value});
+    });
+  }
+  for (const key of ['code','github','materials','related','recent','pdf']) {
+    $(key+'-only').addEventListener('change',e=>{
+      if (key==='recent' && e.target.checked) state.edition='';
+      applyFilters({[key]:e.target.checked});
+    });
+  }
+  $('saved-toggle').addEventListener('click',()=>{
+    applyFilters({saved:!state.saved});
+    if (!$('papers').querySelector('.paper-card')) focusResults();
+  });
   $('clear-filters').addEventListener('click',reset);
-  $('load-more').addEventListener('click',()=>{state.limit+=12;render(false);});
+  $('page-size').addEventListener('change',e=>{
+    const start=(state.page-1)*state.size;
+    state.size=Number(e.target.value);
+    goToPage(Math.floor(start/state.size)+1);
+  });
+  $('page-jump').addEventListener('submit',e=>{
+    e.preventDefault();
+    goToPage($('page-number').valueAsNumber);
+  });
   $('export-csv').addEventListener('click',exportSelection);
   $('export-bib').addEventListener('click',()=>download('% Source-linked seed; verify metadata before manuscript submission.\n\n'+filtered.map(p=>p.bibtex).join('\n'),'tornadolab-filtered.bib','application/x-bibtex;charset=utf-8'));
   $('random-hero').addEventListener('click',()=>{const pool=filtered.length?filtered:papers;openPaper(pool[Math.floor(Math.random()*pool.length)].id);});
@@ -296,15 +435,19 @@
   document.addEventListener('keydown',e=>{if(e.key==='/' && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName) && !$('paper-dialog').open){e.preventDefault();$('search').focus();$('collection').scrollIntoView();}});
   // A filter string is part of the URL fragment, so native anchor scrolling misses #collection.
   function restoreFilters() {
-    readHash();
-    state.limit = 12;
-    render(false);
+    const collection=location.hash==='#collection' || location.hash.startsWith('#collection?');
+    if (!location.hash || collection) {
+      readHash();
+      render(collection);
+    } else if (!$('papers').hasChildNodes()) {
+      render(false);
+    }
     if (location.hash.startsWith('#resources?') || location.hash==='#resources') {
       selectResources(new URLSearchParams(location.hash.slice('#resources?'.length)));
       showResources();
       $('resources').scrollIntoView({behavior:'instant',block:'start'});
-    } else if (location.hash.startsWith('#collection?')) {
-      $('collection').scrollIntoView({behavior:'instant',block:'start'});
+    } else if (collection) {
+      $(state.page>1 ? 'matches' : 'collection').scrollIntoView({behavior:'instant',block:'start'});
     }
   }
   window.addEventListener('hashchange',restoreFilters);

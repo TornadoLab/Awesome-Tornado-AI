@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import csv
+import hashlib
 import io
 import json
 from collections import Counter
@@ -295,6 +296,12 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
     out['data/stats.json']=json.dumps({'records':len(papers),'ai_task_records':len(selected_ids),'ai_tasks':{t['id']:len(t['papers']) for t in tasks},'categories':len(categories),'by_scope':dict(sorted(scopes.items())),'by_category':dict(sorted(counts.items())),'by_record_type':dict(sorted(detail.items())),'by_status':dict(sorted(Counter(p['publication_status'] for p in papers).items())),'doi_links':sum(bool(p['doi']) for p in papers),'arxiv_links':sum(bool(p['arxiv']) for p in papers),'github_links':len(github_links),'github_repositories':len(github_repos),'edition':config['edition'],'new_records':len(latest),'new_code_links':len(updated_code),'code_links':sum(bool(p['code_url']) for p in papers),'open_pdf_links':pdf_count,'pdf_versions':dict(sorted(Counter(p['pdf_version']for p in papers if p.get('pdf_version')).items())),'resources':len(resources['items']),'resources_with_paper':sum('paper_id'in r for r in resources['items']),'materials_links':len(materials),'related_software_links':len(related),'index_only':index_count,'reference_only':reference_count,'snapshot':config['snapshot_date']},indent=2,ensure_ascii=False)+'\n'
     # Keep one canonical SVG; inline it so motion controls work offline and over HTTP.
     page=(root/'templates/index.html').read_text(encoding='utf-8')
+    # Cache keys must also change when the interface or data is fixed within an edition.
+    for name in ('style.css', 'app.js', 'catalog.js', 'motion.js'):
+        path='docs/'+name
+        content=out[path] if path in out else (root/path).read_text(encoding='utf-8')
+        digest=hashlib.sha256((content.rstrip()+'\n').encode('utf-8')).hexdigest()[:12]
+        page=page.replace('{{'+name.upper().replace('.', '_')+'_HASH}}',digest)
     out['docs/index.html']=page.replace('{{LAST_ROUTE}}',f'{len(routes):02d}').replace('{{EDITION}}',config['edition']).replace('{{CURATION_PREFIX}}',config['curation_prefix']).replace('{{STORM_SVG}}',(root/'docs/storm.svg').read_text(encoding='utf-8').strip())
     return {k:v.rstrip()+'\n' for k,v in out.items()}
 

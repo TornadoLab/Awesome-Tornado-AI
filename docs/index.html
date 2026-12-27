@@ -7,7 +7,7 @@
   <meta name="description" content="TornadoLab's living literature atlas: tornado physics, radar detection, intensity, prediction, deep learning and reasoning agents. Searchable, source-linked, open research.">
   <title>Awesome Tornado AI · TornadoLab Research Observatory</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=0.10.0">
+  <link rel="stylesheet" href="style.css?v=0.10.0-cab241695bca">
 </head>
 <body>
 <a class="skip-link" href="#collection">Skip to the paper collection</a>
@@ -285,7 +285,7 @@
     <div aria-live="polite"><p id="task-info"></p><p id="task-zh" lang="zh-CN"></p></div>
   </div>
   <div class="atlas-layout">
-    <aside class="sidebar" aria-label="Research directions"><h3>RESEARCH DIRECTIONS</h3><div id="category-list"></div><div class="scope-legend"><h3>READ THE SCOPE</h3><p><b class="dot direct"></b><strong>Direct</strong><br>Tornado-specific research.</p><p><b class="dot context"></b><strong>Context</strong><br>Severe-storm science &amp; operations.</p><p><b class="dot transfer"></b><strong>Transfer</strong><br>Weather AI; not tornado validation.</p></div></aside>
+    <aside class="sidebar" aria-label="Research directions"><h3>RESEARCH DIRECTIONS</h3><p id="direction-info"></p><div id="category-list"></div><div class="scope-legend"><h3>READ THE SCOPE</h3><p><b class="dot direct"></b><strong>Direct</strong><br>Tornado-specific research.</p><p><b class="dot context"></b><strong>Context</strong><br>Severe-storm science &amp; operations.</p><p><b class="dot transfer"></b><strong>Transfer</strong><br>Weather AI; not tornado validation.</p></div></aside>
     <div class="results-column">
       <div class="filters">
         <label>Scope<select id="scope"><option value="">All scopes</option><option value="direct">Direct tornado research</option><option value="context">Storm / operational context</option><option value="transfer">Transferable weather AI</option></select></label>
@@ -295,11 +295,41 @@
         <label>Added in<select id="edition"><option value="">All updates</option></select></label>
         <label>Order<select id="sort"><option value="newest">Year: newest</option><option value="oldest">Year: oldest</option><option value="title">Title: A–Z</option></select></label>
       </div>
-      <div class="result-summary"><span id="result-count" role="status" aria-live="polite"></span><label class="check"><input type="checkbox" id="recent-only"> New this update</label><label class="check"><input type="checkbox" id="code-only"> With code</label><label class="check"><input type="checkbox" id="github-only"> GitHub only</label><label class="check" title="Models and third-party software linked to a study"><input type="checkbox" id="related-only"> Related software</label><label class="check"><input type="checkbox" id="pdf-only"> Open PDF</label><label class="check"><input type="checkbox" id="materials-only"> With materials</label><button id="clear-filters" class="text-button">Reset</button><button id="export-csv" class="text-button">Export CSV ↓</button><button id="export-bib" class="text-button">Export BibTeX ↓</button></div>
-      <a class="resource-hint" id="resource-hint" href="#resources" hidden></a>
-      <div id="active-route" class="active-route" hidden></div>
+      <div class="result-summary"><label class="check"><input type="checkbox" id="recent-only"> New this update</label><label class="check"><input type="checkbox" id="code-only"> With code</label><label class="check"><input type="checkbox" id="github-only"> GitHub only</label><label class="check" title="Models and third-party software linked to a study"><input type="checkbox" id="related-only"> Related software</label><label class="check"><input type="checkbox" id="pdf-only"> Open PDF</label><label class="check"><input type="checkbox" id="materials-only"> With materials</label></div>
+      <div id="matches" tabindex="-1">
+        <div class="match-bar">
+          <span id="result-count" role="status" aria-live="polite"></span>
+          <button id="clear-filters" class="view-all">Show whole atlas / 查看全部</button>
+          <div class="export-links">
+            <button id="export-csv" class="text-button">Export CSV ↓</button>
+            <button id="export-bib" class="text-button">Export BibTeX ↓</button>
+          </div>
+        </div>
+        <div id="active-filters" aria-label="Applied filters" role="group" hidden></div>
+        <div id="active-route" class="active-route" hidden></div>
+        <a class="resource-hint" id="resource-hint" href="#resources" hidden></a>
+        <nav class="pager" id="pager-top" aria-label="Paper results" hidden>
+          <span id="page-range" role="status"></span>
+          <label class="page-size">Per page
+            <select id="page-size"><option>12</option><option>48</option><option>96</option><option>192</option></select>
+          </label>
+          <form id="page-jump">
+            <button type="button" data-page="first" aria-label="First page" title="First page">«</button>
+            <button type="button" data-page="prev" aria-label="Previous page" title="Previous page">‹</button>
+            <label>Page <input type="number" id="page-number" min="1" inputmode="numeric" required aria-describedby="page-total"></label>
+            <span id="page-total"></span>
+            <button type="submit">Go</button>
+            <button type="button" data-page="next" aria-label="Next page" title="Next page">›</button>
+            <button type="button" data-page="last" aria-label="Last page" title="Last page">»</button>
+          </form>
+        </nav>
+      </div>
       <div id="papers" class="paper-grid"></div>
-      <div class="load-row"><button class="button ghost" id="load-more">More signals ↓</button></div>
+      <nav id="pager-bottom" class="pager" aria-label="Continue browsing papers" hidden>
+        <button data-page="prev">← Previous</button>
+        <button data-page="top" id="back-page" title="Jump to page controls"></button>
+        <button data-page="next">Next →</button>
+      </nav>
       <div class="evidence-note"><span aria-hidden="true">ⓘ</span><p><strong>Read the entry detail.</strong> Annotated papers describe methods, inputs and targets. Bibliographic records provide source metadata and topic indexing while detailed reading is pending. “Citing article” opens a published reference list. Open PDFs may link to a preprint. The GitHub filter covers primary author-linked code. Materials include data, models and presentations. Check Details for related materials and the scope of each code release. Experiments have not been independently reproduced.</p></div>
     </div>
   </div>
@@ -326,8 +356,8 @@
 <dialog id="paper-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span class="eyebrow">PAPER FIELD NOTES</span><button id="close-dialog" class="icon-button" aria-label="Close paper details">×</button></div><div id="dialog-body"></div></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript><div class="no-script">JavaScript is required for filtering. Read the Markdown paper catalog in the repository instead.</div></noscript>
-<script src="catalog.js?v=0.10.0"></script>
-<script src="motion.js"></script>
-<script src="app.js?v=0.10.0"></script>
+<script src="catalog.js?v=0.10.0-d7d319809932"></script>
+<script src="motion.js?v=0.10.0-2c4766b7a53d"></script>
+<script src="app.js?v=0.10.0-1c1700bad8ae"></script>
 </body>
 </html>

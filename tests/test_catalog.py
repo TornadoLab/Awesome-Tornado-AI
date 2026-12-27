@@ -97,6 +97,13 @@ class CatalogTests(unittest.TestCase):
     def test_search_agentcaster(self):self.assertEqual([p['id'] for p in filter_papers(self.data[0],query='AgentCaster')],['agentcaster2025'])
     def test_scope_is_not_tornado_proof(self):
         transfer=filter_papers(self.data[0],scope='transfer');self.assertTrue(transfer);self.assertTrue(all(p['scope']=='transfer' for p in transfer))
+    def test_site_assets_are_addressed_by_content(self):
+        html=(ROOT/'docs/index.html').read_text(encoding='utf-8')
+        for name in ('app.js','motion.js','style.css','catalog.js'):
+            body=(ROOT/'docs'/name).read_text(encoding='utf-8')
+            digest=hashlib.sha256((body.rstrip()+'\n').encode('utf-8')).hexdigest()[:12]
+            self.assertIn(f'{name}?v={self.data[2]["edition"]}-{digest}"',html)
+
     def test_offline_catalog_inlines_versioned_scripts(self):
         html=standalone()
         self.assertNotIn('<script src=',html)

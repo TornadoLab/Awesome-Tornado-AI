@@ -454,9 +454,97 @@ def main() -> None:
             assert page.locator('.paper-meta .year').first.inner_text() == str(min(p['year'] for p in papers))
             record('Chronological ordering reaches the earliest catalog paper')
             page.locator('#clear-filters').click()
-            page.locator('#load-more').click()
-            assert page.locator('.paper-card').count() == min(24, total)
-            record('Progressive loading')
+            page.locator('#sort').select_option('title')
+            page.locator('#page-size').select_option('192')
+            page.locator('#page-number').fill('3')
+            page.locator('#page-number').press('Enter')
+            assert 'page=3' in page.url and 'size=192' in page.url
+            page.reload(wait_until='networkidle')
+            assert page.locator('#page-number').input_value()=='3'
+            assert page.locator('#page-range').inner_text()==f'Showing 385–576 of {total}'
+            page.locator('#pager-top [data-page="last"]').click()
+            last_page=(total+191)//192
+            assert page.locator('#page-number').input_value()==str(last_page)
+            assert page.locator('.paper-card').count()==(total-1)%192+1
+            assert page.locator('#pager-top [data-page="next"]').is_disabled()
+            page.locator('#pager-top [data-page="first"]').click()
+            assert page.locator('#page-number').input_value()=='1'
+            assert page.locator('#pager-top [data-page="prev"]').is_disabled()
+            record('Jump, bookmark, first and last page controls use the filtered length')
+
+            # Read the rendered DOM after each navigation. Compare the entire sequence to
+            # the catalog instead of inferring coverage from the counter or first page.
+            for order in ('title', 'newest', 'oldest'):
+                page.locator('#sort').select_option(order)
+                ids = page.evaluate('''() => {
+                    const records=[];
+                    const next=document.querySelector('#pager-bottom [data-page="next"]');
+                    const last=Number(document.getElementById('page-number').max);
+                    for (let n=1;n<=last;n++) {
+                        if (Number(document.getElementById('page-number').value)!==n || next.disabled!==(n===last)) throw Error('page '+n);
+                        records.push(...Array.from(document.querySelectorAll('.paper-card'),e=>e.dataset.id));
+                        if (n<last) next.click();
+                    }
+                    return records;
+                }''')
+                assert len(ids)==total and set(ids)=={p['id'] for p in papers}
+                if order!='title':
+                    years={p['id']:p['year'] for p in papers}
+                    assert [years[k] for k in ids]==sorted(years.values(),reverse=order=='newest')
+                else:
+                    assert page.evaluate('''ids=>{
+                      const titles=new Map(TORNADO_CATALOG.papers.map(p=>[p.id,p.title]));
+                      return ids.every((id,i)=>!i || titles.get(ids[i-1]).localeCompare(titles.get(id))<=0);
+                    }''',ids)
+            record(f'Each of {total} records appears exactly once across {last_page} pages in all three sort orders')
+            page.locator('#page-size').select_option('48')
+            assert page.locator('#page-number').input_value()==str((last_page-1)*4+1)
+            page.locator('#pdf-only').check()
+            assert page.locator('#page-number').input_value()=='1'
+            assert page.locator('.paper-card').count()==48
+            page.locator('#clear-filters').click()
+            assert page.locator('#page-size').input_value()=='12'
+            record('Changing page size keeps the anchor record and filters restart on page one')
+
+            counts={key:sum(p['category']==key for p in papers) for key in {p['category'] for p in papers}}
+            for key,expected in counts.items():
+                button=page.locator(f'[data-category="{key}"]')
+                assert button.locator('small').inner_text()==str(expected)
+                button.click()
+                assert page.locator('#result-count').inner_text().startswith(f'{expected} ')
+                assert page.locator('.paper-card').count()==min(12,expected)
+                assert page.locator('.category-button[aria-pressed="true"]').count()==1
+            record(f'All {len(counts)} direction buttons and their counts match the canonical catalog')
+            page.locator('#clear-filters').click()
+            page.locator('#ai').select_option('detection')
+            page.locator('#sort').select_option('title')
+            detection=set(next(t['papers'] for t in tasks if t['id']=='detection'))
+            for key in counts:
+                expected=sum(p['id'] in detection and p['category']==key for p in papers)
+                assert page.locator(f'[data-category="{key}"] small').inner_text()==str(expected)
+            page.locator('[data-category="foundations"]').click()
+            assert page.locator('#active-filters [data-clear="ai"]').is_visible()
+            assert page.locator('.empty-state').is_visible()
+            assert page.locator('#pager-top').is_hidden()
+            page.locator('[data-only-direction]').click()
+            assert page.locator('#result-count').inner_text().startswith(f"{counts['foundations']} ")
+            assert page.locator('#sort').input_value()=='title'
+            page.locator('[data-clear="category"]').click()
+            assert page.locator('#result-count').inner_text().startswith(f'{total} ')
+            record('Task intersection shows its real counts, applied filters and one-click direction recovery')
+            page.locator('#search').fill('no-match-fixture-9283492834')
+            page.locator('.topbar a[href="#collection"]').click()
+            page.wait_for_function("!document.querySelector('#search').value")
+            assert page.locator('#result-count').inner_text().startswith(f'{total} ')
+            assert page.locator('#active-filters').is_hidden()
+            assert page.locator('#sort').input_value()=='newest'
+            page.evaluate("location.hash='collection?category=invalid&year=0000&size=999999&page=999999'")
+            page.wait_for_function("document.querySelector('#page-number').value===document.querySelector('#page-number').max")
+            assert page.locator('.paper-card').count()==(total-1)%12+1
+            assert page.locator('#page-size').input_value()=='12'
+            assert 'invalid' not in page.url
+            page.locator('#clear-filters').click()
+            record('Bare atlas link clears earlier filters and stale URLs cannot point past the last record')
             for route in routes:
                 page.locator(f'[data-route="{route["id"]}"]').click()
                 actual = page.locator('.paper-card').evaluate_all('(es)=>es.map(e=>e.dataset.id)')
@@ -524,6 +612,19 @@ def main() -> None:
             mp.screenshot(path=str(args.output/'mobile-viewport.png'))
             mp.locator('#search').evaluate("(e)=>e.scrollIntoView({block:'start',behavior:'instant'})")
             mp.screenshot(path=str(args.output/'mobile-filters.png'))
+            mp.locator('#saved-toggle').click()
+            mp.locator('[data-category="foundations"]').click()
+            assert mp.locator('#active-filters [data-clear="saved"]').is_visible()
+            assert mp.locator('[data-category="foundations"] small').inner_text()=='0'
+            assert 'reading list is empty' in mp.locator('.empty-state').inner_text()
+            assert mp.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            mp.locator('[data-show-all]').click()
+            assert mp.locator('#result-count').inner_text().startswith(f'{total} ')
+            mp.locator('#pager-top [data-page="next"]').click()
+            assert mp.locator('#page-number').input_value()=='2'
+            assert mp.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            mp.locator('#clear-filters').click()
+            record('Mobile empty reading list can be identified, cleared and paged without overflow')
             mp.locator('#ai').select_option('detection')
             assert mp.evaluate('document.documentElement.scrollWidth <= innerWidth')
             mp.locator('#search').fill('TorNet')

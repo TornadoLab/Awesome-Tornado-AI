@@ -483,7 +483,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
   font:var(--text-sm) var(--mono);
   margin-top:2px
 }
-.category-button:hover,.category-button.active {
+.category-button:hover:not(.active) {
+  background:var(--panel2);
+  color:var(--ink)
+}
+.category-button.active {
+  box-shadow:inset 3px 0 var(--lime);
   background:#1b342b;
   color:var(--lime)
 }
@@ -638,6 +643,119 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
 }
 .text-button:hover {
   text-decoration:underline
+}
+#direction-info {
+  font-size:var(--text-sm);
+  margin:-8px 0 12px;
+  color:var(--muted)
+}
+#saved-toggle[aria-pressed=true] {
+  border-color:var(--lime);
+  background:#1b342b;
+  color:var(--lime)
+}
+#matches {outline:none}
+.match-bar,.export-links,#active-filters,.empty-actions,.pager,#page-jump {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px 14px
+}
+.match-bar {
+  padding:10px 0;
+  border-top:1px solid var(--line);
+  font:var(--text-base)/1.45 var(--mono)
+}
+.export-links {margin-left:auto}
+.view-all,#active-filters button,.pager button,.pager select,.pager input {
+  min-height:42px;
+  border-radius:4px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  color:var(--ink);
+  padding:6px 11px;
+  font:var(--text-base)/1.4 var(--sans)
+}
+.view-all {
+  background:#1b342b;
+  color:var(--lime);
+  border-color:#53835d;
+  font-weight:600
+}
+#active-filters {gap:8px;padding:0 0 14px}
+#active-filters button {
+  display:flex;
+  align-items:center;
+  text-align:left;
+  gap:9px;
+  max-width:100%;
+  overflow-wrap:anywhere;
+  color:var(--mint)
+}
+#active-filters span {font-size:var(--text-lg);line-height:1}
+.view-all:hover,#active-filters button:hover,.pager button:enabled:hover {
+  border-color:var(--mint);
+  background:#173736
+}
+.pager {
+  font:var(--text-sm)/1.45 var(--mono);
+  color:var(--muted);
+  border-top:1px solid var(--line);
+  padding:14px 0 18px;
+  gap:12px 18px
+}
+#page-range {margin-right:auto;color:var(--ink)}
+#page-jump {gap:6px}
+.pager label {display:flex;align-items:center;gap:8px}
+.pager input {
+  width:4.3em;
+  padding:6px 4px;
+  text-align:center;
+  appearance:textfield
+}
+.pager input::-webkit-inner-spin-button {appearance:none}
+.pager [data-page] {min-width:42px}
+#page-jump [data-page] {font-size:var(--text-xl);padding:4px}
+#page-jump label {margin-left:5px}
+#page-total {white-space:nowrap;margin-right:4px}
+#pager-bottom {
+  border:0;
+  padding:22px 0;
+  justify-content:center
+}
+#back-page {color:var(--mint);background:none;border-color:transparent}
+#papers .empty-state {
+  padding:32px 18px;
+  margin-bottom:25px;
+  border:1px solid var(--line);
+  background:var(--panel);
+  border-radius:5px
+}
+.empty-state strong {color:var(--ink);font-size:var(--text-lg)}
+.empty-state p {margin:5px 0 20px;font-size:var(--text-base)}
+.empty-actions {justify-content:center}
+.empty-actions .button {white-space:normal}
+@media(max-width:760px) {
+  #direction-info {margin:0 0 8px}
+  #matches .export-links {margin:0;gap:14px}
+  .match-bar {gap:6px 12px}
+  #pager-top {gap:10px;justify-content:space-between}
+  #page-jump {width:100%;justify-content:space-between;gap:3px}
+  #page-jump label {gap:5px;margin-left:0}
+  #page-jump input {width:3.3em}
+  #page-jump button {padding:4px 7px}
+  #page-jump [data-page] {min-width:36px}
+  #page-total {margin:0}
+  #pager-bottom {justify-content:space-between;gap:5px}
+  #pager-bottom button {padding:6px}
+  #pager-bottom #back-page {padding:3px;font-size:var(--text-sm)}
+}
+@media(max-width:420px) {
+  #page-jump [data-page=first],#page-jump [data-page=last] {display:none}
+  #page-jump [data-page] {min-width:42px}
+}
+@media(max-width:355px) {
+  #back-page {order:-1;flex-basis:100%}
 }
 .paper-grid {
   display:grid;
@@ -1273,7 +1391,7 @@ dialog::backdrop {
     flex-basis:100%;
     margin:0
   }
-  .result-summary .text-button:last-child {
+  #resources .result-summary .text-button:last-child {
     margin-left:auto
   }
   .load-row {
