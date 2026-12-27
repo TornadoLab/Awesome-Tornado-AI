@@ -277,6 +277,27 @@ def main() -> None:
             page.locator('#close-dialog').click()
             page.locator('#clear-filters').click()
             record('Index-only sources are disclosed in the dialog')
+            for value,keep in [('index',lambda p:p.get('index_only')),
+                               ('source',lambda p:not (p.get('index_only') or p.get('reference_only'))),
+                               ('reference',lambda p:p.get('reference_only'))]:
+                page.locator('#curation').select_option(value)
+                expected_count = sum(bool(keep(p)) for p in papers)
+                assert page.locator('#result-count').inner_text().startswith(f'{expected_count} ')
+                assert 'curation='+value in page.url
+            page.reload(wait_until='networkidle')
+            assert page.locator('#curation').input_value() == 'reference'
+            assert page.locator('#result-count').inner_text().startswith(f'{expected_count} ')
+            record('Index and secondary source filters can be shared or excluded')
+            secondary = next(p for p in papers if p.get('reference_only'))
+            page.locator('#search').fill(secondary['id'])
+            page.wait_for_selector(f'.paper-card[data-id="{secondary["id"]}"]')
+            assert page.locator('.paper-links a').filter(has_text='Citing article').get_attribute('href') == secondary['url']
+            page.locator('#papers [data-open]').first.click()
+            assert page.locator('.dialog-links a.primary').filter(has_text='Citing article').get_attribute('href') == secondary['url']
+            assert 'Secondary citation' in page.locator('.bib-box').text_content()
+            page.locator('#close-dialog').click()
+            page.locator('#clear-filters').click()
+            record('Secondary references are identified on cards, in details and in exported citations')
             for term,expected in [('10.2307/1005202','perkins1786'),('2611.31435','zhu2026tornado4d'),('crumeike/TORAL','tornadonet2026')]:
                 page.locator('#search').fill(term)
                 page.wait_for_selector(f'.paper-card[data-id="{expected}"]')

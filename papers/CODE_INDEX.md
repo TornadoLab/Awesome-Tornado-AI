@@ -1,6 +1,6 @@
 # Paper and code links / 论文与代码
 
-[New paper and code links (CSV) · 15](NEW_CODE_LINKS.csv) · [Browse all 115 papers with code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1). 100 links point to 93 distinct GitHub repositories. Some papers share a repository and link to separate directories. See the [link checks](../data/curation/2026-12-27-r3-search.json) for sources and release scope. A release can cover data access, analysis, inference or training. Code execution and reported results have not been independently verified.
+[Browse all 115 papers with code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1). 100 links point to 93 distinct GitHub repositories. Some papers share a repository and link to separate directories. See the [link checks](../data/curation/2026-12-27-r4-search.json) for sources and release scope. A release can cover data access, analysis, inference or training. Code execution and reported results have not been independently verified.
 
 | Year | Paper / primary source | Code | Release scope and evidence |
 |---|---|---|---|

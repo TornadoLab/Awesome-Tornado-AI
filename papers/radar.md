@@ -1,6 +1,6 @@
 # Radar signatures & tracking
 
-雷达特征、识别与追踪 · 732 records · snapshot 2026-12-27
+雷达特征、识别与追踪 · 778 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -391,9 +391,9 @@ Traces rapid changes to the near-storm environment alongside mesocyclone and vor
 - **Method / input:** Mesoscale environment and radar diagnosis / Automatic stations, ERA5 and Linyi S-band CINRAD/SA.
 - **Target & horizon:** Short-term warning signatures on 15 April 2023.
 - **Reading caution:** The case illustrates a warning process. It does not estimate long-term warning performance.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://gzqx.ijournals.cn/gzqx/article/abstract/250612188) · [Evidence](https://gzqx.ijournals.cn/gzqx/article/pdf/250612188)
+[Primary source](https://gzqx.ijournals.cn/gzqx/article/abstract/250612188) · [Open PDF](https://gzqx.ijournals.cn/gzqx/article/pdf/250612188)
 
 Code availability: not verified in this snapshot.
 
@@ -431,9 +431,9 @@ Combines event and environmental analysis with multi-band radar observations of 
 - **Method / input:** Multi-band radar case study / Environmental analyses, damage survey and multi-band radar observations.
 - **Target & horizon:** Analysis of the 19 September 2023 Funing tornado.
 - **Reading caution:** This is Part I of a case-study series; publication year differs from event year. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2025.066)
+[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2025.066) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=03dab44a-5cb4-4234-880e-97e306dc3bcf)
 
 Code availability: not verified in this snapshot.
 
@@ -451,9 +451,9 @@ Part II of the Funing study examines signatures at different radar wavelengths a
 - **Method / input:** Multiband weather radar comparison / Radar observations of the 2023 Funing EF3 tornado.
 - **Target & horizon:** Monitoring and warning cues during a single event.
 - **Reading caution:** Read with Part I for the storm setting. The cases in these two papers overlap.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2025.067)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2025.067) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=a2dba96c-08ce-47cf-bead-3ad2cc312a47)
 
 Code availability: not verified in this snapshot.
 
@@ -697,6 +697,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-8b8f6be9e997"></a>
+**2024 · 2021年7月2日内蒙古兴安盟龙卷环流背景和雷达特征分析**
+
+祁蕾; 蔡康龙; 植江玲; 孙荣宇; 高红霞; 徐蔚军 · *气象科技进展 · vol. 14 · no. 5 · pp. 53–59* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2024/202405/zt/202412/t20241215_165453.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2024.05.008) · [Open PDF](https://cmalibrary.cn/amst/2024/202405/zt/202412/P020241215618004148493.pdf) · [Evidence](https://cmalibrary.cn/amst/2024/202405/)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-a63a11465d00"></a>
 ### 2024 · 2022年6月19日广东佛山龙卷的双极化相控阵雷达特征
 
@@ -709,9 +720,9 @@ Documents the evolution of radar features observed with dual-polarization phased
 - **Method / input:** Dual-polarization phased-array radar case analysis / Radar observations of the 19 June 2022 Foshan tornado.
 - **Target & horizon:** Fine-scale radar signatures during a single event.
 - **Reading caution:** The case-specific scan geometry matters when transferring signatures to another radar.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2024.028) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2024.028)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2024.028) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2024.028) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=edfcc901-9368-40cc-822f-806c2bc3f929)
 
 Code availability: not verified in this snapshot.
 
@@ -838,12 +849,34 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-ed98122a1775"></a>
+**2024 · 一次超级单体引发的秋季特大冰雹和龙卷雷达探测分析**
+
+龚佃利; 朱君鉴; 林曲凤; 郭建 · *气象 · vol. 50 · no. 5 · pp. 561–576 · CNKI QXXX202405004* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202405004.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-ee11d7476bd8"></a>
+**2024 · 广东龙卷时空分布及其母体风暴雷达观测特征**
+
+黄先香; 炎利军; 白兰强; 植江玲; 张晶晶; 李兆明 · *气象 · vol. 50 · no. 7 · pp. 804–817 · CNKI QXXX202407003* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202407003.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-abd118186221"></a>
 **2024 · 相控阵天气雷达监测预警龙卷风的过程剖析**
 
 吕雪芹; 霍亚; 曾瑛 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2024.004)
+[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2024.004) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=1c6721a3-0da3-4923-bcfc-76ba03802872)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -854,7 +887,7 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 王福侠; 俞小鼎; 薛学武; 裴宇杰; 杨吕玉慈; 王宗敏; 郭志强; 朱刚; 王玉虹 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2023.058)
+[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2023.058) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=f9461cfc-7e92-4caf-88e1-361bc91dc952)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -1055,9 +1088,60 @@ Combines mesocyclone recognition with clustered storm-cell features in radar cas
 - **Method / input:** Mesocyclone identification and DBSCAN storm clustering / Single- and dual-polarization radar variables.
 - **Target & horizon:** Radar identification in selected tornado cases.
 - **Reading caution:** Limited case studies and a venue label do not establish an independently benchmarked detector. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://www.hanspub.org/journal/PaperInformation?paperID=67657) · [DOI](https://doi.org/10.12677/ORF.2023.133202)
+[Primary source](https://www.hanspub.org/journal/PaperInformation?paperID=67657) · [DOI](https://doi.org/10.12677/ORF.2023.133202) · [Open PDF](https://pdf.hanspub.org/orf20230300000_68609614.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-8f57d4de6c3e"></a>
+### 2023 · 基于X波段双偏振相控阵雷达的超级单体风暴观测分析
+
+张羽; 陈炳洪; 曾琳; 沈晓钿; 傅佩玲; 刘显通 · *热带气象学报 · vol. 39 · no. 2 · pp. 218–229 · CNKI RDQX202302007* · **journal** · `context` · `annotated`
+
+Higher sampling frequency helps track rapidly changing polarimetric signatures. Attenuation also changes the appearance of the storm behind its core.
+
+研究对照 X 波段相控阵雷达和 S 波段雷达，展示快速扫描如何捕捉超级单体结构变化，也说明衰减怎样影响风暴核心后侧的回波。
+
+- **Method / input:** Dual-polarization radar comparison / X-band phased-array and S-band radar observations.
+- **Target & horizon:** Mature supercell structure in South China.
+- **Reading caution:** Background study of a supercell. Polarimetric structure alone does not establish a tornado.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2023.021) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2023.021) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=6d0aa45e-0db8-4dec-9a70-03785871b8f8) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-RDQX202302007.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-c03c89656524"></a>
+**2023 · 基于双偏振雷达资料的一次强降水超级单体风暴特征分析**
+
+李芳; 刁秀广; 夏凡; 赵京峰 · *热带气象学报 · vol. 39 · no. 6 · pp. 838–847* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/6/838) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2023.072) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=d7c2ec5a-09e5-4a06-a3fd-966f7ad11f3d)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-fb4dcd3e86b5"></a>
+### 2023 · 基于相控阵雷达的龙卷风智能识别特征
+
+吕雪芹; 曾瑛; 霍亚; 吴崧伟 · *广东气象 · vol. 45 · no. 3 · pp. 116–120 · CNKI GDCX202303027* · **journal** · `direct` · `annotated`
+
+Uses rapid phased-array scans to reconstruct the three-dimensional wind field and track signatures of lofted debris.
+
+研究使用广东一次龙卷过程中相控阵雷达的高频观测，反演三维风场，跟踪龙卷碎片特征的变化。
+
+- **Method / input:** Automated wind retrieval and debris analysis / X-band dual-polarization phased-array reflectivity, velocity and polarimetric fields.
+- **Target & horizon:** Tornado evolution in one Guangdong storm.
+- **Reading caution:** The abstract names recognition software but does not specify a learned model.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GDCX202303027.htm) · [Evidence](https://castjournals.cast.org.cn/joweb/kxjsygc/CN/1333087644885561656)
 
 Code availability: not verified in this snapshot.
 
@@ -1266,12 +1350,43 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-90c50cd80e11"></a>
+**2022 · 冷涡背景下一次微型超级单体龙卷的雷达特征和物理过程探究**
+
+袁潮; 李得勤; 杨磊; 张乐坚; 杨文艳 · *气象学报 · vol. 80 · no. 6 · pp. 878–895 · CNKI QXXB202206003* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb2022.063) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB202206003.htm) · [Evidence](https://pubs.cstam.org.cn/qxxb/article/Y2022/I6/878) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-825110033fa6"></a>
+### 2022 · 双偏振天气雷达精细化探测技术对2021年两个龙卷风暴识别能力的影响分析
+
+肖艳姣; 王珏; 王志斌; 冷亮 · *暴雨灾害 · vol. 41 · no. 2 · pp. 130–141* · **journal** · `direct` · `annotated`
+
+Finer scans captured more vortex signatures and placed mesocyclone centers closer to the damage tracks. Velocity outliers could also create spurious detections.
+
+两个个例中，精细扫描识别出更多龙卷涡旋特征，中气旋中心也更贴近灾损路径。径向速度异常值同时增加了误识别风险。
+
+- **Method / input:** Paired radar resolution comparison / Dual-polarization reflectivity and radial velocity in two 2021 events.
+- **Target & horizon:** Tornadic vortex signature (TVS) detection at observation time.
+- **Reading caution:** Two cases cannot establish the false alarm rate of an operational detector.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://html.rhhz.net/BYZH/html/2810.htm) · [DOI](https://doi.org/10.3969/j.issn.1004-9045.2022.02.003) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://castjournals.cast.org.cn/joweb/kxjsygc/CN/1333087644885561656)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-f8beac28f420"></a>
 **2022 · 基于雷达观测的2021年6月珠江口一次水龙卷过程分析**
 
 梅雨菲; 陈生; 刘陈帅; 雷振亮 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2022/6/825) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2022.072)
+[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2022/6/825) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2022.072) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=33498a63-168b-43e6-90fa-1ec864e99bd7)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -1282,9 +1397,20 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 赵海军 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2022.031)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2022.031) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=aac05eac-1141-442f-bcf5-fe616b68cba3)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cc472404ceb9"></a>
+**2022 · 江苏台风龙卷环境条件与雷达关键特征分析**
+
+慕瑞琪; 徐芬; 孙康远; 李峰; 王易 · *气象 · vol. 48 · no. 2 · pp. 190–202 · CNKI QXXX202202005* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202202005.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -1310,14 +1436,45 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-318c33bf65d5"></a>
+**2021 · 2017年内蒙古赤峰“8·11”龙卷环境场及雷达特征分析**
+
+晋亮亮; 葛海燕 · *沙漠与绿洲气象 · vol. 15 · no. 1 · pp. 62–68 · CNKI XJQX202101008* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://smylzqx.alljournals.cn/smylz/article/abstract/20200107004) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-XJQX202101008.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm)
+
+The DOI printed by the journal did not resolve in the registration check. Use the article page.
+
+---
+
 <a id="ref-ab4b25370095"></a>
 **2021 · 2020年7月22日安徽梅雨期龙卷的双偏振雷达观测分析**
 
 杨祖祥; 赵森; 李萌萌; 何志新; 周昆 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.077) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.077)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.077) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.077) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=c6fe3ed8-d3a0-4492-8dad-8712b343e21a)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-847a2f4040aa"></a>
+### 2021 · 2020年8月9日黑龙江绥化龙卷灾情调查与天气雷达识别
+
+蔡康龙; 黄先香; 戴春容; 李兆明; 张晶晶; 植江玲 · *热带气象学报 · vol. 37 · no. 5/6 · pp. 792–800* · **journal** · `direct` · `annotated`
+
+The surveyed EF2 track followed the radar mesocyclone. Peak damage coincided with the most pronounced hook and strongest rotation.
+
+绥化这次 EF2 级龙卷的地面灾损路径与雷达中气旋路径吻合。灾损最严重时，钩状回波最明显，中气旋旋转也最强。
+
+- **Method / input:** Damage survey and radar track comparison / Ground damage indicators and C-band radar.
+- **Target & horizon:** Suihua tornado track and intensity on 9 August 2020.
+- **Reading caution:** Radar rotation values refer to the parent circulation at the sampled height.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.073) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.073) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=11c49c03-024c-4023-a755-cefbfb9cd26a) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1550,14 +1707,91 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-fcae90921f47"></a>
+**2021 · 一次长生命史超级单体风暴的雷达观测特征**
+
+陈瑞敏; 赵孝伟; 于海磊; 王丛梅 · *暴雨灾害 · vol. 40 · no. 4 · pp. 419–429* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/BYZH/html/2762.htm) · [DOI](https://doi.org/10.3969/j.issn.1004-9045.2021.04.010) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-779170cdc844"></a>
+**2021 · 二次长寿命超级单体风暴参数与Z_(DR)柱演变特征分析**
+
+Also indexed as *二次长寿命超级单体风暴参数与ZDR柱演变特征分析*
+
+刁秀广; 杨传凤; 张骞; 吕庆利 · *高原气象 · vol. 40 · no. 3 · pp. 580–589 · CNKI GYQX202103011* · `journal` · `context` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GYQX202103011.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-e3684f8ebc02"></a>
 **2021 · 华南一次非中气旋海面龙卷的大气条件和雷达特征分析**
 
 郭泽勇; 张弘豪; 胡胜; 张晶晶; 刘显通; 陈玉宝; 李昭春 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.052)
+[Primary source](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.052) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=6197ccf9-fe40-4052-be6b-febbce1057ea)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4e41cb887cff"></a>
+**2021 · 江苏北部龙卷雷达组网探测策略**
+
+刘俊; 周红根; 刘新安; 史朝; 费启瓅 · *气象科技 · vol. 49 · no. 2 · pp. 157–165 · CNKI QXKJ202102002* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKJ202102002.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-9c2f22be2fef"></a>
+**2021 · 海南屯昌儋州台风雨带龙卷双偏振雷达探测分析**
+
+李昭春; 朱君鉴; 张持岸; 孙剑; 王瑶 · *气象 · vol. 47 · no. 9 · pp. 1086–1098 · CNKI QXXX202109005* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202109005.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-1f8927d2e3f1"></a>
+**2021 · 苏北2020年6月12日高邮龙卷的形成机理和回波演变分析**
+
+王琛; 魏鸣 · *热带气象学报 · vol. 37 · no. 5/6 · pp. 812–823* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.075) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.075) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=c3cfe8e9-22ec-4f44-b488-a743c16fc18b) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.075) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-4a4fb1929bae"></a>
+### 2021 · 龙卷风探测雷达研制及业务化应用研究
+
+何建新; 张福贵; 周红根; 李峰; 张建云 · *气象科技进展 · vol. 11 · no. 4 · p. 54* · **journal** · `direct` · `annotated`
+
+Describes coordinated scanning and a tornado monitoring system that includes a deep-learning recognition component.
+
+这份项目介绍说明多部雷达如何协同调整扫描策略，并提到系统中用于识别龙卷特征的深度学习算法。
+
+- **Method / input:** Radar network and hardware overview / C- and X-band phased arrays and mobile dual-polarization radar.
+- **Target & horizon:** Rapid multi-radar sampling and tornado monitoring.
+- **Reading caution:** One-page project overview. The article does not provide a reproducible model benchmark.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2021/202104/ts/202110/t20211017_160473.htm) · [Open PDF](https://cmalibrary.cn/amst/2021/202104/ts/202110/P020211017586606766871.pdf) · [Evidence](https://cmalibrary.cn/amst/2021/202104/)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1796,6 +2030,28 @@ Examines how rapid polarimetric scans resolve a miniature supercell and its torn
 [DOI](https://doi.org/10.11898/1001-7313.20200606) · [Evidence](https://doaj.org/article/93cb28ae77434ac48f335431e82e1c5f) · [Evidence](https://openalex.org/W3101714472)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-15763e237d44"></a>
+**2020 · 辽宁营口2019-08-16龙卷过程双偏振雷达特征分析**
+
+陈海涛; 张晶; 姚文; 何晓东; 赵月 · *陕西气象 · no. 6 · pp. 9–14 · CNKI SXQI202006002* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-SXQI202006002.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-8c9b9ed057e4"></a>
+**2020 · 近20年美国龙卷探测研究进展——对我国龙卷风研究的启示**
+
+李峰; 李柏; 唐晓文; 张林; 李瑞义 · *气象 · vol. 46 · no. 2 · pp. 245–256 · CNKI QXXX202002010* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202002010.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2091,7 +2347,7 @@ Code availability: not verified in this snapshot.
 <a id="li2019ewiniar"></a>
 ### 2019 · 台风“艾云尼”（2018）外围两次近距离龙卷的环境条件和雷达特征
 
-李彩玲; 吴乃庚; 王硕甫; 蔡康龙; 李兆明 · *热带气象学报 / Journal of Tropical Meteorology* · **journal** · `direct` · `annotated`
+李彩玲; 吴乃庚; 王硕甫; 蔡康龙; 李兆明 · *热带气象学报 / Journal of Tropical Meteorology · vol. 35 · no. 4 · pp. 446–457 · CNKI RDQX201904002* · **journal** · `direct` · `annotated`
 
 Compares two tornadoes near Typhoon Ewiniar using radar networks and environmental observations, including limitations in debris-signature detection.
 
@@ -2100,18 +2356,29 @@ Compares two tornadoes near Typhoon Ewiniar using radar networks and environment
 - **Method / input:** Multi-radar observational case analysis / X- and S-band dual-polarization radar, wind profilers and surface stations.
 - **Target & horizon:** Typhoon-associated tornado environments and radar signatures.
 - **Reading caution:** Individual case precursor times are not general warning lead-time estimates. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2019.041)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2019.041) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-RDQX201904002.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/2019/4)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-f94b1795ada8"></a>
+**2019 · 江苏阜宁龙卷超级单体风暴的雷达资料分析**
+
+张玉洁; 苑文华; 徐百言 · *干旱气象 · vol. 37 · no. 3 · pp. 409–418 · CNKI GSQX201903008* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GSQX201903008.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
 <a id="ref-a6f456cabd0a"></a>
 ### 2019 · 登陆台风“摩羯”(1814)在山东引发龙卷的灾情调查与天气雷达识别
 
-朱君鉴; 蔡康龙; 龚佃利; 刘永; 王硕甫; 金伟福 · *海洋气象学报 · vol. 39 · no. 4 · pp. 21–34* · **journal** · `direct` · `annotated`
+朱君鉴; 蔡康龙; 龚佃利; 刘永; 王硕甫; 金伟福 · *海洋气象学报 · vol. 39 · no. 4 · pp. 21–34 · CNKI SDQX201904003* · **journal** · `direct` · `annotated`
 
 Pairs field ratings from six paths with radar output. Reprocessing the cases with adjusted parameters tests when mesocyclone and vortex signatures first appear.
 
@@ -2120,11 +2387,33 @@ Pairs field ratings from six paths with radar output. Reprocessing the cases wit
 - **Method / input:** Field survey and radar algorithm comparison / UAV images, six damage paths and radar products.
 - **Target & horizon:** Damage rating and detection sensitivity in Shandong.
 - **Reading caution:** The adapted parameters were examined on a small set of surveyed events.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.19513/j.cnki.issn2096-3599.2019.04.003) · [Evidence](https://openalex.org/W3000099683)
+[DOI](https://doi.org/10.19513/j.cnki.issn2096-3599.2019.04.003) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-SDQX201904003.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://openalex.org/W3000099683)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-20fe38893856"></a>
+**2019 · 龙卷形成原理与天气雷达探测**
+
+张培昌; 朱君鉴; 魏鸣 · *气象出版社* · `book` · `direct` · `bibliographic`
+
+[Primary source](https://www.qxcbs.com/article/23/332.html) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Monograph covering tornado formation, weather radar and operational identification methods.
+
+---
+
+<a id="ref-2d8f6d8aa0f8"></a>
+**2018 · 1522号台风外围强龙卷CINRAD/SA气象产品特征研究**
+
+张建云; 张持岸; 葛元; 朱君鉴 · *成都信息工程大学学报 · vol. 33 · no. 5 · pp. 490–497 · CNKI CDQX201805002* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-CDQX201805002.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2133,7 +2422,7 @@ Code availability: not verified in this snapshot.
 
 王炳赟; 魏鸣; 范广洲; 杜爱军 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.004) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2018.04.004)
+[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.004) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2018.04.004) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=f614b381-23e4-4943-9c7c-2d938a1c58f1)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -2144,9 +2433,20 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 王炳赟; 魏鸣; 范广洲; 杜爱军 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.005) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2018.04.005)
+[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.005) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2018.04.005) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=56758780-fb86-4570-a267-a82205e8b9f0)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-30f8447fd831"></a>
+**2018 · 2016年夏季如东一次EF2级龙卷多普勒天气雷达特征分析**
+
+林应; 王啸华; 顾沛澍; 张树民; 赵海军 · *气象科学 · vol. 38 · no. 3 · pp. 392–398 · CNKI QXKX201803013* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKX201803013.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2208,11 +2508,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-aeae6210a822"></a>
 **2018 · Characteristics of X-Band Dual-Polarization Doppler Radar Products during Strong Tornado around Typhoon Mujigae in Foshan**
 
-Jianyun Zhang; Chian Zhang; Ge Yuan; Zhu Jun-jian et al. (author metadata incomplete) · *J-GLOBAL · vol. 46 · no. 1 · pp. 163–169* · `journal` · `direct` · `bibliographic`
+Also indexed as *1522号台风外围佛山强龙卷X波段双偏振多普勒雷达反射率因子特征*
 
-[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201802216810446182) · [Evidence](https://openalex.org/W3160451665)
+张建云; 张持岸; 葛元; 朱君鉴 · *气象科技 · vol. 46 · no. 1 · pp. 163–169 · CNKI QXKJ201801021* · `journal` · `direct` · `bibliographic`
 
-Bibliographic metadata only. No independent assessment of methods or results.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKJ201801021.htm) · [Evidence](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201802216810446182) · [Evidence](https://html.rhhz.net/BYZH/html/2775.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.077) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33) · [Evidence](https://openalex.org/W3160451665)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -2439,11 +2741,22 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-53cd6cc93903"></a>
 **2018 · “6·23”江苏阜宁EF4级龙卷超级单体风暴中尺度结构研究**
 
-周海光 · *地球物理学报* · `journal` · `direct` · `bibliographic`
+周海光 · *地球物理学报 · no. 9 · CNKI DQWX201809012* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://html.rhhz.net/dqwlxb/2018-9-3617.htm) · [DOI](https://doi.org/10.6038/cjg2018l0166)
+[Primary source](https://html.rhhz.net/dqwlxb/2018-9-3617.htm) · [DOI](https://doi.org/10.6038/cjg2018l0166) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-DQWX201809012.htm)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d1acf82fbd5d"></a>
+**2018 · 一次华南超级单体风暴的S波段偏振雷达观测分析**
+
+王洪; 吴乃庚; 万齐林; 詹棠 · *气象学报 · vol. 76 · no. 1 · pp. 92–103 · CNKI QXXB201801007* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb2017.078) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB201801007.htm) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2017.078) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2466,6 +2779,28 @@ publisher metadata. Study design, results and code execution remain unverified.
 [Primary source](https://html.rhhz.net/yyqxxb/html/20180107.htm) · [DOI](https://doi.org/10.11898/1001-7313.20180107)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-862d33d0b53e"></a>
+**2018 · 江苏龙卷观测预警试验基地雷达网设计**
+
+周红根; 李昭春; 孙强; 朱毅; 刘俊; 高振翔 · *成都信息工程大学学报 · vol. 33 · no. 6 · pp. 606–611 · CNKI CDQX201806002* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-CDQX201806002.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-1cd0e801ba95"></a>
+**2018 · 龙卷的雷达探测研究进展**
+
+何建新; 曾强宇; 王皓; 史朝 · *成都信息工程大学学报 · vol. 33 · no. 5 · pp. 477–489 · CNKI CDQX201805001* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-CDQX201805001.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3279,6 +3614,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-2bcbbd2e7432"></a>
+**2016 · 一次雷暴单体相互作用与中气旋的演变过程分析**
+
+陶岚; 戴建华; 孙敏 · *气象 · vol. 42 · no. 1 · pp. 14–25 · CNKI QXXX201601002* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2016.01.002) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201601002.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-0e07f381d680"></a>
 **2015 · An Examination of the Polarimetric Structure of Tornadoes using a Rapid-scan, Mobile, Doppler Radar**
 
@@ -3553,7 +3899,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-f4cb5175c426"></a>
 ### 2015 · 一次龙卷生成中风暴单体合并和涡旋特征的雷达观测研究
 
-朱江山; 刘娟; 边智; 符长静 · *气象 · vol. 41 · no. 2 · pp. 182–191* · **journal** · `direct` · `annotated`
+朱江山; 刘娟; 边智; 符长静 · *气象 · vol. 41 · no. 2 · pp. 182–191 · CNKI QXXX201502006* · **journal** · `direct` · `annotated`
 
 Reconstructs a storm-cell merger and the evolution of vortex signatures during an Anhui tornado. The analysis concerns one observed event.
 
@@ -3562,11 +3908,33 @@ Reconstructs a storm-cell merger and the evolution of vortex signatures during a
 - **Method / input:** Doppler radar case reconstruction / Storm-cell tracks and velocity structure.
 - **Target & horizon:** Cell interaction around tornadogenesis in Anhui.
 - **Reading caution:** English index title: Analysis of Cell Merger and Vortex Signature During Generation of Tornado in Anhui Based on Doppler Radar Observation.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.7519/j.issn.1000-0526.2015.02.006) · [Evidence](https://openalex.org/W2558966112)
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2015.02.006) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201502006.htm) · [Evidence](https://openalex.org/W2558966112)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-44fcedb3f3d8"></a>
+**2015 · 台风龙卷的环境背景和雷达回波结构分析**
+
+郑媛媛; 张备; 王啸华; 孙康远; 慕瑞琪; 夏文梅 · *气象 · vol. 41 · no. 8 · pp. 942–952 · CNKI QXXX201508003* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2015.08.003) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201508003.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2775.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20180107.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-9084b42f0fcf"></a>
+**2015 · 广东一次超级单体龙卷的多普勒天气雷达特征分析**
+
+陈爱军; 冯喆; 胡胜 · *科学技术与工程 · vol. 15 · no. 23 · pp. 1–8, 27 · CNKI KXJS201523002* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-KXJS201523002.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://castjournals.cast.org.cn/joweb/kxjsygc/CN/1333087644885561656)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3953,6 +4321,48 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-52f4b21653ac"></a>
+**2014 · 一次超级单体分裂过程的雷达回波特征分析**
+
+王福侠; 俞小鼎; 闫雪瑾 · *气象学报 · vol. 72 · no. 1 · pp. 152–167 · CNKI QXXB201401010* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb2014.010) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB201401010.htm) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2014.010) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-d4d8ff71b699"></a>
+**2014 · 三次非超级单体龙卷风暴多普勒雷达特征对比分析**
+
+徐学义; 赵振东; 梁红新 · *高原气象 · vol. 33 · no. 4 · pp. 1164–1172 · CNKI GYQX201404030* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7522/j.issn.1000-0534.2013.00036) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201404030.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-4abb66f393a9"></a>
+### 2014 · 非超级单体龙卷风暴多普勒天气雷达产品特征及预警
+
+刁秀广; 万明波; 高留喜; 孟宪贵 · *气象 · vol. 40 · no. 6 · pp. 668–677 · CNKI QXXX201406003* · **journal** · `direct` · `annotated`
+
+Groups six storms across five weather episodes and compares their radar signatures and synoptic environments.
+
+文章将山东 5 次天气过程中的 6 个非超级单体龙卷风暴分开统计，比较各自的雷达特征与环流背景。
+
+- **Method / input:** Non-supercell case comparison / Jinan and Yantai radar data, environmental parameters and weather reports.
+- **Target & horizon:** Six non-supercell tornadic storms in Shandong.
+- **Reading caution:** Storm and episode counts have different denominators.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2014.06.003) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201406003.htm) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML) · [Evidence](https://html.rhhz.net/BYZH/html/2361.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2809.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-1c6fae9410e8"></a>
 **2013 · An Automated Method for Depicting Mesocyclone Paths and Intensities**
 
@@ -4200,9 +4610,20 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 张晰莹; 吴迎旭; 张礼宝 · *气象 · vol. 39 · no. 6 · pp. 728–737 · CNKI QXXX201306011* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://www.oalib.com/research/5061411) · [DOI](https://doi.org/10.7519/j.issn.1000-0526.2013.06.009) · [Evidence](https://qdhy.cbpt.cnki.net/portal/journal/portal/client/paper/750afea523841938e01cad4cb5a4190d) · [Evidence](https://openalex.org/W2383101373)
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2013.06.009) · [Evidence](https://www.oalib.com/research/5061411) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201306011.htm) · [Evidence](https://qdhy.cbpt.cnki.net/portal/journal/portal/client/paper/750afea523841938e01cad4cb5a4190d) · [Evidence](https://openalex.org/W2383101373)
 
 English index title: Analysis of Tornado Ambient Conditions Based on the FY-2 Satellite and Radar Data.
+
+---
+
+<a id="ref-4916fb628c25"></a>
+**2013 · 河南长葛南席一次龙卷成因分析及雷达预警初探**
+
+王红燕; 王东平; 牛淑贞 et al. (author metadata incomplete) · *暴雨灾害 · vol. 32 · no. 3 · pp. 256–262* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1004-9045.2013.03.009) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -4407,20 +4828,20 @@ Code availability: not verified in this snapshot.
 
 吴芳芳; 俞小鼎; 张志刚; 周小刚; 韦莹莹 · *气象 · vol. 38 · no. 11 · pp. 1330–1338 · CNKI QXXX201211004* · `journal` · `context` · `bibliographic`
 
-[Primary source](https://www.oalib.com/research/5055968) · [Evidence](https://eurekamag.com/research/103/789/103789961.php) · [Evidence](https://openalex.org/W2371101947)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201211004.htm) · [Evidence](https://www.oalib.com/research/5055968) · [Evidence](https://eurekamag.com/research/103/789/103789961.php) · [Evidence](https://openalex.org/W2371101947)
 
-Identifier from source metadata without a confirmed usable target: 10.7519/j.issn.1000-0526.2012.11.002. English index title: The Characteristics of the Mesocyclone and Severe Weather Associated with Convective Storms.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
 <a id="ref-8cf8f62b5615"></a>
 **2012 · 逾量旋转动能在区分我国龙卷与非龙卷中气旋中的应用**
 
-周小刚; 王秀明; 俞小鼎 et al. (author metadata incomplete) · *高原气象 · vol. 31 · no. 1 · pp. 137–143 · CNKI GYQX201201013* · `journal` · `direct` · `bibliographic`
+周小刚; 王秀明; 俞小鼎; 费海燕 · *高原气象 · vol. 31 · no. 1 · pp. 137–143 · CNKI GYQX201201013* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://www.oalib.com/research/4182947) · [Evidence](https://openalex.org/W2363430278)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201201013.htm) · [Evidence](https://www.oalib.com/research/4182947) · [Evidence](https://openalex.org/W2363430278)
 
-English index title: Application of Excess Rotation Kinetic Energy in Distinguishing the Tornadic and Non-Tornadic Mesocyclones in China.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -4579,9 +5000,11 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-e6ef694f08a8"></a>
 **2011 · Monitoring of Two Radar Echoes for a Tornado in Mountain**
 
-LI Yan-jiang; Lihua Sun; Mei Yang et al. (author metadata incomplete) · *Gaoyuan qixiang · vol. 30 · no. 6 · pp. 1701–1708* · `journal` · `direct` · `bibliographic`
+Also indexed as *一次山区龙卷的双部雷达回波监测分析*
 
-[Primary source](https://www.gyqx.ac.cn/EN/abstract/abstract3067.shtml) · [Evidence](https://openalex.org/W2907450797)
+李延江; 孙丽华; 杨梅 · *高原气象 · vol. 30 · no. 6 · pp. 1701–1708 · CNKI GYQX201106031* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.gyqx.ac.cn/EN/abstract/abstract3067.shtml) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201106031.htm) · [Evidence](https://openalex.org/W2907450797)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -4733,22 +5156,26 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-cf30da5abb11"></a>
 **2010 · Analysis of Supercell Storm Structure and Mesocyclone Parameters**
 
-Xiuguang Diao et al. (author metadata incomplete) · *Anhui nongye kexue · CNKI AHNY201012089* · `journal` · `context` · `bibliographic`
+Also indexed as *超级单体强度和中气旋参数分析*
 
-[Bibliographic index](https://openalex.org/W2377129247) · [Evidence](https://openalex.org/W2356637928)
+刁秀广; 王月兰; 朱君鉴 · *安徽农业科学 · CNKI AHNY201012089* · `journal` · `context` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-AHNY201012089.htm) · [Evidence](https://openalex.org/W2377129247) · [Evidence](https://openalex.org/W2356637928)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
 <a id="ref-d08be83ff3a8"></a>
 **2010 · Analysis on the Doppler Weather Radar Characteristics of the 20 July 2009 Tornado in Chengde**
 
-Zhao Ruijin; Hao Xueming; Xiangdong Yang; Leibin Yang et al. (author metadata incomplete) · *气象 · vol. 36 · no. 11 · pp. 68–76* · `journal` · `direct` · `bibliographic`
+Also indexed as *2009年7月20日承德龙卷多普勒天气雷达特征*
 
-[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201602299072649887) · [Evidence](https://openalex.org/W2745997801)
+赵瑞金; 郝雪明; 杨向东; 杨雷斌 · *气象 · vol. 36 · no. 11 · pp. 68–76 · CNKI QXXX201011013* · `journal` · `direct` · `bibliographic`
 
-Bibliographic metadata only. No independent assessment of methods or results.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201011013.htm) · [Evidence](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201602299072649887) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://openalex.org/W2745997801)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -4909,22 +5336,26 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-8c348d5b8cb6"></a>
 **2010 · Mesocyclone Features of Supercell Storms from CINRAD/SA**
 
-Ma Chuan et al. (author metadata incomplete) · *Nanjing Qixiang Xueyuan xuebao · CNKI NJQX201006012* · `journal` · `context` · `bibliographic`
+Also indexed as *新一代天气雷达超级单体风暴中气旋特征分析*
 
-[Bibliographic index](https://openalex.org/W2350192204)
+冯晋勤; 汤达章; 王新强; 马钏 · *大气科学学报 · CNKI NJQX201006012* · `journal` · `context` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-NJQX201006012.htm) · [Evidence](https://openalex.org/W2350192204)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
 <a id="ref-e59d3b1c5083"></a>
 **2010 · Mesocyclone recognition based on new flooding algorithm**
 
-Ling Zhong et al. (author metadata incomplete) · *Jisuanji Gongcheng yu Yingyong · CNKI JSGG201021052* · `journal` · `context` · `bibliographic`
+Also indexed as *基于浸水模拟改进算法的中气旋自动识别*
 
-[Bibliographic index](https://openalex.org/W2347808984)
+潘运红; 章云; 伍志方; 钟灵 · *计算机工程与应用 · CNKI JSGG201021052* · `journal` · `context` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-JSGG201021052.htm) · [Evidence](https://openalex.org/W2347808984)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -5052,11 +5483,22 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-aa9f470c887f"></a>
 **2010 · 新一代天气雷达中气旋识别产品的统计分析**
 
-冯晋勤; 汤达章; 俞小鼎; Zhang Hong-mei; Chen Qiu-ping et al. (author metadata incomplete) · *气象 · vol. 36 · no. 8 · pp. 47–52 · CNKI QXXX201008010* · `journal` · `context` · `bibliographic`
+冯晋勤; 汤达章; 俞小鼎; 张红梅; 陈秋萍 · *气象 · vol. 36 · no. 8 · pp. 47–52 · CNKI QXXX201008010* · `journal` · `context` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2385736816) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2017.087)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201008010.htm) · [Evidence](https://openalex.org/W2385736816) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2017.087)
 
-Identifier from source metadata without a confirmed usable target: 10.7519/j.issn.1000-0526.2010.08.007. Index entry only. A working publication page was not confirmed. English index title: The Accuracy Statistics of Mesocyclone Identification Products from CINRAD/SA.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
+
+---
+
+<a id="ref-590afa8bc6b6"></a>
+**2009 · 070703天长超级单体龙卷的多普勒雷达典型特征**
+
+刘娟; 朱君鉴; 魏德斌; 宋子忠; 卢海; 周红根 · *气象 · vol. 35 · no. 10 · pp. 32–39, 131 · CNKI QXXX200910005* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2009.10.004) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200910005.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.064)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -5206,11 +5648,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-c01f771fa5fe"></a>
 **2009 · Single-Doppler Radar Analysis of a Mesocyclone in the Taiwan Strait**
 
-赵坤; 周仲岛; 潘玉洁; 葛文忠 · *Acta Meteorologica Sinica (English edition) · vol. 23 · no. 2 · pp. 140–155* · `journal` · `direct` · `bibliographic`
+Also indexed as *台湾海峡中气旋结构特征的单多普勒雷达分析*
 
-[Primary source](https://www.researchgate.net/publication/285930487_Single-Doppler_Radar_Analysis_of_a_Mesocyclone_in_the_Taiwan_Strait) · [Evidence](https://pubs.cstam.org.cn/article/id/qxxb_20080416) · [Evidence](https://openalex.org/W2258620848)
+赵坤; 周仲岛; 潘玉洁; 葛文忠 · *Acta Meteorologica Sinica (English edition) · vol. 23 · no. 2 · pp. 140–155* · `journal` · `context` · `bibliographic`
 
-The English edition is volume 23 (2009), pages 140–155. The 2008 Chinese article supplies corroborating authorship, not the DOI of the English edition.
+[Primary source](https://www.researchgate.net/publication/285930487_Single-Doppler_Radar_Analysis_of_a_Mesocyclone_in_the_Taiwan_Strait) · [Evidence](https://doi.org/10.11676/qxxb2008.060) · [Evidence](https://pubs.cstam.org.cn/article/id/qxxb_20080416) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/20200250.htm) · [Evidence](https://openalex.org/W2258620848)
+
+English edition, 2009. The Chinese article appeared in 2008, vol. 66(4), pp. 637–651. The linked Chinese DOI applies only to that edition.
 
 ---
 
@@ -5250,11 +5694,42 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-c1b09ec98440"></a>
 **2009 · 一次苏皖龙卷的多普勒雷达分析及其成因探讨**
 
-周后福; 郭品文; 张建军 et al. (author metadata incomplete) · *科技导报 · vol. 27 · no. 7 · pp. 80–84 · CNKI KJDB200907034* · `journal` · `direct` · `bibliographic`
+周后福; 郭品文; 张建军; 贾天山 · *科技导报 · vol. 27 · no. 7 · pp. 80–84 · CNKI KJDB200907034* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W295771130) · [Evidence](https://pubs.cstam.org.cn/data/article/qxxb/preview/pdf/qxxb-75-2-288.pdf#page=23)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-KJDB200907034.htm) · [Evidence](https://openalex.org/W295771130) · [Evidence](https://pubs.cstam.org.cn/data/article/qxxb/preview/pdf/qxxb-75-2-288.pdf#page=23)
 
-Index entry only. A working publication page was not confirmed. English index title: Doppler radar analysis and a discussion on a tornado occurring in border of Jiangsu and Anhui provinces.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
+
+---
+
+<a id="ref-492a090950ef"></a>
+**2009 · 三次超级单体风暴雷达产品特征及气流结构差异性分析**
+
+刁秀广; 朱君鉴; 刘志红 · *气象学报 · vol. 67 · no. 1 · pp. 133–146 · CNKI QXXB200901015* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb2009.014) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB200901015.htm) · [Evidence](https://pubs.cstam.org.cn/article/id/qxxb_20090114) · [Evidence](https://html.rhhz.net/qxxb_cn/html/20200250.htm)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-2d469603e235"></a>
+### 2009 · 基于不变矩理论的雷达回波图中超级单体识别
+
+刘欢; 陶法; 孙元华; 黄慧 · *成都信息工程学院学报 · vol. 24 · no. 4 · pp. 346–348 · CNKI CDQX200904004* · **journal** · `context` · `annotated`
+
+Segments reflectivity regions, traces their contours and uses shape and intensity cues such as a hook echo to identify supercells.
+
+先分割雷达反射率图像，再跟踪轮廓，结合钩状回波等形态和强度信息识别超级单体。
+
+- **Method / input:** Invariant moments and image segmentation / Doppler radar reflectivity images.
+- **Target & horizon:** Supercell identification within an image.
+- **Reading caution:** The target is a supercell. A detected storm can be nontornadic.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-CDQX200904004.htm) · [Evidence](https://castjournals.cast.org.cn/joweb/kxjsygc/CN/1333087644885561656)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -5633,11 +6108,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-83b2d4848ed3"></a>
 **2007 · Design of Mesocyclone Identification Module for 1480 Doppler Radar**
 
-Xia Wen-mei et al. (author metadata incomplete) · *Nanjing Qixiang Xueyuan xuebao · CNKI NJQX200703018* · `journal` · `context` · `bibliographic`
+Also indexed as *1480型多普勒天气雷达中尺度气旋识别模块设计*
 
-[Bibliographic index](https://openalex.org/W2364992493)
+陶岚; 顾松山; 徐芬; 夏文梅 · *南京气象学院学报 · CNKI NJQX200703018* · `journal` · `context` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-NJQX200703018.htm) · [Evidence](https://openalex.org/W2364992493)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -5899,9 +6376,40 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 姚叶青; 俞小鼎; 郝莹; 李劲; 郑媛媛 · *热带气象学报 · vol. 23 · no. 5 · pp. 483–490 · CNKI RDQX200705008* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/id/20070509) · [Evidence](https://openalex.org/W2362262649)
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/20070509) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-RDQX200705008.htm) · [Evidence](https://openalex.org/W2362262649)
 
 English index title: THE CONTRASTIVE ANALYSIS OF SYNOPTIC SITUATION AND DOPPLER RADAR DATA FOR TWO INTENSE TORNADO CASES.
+
+---
+
+<a id="ref-a58ca7a54d4f"></a>
+**2007 · 多普勒天气雷达探测中气旋分析**
+
+夏文梅; 徐芬; 吴海英; 王啸华; 王凌震 · *气象科学 · vol. 27 · no. 6 · pp. 655–660 · CNKI QXKX200706011* · `journal` · `context` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKX200706011.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-90fc112d0fa9"></a>
+### 2007 · 新一代天气雷达中气旋产品特征值统计和个例分析
+
+方翀; 郑媛媛 · *气象 · vol. 33 · no. 11 · pp. 16–20 · CNKI QXXX200711004* · **journal** · `direct` · `annotated`
+
+Examines how mesocyclone duration and shear indicators relate to reported tornadoes and thunderstorm winds.
+
+研究统计合肥雷达中气旋产品的时空分布，分析旋转持续体扫数、切变等特征与龙卷及雷暴大风的对应关系。
+
+- **Method / input:** Mesocyclone product statistics and case analysis / Hefei radar mesocyclone detections from 2001 to 2005.
+- **Target & horizon:** Association between circulation persistence and severe wind reports.
+- **Reading caution:** The severe-wind outcomes include more than one hazard type.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200711004.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -6073,22 +6581,44 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-2ee41cb55cc9"></a>
 **2006 · 一次台风前部龙卷的多普勒天气雷达分析**
 
-何彩芬; 姚秀萍; 胡春蕾; 全彩峰 · *应用气象学报* · `journal` · `direct` · `bibliographic`
+何彩芬; 姚秀萍; 胡春蕾; 全彩峰 · *应用气象学报 · no. 3 · CNKI YYQX200603015* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://html.rhhz.net/yyqxxb/html/20060363.htm)
+[Primary source](https://html.rhhz.net/yyqxxb/html/20060363.htm) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-YYQX200603015.htm)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e2f6480065c2"></a>
+**2006 · 一次超级单体的多普勒特征和数值模拟特征对比分析**
+
+胡胜; 于华英; 胡东明; 蔡安安; 伍志方 · *热带气象学报 · vol. 22 · no. 5 · pp. 466–472 · CNKI RDQX200605008* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/20060508) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=20060508) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-RDQX200605008.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/2006/5) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.005)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
 <a id="ref-c439fd12ff0e"></a>
 **2006 · 安徽一次强烈龙卷的多普勒天气雷达分析**
 
-俞小鼎; 郑媛媛; 张爱民 et al. (author metadata incomplete) · *高原气象 · vol. 25 · no. 5 · pp. 914–924 · CNKI GYQX200605019* · `journal` · `direct` · `bibliographic`
+俞小鼎; 郑媛媛; 张爱民; 姚叶青; 方翀 · *高原气象 · vol. 25 · no. 5 · pp. 914–924 · CNKI GYQX200605019* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2392407344) · [Evidence](https://qdhy.cbpt.cnki.net/portal/journal/portal/client/paper/750afea523841938e01cad4cb5a4190d)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GYQX200605019.htm) · [Evidence](https://openalex.org/W2392407344) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065) · [Evidence](https://qdhy.cbpt.cnki.net/portal/journal/portal/client/paper/750afea523841938e01cad4cb5a4190d)
 
-Index entry only. A working publication page was not confirmed. English index title: The Detection of a Severe Tornado Event in Anhui with China New Generation Weather Radar.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
+
+---
+
+<a id="ref-2520201fd183"></a>
+**2006 · 灵璧强龙卷个例的多普勒天气雷达分析**
+
+宋子忠; 刘娟; 张健; 卢海; 项阳 · *气象科学 · vol. 26 · no. 6 · pp. 689–695 · CNKI QXKX200606015* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKX200606015.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -6133,6 +6663,17 @@ Corey K. Potvin; A. M. Shapiro; T. Y. Yu; M. Xue · *32nd Conference on Radar Me
 [Primary source](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper97387.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/97387.pdf) · [Evidence](https://openalex.org/W2885400055)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7cfec52b2a7b"></a>
+**2005 · CINRAD/SA中气旋产品与强对流天气**
+
+朱君鉴; 王令; 黄秀韶; 刁秀广 · *气象 · vol. 31 · no. 2 · pp. 38–42 · CNKI QXXX200502008* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2005.02.009) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200502008.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -6266,14 +6807,25 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-fa0b340b3ffa"></a>
+**2005 · 多普勒天气雷达中气旋产品在强风预报中的应用**
+
+邵玲玲; 孙婷; 邬锐; 黄炎 · *气象 · vol. 31 · no. 9 · pp. 34–38 · CNKI QXXX200509006* · `journal` · `context` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200509006.htm) · [Evidence](https://www.oalib.com/research/5057139) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-931968280f9e"></a>
 **2004 · 2003年7月8日安徽系列龙卷的新一代天气雷达分析**
 
-郑媛媛; 俞小鼎; 方翀 et al. (author metadata incomplete) · *气象 · vol. 30 · no. 1 · pp. 38–40 · CNKI QXXX200401007* · `journal` · `direct` · `bibliographic`
+郑媛媛; 俞小鼎; 方翀; 朱红芳; 吴林林 · *气象 · vol. 30 · no. 1 · pp. 38–40 · CNKI QXXX200401007* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2353770204) · [Evidence](https://html.rhhz.net/yyqxxb/html/20060466.htm)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200401007.htm) · [Evidence](https://openalex.org/W2353770204) · [Evidence](https://html.rhhz.net/yyqxxb/html/20060466.htm)
 
-Index entry only. A working publication page was not confirmed. English index title: Analysis of a Series of Tornado Events during 8 July 2003 in Anhui Province with New Generation Weather Radar Data.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6313,11 +6865,13 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-bab24978aa68"></a>
 **2004 · Comparison between NEXRAD and Traditional Radars in Their Warning Capability on Local Severe Storms, Tornadoes and Flash Flood**
 
-Author not identified in available metadata · *气象 · vol. 30 · no. 8 · CNKI QXXX200408001* · `journal` · `direct` · `bibliographic`
+Also indexed as *新一代天气雷达对局地强风暴预警的改善*
 
-[Bibliographic index](https://openalex.org/W2370573917)
+俞小鼎 · *气象 · vol. 30 · no. 8 · CNKI QXXX200408001* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed. The available metadata does not establish a byline. The indexed name is an institution fragment. Retain the journal, issue, article accession and title without inferring authorship.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200408001.htm) · [Evidence](https://openalex.org/W2370573917)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6486,14 +7040,36 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-f491096f8d57"></a>
+**2004 · 一次典型超级单体风暴的多普勒天气雷达观测分析**
+
+郑媛媛; 俞小鼎; 方翀; 鲍文中; 谢亦峰; 周昆; 陆大春; 刘勇 · *气象学报 · vol. 62 · no. 3 · pp. 317–328 · CNKI QXXB200403005* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb2004.032) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB200403005.htm) · [Evidence](https://pubs.cstam.org.cn/article/id/qxxb_20040306) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-4b1aa854650d"></a>
 **2004 · 一次龙卷过程的多普勒天气雷达和闪电定位资料分析**
 
 姚叶青; 魏鸣; 王成刚; 李劲 · *南京气象学院学报 · vol. 27 · no. 5 · pp. 587–594 · CNKI NJQX200405002* · `journal` · `direct` · `bibliographic`
 
-[Open PDF](https://files.sciengine.com/pdfs/1674-7097/141ACF4DB64649668F545D9174D98DAF.pdf) · [Evidence](https://openalex.org/W2389256711)
+[Open PDF](https://files.sciengine.com/pdfs/1674-7097/141ACF4DB64649668F545D9174D98DAF.pdf) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-NJQX200405002.htm) · [Evidence](https://openalex.org/W2389256711)
 
 English index title: A Case Analysis of Tornado Based on Doppler Radar Data and Lightning Location Data.
+
+---
+
+<a id="ref-50d6eee304cc"></a>
+**2004 · 中尺度涡旋的雷达探测和分析**
+
+朱小燕; 薛秋芳 · *应用气象学报 · vol. 15 · no. 1 · pp. 117–125 · CNKI YYQX200401014* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/yyqxxb/html/20040116.htm) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-YYQX200401014.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20180107.htm)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -6991,11 +7567,13 @@ Index entry only. A working publication page was not confirmed.
 <a id="ref-84e2411cbb3f"></a>
 **1999 · 用单多普勒天气雷达确定中尺度气旋中心及最大风速半径的方法**
 
-Cui Ma et al. (author metadata incomplete) · *南京气象学院学报 · vol. 22 · no. 3 · CNKI NJQX199903018* · `journal` · `context` · `bibliographic`
+Also indexed as *用单多卜勒雷达确定中尺度气旋环流中心及最大风速半径*
 
-[Bibliographic index](https://openalex.org/W2365650877) · [Evidence](https://www.sciengine.com/cfs/files/pdfs/view/1674-7097/20988477F6BD4F33B25148AC0903D1AE.pdf#page=8)
+马翠平; 张培昌 · *南京气象学院学报 · vol. 22 · no. 3 · CNKI NJQX199903018* · `journal` · `context` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed. English index title: DETERMINATION OF MESOCYCLONE CENTER AND RADIUS OF MAXIMUM WIND WITH A SINGLE DOPPLER RADAR.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-NJQX199903018.htm) · [Evidence](https://openalex.org/W2365650877) · [Evidence](https://www.sciengine.com/cfs/files/pdfs/view/1674-7097/20988477F6BD4F33B25148AC0903D1AE.pdf#page=8)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -7821,6 +8399,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-54f0f6db83fb"></a>
+**1982 · 一次龙卷回波分析**
+
+甄长忠; 刘德荣 · *高原气象 · vol. 1 · no. 3 · pp. 95–98 · CNKI GYQX198203008* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GYQX198203008.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-4332b44b6212"></a>
 **1981 · Final report, doppler radar data analysis during fiscal year 1980**
 
@@ -7893,6 +8482,17 @@ Reports a multi-agency radar evaluation. Case material compares mesocyclone and 
 [Primary source](https://repository.library.noaa.gov/view/noaa/17635) · [Open PDF](https://repository.library.noaa.gov/view/noaa/17635/noaa_17635_DS1.pdf)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-65edbee1f6e5"></a>
+**1979 · 一次龙卷的雷达回波探讨**
+
+查玉泉 · *气象 · vol. 5 · no. 4 · pp. 30–34 · CNKI QXXX197904012* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.1979.04.012) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX197904012.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 

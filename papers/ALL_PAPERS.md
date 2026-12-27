@@ -1,6 +1,6 @@
 # All papers by year / 分年目录
 
-8476 records · 2026-12-27 · [Search the atlas](https://tornadolab.github.io/Awesome-Tornado-AI/) · [Latest additions](NEW_PAPERS.csv) · [Topics](README.md) · [Code](CODE_INDEX.md) · [CSV](catalog.csv) · [BibTeX](references.bib)
+8633 records · 2026-12-27 · [Search the atlas](https://tornadolab.github.io/Awesome-Tornado-AI/) · [Latest additions](NEW_PAPERS.csv) · [Topics](README.md) · [Code](CODE_INDEX.md) · [CSV](catalog.csv) · [BibTeX](references.bib)
 
 Open a title for its citation, paper link, evidence and code where available. 点击题名查看出处、原文和相关代码。
 
@@ -9,6 +9,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - ["It's not what you know, it's who you know": The Need for Racial Equity and Pet-Inclusivity in the Natural Disaster Response to the 2021 Tornadoes in Bowling Green, Kentucky](social.md#ref-465318528fa5)
 - [1924年6月22日社頭龍捲風事件的氣象特徵與救災應變](impacts.md#ref-42bd3b6c3a21)
 - [2021年5月14日武汉龙卷风暴的环流背景和涡度来源分析](foundations.md#ref-388a0972a0d6)
+- [2024年中国龙卷时空分布和典型案例分析](climatology.md#ref-0d4ad9bbe19f)
 - [2024年广州一次致灾龙卷成因和精细结构特征](foundations.md#ref-45d6462d5da3)
 - [2025年中国龙卷活动及灾情特征](climatology.md#cai2026china)
 - [A Case Study of the Tornadic Supercell in the Province of Pampanga, Philippines (27 May 2024)](foundations.md#ref-2b9542dd385a)
@@ -409,6 +410,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 2025
 
+- [2021年7月11日河北省临西县龙卷灾害现场调查与强度估计](rating.md#ref-63fa8251b007)
 - [2023年江苏阜宁EF3级龙卷分析与多波段雷达监测预警技术Ⅰ：天气分析与多波段雷达观测](radar.md#liu2025funing)
 - [2023年江苏阜宁EF3级龙卷分析与多波段雷达监测预警技术Ⅱ：多波段雷达探测特征分析及预警技术研究](radar.md#liu2025funing2)
 - [A 16-Year Climatology of WPC-Analyzed Drylines and Their Association with Severe Convection](climatology.md#ref-2d208e35ef8f) · [Code](https://github.com/ai2es/fronts)
@@ -691,7 +693,10 @@ Open a title for its citation, paper link, evidence and code where available. �
 ## 2024
 
 - [11 Disaster Mitigation, Preparedness, Response and Recovery: Lessons from Trains, Fires, Tornados and Floods](social.md#ref-0ba6db8cade3)
+- [2021年7月2日内蒙古兴安盟龙卷环流背景和雷达特征分析](radar.md#ref-8b8f6be9e997)
 - [2022年6月19日广东佛山龙卷的双极化相控阵雷达特征](radar.md#ref-a63a11465d00)
+- [2023年6月1日辽宁省多龙卷风灾害调查及特征分析](rating.md#ref-70c754d0b87d)
+- [2023年中国龙卷活动及灾情特征](climatology.md#ref-5b94039a831d)
 - [A Comparative Analysis of Tornadic and Significant-Hail Supercells within the Warn-on Forecast System (WoFS)](forecast.md#ref-3cf84f1c1255)
 - [A Comparison between the Only Two Documented Tornado Outbreak Events in China: Tropical Cyclone versus Extratropical Cyclone Environments](climatology.md#ref-ce490048bbfb)
 - [A Comparison of ASCE/SEI 7–22 Tornado-Induced Load Provisions for Residential Low-Rise Buildings to Those Evaluated Using Physical Simulation](engineering.md#ref-2265d8193a7f)
@@ -932,14 +937,20 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [WeatherQA: Can Multimodal Language Models Reason about Severe Weather?](agents.md#weatherqa2024) · [Code](https://github.com/chengqianma/WeatherQA)
 - [When Black and Latinx Nashville Residents Became Aware of a Nocturnal Tornado Threat in Middle Tennessee](social.md#ref-c6e05fb8a441)
 - [WoFS and the Wisdom of the Crowd: The Impact of the Warn-on-Forecast System on Hourly Forecasts during the 2021 NOAA Hazardous Weather Testbed Spring Forecasting Experiment](forecast.md#ref-1def7252428c)
+- [一次超级单体引发的秋季特大冰雹和龙卷雷达探测分析](radar.md#ref-ed98122a1775)
+- [广东龙卷时空分布及其母体风暴雷达观测特征](radar.md#ref-ee11d7476bd8)
 - [相控阵天气雷达监测预警龙卷风的过程剖析](radar.md#ref-abd118186221)
 - [黄土高原一次疑似龙卷天气的中尺度特征](foundations.md#ref-c0208154009a)
 - [龙卷风作用下高速铁路全封闭声屏障风荷载特性研究](engineering.md#ref-2b7e3229727d)
 
 ## 2023
 
+- [11次龙卷个例的网络信息与灾情调查结果对比分析](evaluation.md#ref-638f958f0e9d)
+- [1971—2020年辽宁龙卷的气候特征及环境条件分析](climatology.md#ref-d1f2e05d4e74)
 - [2017-08-11内蒙赤峰EF4级山地多发龙卷灾调与成因分析](impacts.md#ref-35fa3b193792)
+- [2020年江苏高邮EF2级龙卷多尺度特征分析和预警思考](forecast.md#ref-e593d7447775)
 - [2021年7月21日保定清苑龙卷雷达观测和环境条件分析](radar.md#ref-29a1d30c75cd)
+- [2022年中国龙卷活动及灾情特征](climatology.md#ref-fce12a83eddb)
 - [A Behavioral Economic Analysis of Tornadic Disaster Preparedness](social.md#ref-1e48da411f1e)
 - [A case study of South Australia’s severe thunderstorm and tornado outbreak 28 September 2016](climatology.md#ref-535f26541e89)
 - [A Comparative Analysis of Two Mediterranean Tornado Hotspots](foundations.md#ref-3f5b744c4b54)
@@ -1183,13 +1194,21 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Why are severe weather and anomalous climate events often associated with the orthogonal convergence of airflows?](climatology.md#ref-903beec6a2dc)
 - [You Have to Send the Right Message: Examining the Influence of Protective Action Guidance on Message Perception Outcomes across Prior Hazard Warning Experience to Three Hazards](social.md#ref-7f5e5877bf4c)
 - [一次关于龙卷的天气雷达识别技术研究](radar.md#huang2023)
+- [基于X波段双偏振相控阵雷达的超级单体风暴观测分析](radar.md#ref-8f57d4de6c3e)
+- [基于人工智能的龙卷识别算法研究](ml.md#ref-0efc062190fb)
+- [基于双偏振雷达资料的一次强降水超级单体风暴特征分析](radar.md#ref-c03c89656524)
+- [基于相控阵雷达的龙卷风智能识别特征](radar.md#ref-fb4dcd3e86b5)
 - [基于随机森林的组网雷达龙卷检测算法](ml.md#zeng2023tdarf)
+- [多个超级单体风暴诱发的EF3级强龙卷特征分析](foundations.md#ref-add2a94b3c45)
+- [江淮地区一次超级单体龙卷风数值模拟与形成机制研究](foundations.md#ref-0409593ac83d)
 
 ## 2022
 
+- [2019年7月3日辽宁开原伴随EF4级强龙卷的超级单体风暴分析](foundations.md#ref-c008502f6888)
 - [2020 Tennessee-Arkansas Tornado Outbreak: Structural Assessments](engineering.md#ref-7a8fc6e1592e)
 - [2021年5月14日武汉龙卷现场调查及雷达探测特征分析](radar.md#ref-c89f3c155f6a)
 - [2021年5月武汉两次对流性大风天气的多普勒雷达观测分析](radar.md#ref-d5810c29fecf)
+- [2021年中国龙卷活动及灾情特征](climatology.md#ref-42cff0db152a)
 - [A 10-Year Statistic Study on the Tornadoes That Occurred in Jiangsu and Zhejiang Province: Composite Background Environment and Linear Trends](climatology.md#ref-33091a09aa07)
 - [A 15-m resolution numerical simulation of a tornado in South China: Structure and vorticity budget of the suction vortices](foundations.md#ref-ada0f29e70d5)
 - [A Brief Discussion on the High-Impact Cold-Season Tornado Outbreak During 10-11 December 2021 in the United States](climatology.md#ref-f6f980138c7c)
@@ -1414,21 +1433,35 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Which Household Emergency Plans are More Helpful in Tornadoes? Through the Lens of Gerontology](social.md#ref-1a00fe4719d6)
 - [Wind Gusts Associated with Tornado-Scale Vortices in the Tropical Cyclone Boundary Layer: A Numerical Simulation](foundations.md#ref-d6b194c9148a)
 - [WSR-88D Sidelobe Contamination: From a Conceptual Model to Diagnostic Strategies for Improving NWS Warning Performance](radar.md#ref-74da995afe1b)
+- [冷涡背景下一次微型超级单体龙卷的雷达特征和物理过程探究](radar.md#ref-90c50cd80e11)
 - [冷涡背景下辽宁龙卷气候特征和环境条件](climatology.md#cai2022)
+- [双偏振天气雷达精细化探测技术对2021年两个龙卷风暴识别能力的影响分析](radar.md#ref-825110033fa6)
 - [基于雷达观测的2021年6月珠江口一次水龙卷过程分析](radar.md#ref-f8beac28f420)
 - [山东一次台风龙卷过程灾调及环境和天气雷达特征分析](radar.md#ref-9d6577fff620)
+- [广东两次超级单体导致不同类型强风天气对比分析](foundations.md#ref-a8535ec5c903)
+- [江苏台风龙卷环境条件与雷达关键特征分析](radar.md#ref-cc472404ceb9)
+- [江苏阜宁EF4级龙卷的高分辨率数值模拟研究](foundations.md#ref-e25147f5d4c7)
+- [辽宁开原强龙卷的卫星云图和雷达回波演变特征分析](sensing.md#ref-7c802391bac6)
 
 ## 2021
 
+- ["0612" 高邮龙卷母体风暴演变特征分析及龙卷形成机理初探](foundations.md#ref-71ae65258c06)
 - [10 BLUE HOLES, FLYING FERRIES, TORNADOES, AND DUST DEVILS](foundations.md#ref-121b296e75dc)
 - [11-Year Radar-Based Study of Tornadic Thunderstorms over Central Oklahoma](radar.md#ref-4e81b08954b7)
 - [1710号台风“海棠”外围龙卷大气环境条件和雷达特征分析](radar.md#ref-3af9198a7787)
 - [1925 Tri-State Tornado Damage Path and Associated Storm System](impacts.md#ref-0b2da7265264)
 - [2016—2020年中国龙卷过程和灾情特征](impacts.md#ref-af89ee32e68f)
 - [2016年9月通辽市一次龙卷过程的观测分析](foundations.md#ref-c865b1ffbedf)
+- [2016年阜宁龙卷超级单体风暴及龙卷的数值模拟研究](foundations.md#ref-e4337d466cd7)
+- [2017年内蒙古赤峰“8·11”龙卷环境场及雷达特征分析](radar.md#ref-318c33bf65d5)
 - [2019 年 7 月 3 日开原龙卷形成环境背景及机理探究](foundations.md#ref-fb2fd554a1cb)
+- [2019年4月13日广东徐闻强龙卷天气分析](foundations.md#ref-901655826c9d)
+- [2019年广西临桂微下击暴流和广东湛江龙卷现场灾情调查对比分析](rating.md#ref-c62eef20e43a)
+- [2019年辽宁开原龙卷风观测事实分析](sensing.md#ref-9591f41015a3)
 - [2020年7月22日安徽梅雨期龙卷的双偏振雷达观测分析](radar.md#ref-ab4b25370095)
 - [2020年7月22日苏北地区EF2~EF3级龙卷天气分析](foundations.md#ref-8ac088b7b843)
+- [2020年8月9日黑龙江绥化龙卷灾情调查与天气雷达识别](radar.md#ref-847a2f4040aa)
+- [2020年中国龙卷过程及灾情特征](climatology.md#ref-ad6d8424981d)
 - [A characterisation of Alpine mesocyclone occurrence](climatology.md#ref-94b4fff1f3a5)
 - [A Derivation of the power Dissipation Index Using Peak Virtual Power](rating.md#ref-37ee57c0f668)
 - [A dynamic and thermodynamic analysis of the 11 December 2017 tornadic supercell in the Highveld of South Africa](foundations.md#ref-61f8f414d998)
@@ -1700,21 +1733,37 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Математическая модель мощного торнадо в атмосфере](foundations.md#ref-6e6a09ec987b)
 - [“温比亚”引发3次龙卷的环境特征分析](climatology.md#ref-01ebbfa1bd4a)
 - [一次罕见台风前侧偏北气流中的系列龙卷天气分析](foundations.md#ref-7ca8b1dcef22)
+- [一次长生命史超级单体风暴的雷达观测特征](radar.md#ref-fcae90921f47)
+- [两次台风衍生龙卷的环境背景和雷达特征对比分析](foundations.md#ref-14af273f1a8d)
 - [中国龙卷的时空分布与关键环境参数特征](climatology.md#ref-56936ea0ffbf)
+- [中国龙卷研究进展](foundations.md#ref-6b4eb5bb6fb6)
+- [二次长寿命超级单体风暴参数与Z_(DR)柱演变特征分析](radar.md#ref-779170cdc844)
 - [华南一次非中气旋海面龙卷的大气条件和雷达特征分析](radar.md#ref-e3684f8ebc02)
 - [大規模災害のリスクと評価例 : 竜巻飛来物 (特集 大規模災害時における災害レジリエンス評価研究)](engineering.md#ref-7e67f4b6caf1)
 - [广东一次超级单体强龙卷的形成环境和观测特征分析](climatology.md#ref-09445d87ac31)
 - [梅雨锋中尺度涡旋内微型超级单体龙卷的形成研究](foundations.md#ref-d19999b30784)
+- [江苏北部龙卷雷达组网探测策略](radar.md#ref-4e41cb887cff)
+- [江苏龙卷时空分布及风暴形态特征](climatology.md#ref-4d0071755910)
+- [海南屯昌儋州台风雨带龙卷双偏振雷达探测分析](radar.md#ref-9c2f22be2fef)
 - [登陆台风“温比亚”引发的龙卷过程分析](foundations.md#ref-e7b804e7f07c)
+- [苏北2020年6月12日高邮龙卷的形成机理和回波演变分析](radar.md#ref-1f8927d2e3f1)
 - [被災地ボランティア活動と消防(第8回)茨城県つくば市竜巻災害](social.md#ref-7a232796d966)
 - [辽宁开原龙卷强对流过程的扰动天气环境](climatology.md#ref-db8ac2811dca)
+- [龙卷风探测雷达研制及业务化应用研究](radar.md#ref-4a4fb1929bae)
 
 ## 2020
 
+- [11月初北黄海一次海龙卷风暴的中尺度特征分析](foundations.md#ref-d18037f5a513)
 - [1999年9月24日に東海地方で発生した竜巻の観測と数値実験 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)](foundations.md#ref-833eedc7fa03)
 - [2006年11月7日に発生した佐呂間竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)](foundations.md#ref-2a2074869b42)
 - [2006年台風第13号に伴って発生した延岡竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)](foundations.md#ref-9ede1efa40fb)
 - [2012年5月6日に発生したつくば竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)](foundations.md#ref-879f03c12686)
+- [2017年8月13日东洞庭湖水龙卷特征](foundations.md#ref-e50c3097be43)
+- [2019年7月3日辽宁开原EF4级强龙卷形成条件、演变特征和机理](foundations.md#ref-431e78dfe367)
+- [2019年7月3日辽宁开原龙卷灾害现场调查及其所揭示的龙卷演变过程](rating.md#ref-84a5e339fb70)
+- [2019年中国龙卷等强对流大风过程及灾情特征](climatology.md#ref-e8c0bc51471b)
+- [2020年5月31日佛山超级单体龙卷过程分析](foundations.md#ref-b21cae48cd7c)
+- [2020年梅雨期江苏两次龙卷过程环境背景和龙卷母风暴形态特征分析](foundations.md#ref-d138769da392)
 - [A Challenging Tornado Forecast in Slovakia](forecast.md#ref-e15922d84e88)
 - [A Climatological Analysis of Ambient Deep-Tropospheric Vertical Wind Shear Impacts upon Tornadoes in Tropical Cyclones](climatology.md#ref-fd6837dc561c)
 - [A Comparison of Neural-Network and Surrogate-Severe Probabilistic Convective Hazard Guidance Derived from a Convection-Allowing Model](ml.md#ref-01eaeb7477d2)
@@ -2016,11 +2065,25 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [メソβスケール渦に伴う海上の竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)](foundations.md#ref-6a09e25a62af)
 - [中国当代强对流天气研究与业务进展](evaluation.md#yu2020review)
 - [中国热带气旋龙卷的气候统计特征(2006~2018)](foundations.md#ref-e894b3407b1f)
+- [中国龙卷气候特征和环境条件研究进展综述](climatology.md#ref-5129ecf31a1d)
 - [冬季日本海の竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)](foundations.md#ref-3ca24e89cfc2)
+- [台风“摩羯”螺旋雨带中衍生龙卷的非超级单体特征](foundations.md#ref-df053dbca789)
 - [台风山竹(1822)龙卷的双极化相控阵雷达特征](radar.md#ref-76d94f3c6411)
 - [市区町村単位での積乱雲竜巻危険度予測－最新気象レーダーを用いた技術革新－](forecast.md#ref-4bfa38f23d1a)
+- [微型无人机在龙卷灾情调查中的应用](rating.md#ref-09333eafd07b)
 - [支部報より 文久二(1862)年の自然事象観察記録 : 台風・竜巻・流星群・地震・月食 桐生新居家文書から](climatology.md#ref-4576df6259d9)
+- [江苏一次梅雨期疑似龙卷现场调查报告](rating.md#ref-bb4bdf6b3737)
+- [海南龙卷统计特征](climatology.md#ref-c942711b38a4)
+- [珠江三角洲台风龙卷预警技术与2018年两次龙卷预警试验](forecast.md#ref-3949fa5a5947)
+- [瞬时扰动法在佛山一次台风龙卷的环境背景分析和模式预报中的应用](forecast.md#ref-a95261983f89)
 - [竜巻のアンサンブル予報 (竜巻を識る) -- (竜巻予測の現状と展望)](forecast.md#ref-c5b80f3da8a6)
+- [线状对流中EF3级强龙卷的多尺度机理研究](foundations.md#ref-789e746b949a)
+- [网络媒体信息在海南8.29龙卷灾情调查中的应用分析](sensing.md#ref-a535e15f549b)
+- [豫东龙卷的环境条件和雷达监测预警分析](forecast.md#ref-9700b98fb1d9)
+- [辽宁营口2019-08-16龙卷过程双偏振雷达特征分析](radar.md#ref-15763e237d44)
+- [近20年美国龙卷探测研究进展——对我国龙卷风研究的启示](radar.md#ref-8c9b9ed057e4)
+- [雷州半岛一次台风外围龙卷天气过程分析](foundations.md#ref-66f405f4db73)
+- [龙卷预报预警体系建设——气象现代化的前沿挑战](forecast.md#ref-16c9776c3f6c)
 
 ## 2019
 
@@ -2029,6 +2092,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [1822号“山竹”台风龙卷过程观测与预警分析](forecast.md#ref-b6c30fa283a9)
 - [20079 竜巻状の旋回流による突風荷重モデルに関する研究 その4 地表面粗度の影響を考慮した屋根の風力係数](engineering.md#ref-05e91d5a88f3)
 - [2011 Tornado in Joplin, MO](social.md#ref-a07971b02982)
+- [2018年中国龙卷活动特征](climatology.md#ref-a0ec4625d5c1)
 - [25 años de tornados en Cataluña (1992-2017)](climatology.md#ref-c3cd0134f68d)
 - [\[DC\] Learning Tornado Formation via Collaborative Mixed Reality](foundations.md#ref-3f3f1ff5e096)
 - [A Bayesian Hierarchical Modeling Framework for Correcting Reporting Bias in the U.S. Tornado Database](data.md#ref-d59e8aa524d5)
@@ -2308,20 +2372,31 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Weather Radar Network Benefit Model for Tornadoes](radar.md#ref-867e20db5e33)
 - [Wind Speed Estimates for Garage Door Failures in Tornadoes](engineering.md#ref-5204c9487f83)
 - [データ同化とアンサンブル予報による竜巻発生過程の解析 (特集 実測データとシミュレーションの融合による流れの研究の新展開)](forecast.md#ref-6abded7d3419)
+- [中国龙卷风等级分布研究](rating.md#ref-ffdb2cdcebfc)
 - [台风“摩羯”与“温比亚”环流中龙卷小尺度涡旋特征及可预警性分析](radar.md#ref-8c74a92f7874)
 - [台风“艾云尼”（2018）外围两次近距离龙卷的环境条件和雷达特征](radar.md#li2019ewiniar)
 - [小型LIDARを用いた人工竜巻の構造観測](sensing.md#ref-3146900c5557)
+- [广东佛山EF3级龙卷超级单体风暴高分辨率数值模拟](foundations.md#ref-5d95d6f86cb4)
+- [江苏阜宁龙卷超级单体风暴的雷达资料分析](radar.md#ref-f94b1795ada8)
 - [热带一次致灾龙卷形成物理过程研究](foundations.md#ref-b12d373a7da4)
+- [珠江三角洲台风龙卷的活动特征及环境条件分析](foundations.md#ref-d328008f37b7)
 - [登陆台风“摩羯”(1814)在山东引发龙卷的灾情调查与天气雷达识别](radar.md#ref-a6f456cabd0a)
 - [竜巻を生ずる温帯低気圧 (総特集 大気・海洋の渦・対流・シア流とその相互作用 : 新野宏教授退職記念号) -- (低気圧)](foundations.md#ref-53304feeb1b2)
 - [米原市竜巻災害における救護班活動について](social.md#ref-81185cafa94c)
 - [雷达资料同化对2016年6月23日阜宁龙卷模拟的改进](forecast.md#chen2019funing)
+- [龙卷形成原理与天气雷达探测](radar.md#ref-20fe38893856)
 
 ## 2018
 
+- [1415号“海鸥”台风龙卷天气过程分析](foundations.md#ref-25f3388d81f4)
+- [1522号台风外围强龙卷CINRAD/SA气象产品特征研究](radar.md#ref-2d8f6d8aa0f8)
 - [1522强台风“彩虹”螺旋雨带中衍生龙卷的超级单体演变与机理研究Ⅰ：谱宽和速度](radar.md#ref-35da97f01183)
 - [1522强台风“彩虹”螺旋雨带中衍生龙卷的超级单体演变与机理研究Ⅱ:回波结构和钩状回波形成机理](radar.md#ref-40ed0181d79e)
+- [1713号台风“天鸽”外围龙卷特征及成因分析](foundations.md#ref-7ee28443993e)
 - [1984 Ivanovo tornado outbreak: Determination of actual tornado tracks with satellite data](foundations.md#ref-b2b35f21595b)
+- [2015年“东方之星”翻沉事件和2016年阜宁EF4级龙卷对流风暴环境条件、结构特征和机理](foundations.md#ref-dbf63bd41e12)
+- [2016年6月江苏阜宁一次超强龙卷的特征分析](foundations.md#ref-e2cb8e32e887)
+- [2016年夏季如东一次EF2级龙卷多普勒天气雷达特征分析](radar.md#ref-30f8447fd831)
 - [6·23龙卷FY-2G卫星云微物理特征分析](sensing.md#ref-5b7f325ec939)
 - [A Background Investigation of Tornado Activity across the Southern Cumberland Plateau Terrain System of Northeastern Alabama](climatology.md#ref-884a4acc54b0)
 - [A Case of Prolific QLCS Tornado Production: The Lower Mississippi River Valley Tornado Outbreak of 30 April, 2017](foundations.md#ref-af4f303bd710)
@@ -2676,17 +2751,31 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [“6·23”江苏阜宁EF4级龙卷超级单体风暴中尺度结构研究](radar.md#ref-53cd6cc93903)
 - [“A Tornado is Coming!”: Counterfeiting and Commercializing Weather Forecasts from the Gilded Age to the New Era](forecast.md#ref-e154b7ad06e3)
 - [“If it happened in…” a pseudo-global warming assessment of tropical cyclone tornadoes](climatology.md#ref-fefd5ecbedfc)
+- [“龙卷”主题文献计量分析](evaluation.md#ref-a221dab642f7)
+- [一次华南超级单体风暴的S波段偏振雷达观测分析](radar.md#ref-d1acf82fbd5d)
+- [中国与欧美龙卷统计特征比较分析及研究进展](climatology.md#ref-bad09b74c772)
 - [南京雷达中气旋产品特征值统计分析](radar.md#ref-6e716849cf12)
 - [广东两次台风龙卷的环境背景和雷达回波对比](radar.md#ref-d0eef5f446bd)
+- [强天气综合报警追踪平台功能设计及龙卷预警中的应用](forecast.md#ref-d54a15f23eb1)
 - [気象モデルシミュレーションに基づく竜巻と実建物の力学的相互作用に関するLES](foundations.md#ref-31734b6ab62f)
+- [江苏龙卷观测预警试验基地雷达网设计](radar.md#ref-862d33d0b53e)
+- [用瞬时扰动法考察龙卷环境系统的模式预报](forecast.md#ref-ed53dec753f7)
 - [監視カメラ映像からの災害関連情報検知の試み-竜巻,漏斗雲の検出-](sensing.md#ref-3dcde19e2686)
+- [研发中的美国强天气（龙卷、大冰雹和局地强降水）预报系统FACETs](forecast.md#ref-69638937a8b7)
+- [鄂西北一次超级单体风暴过程的观测分析](foundations.md#ref-676f88382dbb)
+- [雷暴大风与龙卷的预报预警和灾害现场调查](forecast.md#ref-1137ad64318c)
+- [雷达资料同化在可致龙卷的强暴雨系统分析中的一些应用](forecast.md#ref-49667a518ecb)
+- [龙卷形成过程及母体风暴结构与演变研究进展](foundations.md#ref-ddc37f13a5f1)
 - [龙卷数值模拟研究进展](evaluation.md#yao2018simulation)
+- [龙卷生成动力学初探](foundations.md#ref-d1cf6d58a1fe)
+- [龙卷的雷达探测研究进展](radar.md#ref-1cd0e801ba95)
 
 ## 2017
 
 - [100 Years after Alfred Wegener's Opus on Tornadoes in Europe](foundations.md#ref-7953d220a4d3)
 - [2013年と2015年に埼玉県さいたま市・越谷市境界付近で 発生した竜巻の発生要因](foundations.md#ref-e6649f47c122)
 - [2015年10月4日佛山龙卷过程的观测分析](foundations.md#ref-96519d9935da)
+- [2016年6月23日江苏阜宁龙卷的高分辨快速更新同化预报与分析](forecast.md#ref-0af144708210)
 - [3D Tornado Wind Field Model and Risk Assessment of Tornado Damage](engineering.md#ref-cecfe33fa6be)
 - [A Case Study of Tornado Occured at Dashu in Kaohsiung, 2013](foundations.md#ref-c44453932518)
 - [A Climatology of Tornado Outbreaks from Narrow Cold-Frontal Rainbands in the UK](climatology.md#ref-485d59026686)
@@ -3009,16 +3098,21 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [“6·23”阜宁龙卷风事故批量伤员的急救护理和组织管理](social.md#ref-40fa72ce49d9)
 - [クモデス-ミリ波分光で竜巻・ゲリラ豪雨の「予兆の予兆」を捉える (特集 電波イメージング技術とその応用)](sensing.md#ref-378b6ac3ce0c)
 - [メソスケール擾乱を考慮した竜巻のLES ―建物群への突風作用の推定―](foundations.md#ref-a6db5e35e203)
+- [东北冷涡背景下两类龙卷形成机制的对比分析](foundations.md#ref-271895d1bc28)
 - [中国龙卷时空分布及其环境物理量特征](climatology.md#feng2017china)
 - [使用相位陣列雷達資料改善 單雷達風場反演品質之研究── 以理想個案及龍捲風暴真實個案為例](radar.md#ref-23ca0afb7d03)
+- [广西两次系列龙卷过程多尺度对比分析](foundations.md#ref-2aa69de19617)
 - [强台风“彩虹”衍生的龙卷风特征分析](foundations.md#ref-6a246e299356)
+- [扰动变量在强对流天气分析和模式评估中的应用——以苏北里下河地区引发龙卷的扰动系统为例](forecast.md#ref-2c63b0e7f9d5)
 - [江苏省“16-6”龙卷风过程的数值模拟研究](forecast.md#ref-ea8dfe3a2098)
+- [海南一次超级单体引发的强烈龙卷过程观测分析](foundations.md#ref-695dc0227bd5)
 - [盐城“6·23”特大龙卷风冰雹灾后农居建设规划探讨](impacts.md#ref-2f75fab12ff2)
 - [竜巻による飛散物の飛散速度及び飛散距離に着目したハザード評価手法の提案(その1:単管パイプの飛散速度及び飛散距離の分布モデルに関する考察)](engineering.md#ref-2dcc80076f75)
 - [竜巻状の旋回流による突風荷重モデルに関する研究:その２ 竜巻の移動効果を考慮した内圧のシミュレーション](engineering.md#ref-6940b0c985cd)
 - [竜巻等突風の強さの評定に資する木造建築物の被害状態に基づく推定風速の検討](rating.md#ref-86087564eea0)
 - [颱灣龍捲風](climatology.md#ref-c83c51d41439)
 - [高張力鋼製ワイヤネットに対する竜巻飛来物の衝撃試験](engineering.md#ref-7225fddda6aa)
+- [龙卷风研究进展及预警业务现状](forecast.md#ref-fbf68630cfc1)
 
 ## 2016
 
@@ -3389,8 +3483,10 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [X-band Radar Observations of the 16 May 2015 Tipton, Oklahoma EF3 Tornado using the Atmospheric Imaging Radar](radar.md#ref-e81969fdb576)
 - [You plan, you test and then it happens: Lessons learned from the Schneider warehouse tornado recovery](impacts.md#ref-ac51ed712d04)
 - [ZDR Column Altitudinal Extent in Isolated Tornado-producing Supercells](foundations.md#ref-3bda52b0af08)
+- [一次雷暴单体相互作用与中气旋的演变过程分析](radar.md#ref-2bcbbd2e7432)
 - [延岡市竜巻(2006)の突風による建物被害棟数と建物密度との関係](engineering.md#ref-5ec16fcdb42f)
 - [柏崎刈羽原子力発電所の安全評価・対策について(1)柏崎刈羽原子力発電所に対する竜巻影響評価について](engineering.md#ref-f490142500d6)
+- [梅雨期龙卷环境条件与典型龙卷对流风暴结构特征分析](foundations.md#ref-8a7928f9ecec)
 - [漏斗雲の見え方と竜巻パラメータとの関係性について](sensing.md#ref-c3f511d8a4a2)
 - [現場の“安全“とは何か~竜巻・洪水災害への出場経験から~](social.md#ref-79ee4a07c49d)
 - [竜巻 : その環境場の理解と予測可能性に向けて (2016年度春季大会シンポジウム「竜巻の観測・予測の現状と将来」の報告)](forecast.md#ref-1a890ad3a5ef)
@@ -3398,10 +3494,12 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [茨城県での地震,竜巻,水害への急性期災害医療対応~災害拠点病院のDMAT参集拠点への備え](social.md#ref-637dc901d9a9)
 - [近30 a中国龙卷风灾害特征研究](impacts.md#ref-dfd88a65a8de)
 - [重大突发新闻报道，交汇点如何做到领先一步——以盐城龙卷风冰雹灾害报道为例](social.md#ref-bc8de8a96914)
+- [非超级单体龙卷风暴低层流场特征及模拟分析](foundations.md#ref-f2bd0bb1418a)
 
 ## 2015
 
 - [1522号强台风“彩虹”环流中的龙卷风过程分析](foundations.md#ref-a4f21e297e03)
+- [1956—2011年黑龙江省龙卷风气候特征](climatology.md#ref-fca46fbb84d4)
 - [20070 竜巻通過時の急激な気圧降下による建物作用外力 : その1 急激な気圧降下実験システムの構築(竜巻・突風(1),構造I,学術講演会・建築デザイン発表会)](engineering.md#ref-666483c28436)
 - [20071 竜巻通過時の急激な気圧降下による建物作用外力 : その2 数値計算による実験内圧変動の検討(竜巻・突風(1),構造I,学術講演会・建築デザイン発表会)](engineering.md#ref-d624c8b51cb9)
 - [20073 住家の転倒風速推定に及ぼす竜巻渦モデルと風向変化の影響(竜巻・突風(1),構造I,学術講演会・建築デザイン発表会)](rating.md#ref-ec4c2832d16b)
@@ -3675,7 +3773,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [一次龙卷生成中风暴单体合并和涡旋特征的雷达观测研究](radar.md#ref-f4cb5175c426)
 - [中国东北龙卷研究:环境特征分析](climatology.md#ref-73ba921ea42a)
 - [中国龙卷的时空分布特征](climatology.md#ref-1ee2b344b47d)
+- [台风龙卷的环境背景和雷达回波结构分析](radar.md#ref-44fcedb3f3d8)
 - [基于再分析资料的我国龙卷发生环境和通用龙卷指标](forecast.md#ref-b237f6d57769)
+- [广东一次超级单体龙卷的多普勒天气雷达特征分析](radar.md#ref-9084b42f0fcf)
 - [建物等構造要素毎の被害評価による竜巻等の突風風速推定指標の策定](rating.md#ref-8e8f908dcdfd)
 - [强台风“山神”外围超级单体引发的龙卷分析](foundations.md#ref-d8dac7a46149)
 - [数値シミュレーションによる竜巻状旋回気流がもたらす風力の評価 (特集 防災・減災)](foundations.md#ref-0d99183f748a)
@@ -3690,7 +3790,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [20067 竜巻災害に対する行政の対応項目の整理 : 2012年の竜巻に対するつくば市役所へのヒアリングを通じて(竜巻・台風,構造I,2014年度日本建築学会大会(近畿)学術講演会・建築デザイン発表会)](social.md#ref-f4e401761343)
 - [20068 建物の転倒風速推定に及ぼす竜巻気圧降下の影響(竜巻・台風,構造I,2014年度日本建築学会大会(近畿)学術講演会・建築デザイン発表会)](rating.md#ref-c651891ab751)
 - [20126 外装材の飛来物耐衝撃試験に関する研究 : その2 竜巻と台風で発生する飛来物(飛来物,構造I,2014年度日本建築学会大会(近畿)学術講演会・建築デザイン発表会)](engineering.md#ref-f85ae7d541db)
+- [2012年4月广东左移和飑线内超级单体的环境条件和结构对比分析](foundations.md#ref-32337f1044a8)
 - [2012年5月6日に北関東で発生した一連の竜巻による突風被害の記録 = Wind damage caused by North Kanto tornadoes of May 6, 2012](impacts.md#ref-e4d648c534c4)
+- [2013年7月7日苏皖龙卷环境场与雷达特征分析](foundations.md#ref-3357eb4738c8)
 - [2013年9月2日埼玉・千葉・茨城をおそった竜巻 : さいたま市〜越谷市の被害調査報告](foundations.md#ref-91ad86882183)
 - [2014년 6월 고양(10일), 광주(12일) 용오름 발생 메커니즘 분석](foundations.md#ref-8edb707e409e)
 - [28aJPS-10 温度差による空気の動きについて : 竜巻発生装置の製作を目指して第3報(ポスター発表,日本物理学会第10回Jr.セッション)](foundations.md#ref-6ef1d604747c)
@@ -4047,7 +4149,11 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [わが国における竜巻の発生状況と発生予測の現状 (特集 自然災害の予測と防災)](climatology.md#ref-efa54f6edd20)
 - [オクラホマ竜巻災害とソーシャルメディア活用 : 早期警戒、救援・救助活動のために](social.md#ref-982fa4d67928)
 - [マルチファン・マルチベーンを備えた竜巻シミュレータの開発 (日本風工学会論文集)](foundations.md#ref-2f81b1392818)
+- [一次超级单体分裂过程的雷达回波特征分析](radar.md#ref-52f4b21653ac)
+- [一次龙卷风天气的特征分析](foundations.md#ref-59e7f74c53a8)
+- [三次非超级单体龙卷风暴多普勒雷达特征对比分析](radar.md#ref-d4d8ff71b699)
 - [东北冷涡背景下一次龙卷过程的观测分析](foundations.md#ref-4c2c0e251e84)
+- [中国大陆龙卷时空分布特征及典型个例研究](climatology.md#ref-b5faecdb7488)
 - [救急活動事例研究(第10回)日本最大級の竜巻を体験](social.md#ref-3254c6756be8)
 - [江淮地区龙卷超级单体风暴及其环境参数分析](climatology.md#ref-2b3a18fdfd13)
 - [災害に立ち向かう地理教育(第14回)平安京を襲った竜巻](climatology.md#ref-0507172d53a4)
@@ -4059,6 +4165,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [米国における緊急対応マニュアルの調査 (特集 竜巻被害低減のために個人・学校・行政ができること)](social.md#ref-b39dc205ab37)
 - [電力土木技術者のための数値流体解析講座(第3回)竜巻影響評価関係の数値解析技術](engineering.md#ref-c5d2d15dd4b3)
 - [静岡県における竜巻発生に伴う下層・中層・上層の気象場の特徴について (統合記念号)](forecast.md#ref-fe8d4a0eb32e)
+- [非超级单体龙卷风暴多普勒天气雷达产品特征及预警](radar.md#ref-4abb66f393a9)
 - [龙卷风风场的试验模拟](foundations.md#ref-525a333ba6ec)
 
 ## 2013
@@ -4341,9 +4448,11 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [利用卫星、雷达资料分析龙卷发生的环境条件](radar.md#ref-cfd8959f8340)
 - [平成24年(2012年)5月6日に茨城県つくば市で発生した建築物等の竜巻被害調査報告](impacts.md#ref-aa82a66823b5)
 - [気象学 竜巻研究の現状と課題 : 風環境の特異点の理解に向けて](foundations.md#ref-c4dd4a0684ea)
+- [河南长葛南席一次龙卷成因分析及雷达预警初探](radar.md#ref-4916fb628c25)
 - [災害報告(速報) 平成25年9月に発生した竜巻による埼玉県越谷市等での建築物等被害](impacts.md#ref-69511cba1b7d)
 - [竜巻漏斗雲画像による風速の推定 (特集 注目研究in年会2013)](rating.md#ref-05511df06236)
 - [筑波学院大学オフ・キャンパス・プログラムが災害支援に果たした成果と課題 : 東日本大震災とつくば市北部竜巻災害を事例として](social.md#ref-0a759394c6bb)
+- [苏北地区超级单体风暴环境条件与雷达回波特征](foundations.md#ref-eae2aadc8be3)
 - [防災基礎講座 竜巻等突風予測情報の発表、伝達について](social.md#ref-759fd21f4bff)
 - [風水害に対する備えと対策 : 豪雨や竜巻等の顕著気象の発生要因をふまえて (特集 防災・減災の取り組み)](social.md#ref-27e9a9761f7e)
 - [黑龙江省龙卷风气候特征及其环流背景分析](climatology.md#ref-49cb76c1904b)
@@ -4351,9 +4460,11 @@ Open a title for its citation, paper link, evidence and code where available. �
 ## 2012
 
 - [1913 Omaha Tornado: a calamity overcome](social.md#ref-ca1a63a0432d)
+- [1980—2009年我国龙卷事件变化](climatology.md#ref-e59fe94111ea)
 - [2-B-5 つくば市で発生した竜巻被害の空間分布と経路予測(特別セッション 都市とOR(3))](impacts.md#ref-08f1d2c648df)
 - [20058 数値流体計算による竜巻状旋回気流に与える地形影響の評価 : その1 単純地形条件下で移動する渦の再現(地形の影響,構造I,2012年度大会(東海)学術講演会・建築デザイン発表会)](foundations.md#ref-4506f3dd10b4)
 - [20101 複数ファン風洞による竜巻特有の大風向変化の矩形断面への非定常作用の推定に関する実験的研究(物体の飛散と外装材の破壊,構造I,2012年度大会(東海)学術講演会・建築デザイン発表会)](foundations.md#ref-ef39baf26310)
+- [2010年福建一次早春强降雹超级单体风暴对比分析](foundations.md#ref-1e6328176e68)
 - [2011年6月16日汕头龙卷天气过程分析](foundations.md#ref-f5730efbf95e)
 - [2012年5月6日北関東で発生した竜巻 : その1 : 当日の気象状況と被害特性, その2 : 落雷の特性](impacts.md#ref-0351fe5b0ed5)
 - [2012日本龍捲風災害報導](impacts.md#ref-532ecfd495ab)
@@ -4610,9 +4721,12 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [“We’re not in Kansas anymore! A phenomenological look at social change following a tornado clean-up.”](social.md#ref-00608c09446e)
 - [さとやま建築(18)震災と竜巻を乗り越える土蔵の町並み](impacts.md#ref-a1e38fd09ddd)
 - [つくば市竜巻災害対応におけるeコミュニティ・プラットフォームの活用 (特集 竜巻)](social.md#ref-512b374aa2f0)
+- [一次罕见飑前强降雹超级单体风暴特征分析](foundations.md#ref-736e8e3131e6)
 - [今月のひまわり画像-2012年5月 : 関東地方に甚大な被害をもたらした竜巻](sensing.md#ref-a898615a0802)
 - [今月のひまわり画像-2012年9月 : 東海から関東地方に相次いで竜巻をもたらした対流雲域](sensing.md#ref-b4ab7f8c672e)
 - [区域暴雨过程中两次龙卷风事件分析](foundations.md#ref-90179389ed8e)
+- [基于雷达资料四维变分同化和三维云模式对一次超级单体风暴发展维持热动力机制的模拟分析](foundations.md#ref-65f3aca470a6)
+- [夏季安徽槽前形势下龙卷和非龙卷型强对流天气的环境条件对比研究](forecast.md#ref-ca0cd6e4bacb)
 - [安徽龙卷发生的环境条件和临近预警](forecast.md#ref-764704f180f4)
 - [对流风暴内中气旋特征与强烈天气](radar.md#ref-785f63bca7fd)
 - [常総市・つくば市に被害をもたらした竜巻 竜巻の被害調査とMPレーダでみた親雲](foundations.md#ref-d0d2b4457637)
@@ -4620,6 +4734,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [日本でも起きた大竜巻 (特集 竜巻の脅威)](climatology.md#ref-12f60a42e01e)
 - [最近の竜巻発生状況とそのメカニズム (特集 竜巻)](foundations.md#ref-f544d06ad6a8)
 - [栃木県における竜巻被害調査報告 (特集 竜巻)](impacts.md#ref-93d583acd9ca)
+- [皖北两次龙卷过程对比分析](foundations.md#ref-48602d78e758)
 - [竜巻状流れ場の可視化 (特集 自然界から学ぶフルードの世界(2))](foundations.md#ref-55b82cdc5aed)
 - [竜巻等の突風への対策 (特集 竜巻)](social.md#ref-12b2cab1e236)
 - [茨城県つくば市で発生した竜巻による建築物等被害 (特集 竜巻)](impacts.md#ref-73cb35d4af36)
@@ -4808,6 +4923,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Why do tornados and hailstorms rest on weekends?](foundations.md#ref-68dca14254dc)
 - [Сухие смерчи и экология атмосферы](climatology.md#ref-3199013f3a2c)
 - [盐城一次龙卷、短时强降水的地面中尺度分析和雷达回波特征](foundations.md#ref-61458f0789e1)
+- [科左后旗甘镇一次龙卷风的天气过程分析](foundations.md#ref-f3e0c0f48fa9)
 - [竜巻の発生環境を再現する実験( 地球科学における流体現象2〜地球表層編〜)](foundations.md#ref-f9d386109bd3)
 - [竜巻状渦に関する研究](foundations.md#ref-652b005c7422)
 - [竜巻発生確度ナウキャスト・竜巻注意情報について : 突風に関する防災気象情報の改善](forecast.md#ref-d19021c91c62)
@@ -5008,7 +5124,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Wellposedness of the tornado-hurricane equations](foundations.md#ref-63bb70e83d65)
 - [WSR-88D close-range sampling of neighboring supercells: a case of tornadic versus non-tornadic tendencies](radar.md#ref-ae3ca738927d)
 - [スーパーセル竜巻模擬装置の改良(渦・回転(2),一般講演)](foundations.md#ref-971890104167)
+- [一次强降水超级单体风暴多普勒天气雷达特征](foundations.md#ref-27367dadfdcf)
 - [圣帕（0709）台风外围温州强龙卷风特征分析](foundations.md#ref-8acbf785bc93)
+- [我国近30年龙卷风研究进展](foundations.md#ref-1ead191b9bdc)
 - [数値流体解析による竜巻状渦内の三次元流れ場及びその形成メカニズムの解明（要旨）](foundations.md#ref-c37e382a216c)
 - [新一代天气雷达中气旋识别产品的统计分析](radar.md#ref-aa9f470c887f)
 - [積乱雲にともなう突風―竜巻・ダウンバースト・ガストフロント―](engineering.md#ref-3389ca180c45)
@@ -5016,6 +5134,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 2009
 
+- [070703天长超级单体龙卷的多普勒雷达典型特征](radar.md#ref-590afa8bc6b6)
+- [0808号台风凤凰前部龙卷的环境场和雷达回波分析](foundations.md#ref-b4a3ec022bab)
 - [081 2006年佐呂間町で発生した竜巻災害に関する住民アンケート調査(計画1(都市・地域))](social.md#ref-40f4f5ac9d6f)
 - [20052 竜巻荷重による建物応答の検討(強風被害・耐風性能,構造I)](engineering.md#ref-d27ebbeb8723)
 - [7203 2006年11月7日北海道佐呂間町で発生した竜巻災害に関する住民アンケート調査 : その3 被害対応と被害軽減について(自然災害,都市計画)](social.md#ref-4a2045059fbd)
@@ -5169,7 +5289,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Шквалы и смерчи на территории Архангельской области и Ненецкого автономного округа](climatology.md#ref-14974af34294)
 - [一次苏皖龙卷的多普勒雷达分析及其成因探讨](radar.md#ref-c1b09ec98440)
 - [一次超级单体风暴中龙卷的天气过程分析及龙卷强度判定](rating.md#ref-9635952d7100)
+- [三次超级单体风暴雷达产品特征及气流结构差异性分析](radar.md#ref-492a090950ef)
 - [人工竜巻を用いた渦崩壊現象(渦・回転+大気(2),一般講演)](foundations.md#ref-dab1326b1019)
+- [基于不变矩理论的雷达回波图中超级单体识别](radar.md#ref-2d469603e235)
 - [大気の組織構造: 竜巻とダウンバースト](foundations.md#ref-c454171d391a)
 - [宮崎県で発生した台風に伴う竜巻の発生環境場](forecast.md#ref-928df073a636)
 - [强龙卷超级单体风暴特征分析与预警研究](forecast.md#ref-dd62168cb480)
@@ -5187,6 +5309,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [竜巻状渦の熱線計測(渦・回転+大気(2),一般講演)](foundations.md#ref-e2e478854310)
 - [聞き取り調査をもとにした2006年11月7日北海道佐呂間町に発生した竜巻の実態に関する分析 : 竜巻襲来時の現象,被災者の対応](social.md#ref-9a9b8330d133)
 - [行政および個人を対象とした竜巻災害対応マニュアルに関する研究―２００６年１１月７日北海道佐呂間町で発生した竜巻災害を事例として―](engineering.md#ref-7140447c372a)
+- [超级单体引发的龙卷天气过程分析](foundations.md#ref-fd3361db1194)
+- [龙卷诱发原因的实例分析](foundations.md#ref-1381031b82d7)
 - [２００６年１１月７日北海道佐呂間町で発生した竜巻による建物被害―被害調査に基づく積雪寒冷地の建物被害特性―](engineering.md#ref-27e9e96b8a3c)
 
 ## 2008
@@ -5402,6 +5526,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [気象ドップラーレーダーと竜巻注意情報 (特集 新防災情報システムは使えるか?) -- (災害予測技術について)](radar.md#ref-e3b5298d126c)
 - [竜巻とその収束流の渦度収支(回転(2),一般講演)](foundations.md#ref-f828596e9f31)
 - [竜巻形成初期に見られる多重渦(回転(2),一般講演)](foundations.md#ref-8ccc468566d5)
+- [辽宁省朝阳县2005年6月10日龙卷风天气过程分析](foundations.md#ref-4f9b1c950534)
 - [２００７年５月３１日に千葉県富津沖で発生した竜巻の風速分布](climatology.md#ref-41cd93a3cfbe)
 - [２００７年８月２９日に徳島市国府町で起こった竜巻災害について](engineering.md#ref-b08474fe0c48)
 
@@ -5565,9 +5690,13 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [「2006年台風13号に伴う暴風・竜巻・水害の発生機構解明と対策に関する研究」報告書](foundations.md#ref-ceadbbd979cf)
 - [アメリカ合衆国における竜巻対策 (海外の防災対策・防災体制)](social.md#ref-07baf85d85b6)
 - [ラージ・エディ・シミュレーションによる竜巻状の渦を作る試み](foundations.md#ref-fea9217c56bd)
+- [一次台风暴雨中的龙卷风天气](foundations.md#ref-5c38110c1ee2)
 - [两次强龙卷过程的环境背景场和多普勒雷达资料的对比分析](radar.md#ref-3a91252d139b)
 - [北海道佐呂間町で発生した竜巻被害に関する現地報告](impacts.md#ref-388cb9898d30)
 - [北海道佐呂間町の竜巻災害の概要と消防団活動 (特集 消防団)](social.md#ref-0147c6926a56)
+- [多普勒天气雷达探测中气旋分析](radar.md#ref-a58ca7a54d4f)
+- [山西省域龙卷风发生特征及相关分析](climatology.md#ref-32c9388dff32)
+- [新一代天气雷达中气旋产品特征值统计和个例分析](radar.md#ref-90fc112d0fa9)
 - [災害史シリーズ(194)気象災害史(182)竜巻低気圧が旅客船を沈めた--1958(昭和33)年一月二六日の南海丸沈没](impacts.md#ref-ca49fca8e738)
 - [移動する竜巻に伴う下層風の変動(大気・海洋・惑星の流れ(2),一般講演)](foundations.md#ref-c9fbf5a909e6)
 - [米国における竜巻調査 米国における竜巻災害の研究状況及び災害対応の実態を調査](social.md#ref-3f08a23bd18d)
@@ -5707,7 +5836,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Turbulence structure of a tornado-like vortex](foundations.md#ref-bafcdcaf01a5)
 - [UTILIZAÇÃO DE SIG NA ANÁLISE DE TORNADOS: UMA FERRAMENTA METODOLÓGICA PARA O BRASIL](foundations.md#ref-7b533eb1eb54)
 - [一次台风前部龙卷的多普勒天气雷达分析](radar.md#ref-2ee41cb55cc9)
+- [一次超级单体的多普勒特征和数值模拟特征对比分析](radar.md#ref-e2f6480065c2)
 - [安徽一次强烈龙卷的多普勒天气雷达分析](radar.md#ref-c439fd12ff0e)
+- [灵璧强龙卷个例的多普勒天气雷达分析](radar.md#ref-2520201fd183)
 - [災害列島を生きる--自治体に託された教訓(13)佐賀市竜巻災害--初動対応の確立と住宅再建支援の壁](social.md#ref-5c5ddbbb0080)
 
 ## 2005
@@ -5737,6 +5868,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Characteristics of Radar Echoes and Meteorological Conditions Related to Tornadoes](radar.md#ref-b709ecdffaf9)
 - [Characteristics of tornado-like flows as functions of swirl ratio and surface roughness](foundations.md#ref-bc375e510ea1)
 - [Characterizing tornadoes in multiple-Doppler radar data using a low-order model](radar.md#ref-46b36ad5b3ba)
+- [CINRAD/SA中气旋产品与强对流天气](radar.md#ref-7cfec52b2a7b)
 - [Comparing reactions to two severe tornadoes in one Oklahoma community](social.md#ref-297fe64007d9)
 - [Comparison between Tornadic and Nontornadic Mesocyclones Using the Vorticity (Pseudovorticity) Line Technique](foundations.md#ref-6c569009f367)
 - [Comparison of pressure distribution on a cubical model in boundary layer and tornado-like flow fields](engineering.md#ref-b7c6bff8309b)
@@ -5820,6 +5952,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Yes, We do have tornadoes in Sao Paulo, Brazil. From the mesoscale models to the radar reflectivity point of view](radar.md#ref-29b6d9cf1ee8)
 - [「茂原市と豊橋市の竜巻の比較をもとにした竜巻災害に関する研究 : その2 復旧, 保険の対応」に関する坪川博彰氏からの御質問に対して](social.md#ref-7461a3f8eb4c)
 - [「茂原市と豊橋市の竜巻の比較をもとにした竜巻災害に関する研究 : その2 復旧, 保険の対応」へのコメント](social.md#ref-78634f7fe1f3)
+- [多普勒天气雷达中气旋产品在强风预报中的应用](radar.md#ref-fa0b340b3ffa)
 - [风魔肆虐 应对有方--“六·二五”龙卷风灾害紧急救援工作纪实](social.md#ref-1000cf2211b3)
 - [＜論文＞龍の伝承，とくに東海地方の竜巻と台風について](social.md#ref-242615e921a3)
 
@@ -5946,7 +6079,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Waterspout as a special type of atmospheric aerosol dusty plasma](foundations.md#ref-5c897b63b8d9)
 - [WSR-88D radar characteristics of quasi-linear convective system tornadoes using the NSSL Severe Storm Analysis Program](radar.md#ref-a8bc0dd5c960)
 - [スーパーセル型積乱雲に伴う竜巻の発生過程とその構造 (総特集 流体力学から見た大気と海洋--木村龍治教授退官記念論文集) -- (4章 メソ気象)](foundations.md#ref-3d480fc6f3cc)
+- [一次典型超级单体风暴的多普勒天气雷达观测分析](radar.md#ref-f491096f8d57)
 - [一次龙卷过程的多普勒天气雷达和闪电定位资料分析](radar.md#ref-4b1aa854650d)
+- [中尺度涡旋的雷达探测和分析](radar.md#ref-50d6eee304cc)
 - [似龍捲渦旋之探討](foundations.md#ref-78a722f765ae)
 - [茂原市と豊橋市の竜巻の比較をもとにした竜巻災害に関する研究 : その2 復旧,保険の対応](social.md#ref-7373b82f3872)
 
@@ -6032,6 +6167,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [山东省龙卷风发生的气候特征](climatology.md#ref-44d1e66598ff)
 - [提高农房质量 科学防御自然灾害——关于农民住房遭受龙卷风灾害的启示](engineering.md#ref-c29c9af2c00a)
 - [茂原市と豊橋市の竜巻の比較をもとにした竜巻災害に関する研究 : その1 竜巻発生直前・直後の現象の分析](foundations.md#ref-c11d6d1cb67f)
+- [龙卷风生成机制的探讨](foundations.md#ref-eb8936cf1be7)
 
 ## 2002
 
@@ -6107,6 +6243,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Uncharged and Charged EHD Vortices and Tornadic Thunderstorms](foundations.md#ref-9d516bedd0b6)
 - [Vehicular tornado warnings](forecast.md#ref-1f6c79a79840)
 - [Wavelet-Packet Transformation Analysis of Seismic Signals Recorded from a Tornado in Ohio](sensing.md#ref-0193fac8a841)
+- [一次强龙卷风过程破坏力的估计](rating.md#ref-54ca9122fd93)
 - [新县2001—08—04龙卷的调查分析](foundations.md#ref-1a31010813a2)
 - [災害史シリーズ(144)気象災害史(132)竜巻・師走の街を駆け抜ける--1990年(平成2年)十二月十一日、千葉県茂原市を襲った竜巻](impacts.md#ref-4706cc621ad6)
 
@@ -6183,6 +6320,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Two Oklahoma City Disasters: The Oklahoma City Bombing and the Tornadoes—A Blood Bank Perspective](social.md#ref-a08d99d1f0b3)
 - [Using Tornado Tubes to Generate Interest in Science Research Integrating the Study of Science and Language Arts](foundations.md#ref-5bcccaa31dce)
 - [Window glass damage in the Fort Worth tornado](engineering.md#ref-b4a6294b52f2)
+- [登陆热带气旋引发的龙卷过程之个例分析](foundations.md#ref-d832eefef37d)
 - [竜巻型旋回流の流動構造](foundations.md#ref-97728b67236d)
 - [話題 平成13年(2001年)1月13日糸満市座波付近の竜巻について](foundations.md#ref-dca687e3b833)
 
@@ -6329,6 +6467,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [VORTEX 95 High precision barogram obtained near the Allison, TX tornado](foundations.md#ref-905b802813d9)
 - [Warning Decision Making Process During the 3 May 1999 Tornado Outbreak](social.md#ref-d98f67faf7c0)
 - [WSR-88D mesocyclone characteristics of selected thunderstorms during the Southwest Georgia Tornado Outbreak of 13–14 February 2000](radar.md#ref-1560a009393c)
+- [上海一次龙卷风过程分析](foundations.md#ref-c39d7b5d00a7)
 
 ## 1999
 
@@ -6453,6 +6592,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Wind‐speed limits in numerically simulated tornadoes with suction vortices](foundations.md#ref-0f0f729d8f5b)
 - [Worst tornadoes in years: how hospitals fared; critical lessons learned](social.md#ref-224a98c6bb2d)
 - [WSR-88D Radar Depiction of Supercell–Bow Echo Interaction: Unexpected Evolution of a Large, Tornadic, “Comma-Shaped” Supercell over Eastern Oklahoma](radar.md#ref-4baee8aa5be5)
+- [一次飑线过程中龙卷及飑锋生成的中尺度分析](foundations.md#ref-6dca4eaf2d92)
 - [东洞庭湖湖洲“98,5”龙卷风分析](foundations.md#ref-5036f29f1802)
 - [淺談冰雹及龍捲風](foundations.md#ref-9b6cb56f49c6)
 
@@ -6521,6 +6661,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [やさしい気象講話(No.34)ノン・ス-パ-セルの竜巻](foundations.md#ref-558b56e94ee0)
 - [化隆县“95.9.27龙卷风”成因的初步分析](foundations.md#ref-dc30a2a3b39a)
 - [四季の気象まとめと竜巻・マイクロバ-スト](climatology.md#ref-c00868f422f6)
+- [龙卷型强风暴——1995年4月19日洪奇沥龙卷风剖析](foundations.md#ref-1641037cb08c)
 
 ## 1996
 
@@ -6551,7 +6692,6 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Modern tornado design of nuclear and other potentially hazardous facilities](engineering.md#ref-c694e8041650)
 - [Observations of 250-km-Wavelength Clear-Air Eddies and 750-km-Wavelength Mesocyclones Associated with a Synoptic-Scale Midlatitude Cyclone](foundations.md#ref-e14c93664ade)
 - [Observations on the Origins of Rotation: The Newcastle Tornado during VORTEX 94](foundations.md#ref-f8a268d642f7)
-- [ON ENVIRONMENTAL CONDITIONS OF THE GENESIS OF TORNADO IN THE ZHUJIANG RIVER DELTA IN SPRING](foundations.md#ref-c20f568bbf73)
 - [On Turbulization of the Tornado-Like Vortices and Transition to a System of Vortices](engineering.md#ref-6fd164526e43)
 - [P-C-4-1 バングラデシュ竜巻災害緊急援助隊における薬剤師の役割](social.md#ref-53b520d75768)
 - [Relationships between Tornado Intensity and Various Wind and Thermodynamic Variables](rating.md#ref-dd2f36926287)
@@ -6566,10 +6706,14 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornadoes: A Month of Mayhem](climatology.md#ref-58da551c0874)
 - [Waterspout damage to Aorangi Island Poor Knights](impacts.md#ref-d6af30a4bcbb)
 - [When tornadoes hit: how hospital disaster plans were carried out](social.md#ref-29a5e1b54043)
+- [一次龙卷风的调查与分析](rating.md#ref-aaec885520cd)
+- [珠江三角洲春季龙卷发生的环境条件](foundations.md#ref-c20f568bbf73)
+- [福建龙卷风的活动特点](climatology.md#ref-3a4326b766dc)
 - [闻灾而动 感同身受——抗御龙卷风灾害报道的回顾](social.md#ref-dad2b694338a)
 
 ## 1995
 
+- [9403号强热带风暴外围龙卷风分析](foundations.md#ref-045d31d93575)
 - [A geographic analysis of tornado hazard perception in Fargo and West Fargo, North Dakota](social.md#ref-f5eb0201752d)
 - [A Severe weather, hurricane, and flood climatology for the Austin/San Antonio WFO County Warning Area](climatology.md#ref-b52c06ddada8)
 - [A statistically rigorous model for tornado hazard assessment](climatology.md#ref-bb7aa2c50e48)
@@ -6612,6 +6756,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornadoes](climatology.md#ref-a96c528733d0) · Hugh G. Crowther · Weatherwise · vol. 48 · no. 1 · pp. 43–49
 - [Washington State tornadoes](climatology.md#ref-9d31ed5f483b)
 - [“6.9”南海,广州龙卷风灾情调查](impacts.md#ref-1e01c327513d)
+- [中国龙卷风的若干特征](climatology.md#ref-e979751cf4a1)
 - [是“空中怪车”，还是龙卷风?](impacts.md#ref-5aeb50877519)
 - [浅谈龙卷风,冰雹,寒潮的成因及危害](evaluation.md#ref-ffd7ff9ee245)
 
@@ -6868,6 +7013,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Two Examples of Operational Tornado Warnings Using Doppler Radar Data](radar.md#ref-6affaf7637f4)
 - [Waterspouts in the Gulf of Carpentaria](foundations.md#ref-ae5fe39b1e3b)
 - [“9.6”北票龙卷考察散记](foundations.md#ref-cab7976e4fac)
+- [台风前部龙卷风的一般特征及其萌发条件的初步分析](foundations.md#ref-0e5bdb87a8d8)
 
 ## 1989
 
@@ -6904,6 +7050,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornadoes in France](climatology.md#ref-4fa165400416)
 - [Tornadoes: Slow Start, Fast Finish](climatology.md#ref-5af90f59f929)
 - [Verification of severe local storm forecasts issued by the National Severe Storms Forecast Center: 1988](evaluation.md#ref-4c702f7dc747)
+- [在不同粗糙表面上龙卷涡旋特性的实验室模拟实验研究](foundations.md#ref-64b6826bf989)
+- [鲁中地区一种龙卷天气学条件的分析](foundations.md#ref-7a6601db9c04)
+- [龙卷族活动的分析](foundations.md#ref-c1689d696976)
 
 ## 1988
 
@@ -6941,6 +7090,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornadoes over Texas: A Study of Waco and San Angelo in Disaster and its Impact upon the Study of Disaster](impacts.md#ref-7349ac57cdef)
 - [Un résultat d'unicité des solutions de Navier-Stokes modélisant une tornade](foundations.md#ref-1b1dae4f2681)
 - [Verification of severe local storm forecasts issued by the National Severe Storms Forecast Center: 1987](evaluation.md#ref-2fc79f73ad78)
+- [一九八七年我国龙卷灾害](impacts.md#ref-b4116d1a84f8)
+- [龙卷风灾害研究刍议](impacts.md#ref-7c380c065632)
 
 ## 1987
 
@@ -6972,6 +7123,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Verification of severe local storm forecasts issued by the National Severe Storms Forecast Center: 1986](evaluation.md#ref-7d393160b9bf)
 - [Warm spot IR signatures of severe weather in early spring thunderstorms](sensing.md#ref-d1b6a92528bd)
 - [Waterspouts](foundations.md#ref-ec30fc4efe2a) · Anna Everling · Weatherwise · vol. 40 · no. 4 · pp. 206–208
+- [湖南湘阴“83.4”龙卷风分析](foundations.md#ref-b0dacbffc688)
+- [珠海市86.5大暴雨和龙卷天气的初步分析](foundations.md#ref-a3237d321e30)
 
 ## 1986
 
@@ -7170,6 +7323,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornado Technology and Professional Practice](engineering.md#ref-8bbbcab0a9a6)
 - [Unusual Flow-Visualization in a South Florida Tornado](foundations.md#ref-7b806c9d05ce)
 - [User Beware: The Upward Trend in Tornado Frequencies](climatology.md#ref-22558736d7e6)
+- [一次龙卷回波分析](radar.md#ref-54f0f6db83fb)
 
 ## 1981
 
@@ -7209,6 +7363,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Waterspout Velocity Measurements by Airborne Doppler Lidar](sensing.md#ref-7fb49adfd326)
 - [WICHITA FALLS TORNADO: A CITY'S RESPONSE AFTER THE STORM](social.md#ref-b1ea524842e9)
 - [Winter Tornado Outbreaks](climatology.md#ref-baa26fffc58f)
+- [河北涞水的一次龙卷风](foundations.md#ref-0a653a8f4e9d)
 
 ## 1980
 
@@ -7307,6 +7462,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornado missile transport analysis](engineering.md#ref-d02c3d25eaa9)
 - [Tornado!](foundations.md#ref-9e7ee68eee7c) · Larry Wilson · Weatherwise · vol. 32 · no. 1 · pp. 27–33
 - [Unusual Tornadic Storms in Eastern Oklahoma on 5 December 1975](foundations.md#ref-39c66ed14404)
+- [一次龙卷的雷达回波探讨](radar.md#ref-65edbee1f6e5)
 
 ## 1978
 
@@ -7882,6 +8038,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [WEATHER NOTE: TRAIN DERAILMENTS BY TORNADOES](engineering.md#ref-d428868892b6)
 - [WEATHER NOTE: UNUSUAL TORNADO PHOTOGRAPHS](sensing.md#ref-650bc658b93e)
 - [WEATHER NOTE: VISUAL OBSERVATIONS BENEATH A DEVELOPING TORNADO](sensing.md#ref-7da880d644d6)
+- [上海地区龙卷风的初步分析](climatology.md#ref-dc4494d25233)
 
 ## 1963
 

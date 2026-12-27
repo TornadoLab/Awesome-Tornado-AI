@@ -1,6 +1,6 @@
 # Intensity & damage-based rating
 
-强度估计与灾损分级 · 166 records · snapshot 2026-12-27
+强度估计与灾损分级 · 175 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -183,6 +183,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-63fa8251b007"></a>
+### 2025 · 2021年7月11日河北省临西县龙卷灾害现场调查与强度估计
+
+刘瑾; 王丛梅; 赵奕安; 郭慧; 马道林; 王立新 · *气象科技进展 · vol. 15 · no. 1 · pp. 55–61* · **journal** · `direct` · `annotated`
+
+The team traced about 5.4 km of damage. The highest inferred intensity was EF2 as the tornado passed Luzhuang village.
+
+调查组结合雷达资料和房屋受损情况，追踪出约 5.4 公里的路径，判断龙卷经过卢庄村时最强，达到 EF2 级。
+
+- **Method / input:** Field survey and radar confirmation / Building damage indicators and Doppler radar.
+- **Target & horizon:** 11 July 2021 Linxi tornado track and intensity.
+- **Reading caution:** The rating describes the maximum inferred intensity along the surveyed track.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2025/202501/zt/202504/t20250430_165699.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2025.01.007) · [Open PDF](https://cmalibrary.cn/amst/2025/202501/zt/202504/P020250430728216125148.pdf) · [Evidence](https://cmalibrary.cn/amst/2025/202501/)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-76974a70207a"></a>
 **2025 · Advancing Forensic Engineering Analyses of Tornadoes with Survivor’s First-Hand Accounts**
 
@@ -266,6 +286,17 @@ Compares statistical and tree-based classifiers for potential tornado damage int
 [DOI](https://doi.org/10.1175/aies-d-23-0113.1) · [Code](https://github.com/michaelsessa/Machine_Learning_tor_int) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71978/noaa_71978_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71978) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0113.1)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="ref-70c754d0b87d"></a>
+**2024 · 2023年6月1日辽宁省多龙卷风灾害调查及特征分析**
+
+蔡康龙; 麦永耀; 张修远; 黄志聪; 陈燕 · *气象与环境学报 · vol. 40 · no. 4 · pp. 27–36 · CNKI LNQX202404004* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-LNQX202404004.htm) · [Evidence](https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0314)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -379,6 +410,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-c62eef20e43a"></a>
+**2021 · 2019年广西临桂微下击暴流和广东湛江龙卷现场灾情调查对比分析**
+
+蔡康龙; 俞小鼎; 李彩玲; 黄先香; 炎利军; 何秋蕊; 麦文强; 陈志芳 · *气象 · vol. 47 · no. 2 · pp. 230–241 · CNKI QXXX202102009* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202102009.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.064)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-37ee57c0f668"></a>
 **2021 · A Derivation of the power Dissipation Index Using Peak Virtual Power**
 
@@ -429,6 +471,17 @@ Read the observational comparison together with its 2025 correction.
 [Primary source](https://www.pnas.org/doi/10.1073/pnas.2021535118) · [DOI](https://doi.org/10.1073/pnas.2021535118) · [Evidence](https://doi.org/10.1073/pnas.2525962122) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519134/) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8040662/)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-84a5e339fb70"></a>
+**2020 · 2019年7月3日辽宁开原龙卷灾害现场调查及其所揭示的龙卷演变过程**
+
+张涛; 关良; 郑永光; 陈传雷; 才奎志; 李得勤; 崔胜权; 吴云; 张小玲; 杨波; 蓝渝 · *气象 · vol. 46 · no. 5 · pp. 603–617 · CNKI QXXX202005002* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202005002.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.046) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -516,6 +569,37 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-09333eafd07b"></a>
+### 2020 · 微型无人机在龙卷灾情调查中的应用
+
+蔡康龙; 植江玲; 李彩玲; 黄先香; 李兆明; 彭斯琪 · *气象科技进展 · vol. 10 · no. 6 · pp. 53–59* · **journal** · `direct` · `annotated`
+
+Explains how imagery of damaged objects helps survey teams map a tornado path and interpret its width.
+
+结合灾后调查实例，介绍如何从无人机航拍图中辨认受损物体，推断龙卷移动方向和路径宽度。
+
+- **Method / input:** Drone-assisted damage survey / Low-altitude aerial imagery and ground damage indicators.
+- **Target & horizon:** Post-event estimates of track direction and width.
+- **Reading caution:** Evidence is interpreted by surveyors. The article does not benchmark an image classifier.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210127_158955.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.010) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210127568699652520.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-bb4bdf6b3737"></a>
+**2020 · 江苏一次梅雨期疑似龙卷现场调查报告**
+
+王啸华; 黄荣; 李杨; 沈阳; 慕瑞琪 · *气象科学 · vol. 40 · no. 4 · pp. 546–553 · CNKI QXKX202004015* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKX202004015.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-9172b63b2a5c"></a>
 **2019 · The Probability of an EF-5 Tornado Being an EF-5 Torando: A Quantified Comparison of Damage Indicator Availability**
 
@@ -535,6 +619,17 @@ James B. Elsner; Zoe Schroder · *Journal of Applied Meteorology and Climatology
 [DOI](https://doi.org/10.1175/jamc-d-19-0178.1) · [Code](https://github.com/jelsner/EF-dist) · [Preprint PDF](https://eartharxiv.org/repository/object/782/download/1727/) · [Evidence](https://doi.org/10.31223/osf.io/k9wv6) · [Evidence](https://eartharxiv.org/repository/view/782/) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-19-0178.1) · [Evidence](https://journals.ametsoc.org/view/journals/apme/58/12/jamc-d-19-0178.1.xml)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. R Markdown analysis for the cumulative logistic rating model. The PDF is a manuscript version. Consult the journal DOI for the version of record.
+
+---
+
+<a id="ref-ffdb2cdcebfc"></a>
+**2019 · 中国龙卷风等级分布研究**
+
+赵鑫樾; 陈石; 张晓杰; 胡凌生 · *科技与创新 · no. 21 · pp. 136–137* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.kjycx.com/detail.php?ID=5336) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -891,13 +986,24 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 ---
 
 <a id="ref-01b05bc3bdca"></a>
-**2016 · Wind Speed Scales and Rating of the Intensity of the 23 June 2016 Tornado in Funing County, Jiangsu Province**
+### 2016 · Wind Speed Scales and Rating of the Intensity of the 23 June 2016 Tornado in Funing County, Jiangsu Province
 
-Yongguang Zheng; Wenjian Zhu; Yao Dan; Meng Zhiyong; Xue Ming; Zhao Kun; Zhifang Wu; Wang Xiaohua; Zheng Yuanyuan et al. (author metadata incomplete) · *气象 · vol. 42 · no. 11 · p. 1303* · `journal` · `direct` · `bibliographic`
+Also indexed as *风速等级标准与2016年6月23日阜宁龙卷强度估计*
 
-[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702243190074454) · [Evidence](https://openalex.org/W2749417039)
+郑永光; 朱文剑; 姚聃; 孟智勇; 薛明; 赵坤; 伍志方; 王啸华; 郑媛媛 · *气象 · vol. 42 · no. 11 · pp. 1289–1303 · CNKI QXXX201611001* · **journal** · `direct` · `annotated`
 
-Bibliographic metadata only. No independent assessment of methods or results.
+Applies wind intensity criteria to the Funing tornado and the Eastern Star downburst, with attention to limits of the rating scales.
+
+文章用风速等级标准评估阜宁龙卷和“东方之星”事件中的下击暴流，讨论不同灾损证据下的分级局限。
+
+- **Method / input:** Damage-based intensity assessment / Wind speed scales and post-storm field evidence.
+- **Target & horizon:** Retrospective assessment of two damaging wind events.
+- **Reading caution:** The two events have different wind mechanisms. A damage rating is an indirect estimate.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2016.11.001) · [Evidence](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702243190074454) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201611001.htm) · [Evidence](https://group.pku.edu.cn/mengzhiyong/zh_CN/zdylm/23944/list/index.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019031.htm) · [Evidence](https://html.rhhz.net/dqwlxb/2018-9-3617.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019055.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://openalex.org/W2749417039)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1453,11 +1559,11 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-9635952d7100"></a>
 **2009 · 一次超级单体风暴中龙卷的天气过程分析及龙卷强度判定**
 
-方丽娟; 姬菊枝; 陶国辉 et al. (author metadata incomplete) · *自然灾害学报 · vol. 18 · no. 2 · pp. 167–172 · CNKI ZRZH200902026* · `journal` · `direct` · `bibliographic`
+方丽娟; 姬菊枝; 陶国辉; 周传瑞; 王开宇 · *自然灾害学报 · vol. 18 · no. 2 · pp. 167–172 · CNKI ZRZH200902026* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2381212865) · [Evidence](https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0314)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZRZH200902026.htm) · [Evidence](https://openalex.org/W2381212865) · [Evidence](https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0314)
 
-Index entry only. A working publication page was not confirmed. The title, year, issue, page range and Chinese citation agree. The byline in the discovery record conflicts with the citation and remains marked incomplete. English index title: Weather analysis and grade determination of a tornado occurring in a single super-storm.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -1646,6 +1752,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-54ca9122fd93"></a>
+**2002 · 一次强龙卷风过程破坏力的估计**
+
+薛德强 · *气象 · vol. 28 · no. 2 · pp. 50–52* · `journal` · `direct` · `bibliographic`
+
+[Citing article](https://html.rhhz.net/BYZH/html/2324.htm#:~:text=%E4%B8%80%E6%AC%A1%E5%BC%BA%E9%BE%99%E5%8D%B7%E9%A3%8E%E8%BF%87%E7%A8%8B%E7%A0%B4%E5%9D%8F%E5%8A%9B%E7%9A%84%E4%BC%B0%E8%AE%A1) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Secondary citation. Verify the title and byline against the original publication before citing.
+
+---
+
 <a id="ref-b1b1279a547d"></a>
 **2001 · T. Theodore Fujita: His Contribution to Tornado Knowledge through Damage Documentation and the Fujita Scale**
 
@@ -1693,11 +1810,11 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-06d2661dfa69"></a>
 **1999 · 龙卷风风灾的调查与评估**
 
-陈家宜; 杨慧燕; 朱玉秋 et al. (author metadata incomplete) · *自然灾害学报 · vol. 8 · no. 4 · pp. 111–117 · CNKI ZRZH199904016* · `journal` · `direct` · `bibliographic`
+陈家宜; 杨慧燕; 朱玉秋; 刘吉成; 宣德旺; 姜爱军; 贾沛荣 · *自然灾害学报 · vol. 8 · no. 4 · pp. 111–117 · CNKI ZRZH199904016* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2347658366) · [Evidence](https://hnsl.cbpt.cnki.net/portal/journal/portal/client/paper/4acda0d8bb8eba7ecbf93bd556154da7)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZRZH199904016.htm) · [Evidence](https://openalex.org/W2347658366) · [Evidence](https://hnsl.cbpt.cnki.net/portal/journal/portal/client/paper/4acda0d8bb8eba7ecbf93bd556154da7)
 
-Index entry only. A working publication page was not confirmed. English index title: THE SURVEY AND EVALUATION OF TORNADOES.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -1751,6 +1868,17 @@ John R. Colquhoun; Philip A. Riley · *Weather and Forecasting* · `journal` · 
 [DOI](https://doi.org/10.1175/1520-0434%281996%29011%3C0360%3Arbtiav%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281996%29011%3C0360%3Arbtiav%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-aaec885520cd"></a>
+**1996 · 一次龙卷风的调查与分析**
+
+李拽英; 光东华 · *山西气象 · no. 2 · p. 37* · `journal` · `direct` · `bibliographic`
+
+[Citing article](https://html.rhhz.net/BYZH/html/2324.htm#:~:text=%E4%B8%80%E6%AC%A1%E9%BE%99%E5%8D%B7%E9%A3%8E%E7%9A%84%E8%B0%83%E6%9F%A5%E4%B8%8E%E5%88%86%E6%9E%90) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Secondary citation. Verify the title and byline against the original publication before citing.
 
 ---
 

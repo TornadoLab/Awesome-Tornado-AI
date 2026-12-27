@@ -90,6 +90,7 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
         errors.append('Duplicate category ID')
     seen: dict[str, set] = {k: set() for k in ['id','doi','arxiv']}
     by_title: dict[str, list[dict]] = {}
+    by_cnki: dict[str, str] = {}
     for index, p in enumerate(papers):
         name = str(p.get('id', f'row {index}'))
         missing = REQUIRED - p.keys()
@@ -146,6 +147,12 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
             errors.append(f'{name}: conference abstract cannot claim a full paper PDF')
         if 'index_only' in p and type(p['index_only']) is not bool:
             errors.append(f'{name}: index_only must be boolean')
+        if 'reference_only' in p:
+            if type(p['reference_only']) is not bool:
+                errors.append(f'{name}: reference_only must be boolean')
+            elif p['reference_only'] and (p['record_type'] != 'bibliographic' or
+                    any(p.get(k) for k in ('index_only','doi','arxiv','code_url','open_pdf_url','materials_url','related_code_url'))):
+                errors.append(f'{name}: reference_only cannot claim a primary identifier, annotation or asset')
         for field in ['url','code_url']:
             if (field == 'url' or p[field] is not None) and not safe_url(p[field]):
                 errors.append(f'{name}: unsafe/invalid {field}')
@@ -169,11 +176,17 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
                 errors.append(f'{name}: invalid checked_on')
             if v.get('reproduced') != (v.get('level')=='reproduced'):
                 errors.append(f'{name}: inconsistent reproduction claim')
-        title_key = normalized_title(p['title'])
-        for other in by_title.setdefault(title_key, []):
-            if not distinct_publications(other, p):
-                errors.append(f"{name}: duplicate title with {other['id']}")
-        by_title[title_key].append(p)
+        titles = p.get('alternate_titles')
+        keys = {normalized_title(t) for t in [p['title'], *(titles if isinstance(titles,list) else [])] if isinstance(t,str)}
+        for title_key in sorted(keys):
+            for other in by_title.setdefault(title_key, []):
+                if not distinct_publications(other, p):
+                    errors.append(f"{name}: duplicate title with {other['id']}")
+            by_title[title_key].append(p)
+        for cnki in set(re.findall(r'\bCNKI ([A-Z]+\d+)\b',str(p.get('citation_locator','')))):
+            if cnki in by_cnki:
+                errors.append(f'{name}: duplicate CNKI {cnki} with {by_cnki[cnki]}')
+            by_cnki[cnki] = name
         for key in seen:
             value = p[key].casefold() if isinstance(p[key], str) else p[key]
             if value:
@@ -224,6 +237,9 @@ def bibtex(p: dict) -> str:
         fields['note']='Author not identified in available metadata. Check the original byline before citing'
     elif not p['authors_complete']:
         fields['note']='Partial author metadata; verify the full author list at the primary source before manuscript submission'
+    if p.get('reference_only'):
+        warning='Secondary citation. The URL opens the citing article. Verify the original publication before citing'
+        fields['note']='. '.join(filter(None,(fields.get('note'),warning)))
     return '@'+kind+'{'+p['id']+',\n'+',\n'.join(f'  {k} = {{{v}}}' for k,v in fields.items())+'\n}\n'
 
 def load_resources(papers: list[dict], root: Path = ROOT) -> dict:
@@ -263,7 +279,7 @@ def resource_csv(data: dict) -> str:
 
 def csv_text(papers: list[dict]) -> str:
     buf=io.StringIO(newline='')
-    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat','related_code_url','index_only','pdf_version','editor_byline','alternate_titles','institutional_byline']
+    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat','related_code_url','index_only','pdf_version','editor_byline','alternate_titles','institutional_byline','reference_only']
     out=csv.DictWriter(buf,fieldnames=fields,lineterminator='\n');out.writeheader()
     for p in papers:
         row={k:p.get(k,'') for k in fields}

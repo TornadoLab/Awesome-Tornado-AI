@@ -26,7 +26,7 @@ def md(p: dict) -> str:
             links.append(f'[{label}]({url})')
             seen.add(url)
     if not p['doi'] or p['url'] != doi_url(p['doi']):
-        link(pdf_label(p) if p.get('open_pdf_url')==p['url'] else 'Bibliographic index' if p.get('index_only') else 'Meeting record' if p['publication_status']=='abstract' else 'Primary source',p['url'])
+        link(pdf_label(p) if p.get('open_pdf_url')==p['url'] else 'Citing article' if p.get('reference_only') else 'Bibliographic index' if p.get('index_only') else 'Meeting record' if p['publication_status']=='abstract' else 'Primary source',p['url'])
     if p['doi'] and not p['url'].startswith('https://api.crossref.org/works/'):
         link('DOI',doi_url(p['doi']))
     if p['arxiv']:link('arXiv',f"https://arxiv.org/abs/{p['arxiv']}")
@@ -182,13 +182,14 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
         if check.get('evidence'):
             scope+=f" [Evidence]({check['evidence']})"
         code_rows.append(f"| {p['year']} | [{title}]({p['url']}){pdf} | [{label}]({p['code_url']}) | {scope} [Details]({p['category']}.md#{p['id']}) |")
-    out['papers/CODE_INDEX.md']=f"# Paper and code links / 论文与代码\n\n[New paper and code links (CSV) · {len(updated_code)}](NEW_CODE_LINKS.csv) · [Browse all {len(code_papers)} papers with code]({config['website_url']}#collection?code=1). {len(github_links)} links point to {len(github_repos)} distinct GitHub repositories. Some papers share a repository and link to separate directories. See the [link checks](../data/curation/{config['curation_prefix']}-search.json) for sources and release scope. A release can cover data access, analysis, inference or training. Code execution and reported results have not been independently verified.\n\n| Year | Paper / primary source | Code | Release scope and evidence |\n|---|---|---|---|\n"+'\n'.join(code_rows)+'\n'
+    recent_code_link=f"[New paper and code links (CSV) · {len(updated_code)}](NEW_CODE_LINKS.csv) · " if updated_code else ""
+    out['papers/CODE_INDEX.md']=f"# Paper and code links / 论文与代码\n\n{recent_code_link}[Browse all {len(code_papers)} papers with code]({config['website_url']}#collection?code=1). {len(github_links)} links point to {len(github_repos)} distinct GitHub repositories. Some papers share a repository and link to separate directories. See the [link checks](../data/curation/{config['curation_prefix']}-search.json) for sources and release scope. A release can cover data access, analysis, inference or training. Code execution and reported results have not been independently verified.\n\n| Year | Paper / primary source | Code | Release scope and evidence |\n|---|---|---|---|\n"+'\n'.join(code_rows)+'\n'
     table_en='\n'.join(f"| {c['number']} | [{c['name']}](papers/{c['id']}.md) | {counts[c['id']]} |" for c in categories)
     table_zh='\n'.join(f"| {c['number']} | [{c['name_zh']}](papers/{c['id']}.md) | {counts[c['id']]} |" for c in categories)
     route_lines=[]
     for r in routes:
         route_lines.append(f"### {r['level']} · {r['name']} / {r['name_zh']}\n\n{r['description']} {r['description_zh']}\n\n"+'\n'.join(f"{i+1}. [{byid[k]['year']} — {byid[k]['title']}](../papers/{byid[k]['category']}.md#{k})" for i,k in enumerate(r['papers'])))
-    out['guides/READING_ROUTES.md']='# Three routes into the storm\n\nRoutes are editorial suggestions, not quality rankings. Read primary papers and inspect data availability before implementing.\n\n'+'\n\n'.join(route_lines)+'\n\n**Do not skip the timestamp audit.** A convincing model can still learn from observations unavailable at its claimed forecast issue time.\n'
+    out['guides/READING_ROUTES.md']='# Reading routes / 阅读路线\n\nThese suggested sequences group studies by topic. Read primary papers and inspect data availability before implementing.\n\n'+'\n\n'.join(route_lines)+'\n\n**Do not skip the timestamp audit.** A convincing model can still learn from observations unavailable at its claimed forecast issue time.\n'
     related=[p for p in ordered if p.get('related_code_url')]
     if related:
         out['papers/CODE_INDEX.md']+='\n## Related software / 相关软件\n\nThese implementations or dependencies may help readers. They are excluded from the counts above.\n\n'
@@ -203,20 +204,21 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
     pdf_count=sum(bool(p.get('open_pdf_url')) for p in papers)
     abstract_count=sum(p['publication_status']=='abstract' for p in papers)
     index_count=sum(bool(p.get('index_only')) for p in papers)
-    replacements.update({'ABSTRACT_COUNT':str(abstract_count),'INDEX_COUNT':str(index_count),'RELATED_COUNT':str(len(related))})
+    reference_count=sum(bool(p.get('reference_only')) for p in papers)
+    replacements.update({'REFERENCE_COUNT':str(reference_count),'ABSTRACT_COUNT':str(abstract_count),'INDEX_COUNT':str(index_count),'RELATED_COUNT':str(len(related))})
     replacements.update({'PDF_COUNT':str(pdf_count),'MATERIALS_COUNT':str(len(materials)), 'PREVIOUS_COUNT':str(config['previous_count']), 'CURATION_PREFIX':config['curation_prefix'], 'EDITION':config['edition']})
     replacements.update({'ANNOTATED_COUNT':str(detail['annotated']),'BIBLIOGRAPHIC_COUNT':str(detail['bibliographic']),'CODE_COUNT':str(sum(bool(p['code_url']) for p in papers)),'ADDED_COUNT':str(len(latest)),'NEW_CODE_COUNT':str(len(updated_code)),'GITHUB_COUNT':str(len(github_links)),'GITHUB_REPOS':str(len(github_repos)),'WEBSITE_URL':config['website_url']})
     decisions=report['screening']['decisions']
-    replacements.update({k.upper()+'_COUNT':str(decisions[k]) for k in ('version','companion','excluded')})
-    replacements.update({'REVIEW_COUNT':str(report['screening']['candidates']),'RESOURCE_COUNT':str(len(resources['items']))})
+    replacements.update({k.upper()+'_COUNT':str(decisions.get(k,0)) for k in ('version','companion','excluded')})
+    replacements.update({'ROUTE_COUNT':str(len(routes)),'REVIEW_COUNT':str(report['screening']['candidates']),'RESOURCE_COUNT':str(len(resources['items']))})
     for name in ['README.md','README.zh-CN.md']:
         text=(root/'templates'/name).read_text(encoding='utf-8')
         for key,value in replacements.items():text=text.replace('{{'+key+'}}',value)
         out[name]=text
-    out['data/stats.json']=json.dumps({'records':len(papers),'categories':len(categories),'by_scope':dict(sorted(scopes.items())),'by_category':dict(sorted(counts.items())),'by_record_type':dict(sorted(detail.items())),'by_status':dict(sorted(Counter(p['publication_status'] for p in papers).items())),'doi_links':sum(bool(p['doi']) for p in papers),'arxiv_links':sum(bool(p['arxiv']) for p in papers),'github_links':len(github_links),'github_repositories':len(github_repos),'edition':config['edition'],'new_records':len(latest),'new_code_links':len(updated_code),'code_links':sum(bool(p['code_url']) for p in papers),'open_pdf_links':pdf_count,'pdf_versions':dict(sorted(Counter(p['pdf_version']for p in papers if p.get('pdf_version')).items())),'resources':len(resources['items']),'resources_with_paper':sum('paper_id'in r for r in resources['items']),'materials_links':len(materials),'related_software_links':len(related),'index_only':index_count,'snapshot':config['snapshot_date']},indent=2,ensure_ascii=False)+'\n'
+    out['data/stats.json']=json.dumps({'records':len(papers),'categories':len(categories),'by_scope':dict(sorted(scopes.items())),'by_category':dict(sorted(counts.items())),'by_record_type':dict(sorted(detail.items())),'by_status':dict(sorted(Counter(p['publication_status'] for p in papers).items())),'doi_links':sum(bool(p['doi']) for p in papers),'arxiv_links':sum(bool(p['arxiv']) for p in papers),'github_links':len(github_links),'github_repositories':len(github_repos),'edition':config['edition'],'new_records':len(latest),'new_code_links':len(updated_code),'code_links':sum(bool(p['code_url']) for p in papers),'open_pdf_links':pdf_count,'pdf_versions':dict(sorted(Counter(p['pdf_version']for p in papers if p.get('pdf_version')).items())),'resources':len(resources['items']),'resources_with_paper':sum('paper_id'in r for r in resources['items']),'materials_links':len(materials),'related_software_links':len(related),'index_only':index_count,'reference_only':reference_count,'snapshot':config['snapshot_date']},indent=2,ensure_ascii=False)+'\n'
     # Keep one canonical SVG; inline it so motion controls work offline and over HTTP.
     page=(root/'templates/index.html').read_text(encoding='utf-8')
-    out['docs/index.html']=page.replace('{{EDITION}}',config['edition']).replace('{{CURATION_PREFIX}}',config['curation_prefix']).replace('{{STORM_SVG}}',(root/'docs/storm.svg').read_text(encoding='utf-8').strip())
+    out['docs/index.html']=page.replace('{{LAST_ROUTE}}',f'{len(routes):02d}').replace('{{EDITION}}',config['edition']).replace('{{CURATION_PREFIX}}',config['curation_prefix']).replace('{{STORM_SVG}}',(root/'docs/storm.svg').read_text(encoding='utf-8').strip())
     return {k:v.rstrip()+'\n' for k,v in out.items()}
 
 def main() -> int:

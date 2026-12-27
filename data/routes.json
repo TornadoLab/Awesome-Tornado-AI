@@ -54,5 +54,23 @@
       "tornadonet2026",
       "shakya2026"
     ]
+  },
+  {
+    "id": "china-annual",
+    "name": "Tornadoes in China",
+    "name_zh": "中国龙卷年度研究",
+    "level": "CHINA / 04",
+    "description": "Follow eight annual studies from 2018 to 2025. Compare storm counts, damage ratings and gaps in reporting.",
+    "description_zh": "按龙卷发生年份阅读 2018—2025 年的八篇年度研究。区分天气过程、陆龙卷、水龙卷和可定级样本。最后两篇均发表于 2026 年。",
+    "papers": [
+      "ref-a0ec4625d5c1",
+      "ref-e8c0bc51471b",
+      "ref-ad6d8424981d",
+      "ref-42cff0db152a",
+      "ref-fce12a83eddb",
+      "ref-5b94039a831d",
+      "ref-0d4ad9bbe19f",
+      "cai2026china"
+    ]
   }
 ]

@@ -1,5 +1,7 @@
 id,topic,kind,title,zh,url,portal,github,paper_id,source_key
 source-3791,radar,dataset,DeepTornado: A Tornado Radar Dataset over China,"中国 CINRAD 雷达数据，覆盖 2017 至 2024 年的 143 次确认龙卷。含 2,064 个标注样本和 5,314 个背景样本，网格间距 250 米。WRN 类没有确认龙卷报告。",https://doi.org/10.57760/sciencedb.j00264.00015,https://www.scidb.cn/detail?dataSetId=69f36cf11d964e5cb7d8551d36b4a279,,,10.57760/sciencedb.j00264.00015
+deeptornado-benchmark,radar,software,DeepTornado-Benchmark · Chinese radar detection,中国龙卷雷达数据的检测基线，含数据加载、可视化和模型选择代码。仓库说明论文在投，未确认与已发表论文的对应关系。,https://github.com/Tornado-AI/DeepTornado-Benchmark,,,,
+jtang-meso,radar,software,Decision trees for tornadic mesocyclones,用决策树区分龙卷和非龙卷中气旋，查看误判样本、切变与空间分布。未确认对应论文。,https://github.com/JTang420/tornado,,,,
 mit-tornet,radar,dataset,TorNet · MIT Lincoln Laboratory,全分辨率双偏振天气雷达龙卷识别与预测基准，含参考代码。,https://github.com/mit-ll/tornet,,,tornet2025,
 source-4292,radar,software,Xunxingle/PhyFormer-Tornado-Detection: PhyFormer v1.0.0,PhyFormer 提供基于雷达的龙卷候选验证、预训练权重与推理示例。公开包未包含完整训练流程。,https://doi.org/10.5281/zenodo.24567792,,https://github.com/Xunxingle/PhyFormer-Tornado-Detection,,10.5281/zenodo.24567792
 source-3822,radar,dataset,MYRORSS Storm Cluster Dataset for Tornado Detection and Climatology (2005–2011),MYRORSS 多雷达风暴簇数据。题名标注 2005 至 2011 年，数据说明为 2006 至 2011 年，使用前请核对起止年份。,https://doi.org/10.5281/zenodo.19644585,,,,10.5281/zenodo.19644585

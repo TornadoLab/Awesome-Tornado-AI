@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0 — 2026-12-27
+
+- Reviewed [226 Chinese-language candidates](data/curation/2026-12-27-r4-screen.csv). Added 157 publications and linked 69 references to matching studies. Updated 94 earlier entries. The catalog contains 8,633 works.
+- Created a [reading route for China’s annual tornado studies](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=china-annual). Added 36 bilingual reading notes and [64 open PDF links](data/curation/2026-12-27-r4-pdf-checks.csv). Preserved old identifiers across translations and restored missing author names and page ranges.
+- Made index-only and secondary citations separately filterable. Marked the seven secondary citations on cards, in dialogs and in reference exports.
+- Added two standalone GitHub projects to the [130-entry resource directory](papers/RESOURCES.md). Found no new confirmed paper-to-code association in this pass.
+
 ## 0.7.0 — 2026-12-27
 
 - Screened [950 NOAA records](data/curation/2026-12-27-r3-screen.csv). Added 455 publications, linked 370 versions and one companion, and excluded 124 records. The catalog now contains 8,476 works.

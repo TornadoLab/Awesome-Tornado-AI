@@ -167,9 +167,9 @@ Explores a complex-valued CNN for tornado recognition with radar samples from To
 - **Method / input:** Complex-valued convolutional neural network (ComplexCNN) / TorNet and Chinese radar reflectivity, radial velocity and spectrum width.
 - **Target & horizon:** Radar-based tornado recognition.
 - **Reading caution:** The journal metadata displays given names before family names. Chinese names here follow family-first order. Compare results within each radar network.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arttechpress.com/journal/TACS/3/7/10.61369/TACS.2026070048) · [DOI](https://doi.org/10.61369/tacs.2026070048)
+[Primary source](https://arttechpress.com/journal/TACS/3/7/10.61369/TACS.2026070048) · [DOI](https://doi.org/10.61369/tacs.2026070048) · [Open PDF](https://api.arttechpress.com/uploads/file/asp/202608181340061ecac9164.pdf)
 
 Code availability: not verified in this snapshot.
 

@@ -19,7 +19,7 @@ from catalog import load, validate, bibtex, bib_escape, safe_url, csv_text, filt
 from build import outputs, md
 from standalone import render as standalone
 from discover_arxiv import parse_feed, known_identifiers
-from screening import review_signals
+from screening import journal_page_matches, review_signals
 from catalog import load_resources
 from install_into_repo import install, plan
 
@@ -341,6 +341,111 @@ class CatalogTests(unittest.TestCase):
         check=next(c for c in report['materials_checks'] if c['catalog_id']==item['id'])
         self.assertRegex(check['commit'],r'^[0-9a-f]{40}$')
         self.assertEqual(check['evidence'],item['open_pdf_url'])
+
+    def test_china_annual_route_uses_event_year(self):
+        papers,_,_,routes=self.data
+        index={p['id']:p for p in papers}
+        route=next(r for r in routes if r['id']=='china-annual')
+        series=[index[k] for k in route['papers']]
+        self.assertEqual([p['title'][:4] for p in series],list(map(str,range(2018,2026))))
+        self.assertEqual([p['year'] for p in series[-2:]],[2026,2026])
+        self.assertTrue(all(p['record_type']=='annotated' and p['scope']=='direct' for p in series))
+        self.assertEqual(series[-2]['doi'],'10.7519/j.issn.1000-0526.2026.050701')
+        self.assertIn('pages = {2--15}',bibtex(series[-1]))
+
+    def test_shared_title_aliases_and_index_identifiers(self):
+        papers,categories,config,_=self.data
+        first=next(p for p in papers if p['id']=='ref-01b05bc3bdca')
+        second=dict(first,id='translated-entry',title=first['alternate_titles'][0],doi=None)
+        del second['alternate_titles']
+        for pair in ([first,second],[second,first]):
+            errors=validate(pair,categories,config,[])
+            self.assertTrue(any('duplicate title' in e for e in errors))
+            self.assertTrue(any('duplicate CNKI' in e for e in errors))
+        # An index can give only the last page or a different translated title.
+        second.update(title='Alternate rendering',citation_locator='vol. 42 · no. 11 · p. 1303')
+        self.assertEqual(journal_page_matches([first,second]),[(first['id'],second['id'])])
+        self.assertEqual(validate([first,second],categories,config,[]),[])
+        second['citation_locator']='vol. 42 · no. 11 · pp. 1304–1314'
+        self.assertEqual(journal_page_matches([first,second]),[])
+
+    def test_chinese_sources_and_publication_matches(self):
+        folder = ROOT/'data'/'curation'
+        report = json.loads((folder/'2026-12-27-r4-search.json').read_text(encoding='utf-8'))
+        index = self.index_at_release(report)
+        scope = report['screening']
+        manifest = folder/scope['manifest']
+        self.assertEqual(hashlib.sha256(manifest.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),scope['sha256_lf'])
+        with manifest.open(encoding='utf-8',newline='') as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual(len(rows),226)
+        self.assertEqual(len({r['source_key'] for r in rows}),len(rows))
+        self.assertEqual(Counter(r['decision'] for r in rows),{'added':157,'version':69})
+        self.assertCountEqual([r['catalog_id'] for r in rows if r['decision']=='added'],
+                              [k for k,p in index.items() if p.get('added_in')==report['edition']])
+        self.assertEqual(len(report['discovery']['source_articles']),61)
+        self.assertEqual(len(report['discovery']['issue_urls']),13)
+        for n,r in enumerate(rows,1):
+            p = index[r['catalog_id']]
+            self.assertEqual(int(r['number']),n)
+            self.assertTrue(r['year'] and r['venue'] and r['title'] and r['reason'] and r['metadata'])
+            self.assertFalse(any(v.startswith(('=','+','-','@')) for v in r.values()))
+            for col in ('source_url','catalog_url','citing_article','issue_url'):
+                if r[col]:
+                    self.assertTrue(safe_url(r[col]))
+                    self.assertIn(r[col],p['sources'])
+            self.assertEqual(p['url'],r['catalog_url'])
+            self.assertEqual(p.get('open_pdf_url') or '',r['open_pdf_url'])
+        for check in report['doi_registration_checks']:
+            p = index[check['catalog_id']]
+            self.assertTrue(safe_url(check['origin']))
+            if check['published_as']=='primary':
+                self.assertEqual(check['doi'],p['doi'])
+            else:
+                self.assertIn(doi_url(check['doi']),p['sources'])
+                self.assertNotEqual(check['doi'],p['doi'])
+        extras=report['resources']['new_software_checks']
+        self.assertEqual(len(extras),2)
+        resources={r['id']:r for r in load_resources(self.data[0])['items']}
+        for check in extras:
+            r=resources[check['resource_id']]
+            self.assertEqual(r['url'],check['url'])
+            self.assertRegex(check['commit'],r'^[0-9a-f]{40}$')
+            self.assertNotIn('paper_id',r)
+            self.assertNotIn(r['url'],{c['url'] for c in report['code_checks']})
+
+    def test_translated_titles_and_discontinuous_pagination(self):
+        papers=self.data[0]
+        by_id={p['id']:p for p in papers}
+        for title,expected in [('风速等级标准与2016年6月23日阜宁龙卷强度估计','ref-01b05bc3bdca'),
+                               ('2016年6月23日江苏阜宁EF4级龙卷天气分析','ref-35e6da0e1ca0'),
+                               ('一次山区龙卷的双部雷达回波监测分析','ref-e6ef694f08a8'),
+                               ('台湾海峡中气旋结构特征的单多普勒雷达分析','ref-c01f771fa5fe')]:
+            self.assertEqual([p['id'] for p in filter_papers(papers,query=title)],[expected])
+        self.assertIn('pages = {1289--1303}',bibtex(by_id['ref-01b05bc3bdca']))
+        self.assertIn('pages = {1514--1515, 1518}',bibtex(by_id['ref-4f9b1c950534']))
+        english=by_id['ref-c01f771fa5fe']
+        self.assertEqual(english['year'],2009)
+        self.assertNotIn('doi = {10.11676/qxxb2008.060}',bibtex(english))
+        self.assertIn('https://doi.org/10.11676/qxxb2008.060',english['sources'])
+        self.assertEqual(len(by_id['ref-a8535ec5c903']['authors']),7)
+
+    def test_secondary_citations_cannot_claim_a_primary_source(self):
+        papers,categories,config,_=self.data
+        secondary=[p for p in papers if p.get('reference_only')]
+        self.assertTrue(secondary)
+        for p in secondary:
+            self.assertIn('Secondary citation',bibtex(p))
+            self.assertIn('引文出处',p['summary_zh'])
+            self.assertIn(p['url'],p['sources'])
+            self.assertFalse(p.get('index_only'))
+        sample=secondary[0]
+        for field,value in [('record_type','annotated'),('doi','10.1234/example'),('index_only',True),
+                            ('reference_only','yes'),('open_pdf_url',sample['url']),('code_url',sample['url'])]:
+            errors=validate([{**sample,field:value}],categories,config,[])
+            self.assertTrue(any('reference_only' in error for error in errors))
+        output=list(csv.DictReader(csv_text(secondary).splitlines()))
+        self.assertTrue(all(r['reference_only']=='True' for r in output))
 
     def test_group_authors_in_bibtex(self):
         papers,categories,config,_=self.data

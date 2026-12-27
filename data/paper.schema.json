@@ -209,12 +209,29 @@
       "pattern": "^https://",
       "description": "A related implementation or dependency. Excluded from author-linked code counts."
     },
+    "reference_only": {
+      "type": "boolean",
+      "description": "The source opens a published bibliography that cites this work."
+    },
     "index_only": {
       "type": "boolean",
-      "description": "The primary link is a bibliographic index, not a confirmed publication page."
+      "description": "The source opens a bibliographic index entry."
     }
   },
   "allOf": [
+    {
+      "if": { "required": ["reference_only"], "properties": { "reference_only": { "const": true } } },
+      "then": {
+        "properties": {
+          "index_only": { "const": false },
+          "doi": { "type": "null" },
+          "arxiv": { "type": "null" },
+          "code_url": { "type": "null" },
+          "record_type": { "const": "bibliographic" }
+        },
+        "not": { "anyOf": [{"required": ["open_pdf_url"]}, {"required": ["materials_url"]}, {"required": ["related_code_url"]}] }
+      }
+    },
     {
       "if": { "required": ["pdf_version"] },
       "then": { "required": ["open_pdf_url"] }

@@ -39,6 +39,22 @@
       "portal": "https://www.scidb.cn/detail?dataSetId=69f36cf11d964e5cb7d8551d36b4a279"
     },
     {
+      "id": "deeptornado-benchmark",
+      "topic": "radar",
+      "kind": "software",
+      "title": "DeepTornado-Benchmark · Chinese radar detection",
+      "zh": "中国龙卷雷达数据的检测基线，含数据加载、可视化和模型选择代码。仓库说明论文在投，未确认与已发表论文的对应关系。",
+      "url": "https://github.com/Tornado-AI/DeepTornado-Benchmark"
+    },
+    {
+      "id": "jtang-meso",
+      "topic": "radar",
+      "kind": "software",
+      "title": "Decision trees for tornadic mesocyclones",
+      "zh": "用决策树区分龙卷和非龙卷中气旋，查看误判样本、切变与空间分布。未确认对应论文。",
+      "url": "https://github.com/JTang420/tornado"
+    },
+    {
       "id": "mit-tornet",
       "topic": "radar",
       "kind": "dataset",

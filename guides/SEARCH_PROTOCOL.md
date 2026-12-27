@@ -1,6 +1,6 @@
 # Curation and search protocol
 
-**Edition 0.7.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.8.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
 
 ## Sources and retrieval
 
@@ -52,6 +52,14 @@ In edition 0.7.0 we queried six [NOAA Institutional Repository](https://reposito
 Count a NOAA identifier once across collections. Match journal articles using DOIs, titles, authors and source identities. Check similar titles for separate reports or editions. The [screen](../data/curation/2026-12-27-r3-screen.csv) records the NOAA identifier, the decision and the retained work where applicable. Inspect relevant passages when the metadata alone do not establish the role of tornadoes. Distinguish observed tornadoes and comparisons of warnings with reports from broader work on storm rotation, sensors and environments. Exclude matches confined to reference lists, unrelated applications and general hazard lists without supporting analysis.
 
 Keep the landing page in the source list even when the primary link is a journal DOI. Link a public file after checking its structure and correspondence to that item. Keep known manuscript labels. Export institutional bylines as literal names to protect organizations containing “and” in BibTeX.
+
+### Chinese publications and cited references
+
+Edition 0.8.0 combines 61 source articles, 13 issues of [Advances in Meteorological Science and Technology](https://cmalibrary.cn/amst/), linked publisher pages and Chinese bibliographic indexes. An additional search matched the 2024 national inventory in [Meteorological Monthly](https://doi.org/10.7519/j.issn.1000-0526.2026.050701) to its issue and the DOI registry. The [manifest](../data/curation/2026-12-27-r4-search.json) lists the starting articles, issue URLs, DOI checks and search queries. The [ledger](../data/curation/2026-12-27-r4-screen.csv) counts 226 selected candidates, including versions and previously indexed articles. Search results unrelated to the subject and navigation links are outside that count.
+
+The offline validator checks title aliases and CNKI identifiers across records. It flags shared journal pages for review. Compare original and translated titles with bylines in Chinese and romanized form. Check shared publication year, volume, issue and page numbers even when one index gives only the last page. Confirm the identity of the study before merging. Similar names and descriptions of the same storm can also identify different studies. Preserve title variants and earlier catalog identifiers. Use the DOI, year and pagination for a single edition in the exported citation. Keep identifiers of translated editions in the evidence links.
+
+Use `index_only` when the best available entry is an index record. When an original title is known only from a published reference list, set `reference_only`. Link to the citation in the referring article and mark it as secondary in the site, CSV and BibTeX. Section anchors and text fragments depend on the browser and source page. If the jump fails, search the page for the title or author. A secondary reference cannot have a method annotation or a claimed primary identifier, document or software release.
 
 ## Identity, time and relevance
 

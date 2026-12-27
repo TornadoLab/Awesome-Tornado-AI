@@ -24,7 +24,7 @@
   const byline = p => p.authors.length ? p.authors.join('; ') + (p.editor_byline?' (eds.)':'') + (p.authors_complete?'':' et al. — author metadata incomplete') : 'Author not identified in available metadata';
   const isGitHub = p => p.code_url?.startsWith('https://github.com/');
   const statusLabel = p => ({abstract:'Meeting abstract / presentation', conference:'Conference paper'}[p.publication_status] || p.publication_status);
-  const linkLabel = p => p.open_pdf_url===p.url ? pdfLabel(p) : p.index_only ? 'Index' : p.publication_status==='abstract' ? 'Abstract' : p.publication_status==='thesis' ? 'Thesis' : p.publication_status==='book' ? 'Book' : p.publication_status==='report' ? 'Report' : 'Paper';
+  const linkLabel = p => p.open_pdf_url===p.url ? pdfLabel(p) : p.reference_only ? 'Citing article' : p.index_only ? 'Index' : p.publication_status==='abstract' ? 'Abstract' : p.publication_status==='thesis' ? 'Thesis' : p.publication_status==='book' ? 'Book' : p.publication_status==='report' ? 'Report' : 'Paper';
   const venueLine = p => [p.venue,p.citation_locator].filter(Boolean).join(' · ');
   const plainSearch = p => [p.id,p.title,...(p.alternate_titles||[]),...p.authors,p.venue,p.doi,p.arxiv,p.pdf_version,p.url,p.code_url,p.citation_locator,p.caveat,...p.sources,...p.sources.map(decodeSource),p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
   const searchIndex = new Map(papers.map(p => [p.id,plainSearch(p)]));
@@ -122,7 +122,7 @@
     if (!categories.some(c => c.id === state.category)) state.category = '';
     if (!routes.some(r => r.id === state.route)) state.route = '';
     if (!['','direct','context','transfer'].includes(state.scope)) state.scope = '';
-    if (!['','annotated','bibliographic'].includes(state.curation)) state.curation = '';
+    if (![...$('curation').options].some(option=>option.value===state.curation)) state.curation = '';
     if (![...$('status').options].some(option=>option.value===state.status)) state.status = '';
     if (state.recent || ![...editions,'earlier'].includes(state.edition)) state.edition = '';
     if (!papers.some(p => String(p.year) === state.year)) state.year = '';
@@ -157,7 +157,10 @@
     filtered = papers.filter(p => (exactId ? p.id.toLowerCase()===exactId : tokens.every(t=>searchIndex.get(p.id).includes(t))) &&
       (!state.category || p.category===state.category) && (!state.scope || p.scope===state.scope) &&
       (!state.year || String(p.year)===state.year) && (!state.status || (state.status==='nonabstract' ? p.publication_status!=='abstract' : p.publication_status===state.status)) &&
-      (!state.curation || p.record_type===state.curation) &&
+      (!state.curation || p.record_type===state.curation ||
+        (state.curation==='index' && p.index_only) ||
+        (state.curation==='reference' && p.reference_only) ||
+        (state.curation==='source' && !p.index_only && !p.reference_only)) &&
       (!state.edition || (state.edition==='earlier' ? !p.added_in : p.added_in===state.edition)) &&
       (!state.recent || p.added_in===config.edition) && (!state.pdf || p.open_pdf_url) &&
       (!state.code || p.code_url) && (!state.github || isGitHub(p)) &&
@@ -204,7 +207,7 @@
       <p class="caution">${escape(p.caveat)}</p>
       ${p.code_url?'':'<p class="provenance">Code repository: not verified in this snapshot. This does not mean no code exists.</p>'}
       <p class="provenance">Verification: ${escape(p.verification.level)} · checked ${escape(p.verification.checked_on)} · independently reproduced: ${p.verification.reproduced?'yes':'no'}${p.preprint_year?` · initial preprint ${p.preprint_year}`:''}.</p>
-      <div class="dialog-links"><a class="button primary" href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">${p.open_pdf_url===p.url?pdfLabel(p):p.index_only?'Bibliographic index':p.publication_status==='abstract'?'Meeting record':'Primary source'} ↗</a>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a class="button ghost" href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer">${pdfLabel(p)} ↗</a>`:''}${p.materials_url?`<a class="button ghost" href="${escape(p.materials_url)}" target="_blank" rel="noopener noreferrer">${p.publication_status==='abstract'?'Presentation materials':'Research materials'} ↗</a>`:''}${p.code_url?`<a class="button ghost" href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">Author-linked code ↗</a>`:''}${p.related_code_url?`<a class="button ghost" href="${escape(p.related_code_url)}" target="_blank" rel="noopener noreferrer">Related software ↗</a>`:''}<button class="button ghost" data-copy="${p.id}">Copy BibTeX</button><button class="button ghost" data-save="${p.id}">Toggle reading list ☆</button></div>
+      <div class="dialog-links"><a class="button primary" href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">${p.open_pdf_url===p.url?pdfLabel(p):p.reference_only?'Citing article':p.index_only?'Bibliographic index':p.publication_status==='abstract'?'Meeting record':'Primary source'} ↗</a>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a class="button ghost" href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer">${pdfLabel(p)} ↗</a>`:''}${p.materials_url?`<a class="button ghost" href="${escape(p.materials_url)}" target="_blank" rel="noopener noreferrer">${p.publication_status==='abstract'?'Presentation materials':'Research materials'} ↗</a>`:''}${p.code_url?`<a class="button ghost" href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">Author-linked code ↗</a>`:''}${p.related_code_url?`<a class="button ghost" href="${escape(p.related_code_url)}" target="_blank" rel="noopener noreferrer">Related software ↗</a>`:''}<button class="button ghost" data-copy="${p.id}">Copy BibTeX</button><button class="button ghost" data-save="${p.id}">Toggle reading list ☆</button></div>
       ${relatedResources(p)}
       <details><summary class="dialog-bibsummary">Inspect bibliographic metadata</summary><pre class="bib-box">${escape(p.bibtex)}</pre></details>
       <p class="provenance">Sources, versions and related material</p><div class="source-list">${p.sources.map((u,i)=>`<p><a href="${escape(u)}" target="_blank" rel="noopener noreferrer">${i+1}. ${escape(u)} ↗</a></p>`).join('')}</div>`;

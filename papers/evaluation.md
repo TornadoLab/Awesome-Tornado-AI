@@ -1,6 +1,6 @@
 # Evaluation, uncertainty & reviews
 
-评估、不确定性与综述 · 278 records · snapshot 2026-12-27
+评估、不确定性与综述 · 280 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -502,6 +502,26 @@ Kelsey C. Britt; Patrick S. Skinner; Pamela L. Heinselman; Corey K. Potvin; Mont
 [DOI](https://doi.org/10.1175/waf-d-23-0106.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/56458/noaa_56458_DS1.pdf) · [Related software](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python) · [Evidence](https://github.com/ungarj/label_centerlines) · [Evidence](https://repository.library.noaa.gov/view/noaa/56458)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-638f958f0e9d"></a>
+### 2023 · 11次龙卷个例的网络信息与灾情调查结果对比分析
+
+褚红星; 李兆明; 何珊; 刘思晨; 蔡康龙 · *气象科技进展 · vol. 13 · no. 3 · pp. 63–65* · **journal** · `direct` · `annotated`
+
+The authors report an average delay of 21.8 hours to the earliest media report and about 55% agreement on intensity. News coverage emphasized the worst damage.
+
+11 个个例中，最早的网络报道平均滞后约 21.8 小时，报道强度与现场分级约有 55% 一致。报道往往集中在受灾最重的区域。
+
+- **Method / input:** Cross-check of online reports and field surveys / Media timestamps, video, reported intensities and field damage assessments.
+- **Target & horizon:** Event verification in eleven cases.
+- **Reading caution:** The delay concerns media coverage. It does not measure forecast lead time.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2023/202303/lt/202308/t20230821_162060.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2023.03.010) · [Open PDF](https://cmalibrary.cn/amst/2023/202303/lt/202308/P020230821721384037732.pdf) · [Evidence](https://cmalibrary.cn/amst/2023/202303/)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1244,10 +1264,30 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-a221dab642f7"></a>
+### 2018 · “龙卷”主题文献计量分析
+
+张萌 · *气象科技进展 · vol. 8 · no. 2 · pp. 62–63* · **journal** · `direct` · `annotated`
+
+Compares domestic and international publication trends, journals and contributing institutions across two bibliographic databases.
+
+通过中文期刊数据库与 Web of Science 检索结果，比较龙卷研究的发文时间分布、来源期刊和研究机构。
+
+- **Method / input:** Bibliometric review / Web of Science SCI-E and Chinese journal index searches.
+- **Target & horizon:** Historical coverage of tornado and waterspout research.
+- **Reading caution:** Database coverage, search language and document filters affect the counts.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2018/201802/kxgc/texie/201806/t20180606_104888.htm) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/kxgc/texie/201806/P020180606355163935212.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201802/)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="yao2018simulation"></a>
 ### 2018 · 龙卷数值模拟研究进展
 
-姚聃 · *气象科技进展* · **journal** · `direct` · `annotated`
+姚聃 · *气象科技进展 · vol. 8 · no. 2 · pp. 28–35* · **journal** · `direct` · `annotated`
 
 Reviews simplified vortices, sounding-initialized storm simulations and real-case modeling, with attention to turbulence, sensitivity and debris.
 
@@ -1256,9 +1296,9 @@ Reviews simplified vortices, sounding-initialized storm simulations and real-cas
 - **Method / input:** Review of idealized and real-case numerical simulations / Published vortex, supercell and data-assimilation studies.
 - **Target & horizon:** Simulation mechanisms and limitations; no common forecast horizon.
 - **Reading caution:** A review organizes prior work; it does not establish a single validated tornado-warning model. DOI was not verified from the cited institutional journal page.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104880.htm)
+[Primary source](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104880.htm) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606335612921272.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201802/)
 
 Code availability: not verified in this snapshot.
 

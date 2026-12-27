@@ -1,0 +1,4368 @@
+{
+  "edition": "0.8.0",
+  "snapshot": "2026-12-27",
+  "previous_snapshot": "2026-12-27",
+  "previous_edition": "0.7.0",
+  "previous_count": 8476,
+  "added": 157,
+  "records": 8633,
+  "updated_ids": [
+    "li2019ewiniar",
+    "liu2025funing",
+    "huang2023",
+    "feng2017china",
+    "yao2018simulation",
+    "cai2026china",
+    "ref-2ee41cb55cc9",
+    "ref-4c2c0e251e84",
+    "ref-73ba921ea42a",
+    "ref-dd60f4bf9242",
+    "ref-96519d9935da",
+    "ref-35da97f01183",
+    "ref-40ed0181d79e",
+    "ref-53cd6cc93903",
+    "ref-af89ee32e68f",
+    "ref-c865b1ffbedf",
+    "ref-ab4b25370095",
+    "ref-8ac088b7b843",
+    "ref-01ebbfa1bd4a",
+    "ref-7ca8b1dcef22",
+    "ref-56936ea0ffbf",
+    "ref-e3684f8ebc02",
+    "ref-09445d87ac31",
+    "ref-d19999b30784",
+    "ref-f8beac28f420",
+    "ref-9d6577fff620",
+    "ref-35fa3b193792",
+    "ref-29a1d30c75cd",
+    "ref-a63a11465d00",
+    "ref-abd118186221",
+    "liu2025funing2",
+    "ref-8d293fdcf949",
+    "ref-45d6462d5da3",
+    "dong2026complexcnn",
+    "cao2026linyi",
+    "ref-9e41ddba94ac",
+    "ref-fb2fd554a1cb",
+    "ref-a6f456cabd0a",
+    "ref-f4cb5175c426",
+    "ref-0ef2c4651b42",
+    "ref-c01f771fa5fe",
+    "ref-c20f568bbf73",
+    "ref-e6ef694f08a8",
+    "ref-bbb1dc2a639b",
+    "ref-aeae6210a822",
+    "ref-d08be83ff3a8",
+    "ref-01b05bc3bdca",
+    "ref-35e6da0e1ca0",
+    "ref-1e01c327513d",
+    "ref-d8dac7a46149",
+    "ref-44d1e66598ff",
+    "ref-3a3f37e4ad01",
+    "ref-cf30da5abb11",
+    "ref-f4e3a0d6bb76",
+    "ref-f5b932ade72a",
+    "ref-c439fd12ff0e",
+    "ref-dd62168cb480",
+    "ref-764704f180f4",
+    "ref-8cf8f62b5615",
+    "ref-4eb768d9180b",
+    "ref-49cb76c1904b",
+    "ref-e0baebe09b6c",
+    "ref-7725b6d4c434",
+    "ref-e4eef41800a3",
+    "ref-e59d3b1c5083",
+    "ref-c83f7328f4e5",
+    "ref-525a333ba6ec",
+    "ref-3a91252d139b",
+    "ref-562ccaec295c",
+    "ref-8ed6f01124ca",
+    "ref-8906d851dbce",
+    "ref-bb01c2f83bcc",
+    "ref-84e2411cbb3f",
+    "ref-4b1aa854650d",
+    "ref-83b2d4848ed3",
+    "ref-63d282036514",
+    "ref-a199f2fd803a",
+    "ref-8c348d5b8cb6",
+    "ref-61458f0789e1",
+    "ref-fe9049aa6b3f",
+    "ref-c1b09ec98440",
+    "ref-6458a5d835a9",
+    "ref-721577abba8f",
+    "ref-394a4ab4f98e",
+    "ref-f5730efbf95e",
+    "ref-fb9dddf3ff1d",
+    "ref-06d2661dfa69",
+    "ref-9635952d7100",
+    "ref-931968280f9e",
+    "ref-bab24978aa68",
+    "ref-aa9f470c887f",
+    "ref-785f63bca7fd",
+    "ref-cfd8959f8340",
+    "ref-1ee2b344b47d"
+  ],
+  "retired": [],
+  "scope_changes": [
+    {
+      "catalog_id": "ref-c01f771fa5fe",
+      "old": "direct",
+      "new": "context"
+    }
+  ],
+  "recategorized": [],
+  "updated_code_ids": [],
+  "link_changes": [
+    {
+      "catalog_id": "liu2025funing",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=03dab44a-5cb4-4234-880e-97e306dc3bcf"
+    },
+    {
+      "catalog_id": "huang2023",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://pdf.hanspub.org/orf20230300000_68609614.pdf"
+    },
+    {
+      "catalog_id": "feng2017china",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=465214de-82ce-4276-bfc4-204e6d7783ce"
+    },
+    {
+      "catalog_id": "yao2018simulation",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606335612921272.pdf"
+    },
+    {
+      "catalog_id": "ref-35da97f01183",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=f614b381-23e4-4943-9c7c-2d938a1c58f1"
+    },
+    {
+      "catalog_id": "ref-40ed0181d79e",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=56758780-fb86-4570-a267-a82205e8b9f0"
+    },
+    {
+      "catalog_id": "ref-af89ee32e68f",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=5d33bc8f-90f1-4a9e-882e-f3fcb0e4d408"
+    },
+    {
+      "catalog_id": "ref-c865b1ffbedf",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://gzqx.ijournals.cn/gzqx/article/pdf/20210109"
+    },
+    {
+      "catalog_id": "ref-ab4b25370095",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=c6fe3ed8-d3a0-4492-8dad-8712b343e21a"
+    },
+    {
+      "catalog_id": "ref-8ac088b7b843",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=be36de53-932c-4c4c-9544-c6e0628dcea6"
+    },
+    {
+      "catalog_id": "ref-01ebbfa1bd4a",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=cd1df72b-e624-4a49-8d91-fb98b2501b29"
+    },
+    {
+      "catalog_id": "ref-7ca8b1dcef22",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=565dc5cc-0771-4318-a92a-b9f060c66adf"
+    },
+    {
+      "catalog_id": "ref-56936ea0ffbf",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=054ffc94-43b0-41a3-aa9b-32d0f8ab2c18"
+    },
+    {
+      "catalog_id": "ref-e3684f8ebc02",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=6197ccf9-fe40-4052-be6b-febbce1057ea"
+    },
+    {
+      "catalog_id": "ref-09445d87ac31",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=14d748ff-83ac-47a8-b834-2349595c6be2"
+    },
+    {
+      "catalog_id": "ref-d19999b30784",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=3022b053-e787-4f64-a397-e16c1274beef"
+    },
+    {
+      "catalog_id": "ref-f8beac28f420",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=33498a63-168b-43e6-90fa-1ec864e99bd7"
+    },
+    {
+      "catalog_id": "ref-9d6577fff620",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=aac05eac-1141-442f-bcf5-fe616b68cba3"
+    },
+    {
+      "catalog_id": "ref-35fa3b193792",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=fe2518e3-d353-4c36-90b8-5d0284a0a0b8"
+    },
+    {
+      "catalog_id": "ref-29a1d30c75cd",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=f9461cfc-7e92-4caf-88e1-361bc91dc952"
+    },
+    {
+      "catalog_id": "ref-a63a11465d00",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=edfcc901-9368-40cc-822f-806c2bc3f929"
+    },
+    {
+      "catalog_id": "ref-abd118186221",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=1c6721a3-0da3-4923-bcfc-76ba03802872"
+    },
+    {
+      "catalog_id": "liu2025funing2",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=a2dba96c-08ce-47cf-bead-3ad2cc312a47"
+    },
+    {
+      "catalog_id": "ref-8d293fdcf949",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=4ac4409a-3a15-4b76-b3d4-59bd2e19e63a"
+    },
+    {
+      "catalog_id": "ref-45d6462d5da3",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=d5ddf917-c220-489a-90d7-79fbc70b6ad7"
+    },
+    {
+      "catalog_id": "dong2026complexcnn",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://api.arttechpress.com/uploads/file/asp/202608181340061ecac9164.pdf"
+    },
+    {
+      "catalog_id": "cao2026linyi",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://gzqx.ijournals.cn/gzqx/article/pdf/250612188"
+    },
+    {
+      "catalog_id": "ref-c20f568bbf73",
+      "field": "url",
+      "old": "https://openalex.org/W1001334662",
+      "new": "https://rdqxxb.itmm.org.cn/article/id/19960108"
+    },
+    {
+      "catalog_id": "ref-c20f568bbf73",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://rdqxxb.itmm.org.cn/article/exportPdf?id=19960108"
+    },
+    {
+      "catalog_id": "ref-aeae6210a822",
+      "field": "url",
+      "old": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201802216810446182",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-QXKJ201801021.htm"
+    },
+    {
+      "catalog_id": "ref-d08be83ff3a8",
+      "field": "url",
+      "old": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201602299072649887",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-QXXX201011013.htm"
+    },
+    {
+      "catalog_id": "ref-01b05bc3bdca",
+      "field": "url",
+      "old": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702243190074454",
+      "new": "https://doi.org/10.7519/j.issn.1000-0526.2016.11.001"
+    },
+    {
+      "catalog_id": "ref-35e6da0e1ca0",
+      "field": "url",
+      "old": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702276522016361",
+      "new": "https://doi.org/10.7519/j.issn.1000-0526.2016.11.002"
+    },
+    {
+      "catalog_id": "ref-3a3f37e4ad01",
+      "field": "url",
+      "old": "https://openalex.org/W2369579429",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-AHNY201018102.htm"
+    },
+    {
+      "catalog_id": "ref-cf30da5abb11",
+      "field": "url",
+      "old": "https://openalex.org/W2377129247",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-AHNY201012089.htm"
+    },
+    {
+      "catalog_id": "ref-f5b932ade72a",
+      "field": "url",
+      "old": "https://openalex.org/W2359487312",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-HXLY201203016.htm"
+    },
+    {
+      "catalog_id": "ref-c439fd12ff0e",
+      "field": "url",
+      "old": "https://openalex.org/W2392407344",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-GYQX200605019.htm"
+    },
+    {
+      "catalog_id": "ref-dd62168cb480",
+      "field": "url",
+      "old": "https://www.ablesci.com/scholar/paper?id=3xRQekXO8",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-GYQX200903017.htm"
+    },
+    {
+      "catalog_id": "ref-764704f180f4",
+      "field": "url",
+      "old": "https://openalex.org/W2373949020",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-GYQX201206027.htm"
+    },
+    {
+      "catalog_id": "ref-8cf8f62b5615",
+      "field": "url",
+      "old": "https://www.oalib.com/research/4182947",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-GYQX201201013.htm"
+    },
+    {
+      "catalog_id": "ref-4eb768d9180b",
+      "field": "url",
+      "old": "https://openalex.org/W2391030977",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-GDCX201403004.htm"
+    },
+    {
+      "catalog_id": "ref-e0baebe09b6c",
+      "field": "url",
+      "old": "https://www.oalib.com/research/4216448",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-JZJB201203018.htm"
+    },
+    {
+      "catalog_id": "ref-7725b6d4c434",
+      "field": "url",
+      "old": "https://openalex.org/W2351512260",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-JZJB201405021.htm"
+    },
+    {
+      "catalog_id": "ref-e4eef41800a3",
+      "field": "url",
+      "old": "https://openalex.org/W2373007854",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-JZJB201501021.htm"
+    },
+    {
+      "catalog_id": "ref-e59d3b1c5083",
+      "field": "url",
+      "old": "https://openalex.org/W2347808984",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-JSGG201021052.htm"
+    },
+    {
+      "catalog_id": "ref-c83f7328f4e5",
+      "field": "url",
+      "old": "https://openalex.org/W2379102184",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-TJDZ200505001.htm"
+    },
+    {
+      "catalog_id": "ref-562ccaec295c",
+      "field": "url",
+      "old": "https://openalex.org/W2356376988",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-ZZGY201104005.htm"
+    },
+    {
+      "catalog_id": "ref-8ed6f01124ca",
+      "field": "url",
+      "old": "https://openalex.org/W2386782506",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-KJDB201102016.htm"
+    },
+    {
+      "catalog_id": "ref-8906d851dbce",
+      "field": "url",
+      "old": "https://openalex.org/W2349735016",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-KQDX200502007.htm"
+    },
+    {
+      "catalog_id": "ref-bb01c2f83bcc",
+      "field": "url",
+      "old": "https://openalex.org/W2387254398",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-KQDX201303016.htm"
+    },
+    {
+      "catalog_id": "ref-84e2411cbb3f",
+      "field": "url",
+      "old": "https://openalex.org/W2365650877",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-NJQX199903018.htm"
+    },
+    {
+      "catalog_id": "ref-83b2d4848ed3",
+      "field": "url",
+      "old": "https://openalex.org/W2364992493",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-NJQX200703018.htm"
+    },
+    {
+      "catalog_id": "ref-63d282036514",
+      "field": "url",
+      "old": "https://openalex.org/W2385454795",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-NJQX200902022.htm"
+    },
+    {
+      "catalog_id": "ref-8c348d5b8cb6",
+      "field": "url",
+      "old": "https://openalex.org/W2350192204",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-NJQX201006012.htm"
+    },
+    {
+      "catalog_id": "ref-fe9049aa6b3f",
+      "field": "url",
+      "old": "https://openalex.org/W2359088274",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-HAQY200803009.htm"
+    },
+    {
+      "catalog_id": "ref-c1b09ec98440",
+      "field": "url",
+      "old": "https://openalex.org/W295771130",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-KJDB200907034.htm"
+    },
+    {
+      "catalog_id": "ref-6458a5d835a9",
+      "field": "url",
+      "old": "https://openalex.org/W2383749457",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-JZSX201035000.htm"
+    },
+    {
+      "catalog_id": "ref-721577abba8f",
+      "field": "url",
+      "old": "https://openalex.org/W2376338518",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-ACZJ200901022.htm"
+    },
+    {
+      "catalog_id": "ref-394a4ab4f98e",
+      "field": "url",
+      "old": "https://openalex.org/W2366223850",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-HBQX200801013.htm"
+    },
+    {
+      "catalog_id": "ref-06d2661dfa69",
+      "field": "url",
+      "old": "https://openalex.org/W2347658366",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-ZRZH199904016.htm"
+    },
+    {
+      "catalog_id": "ref-9635952d7100",
+      "field": "url",
+      "old": "https://openalex.org/W2381212865",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-ZRZH200902026.htm"
+    },
+    {
+      "catalog_id": "ref-931968280f9e",
+      "field": "url",
+      "old": "https://openalex.org/W2353770204",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-QXXX200401007.htm"
+    },
+    {
+      "catalog_id": "ref-bab24978aa68",
+      "field": "url",
+      "old": "https://openalex.org/W2370573917",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-QXXX200408001.htm"
+    },
+    {
+      "catalog_id": "ref-aa9f470c887f",
+      "field": "url",
+      "old": "https://openalex.org/W2385736816",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-QXXX201008010.htm"
+    },
+    {
+      "catalog_id": "ref-785f63bca7fd",
+      "field": "url",
+      "old": "https://www.oalib.com/research/5055968",
+      "new": "https://www.cnki.com.cn/Article/CJFDTotal-QXXX201211004.htm"
+    },
+    {
+      "catalog_id": "ref-cfd8959f8340",
+      "field": "url",
+      "old": "https://www.oalib.com/research/5061411",
+      "new": "https://doi.org/10.7519/j.issn.1000-0526.2013.06.009"
+    },
+    {
+      "catalog_id": "ref-1ee2b344b47d",
+      "field": "url",
+      "old": "https://openalex.org/W2350943049",
+      "new": "https://doi.org/10.7519/j.issn.1000-0526.2015.07.001"
+    }
+  ],
+  "discovery": {
+    "provider": "Chinese journal websites, cited references and bibliographic indexes",
+    "provider_url": "https://cmalibrary.cn/amst/",
+    "source_articles": [
+      {
+        "catalog_id": "cao2026linyi",
+        "url": "https://gzqx.ijournals.cn/gzqx/article/abstract/250612188"
+      },
+      {
+        "catalog_id": "chen2019funing",
+        "url": "https://html.rhhz.net/qxxb_cn/html/2019025.htm"
+      },
+      {
+        "catalog_id": "dong2026complexcnn",
+        "url": "https://arttechpress.com/journal/TACS/3/7/10.61369/TACS.2026070048"
+      },
+      {
+        "catalog_id": "feng2017china",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2017.04.010"
+      },
+      {
+        "catalog_id": "li2019ewiniar",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041"
+      },
+      {
+        "catalog_id": "liu2025funing",
+        "url": "https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066"
+      },
+      {
+        "catalog_id": "liu2025funing2",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067"
+      },
+      {
+        "catalog_id": "ref-01ebbfa1bd4a",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069"
+      },
+      {
+        "catalog_id": "ref-02c9038bf41b",
+        "url": "https://html.rhhz.net/qxxb_cn/html/2019055.htm"
+      },
+      {
+        "catalog_id": "ref-09435066de0b",
+        "url": "https://www.casb.org.cn/CN/abstract/abstract5925.shtml"
+      },
+      {
+        "catalog_id": "ref-09445d87ac31",
+        "url": "https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067"
+      },
+      {
+        "catalog_id": "ref-29a1d30c75cd",
+        "url": "https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664"
+      },
+      {
+        "catalog_id": "ref-2b3a18fdfd13",
+        "url": "https://html.rhhz.net/qxxb_cn/html/20200250.htm"
+      },
+      {
+        "catalog_id": "ref-2b7e3229727d",
+        "url": "https://www.chndoi.org/Resolution/Handler?doi=10.13319/j.cnki.sjztddxxbzrb.20230308"
+      },
+      {
+        "catalog_id": "ref-2ee41cb55cc9",
+        "url": "https://html.rhhz.net/yyqxxb/html/20060363.htm"
+      },
+      {
+        "catalog_id": "ref-35da97f01183",
+        "url": "https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.004"
+      },
+      {
+        "catalog_id": "ref-35fa3b193792",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.046"
+      },
+      {
+        "catalog_id": "ref-3a91252d139b",
+        "url": "https://rdqxxb.itmm.org.cn/article/id/20070509"
+      },
+      {
+        "catalog_id": "ref-3af74ea0a492",
+        "url": "https://html.rhhz.net/BYZH/html/2361.htm"
+      },
+      {
+        "catalog_id": "ref-40ed0181d79e",
+        "url": "https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.005"
+      },
+      {
+        "catalog_id": "ref-42bd3b6c3a21",
+        "url": "https://www.airitilibrary.com/Article/Detail?DocID=10196684-N202605010010-00006"
+      },
+      {
+        "catalog_id": "ref-45d6462d5da3",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML"
+      },
+      {
+        "catalog_id": "ref-4c2c0e251e84",
+        "url": "https://html.rhhz.net/yyqxxb/html/20140409.htm"
+      },
+      {
+        "catalog_id": "ref-53cd6cc93903",
+        "url": "https://html.rhhz.net/dqwlxb/2018-9-3617.htm"
+      },
+      {
+        "catalog_id": "ref-56936ea0ffbf",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.064"
+      },
+      {
+        "catalog_id": "ref-639a5b105f41",
+        "url": "https://tjxb.ijournals.cn/jtuns/article/abstract/202501002"
+      },
+      {
+        "catalog_id": "ref-6e716849cf12",
+        "url": "https://html.rhhz.net/qxxb_cn/html/2017087.htm"
+      },
+      {
+        "catalog_id": "ref-6f13a31afed0",
+        "url": "https://cjournal.hep.com.cn/1000-2324/CN/CNKI:SUN:SCHO.0.2025-03-018"
+      },
+      {
+        "catalog_id": "ref-73ba921ea42a",
+        "url": "https://html.rhhz.net/qxxb_cn/html/2015031.htm"
+      },
+      {
+        "catalog_id": "ref-7ca8b1dcef22",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.072"
+      },
+      {
+        "catalog_id": "ref-8ac088b7b843",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.070?viewType=HTML"
+      },
+      {
+        "catalog_id": "ref-8d293fdcf949",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030"
+      },
+      {
+        "catalog_id": "ref-8ddc87dea314",
+        "url": "https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0314"
+      },
+      {
+        "catalog_id": "ref-90179389ed8e",
+        "url": "https://html.rhhz.net/qxxb_cn/html/20120505.htm"
+      },
+      {
+        "catalog_id": "ref-96519d9935da",
+        "url": "https://html.rhhz.net/qxxb_cn/html/2017013.htm"
+      },
+      {
+        "catalog_id": "ref-9d6577fff620",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031"
+      },
+      {
+        "catalog_id": "ref-a63a11465d00",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2024.028"
+      },
+      {
+        "catalog_id": "ref-ab4b25370095",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.077"
+      },
+      {
+        "catalog_id": "ref-abd118186221",
+        "url": "https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33"
+      },
+      {
+        "catalog_id": "ref-af89ee32e68f",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068"
+      },
+      {
+        "catalog_id": "ref-b12d373a7da4",
+        "url": "https://html.rhhz.net/qxxb_cn/html/2019031.htm"
+      },
+      {
+        "catalog_id": "ref-b237f6d57769",
+        "url": "https://lmswe.nju.edu.cn/kxyj/lw/2015/index.html"
+      },
+      {
+        "catalog_id": "ref-b6c30fa283a9",
+        "url": "https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458"
+      },
+      {
+        "catalog_id": "ref-c0208154009a",
+        "url": "https://cjournal.hep.com.cn/1002-0799/CN/1160179639353270465"
+      },
+      {
+        "catalog_id": "ref-c865b1ffbedf",
+        "url": "https://gzqx.ijournals.cn/gzqx/article/abstract/20210109"
+      },
+      {
+        "catalog_id": "ref-c89f3c155f6a",
+        "url": "https://html.rhhz.net/BYZH/html/2811.htm"
+      },
+      {
+        "catalog_id": "ref-d0eef5f446bd",
+        "url": "https://html.rhhz.net/yyqxxb/html/20180107.htm"
+      },
+      {
+        "catalog_id": "ref-d19999b30784",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065"
+      },
+      {
+        "catalog_id": "ref-d5810c29fecf",
+        "url": "https://html.rhhz.net/BYZH/html/2809.htm"
+      },
+      {
+        "catalog_id": "ref-d8dac7a46149",
+        "url": "https://rdqxxb.itmm.org.cn/article/id/20150208"
+      },
+      {
+        "catalog_id": "ref-db8ac2811dca",
+        "url": "https://html.rhhz.net/dqwlxb/2021-5-1531.htm"
+      },
+      {
+        "catalog_id": "ref-dd60f4bf9242",
+        "url": "https://rdqxxb.itmm.org.cn/article/id/20160313?st=alljournals"
+      },
+      {
+        "catalog_id": "ref-dfd88a65a8de",
+        "url": "https://html.rhhz.net/BYZH/html/2324.htm"
+      },
+      {
+        "catalog_id": "ref-e3684f8ebc02",
+        "url": "https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541"
+      },
+      {
+        "catalog_id": "ref-e7b804e7f07c",
+        "url": "https://html.rhhz.net/BYZH/html/2775.htm"
+      },
+      {
+        "catalog_id": "ref-ed37aab2fb6d",
+        "url": "https://html.rhhz.net/yyqxxb/html/20160308.htm"
+      },
+      {
+        "catalog_id": "ref-f8beac28f420",
+        "url": "https://rdqxxb.itmm.org.cn//article/RDQXXB/2022/6/825"
+      },
+      {
+        "catalog_id": "ref-fb2fd554a1cb",
+        "url": "https://doi.org/10.7522/j.issn.1000-0534.2020.00061"
+      },
+      {
+        "catalog_id": "yao2018simulation",
+        "url": "https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104880.htm"
+      },
+      {
+        "catalog_id": "zeng2023tdarf",
+        "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071"
+      },
+      {
+        "catalog_id": "zhao2026hook",
+        "url": "https://castjournals.cast.org.cn/joweb/kxjsygc/CN/1333087644885561656"
+      }
+    ],
+    "source_articles_checked": 61,
+    "citations_selected": 142,
+    "issue_urls": [
+      "https://cmalibrary.cn/amst/2018/201802/",
+      "https://cmalibrary.cn/amst/2018/201803/",
+      "https://cmalibrary.cn/amst/2019/201901/",
+      "https://cmalibrary.cn/amst/2020/202001/",
+      "https://cmalibrary.cn/amst/2020/202006/",
+      "https://cmalibrary.cn/amst/2021/202101/",
+      "https://cmalibrary.cn/amst/2021/202104/",
+      "https://cmalibrary.cn/amst/2022/202201/",
+      "https://cmalibrary.cn/amst/2023/202301/",
+      "https://cmalibrary.cn/amst/2023/202303/",
+      "https://cmalibrary.cn/amst/2024/202401/",
+      "https://cmalibrary.cn/amst/2024/202405/",
+      "https://cmalibrary.cn/amst/2025/202501/"
+    ],
+    "issue_articles": 29,
+    "index_records_matched": 166,
+    "filter_terms": [
+      "龙卷",
+      "龍捲",
+      "水龙捲",
+      "龙吸水",
+      "超级单体",
+      "中气旋",
+      "中尺度涡旋",
+      "中尺度气旋"
+    ],
+    "inclusion": "Selected research citations and records with relevant titles or known publication identities. Additional sources include journal contents pages, linked articles, book and thesis records. A record found through several channels can contribute to several source counts. The ledger counts each candidate once before version grouping.",
+    "limitations": "This is a targeted bibliography extension. Unrelated search hits and navigation links are outside the ledger. Coverage varies by journal, year, indexing service and language."
+  },
+  "screening": {
+    "candidates": 226,
+    "decisions": {
+      "added": 157,
+      "version": 69
+    },
+    "manifest": "2026-12-27-r4-screen.csv",
+    "sha256_lf": "27c1d5ed1bac7233e3e7d0359fc5a9e1b60473ef3fec43e5e0e6434ca8532eca",
+    "subsets": {
+      "additional index match": {
+        "added": 12,
+        "version": 13
+      },
+      "annual series": {
+        "added": 1
+      },
+      "index follow-up": {
+        "version": 43
+      },
+      "journal issue": {
+        "added": 13,
+        "version": 1
+      },
+      "linked article": {
+        "added": 1
+      },
+      "reference list": {
+        "added": 130,
+        "version": 12
+      }
+    },
+    "excluded_by_reason": {}
+  },
+  "resources": {
+    "records": 130,
+    "paper_links": 74,
+    "by_kind": {
+      "dataset": 77,
+      "software": 38,
+      "supplement": 10,
+      "protocol": 5
+    },
+    "source_doi_checks": [
+      {
+        "doi": "10.57760/sciencedb.j00264.00015",
+        "status": 1,
+        "host": "scidb.cn",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24567792",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.19644585",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.22918524",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.22754401",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.7910/dvn/xcu0ta",
+        "status": 1,
+        "host": "dataverse.harvard.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.20110306",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.5122518",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.15706144",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.18170/dvn/qkqhtg",
+        "status": 1,
+        "host": "opendata.pku.edu.cn",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.13140/rg.2.2.17426.62404",
+        "status": 1,
+        "host": "researchgate.net",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.25810/d0qa-2f46",
+        "status": 1,
+        "host": "scholar.colorado.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.26208/0wzj-8785",
+        "status": 1,
+        "host": "datacommons.psu.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.1356175",
+        "status": 1,
+        "host": "figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.3517106",
+        "status": 1,
+        "host": "wiley.figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.6792206",
+        "status": 1,
+        "host": "figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.23259468",
+        "status": 1,
+        "host": "scielo.figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.23804319",
+        "status": 1,
+        "host": "figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.30698444",
+        "status": 1,
+        "host": "tandf.figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.34037019",
+        "status": 1,
+        "host": "figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.34189770",
+        "status": 1,
+        "host": "figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.7910/dvn/fu7ms3",
+        "status": 1,
+        "host": "dataverse.harvard.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.7910/dvn/lebjht",
+        "status": 1,
+        "host": "dataverse.harvard.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.13012/b2idb-4479773_v1",
+        "status": 1,
+        "host": "databank.illinois.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.34740/kaggle/dsv/16270613",
+        "status": 1,
+        "host": "kaggle.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.34740/kaggle/dsv/18078723",
+        "status": 1,
+        "host": "kaggle.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.18434/mds2-3826",
+        "status": 1,
+        "host": "data.nist.gov",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.1037/t75128-000",
+        "status": 1,
+        "host": "doi.apa.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.4231/gcmb-0246",
+        "status": 1,
+        "host": "purr.purdue.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2hx23",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-d377-qm08",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-9fq1-am39",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-anew-7760",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-bmcn-4g13",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-p294-gg97",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-s4z3-7j56",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-wder-c210",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17603/ds2-xjyf-nc93",
+        "status": 1,
+        "host": "designsafe-ci.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.18738/t8/z3ifkf",
+        "status": 1,
+        "host": "dataverse.tdl.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.24097/wolfram.33875.data",
+        "status": 1,
+        "host": "datarepository.wolframcloud.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.4037564",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.4037605",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.5719432",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.7072780",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.7268890",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.10125833",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.10257360",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.7648805",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.8206536",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.8274627",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.8428464",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.10455893",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.17547276",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.17820265",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.18109117",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.18327569",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.18624599",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.21711034",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.22432157",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.23445944",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24108719",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24601965",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24663421",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24712593",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24934435",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.25182965",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.6084/m9.figshare.31223566",
+        "status": 1,
+        "host": "figshare.com",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.20656427",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.21225631",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.21993417",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.22462107",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.22932837",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24083895",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.24481471",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.25257894",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.25422802",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.17605/osf.io/gdc7k",
+        "status": 1,
+        "host": "osf.io",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.7916/d8tx3f8w",
+        "status": 1,
+        "host": "academiccommons.columbia.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.21231/rhja-kd44",
+        "status": 1,
+        "host": "minds.wisconsin.edu",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.22967381",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      },
+      {
+        "doi": "10.5281/zenodo.25536438",
+        "status": 1,
+        "host": "zenodo.org",
+        "checked_on": "2026-12-27"
+      }
+    ],
+    "new_software_checks": [
+      {
+        "resource_id": "deeptornado-benchmark",
+        "checked_on": "2026-12-27",
+        "url": "https://github.com/Tornado-AI/DeepTornado-Benchmark",
+        "commit": "4ab6cabfd5630ffb61ddda890bce8627ea352e1c",
+        "check": "Public GitHub project, readme and code file listing. No attribution to a paper."
+      },
+      {
+        "resource_id": "jtang-meso",
+        "checked_on": "2026-12-27",
+        "url": "https://github.com/JTang420/tornado",
+        "commit": "2e9d00ac0cf99ff54b6a94db7a894e2297f50b07",
+        "check": "Public GitHub project, readme and code file listing. No attribution to a paper."
+      }
+    ],
+    "check": "Registration and public destination host from the DOI Handle service. Availability, permissions, and payload quality can change."
+  },
+  "doi_registration_checks": [
+    {
+      "catalog_id": "ref-44fcedb3f3d8",
+      "doi": "10.7519/j.issn.1000-0526.2015.08.003",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2015.08.003?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-35e6da0e1ca0",
+      "doi": "10.7519/j.issn.1000-0526.2016.11.002",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2016.11.002?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-1137ad64318c",
+      "doi": "10.3969/j.issn.2095-1973.2018.02.006",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.2095-1973.2018.02.006?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-4abb66f393a9",
+      "doi": "10.7519/j.issn.1000-0526.2014.06.003",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-fd3361db1194",
+      "doi": "10.7519/j.issn.1000-0526.2009.03.005",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2009.03.005?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-2bcbbd2e7432",
+      "doi": "10.7519/j.issn.1000-0526.2016.01.002",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2016.01.002?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-c01f771fa5fe",
+      "doi": "10.11676/qxxb2008.060",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.11676/qxxb2008.060?type=URL",
+      "published_as": "alternate"
+    },
+    {
+      "catalog_id": "ref-9700b98fb1d9",
+      "doi": "10.7522/j.issn.1000-0534.2019.00101",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://www.sdkx.net/EN/10.3976/j.issn.1002-4026.2025131",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-01b05bc3bdca",
+      "doi": "10.7519/j.issn.1000-0526.2016.11.001",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2016.11.001?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-b4a3ec022bab",
+      "doi": "10.7519/j.issn.1000-0526.2009.04.009",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2009.04.009?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-a0ec4625d5c1",
+      "doi": "10.3969/j.issn.2095-1973.2019.01.009",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.2095-1973.2019.01.009?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-0e5bdb87a8d8",
+      "doi": "10.7519/j.issn.1000-0526.1990.01.002",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.1990.01.002?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-09333eafd07b",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.010",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.2095-1973.2020.06.010?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-dbf63bd41e12",
+      "doi": "10.3969/j.issn.2095-1973.2018.02.005",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.2095-1973.2018.02.005?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-6dca4eaf2d92",
+      "doi": "10.3878/j.issn.1006-9895.1998.03.08",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://www.oalib.com/research/4880137",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-2c63b0e7f9d5",
+      "doi": "10.7519/j.issn.1000-0526.2017.02.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2017.02.004?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-32c9388dff32",
+      "doi": "10.3969/j.issn.1674-9146.2007.08.020",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.1674-9146.2007.08.020?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-4916fb628c25",
+      "doi": "10.3969/j.issn.1004-9045.2013.03.009",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.1004-9045.2013.03.009?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-1ead191b9bdc",
+      "doi": "10.3969/j.issn.1671-6345.2010.03.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.1671-6345.2010.03.004?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-d4d8ff71b699",
+      "doi": "10.7522/j.issn.1000-0534.2013.00036",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7522/j.issn.1000-0534.2013.00036?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-e50c3097be43",
+      "doi": "10.11898/1001-7313.20200307",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://www.cnki.com.cn/Article/CJFDTotal-YYQX202003007.htm",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-5d95d6f86cb4",
+      "doi": "10.6038/cjg2019M0478",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.6038/cjg2019M0478?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-59e7f74c53a8",
+      "doi": "10.7519/j.issn.1000-0526.2014.05.014",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2014.05.014?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-e2cb8e32e887",
+      "doi": "10.16441/j.cnki.hdxb.20170094",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://qdhy.cbpt.cnki.net/portal/journal/portal/client/paper/750afea523841938e01cad4cb5a4190d",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-5b94039a831d",
+      "doi": "10.3969/j.issn.2095-1973.2024.01.003",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.6052/j.issn.1000-4750.2024.11.0853?viewType=HTML",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-8a7928f9ecec",
+      "doi": "10.7519/j.issn.1000-0526.2016.03.003",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2016.03.003?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-d138769da392",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.008",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210126596577119314.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-1f8927d2e3f1",
+      "doi": "10.16032/j.issn.1004-4965.2021.075",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.075",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-16c9776c3f6c",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.005",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2020/202006/tx/202101/P020210122404392937564.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-825110033fa6",
+      "doi": "10.3969/j.issn.1004-9045.2022.02.003",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://html.rhhz.net/BYZH/html/2810.htm",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-431e78dfe367",
+      "doi": "10.7519/j.issn.1000-0526.2020.05.001",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/id/qxxb_12a8e5a4-9a33-4e28-817e-4bd7de05b7d8",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-eb8936cf1be7",
+      "doi": "10.11737/j.issn.1003-0239.2003.01.003",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.11737/j.issn.1003-0239.2003.01.003?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-66f405f4db73",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.007",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210126588648884392.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-e59fe94111ea",
+      "doi": "10.3969/j.issn.1673-1719.2012.03.005",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.1673-1719.2012.03.005?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-e8c0bc51471b",
+      "doi": "10.3969/j.issn.2095-1973.2020.01.003",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.2095-1973.2020.01.003?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-ad6d8424981d",
+      "doi": "10.3969/j.issn.2095-1973.2021.01.007",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2021/202101/ndps/202104/P020210406588379997879.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-e979751cf4a1",
+      "doi": "10.7519/j.issn.1000-0526.1995.05.008",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-b21cae48cd7c",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.006",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.2095-1973.2020.06.006?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-71ae65258c06",
+      "doi": "10.16032/j.issn.1004-4965.2021.076",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.076",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-590afa8bc6b6",
+      "doi": "10.7519/j.issn.1000-0526.2009.10.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.7519/j.issn.1000-0526.2009.10.004?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-847a2f4040aa",
+      "doi": "10.16032/j.issn.1004-4965.2021.073",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.073",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-5129ecf31a1d",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.012",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/api/handles/10.3969/j.issn.2095-1973.2020.06.012?type=URL",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-d1cf6d58a1fe",
+      "doi": "10.3969/j.issn.2095-1973.2018.02.002",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://dds.sciengine.com/cfs/files/pdfs/1006-9895/1CF15256D67E4C13825631C238F7F14D.pdf#page=11",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-6b4eb5bb6fb6",
+      "doi": "10.7519/j.issn.1000-0526.2021.11.002",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-e25147f5d4c7",
+      "doi": "10.7522/j.issn.1000-0534.2021.00095",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://ebook.xml-journal.net/gyqx/2022/06/files/basic-html/page236.html",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-d1f2e05d4e74",
+      "doi": "10.7519/j.issn.1000-0526.2023.032601",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://www.sdkx.net/CN/abstract/abstract1850.shtml",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-49667a518ecb",
+      "doi": "10.3969/j.issn.2095-1973.2018.03.002",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2018/201803/yjlw/yjjz/201806/P020180625611593828233.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-8b8f6be9e997",
+      "doi": "10.3969/j.issn.2095-1973.2024.05.008",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2024/202405/zt/202412/P020241215618004148493.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-638f958f0e9d",
+      "doi": "10.3969/j.issn.2095-1973.2023.03.010",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2023/202303/lt/202308/P020230821721384037732.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-c942711b38a4",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.013",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210129570844057640.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-63fa8251b007",
+      "doi": "10.3969/j.issn.2095-1973.2025.01.007",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2025/202501/zt/202504/P020250430728216125148.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-ed53dec753f7",
+      "doi": "10.3969/j.issn.2095-1973.2018.02.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606340060010436.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-42cff0db152a",
+      "doi": "10.3969/j.issn.2095-1973.2022.01.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2022/202201/ndpy/202203/P020220331590658233874.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-a95261983f89",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.009",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210127563291013377.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-a535e15f549b",
+      "doi": "10.3969/j.issn.2095-1973.2020.06.016",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210129582542085131.pdf",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-fce12a83eddb",
+      "doi": "10.3969/j.issn.2095-1973.2023.01.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.6052/j.issn.1000-4750.2024.11.0853?viewType=HTML",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-0d4ad9bbe19f",
+      "doi": "10.7519/j.issn.1000-0526.2026.050701",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120260702187866",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-d1acf82fbd5d",
+      "doi": "10.11676/qxxb2017.078",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2017.078",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-eae2aadc8be3",
+      "doi": "10.11676/qxxb2013.016",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2013.016",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-492a090950ef",
+      "doi": "10.11676/qxxb2009.014",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/id/qxxb_20090114",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-65f3aca470a6",
+      "doi": "10.3878/j.issn.1006-9895.2012.11132",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.005",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-52f4b21653ac",
+      "doi": "10.11676/qxxb2014.010",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2014.010",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-fcae90921f47",
+      "doi": "10.3969/j.issn.1004-9045.2021.04.010",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://html.rhhz.net/BYZH/html/2762.htm",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-90c50cd80e11",
+      "doi": "10.11676/qxxb2022.063",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/qxxb/article/Y2022/I6/878",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-676f88382dbb",
+      "doi": "10.3969/j.issn.1004-9045.2018.05.009",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://html.rhhz.net/BYZH/html/2524.htm",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-9e41ddba94ac",
+      "doi": "10.3321/j.issn:0001-5733.2004.06.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.3321/j.issn:0001-5733.2004.06.004",
+      "published_as": "alternate"
+    },
+    {
+      "catalog_id": "ref-fb2fd554a1cb",
+      "doi": "10.7522/j.issn.1000-0534.2020.00061",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/id/qxxb_12a8e5a4-9a33-4e28-817e-4bd7de05b7d8",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-7cfec52b2a7b",
+      "doi": "10.7519/j.issn.1000-0526.2005.02.009",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.7519/j.issn.1000-0526.2005.02.009",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-27367dadfdcf",
+      "doi": "10.3969/j.issn.1674-7097.2010.03.004",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2019.057",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-65edbee1f6e5",
+      "doi": "10.7519/j.issn.1000-0526.1979.04.012",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.7519/j.issn.1000-0526.1979.04.012",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-a3237d321e30",
+      "doi": "10.7519/j.issn.1000-0526.1987.07.014",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.7519/j.issn.1000-0526.1987.07.014",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-7a6601db9c04",
+      "doi": "10.7519/j.issn.1000-0526.1989.03.006",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.7519/j.issn.1000-0526.1989.03.006",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-64b6826bf989",
+      "doi": "10.11676/qxxb1989.005",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.11676/qxxb1989.005",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-0a653a8f4e9d",
+      "doi": "10.7519/j.issn.1000-0526.1981.11.019",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.7519/j.issn.1000-0526.1981.11.019",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-8f57d4de6c3e",
+      "doi": "10.16032/j.issn.1004-4965.2023.021",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2023.021",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-271895d1bc28",
+      "doi": "10.3969/j.issn.1673-503X.2017.06.002",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.3969/j.issn.1673-503X.2017.06.002",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-736e8e3131e6",
+      "doi": "10.11676/qxxb2012.050",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/id/qxxb_20120401",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-d832eefef37d",
+      "doi": "10.3969/j.issn.1000-0526.2001.07.007",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://doi.org/10.3969/j.issn.1000-0526.2001.07.007",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-f491096f8d57",
+      "doi": "10.11676/qxxb2004.032",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/id/qxxb_20040306",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-c03c89656524",
+      "doi": "10.16032/j.issn.1004-4965.2023.072",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/6/838",
+      "published_as": "primary"
+    },
+    {
+      "catalog_id": "ref-1ee2b344b47d",
+      "doi": "10.7519/j.issn.1000-0526.2015.07.001",
+      "checked_on": "2026-12-27",
+      "via": "DOI Handle API",
+      "origin": "https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML",
+      "published_as": "primary"
+    }
+  ],
+  "metadata": {
+    "documents_checked": 64,
+    "reading_notes_added_to_existing": 1,
+    "added_with_reading_note": 35,
+    "reference_only": 7,
+    "added_with_incomplete_byline": 2,
+    "added_with_doi": 75,
+    "added_with_arxiv": 0,
+    "added_without_confirmed_byline": 0,
+    "new_entries_with_shared_title": 0,
+    "index_only": 161,
+    "entries_with_alternate_title": 92
+  },
+  "open_pdfs": {
+    "check": "PDF signature, page count and source or title consistency. Checksums cover newly linked files only. Documents can change. No full text is redistributed.",
+    "added": 36,
+    "previous": 2093,
+    "attached_to_older_entries": 28,
+    "total": 2157,
+    "evidence": "2026-12-27-r4-pdf-checks.csv",
+    "sha256_lf": "d2b8ee7a9ee245fac51b2b6dca6d4d220ccae6718fd9f9b5c7ce4aa376bdf649"
+  },
+  "repository_search": {
+    "provider": "GitHub repository search, public project pages, PDF links and paper metadata",
+    "queries": 26,
+    "unique_public_repositories_returned": 204,
+    "github_paper_links": 100,
+    "github_distinct_owner_repo": 93,
+    "code_hosts": {
+      "github.com": 100,
+      "doi.org": 9,
+      "gitlab.inria.fr": 1,
+      "datacommons.psu.edu": 3,
+      "zenodo.org": 2
+    },
+    "added_paper_code_links": 0,
+    "materials_links": 104,
+    "related_software_links": 39,
+    "github_materials_only": 10
+  },
+  "pdf_link_check": {
+    "file_responses_parsed": 64,
+    "new_document_links": 64,
+    "by_field": {
+      "open_pdf_url": 64
+    },
+    "new_document_versions": {}
+  },
+  "notes": [
+    "Curated Chinese-language references, publisher pages, issue tables, university records and CNKI entries. A Chinese title and an English translation can refer to the same study. Alternate titles remain searchable.",
+    "For secondary citations, the public URL points into a citing paper. These entries have no original DOI, code attribution, full-text link or method annotation. Check the original publication before citation.",
+    "A registered DOI need not provide unrestricted full text. Public PDF checks cover the version seen on the review date. No documents are redistributed.",
+    "Reading notes use publication abstracts, articles or project summaries. They do not reproduce any results. Cohorts can describe weather episodes, individual tornadoes, observed vortices or a rated subset.",
+    "The China annual reading route follows event years 2018 through 2025. The final two articles both appeared in 2026.",
+    "The search sampled up to 100 GitHub results per query. Two projects are listed in the resource directory independently of the paper code index. No new paper-level attribution met the evidence threshold."
+  ],
+  "unavailable_code": [
+    {
+      "catalog_id": "erickson2026",
+      "url": "https://github.com/erickson-wx/TorU",
+      "evidence": "https://arxiv.org/pdf/2609.35675",
+      "check": "Author-cited link returned HTTP 404 at review. Not included in the code count."
+    },
+    {
+      "catalog_id": "ref-c62696b3d297",
+      "url": "https://github.com/tfricker/Tornado-Political-Ecology",
+      "evidence": "https://www.ulm.edu/employee/tfricker/pdf/16.pdf",
+      "check": "Author-cited link returned HTTP 404. Excluded from the code count."
+    },
+    {
+      "catalog_id": "ref-64892226c700",
+      "url": "https://github.com/tfricker/STORGIS-Climatology",
+      "evidence": "https://www.ulm.edu/employee/tfricker/pdf/18.pdf",
+      "check": "Author-cited repository had no analysis files at review. Excluded from the code count."
+    }
+  ],
+  "code_checks": [
+    {
+      "catalog_id": "diaz2018",
+      "url": "https://github.com/jdiaz4302/tornadoesr",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The authors provide the damage-analysis workflow and revisions."
+    },
+    {
+      "catalog_id": "flora2021",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-severe",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The NSSL product repository cites the study. The current pipeline may differ from the research configuration."
+    },
+    {
+      "catalog_id": "weatherqa2024",
+      "url": "https://github.com/chengqianma/WeatherQA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "cintineo2024",
+      "url": "https://github.com/jlc248/ProbSevere_v3_paper_2024",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The author supplies training and evaluation scripts for models similar to ProbSevere v3. Operational deployment files may differ."
+    },
+    {
+      "catalog_id": "tornet2025",
+      "url": "https://github.com/mit-ll/tornet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "tordet2025",
+      "url": "https://github.com/Tornado-AI/TorDet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "wofscast2025",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-cast",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "agentcaster2025",
+      "url": "https://github.com/agentcaster/agentcaster",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "radarqa2025",
+      "url": "https://github.com/hexmSeeU/RadarQA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "umeike2026",
+      "url": "https://github.com/crumeike/ASTRA",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherr12026",
+      "url": "https://github.com/Marcowky/Weather-R1",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "dgmr2021",
+      "url": "https://github.com/google-deepmind/deepmind-research/tree/master/nowcasting",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The project moved to the google-deepmind organization."
+    },
+    {
+      "catalog_id": "nowcastnet2023",
+      "url": "https://doi.org/10.24433/CO.0832447.v1",
+      "checked_on": "2026-09-29",
+      "check": "carried forward from earlier release"
+    },
+    {
+      "catalog_id": "climax2023",
+      "url": "https://github.com/microsoft/ClimaX",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherbench2020",
+      "url": "https://github.com/pangeo-data/WeatherBench",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "weatherbench22024",
+      "url": "https://github.com/google-research/weatherbench2",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "graphcast2023",
+      "url": "https://github.com/google-deepmind/weathernext",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The original GraphCast repository now redirects to WeatherNext, which includes GraphCast."
+    },
+    {
+      "catalog_id": "aurora2025",
+      "url": "https://github.com/microsoft/aurora",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "hrrrcast2026",
+      "url": "https://github.com/NOAA-GSL/HRRRCast-live",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "sessa2025",
+      "url": "https://github.com/michaelsessa/Machine_Learning_tor_int",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The release contains example model and pipeline notebooks. It covers only part of the study."
+    },
+    {
+      "catalog_id": "tornadonet2026",
+      "url": "https://github.com/crumeike/TORAL",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The original TornadoNet repository redirects to TORAL. The identifier and local reading-list key are unchanged."
+    },
+    {
+      "catalog_id": "shakya2026",
+      "url": "https://github.com/Mamunahmed33/From-Pixels-to-Semantic",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "robinson2026haste",
+      "url": "https://github.com/microsoft/haste",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "ref-b637a8a31094",
+      "url": "https://github.com/jelsner/cape-shear",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Outbreak-level analysis using instability and wind shear."
+    },
+    {
+      "catalog_id": "ref-db1ceffd966e",
+      "url": "https://github.com/Matt0604/Kmeans",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "This repository covers weather-regime clustering, only one step of the full study."
+    },
+    {
+      "catalog_id": "ref-6f37b75fe58c",
+      "url": "https://github.com/SeanErnst/Relative-Risk-Calculation-Code",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Code for calculating relative risk from historical report data."
+    },
+    {
+      "catalog_id": "ref-a45f27c89ac4",
+      "url": "https://github.com/EWolffWX/BAMS_TORE",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Contains tornado emergency analysis data and an example plotting notebook."
+    },
+    {
+      "catalog_id": "ref-85ea1b95b91a",
+      "url": "https://github.com/Tornado-AI/TorViNet",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "See catalog caveat and linked repository."
+    },
+    {
+      "catalog_id": "ref-397ca7f928c0",
+      "url": "https://github.com/tjagger/CountyTornado",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "County-level statistical climatology analysis in R."
+    },
+    {
+      "catalog_id": "ref-81a52bec8b6e",
+      "url": "https://github.com/jelsner/Roughness",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Updated R Markdown analysis of terrain roughness. Check for differences from the paper."
+    },
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/IncreasingTornadoPower",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/jelsner/IncreasingTornadoPower#readme",
+      "release_scope": "The author links IncreasingPower/IncreasingPowerFinal.Rmd to the tornado power analysis. The companion get_NARR project is in the sources.",
+      "commit": "80e468a1c7e31d9c008b91fe7e5e63115083ec79"
+    },
+    {
+      "catalog_id": "ref-c656d5eda164",
+      "url": "https://github.com/tfricker/Tornado-Casualty-Rates",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R Markdown analysis for tornado casualty rates."
+    },
+    {
+      "catalog_id": "ref-f85ae6b4fc12",
+      "url": "https://github.com/tfricker/Tornado-level-socioeconomic-and-demographic-estimates",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "R Markdown and spatial inputs for tornado-level demographic estimates."
+    },
+    {
+      "catalog_id": "ref-11772017473e",
+      "url": "https://github.com/ZhiangChen/tornado_ML",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Research code includes classification, segmentation and postprocessing components."
+    },
+    {
+      "catalog_id": "ref-f1e83c2b1ef6",
+      "url": "https://github.com/mwilson14/StormMotionDeltas",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Storm-motion analysis code for the concurrent-supercell comparison."
+    },
+    {
+      "catalog_id": "bi2023pangu",
+      "url": "https://github.com/198808xc/Pangu-Weather",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The official repository distributes inference code, model links and pseudocode. Check the training and usage limitations."
+    },
+    {
+      "catalog_id": "ref-65fbcf66d72e",
+      "url": "https://github.com/zschroder/HistoricalTornadoes",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Includes data cleaning, historical climatology and clustering analysis in R."
+    },
+    {
+      "catalog_id": "ref-c63b1915a21b",
+      "url": "https://github.com/seangrogan-researchprojects/2023-TornadoDynamRouting-GeneratedCases",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The main link covers simulated cases. The companion repository for historical cases is in the sources."
+    },
+    {
+      "catalog_id": "sha2024ensemble",
+      "url": "https://github.com/yingkaisha/AIES_23_0094",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The research repository covers the ensemble and severe-weather postprocessing study."
+    },
+    {
+      "catalog_id": "ref-98abe7b1a54e",
+      "url": "https://github.com/Matt0604/TornadoTrends",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Analysis of regional and seasonal trends."
+    },
+    {
+      "catalog_id": "ref-46b239b4b5aa",
+      "url": "https://github.com/Songningw99/EICPDD-info",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The supplement contains modified WRF source files, namelists and case lists. A complete executable environment is still needed."
+    },
+    {
+      "catalog_id": "martz2026wofs",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Use the paper-specific martz_latest branch identified by the NSSL project README."
+    },
+    {
+      "catalog_id": "ref-881cbc2d57bd",
+      "url": "https://github.com/bobleegogogo/ProbGLC",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "ProbGLC includes geolocation notebooks and dataset instructions."
+    },
+    {
+      "catalog_id": "luo2026env",
+      "url": "https://github.com/Mixtures-0218/Examine-ML-based-Models-Tornadic-Environment-Prediction-Performance",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "Evaluation scripts are also archived at Zenodo. The global models have their own distribution terms."
+    },
+    {
+      "catalog_id": "coccomini2022",
+      "url": "https://github.com/davide-coccomini/Predicting-Tornadoes-days-ahead-with-Machine-Learning",
+      "checked_on": "2026-12-26",
+      "check": "public GitHub page",
+      "release_scope": "The authors provide code linked to their multi-day study."
+    },
+    {
+      "catalog_id": "ref-00e93d1e2e6a",
+      "url": "https://github.com/Canadian-Severe-Storms-Laboratory/Treefall_Pattern_Analysis",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/mwre/153/10/MWR-D-24-0249.1.xml",
+      "release_scope": "The paper links the ArcGIS Pro add-in and source code for evaluating forest tornadoes from treefall patterns."
+    },
+    {
+      "catalog_id": "ref-329c421e2be3",
+      "url": "https://github.com/zschroder/tornenvir_climate",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://eartharxiv.org/repository/object/2478/download/6055/",
+      "release_scope": "The manuscript cites this repository for model inputs. It also contains R Markdown analysis files. The exact version used in publication has not been established."
+    },
+    {
+      "catalog_id": "ref-e489a9b76e4c",
+      "url": "https://github.com/jelsner/tor-clusters",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://eartharxiv.org/repository/object/1141/download/2559/",
+      "release_scope": "The authors provide R Markdown, tornado records and model inputs for the analysis and figures on power dissipation in large outbreaks."
+    },
+    {
+      "catalog_id": "flora2026",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-w2w",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://arxiv.org/pdf/2603.20250",
+      "release_scope": "The authors link this training code for the WoFS-ML-Severe watch-to-warning guidance. Check target definitions before deriving tornado-specific lead times."
+    },
+    {
+      "catalog_id": "bor2026",
+      "url": "https://github.com/denniesbor/mhtran",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://arxiv.org/pdf/2605.23053",
+      "release_scope": "Multi-hazard exposure and risk model for the US transmission network. Includes preprocessing, model configuration and figure scripts."
+    },
+    {
+      "catalog_id": "ref-68d1ca0f7c2b",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/atd-wx-scripts",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75519/noaa_75519_DS1.pdf",
+      "release_scope": "NSSL Advanced Technology Demonstrator phased-array data analysis. See the alford-grl-qlcs directory for this paper."
+    },
+    {
+      "catalog_id": "ref-c912793810a9",
+      "url": "https://github.com/mehdi-ansari/Two_Stage_Robust_Tornado_Problem",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://arxiv.org/pdf/2309.00782",
+      "release_scope": "Two-stage robust optimization implementation, data and comparison tables."
+    },
+    {
+      "catalog_id": "ref-a962b9e596ac",
+      "url": "https://github.com/tuan-tran-24/tornadoNET",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.17603/ds2-fzhk-0j35",
+      "release_scope": "TornadoNET workflow for street-view housing recovery assessment. The project includes GIS tools, model notebooks and checkpoint files."
+    },
+    {
+      "catalog_id": "ref-c9ede2663d0d",
+      "url": "https://github.com/kuiper2000/tornado_forecast_2022",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.5281/zenodo.6999423",
+      "release_scope": "Notebook and download script for the postprocessed data cited in the paper (Zenodo v1.0.1). This link covers data access only."
+    },
+    {
+      "catalog_id": "ref-fbd65c238fbf",
+      "url": "https://github.com/Canadian-Severe-Storms-Laboratory/Tree_Tagger_ArcGIS_Add_On",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/aies-d-23-0062.1",
+      "release_scope": "Tree detection and orientation tools for ArcGIS. The project links to the journal article."
+    },
+    {
+      "catalog_id": "ref-10c7b48a7af2",
+      "url": "https://github.com/arread/2025-repeated-disaster-economic-valuation",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1007/s11111-025-00502-w",
+      "release_scope": "Analysis scripts for the housing valuation and repeated tornado exposure study."
+    },
+    {
+      "catalog_id": "ref-45ece6a7ff26",
+      "url": "https://github.com/joda80/vortex_waves",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-20-0426.1",
+      "release_scope": "Python routines for the dispersion relations in the review."
+    },
+    {
+      "catalog_id": "ref-82e9330ea851",
+      "url": "https://github.com/Matt0604/Springtime-Prediction-Manuscript",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.5194/wcd-7-1349-2026",
+      "release_scope": "Seasonal prediction notebooks, cross-validation and error analysis."
+    },
+    {
+      "catalog_id": "ref-ad7a0d7da255",
+      "url": "https://github.com/tfricker/Unusually-Devastating-Tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1080/24694452.2019.1638753",
+      "release_scope": "R Markdown analysis and figures for the study of unusually devastating tornadoes."
+    },
+    {
+      "catalog_id": "ref-f6f34aad3fb5",
+      "url": "https://github.com/AlUgarov/Benefits_ProbWarnings",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/wcas-d-22-0139.1",
+      "release_scope": "Analysis code and anonymized inputs for the probabilistic warning study."
+    },
+    {
+      "catalog_id": "ref-1fd3aabf85d6",
+      "url": "https://github.com/mariajmolina/wrf-sst-sensitivity",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/waf-d-19-0240.1",
+      "release_scope": "WRF sensitivity analysis and diagnostic notebooks for the winter outbreak study."
+    },
+    {
+      "catalog_id": "ref-a942856cf727",
+      "url": "https://github.com/mariajmolina/GRL_enso_annualtor",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1029/2018gl077482",
+      "release_scope": "Python analysis and plotting scripts for ENSO and the annual tornado cycle."
+    },
+    {
+      "catalog_id": "ref-8e6170a88e83",
+      "url": "https://github.com/usnistgov/ARC-Tornado",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1080/23789689.2025.2597164",
+      "release_scope": "NIST model files and a notebook for tornado resilience optimization."
+    },
+    {
+      "catalog_id": "ref-07161f7ef93d",
+      "url": "https://github.com/msiers2/Code_For_ZDRColumn_Paper",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://hammer.purdue.edu/articles/thesis/Effects_of_Multi-Moment_Microphysics_on_Tornado_Production_and_Z_sub_DR_sub_Column_Behavior_in_Ensemble_Simulations_of_Supercells/32117680",
+      "release_scope": "Scripts for figures from the microphysics and ZDR column study. These do not reproduce all ensemble runs."
+    },
+    {
+      "catalog_id": "ref-1fa6eaf95796",
+      "url": "https://github.com/joshuaostaszewski/PERiLS_SN",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-24-0166.1",
+      "release_scope": "PERiLS StickNet and cold-pool analysis notebooks."
+    },
+    {
+      "catalog_id": "ref-fdd46d8c8cf4",
+      "url": "https://github.com/jelsner/EF-dist",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/apme/58/12/jamc-d-19-0178.1.xml",
+      "release_scope": "R Markdown analysis for the cumulative logistic rating model."
+    },
+    {
+      "catalog_id": "ref-b3c2098307a8",
+      "url": "https://github.com/mdflournoy/supercell-environment-analysis",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/mwre/aop/MWR-D-23-0199.1/MWR-D-23-0199.1.xml",
+      "release_scope": "Mesocyclone and merger analysis notebook with storm data."
+    },
+    {
+      "catalog_id": "lagerquist2020",
+      "url": "https://github.com/thunderhoser/GewitterGefahr",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://mcgovern-fagg.org/idea_html/theses/lagerquist_phd/index.html",
+      "release_scope": "Author-linked storm-centered library listed with the paper on the dissertation page. Exact paper configuration and trained weights were not verified."
+    },
+    {
+      "catalog_id": "ref-13298243d8ee",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/a%20tale%20of%20two%20hazards%20studying%20broadcast%20meteorologist%20communication%20of%20simultaneous%20tornado%20and%20flash%20flood%20torff%20events",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-e77f91cbfda5",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/an%20analysis%20of%20tornado%20warning%20reception%20and%20response%20across%20time%20leveraging%20respondents%20confidence%20and%20a%20nocturnal%20tornado%20climatology",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-0175ef316b4d",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/exploring%20community%20differences%20in%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-cc25efc1a209",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/measuring%20tornado%20warning%20reception%2C%20comprehension%2C%20and%20response",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-b54e33cd168a",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/the%20impact%20of%20hours%20of%20advance%20notice%20on%20protective%20action%20in%20response%20to%20tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-c51153aba71b",
+      "url": "https://github.com/ippra/wxsurveypubs/tree/HEAD/thinking%20outside%20the%20polygon",
+      "checked_on": "2026-12-26",
+      "check": "Repository directory named for the paper and analysis script file verified",
+      "evidence": "https://github.com/ippra/wxsurveypubs",
+      "release_scope": "Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs."
+    },
+    {
+      "catalog_id": "ref-c42e88977b27",
+      "url": "https://gitlab.inria.fr/geomerix/public/twisterforge",
+      "checked_on": "2026-12-26",
+      "check": "Link on the first author’s project page. GitLab tree not verified.",
+      "evidence": "https://jiongchen.github.io/",
+      "release_scope": "The author project page links to this GitLab repository for the animation method. Source tree access was not independently verified."
+    },
+    {
+      "catalog_id": "ref-67e2bf85a5cd",
+      "url": "https://doi.org/10.6084/m9.figshare.31223566",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://api.figshare.com/v2/articles/31223566",
+      "release_scope": "R data analysis and figure scripts for the Romanian tornado climatology. The archived title uses the earlier manuscript year."
+    },
+    {
+      "catalog_id": "ref-c9d97e6d2bb1",
+      "url": "https://doi.org/10.5281/zenodo.7668281",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/7668281",
+      "release_scope": "Analysis scripts for the surface vorticity study. Zenodo links the article DOI and the separate simulation data."
+    },
+    {
+      "catalog_id": "ref-6094465696fd",
+      "url": "https://doi.org/10.5281/zenodo.21711035",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/21711035",
+      "release_scope": "Author archive of data and analysis code for the cyclone track regimes thesis."
+    },
+    {
+      "catalog_id": "ref-53bc5f6eb5b0",
+      "url": "https://doi.org/10.5281/zenodo.22733029",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/22733029",
+      "release_scope": "Version 2 includes figure scripts, processed soundings, self-organizing map checkpoints and feature selection results."
+    },
+    {
+      "catalog_id": "ref-8edfaf27a0cc",
+      "url": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6473",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description",
+      "evidence": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6473",
+      "release_scope": "Penn State Data Commons deposit with simulated supercell output and axisymmetric analysis code."
+    },
+    {
+      "catalog_id": "ref-bccf80fc855f",
+      "url": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6233",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description",
+      "evidence": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6233",
+      "release_scope": "Penn State Data Commons archive for the 26 May 2010 Colorado VORTEX2 analysis. The archive description cites this article."
+    },
+    {
+      "catalog_id": "ref-921a6a7c01b0",
+      "url": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description",
+      "evidence": "https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249",
+      "release_scope": "Penn State Data Commons deposit of CM1 simulations and Python scripts for automated warnings on simulated storms."
+    },
+    {
+      "catalog_id": "ref-3e24a921dafb",
+      "url": "https://doi.org/10.5281/zenodo.17162521",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/17162521",
+      "release_scope": "Fortran software for radar objective analysis, wind synthesis and Lagrangian diagnostics."
+    },
+    {
+      "catalog_id": "ref-c8d7251dea3d",
+      "url": "https://doi.org/10.5281/zenodo.7268931",
+      "checked_on": "2026-12-26",
+      "check": "Matched author, title and data archive description and checked file listing",
+      "evidence": "https://zenodo.org/records/7268931",
+      "release_scope": "Version 1 deposit of CM1 source, sounding and namelist inputs, and model-output averaging software."
+    },
+    {
+      "catalog_id": "ref-62898fd489ac",
+      "url": "https://github.com/tfricker/TKE-Paper",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/tfricker/TKE-Paper/blob/master/TKE.Rmd",
+      "release_scope": "TKE.Rmd for the figures and tables. The article points to Zenodo record 18253 for the archived code.",
+      "commit": "239497da88d570b5fd532668d974a431971c863b"
+    },
+    {
+      "catalog_id": "ref-851fcc1ccd83",
+      "url": "https://github.com/Nsokol44/cdpe-hazards",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://link.springer.com/article/10.1007/s00704-026-06834-3",
+      "release_scope": "The publisher’s data availability statement links the Python analysis and monthly hazard data.",
+      "commit": "0d74abc1d089eb81b7fe1e946088eda6c0ac5db1"
+    },
+    {
+      "catalog_id": "ref-f50f2c5292af",
+      "url": "https://github.com/tfricker/Tornado-Casualty-Rates",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://www.ulm.edu/employee/tfricker/pdf/15.pdf",
+      "release_scope": "The authors explicitly link this repository for figures and tables. Use Tornado-Fatalities.Rmd.",
+      "commit": "d81f081278606b6110420f4d6377318049bc803b"
+    },
+    {
+      "catalog_id": "ref-93ddf8ce59e6",
+      "url": "https://github.com/madiej6/TDAM",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://ams.confex.com/ams/98Annual/webprogram/Paper326485.html",
+      "release_scope": "Partial, later TDAM project by the presenter. Input and geospatial utilities are present. The damage prediction function is a stub.",
+      "commit": "ebdfb077809e0835c348dbb4c9abb11aef4d2674"
+    },
+    {
+      "catalog_id": "ref-5336956e43b7",
+      "url": "https://github.com/gagurt01/iberian-tornado-hazard",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/gagurt01/iberian-tornado-hazard#readme",
+      "release_scope": "Analysis workflow for the regionalization of Spanish tornado and waterspout reports and wind-speed exceedance. See also the archived workflow in Zenodo.",
+      "commit": "8ba49d7b01139e20d53d90e6f78ef5fcf5d62a0c"
+    },
+    {
+      "catalog_id": "ref-b19190634165",
+      "url": "https://github.com/adhi1000/discrete_extremes",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://jds-online.org/journal/JDS/article/1356/info",
+      "release_scope": "The journal directs readers to this repository, including Tornado.R for the outbreak analysis.",
+      "commit": "2b0fcc1d1f7346e5ee69ee6639b02cf532c5e3b2"
+    },
+    {
+      "catalog_id": "ref-a03d70ecd379",
+      "url": "https://github.com/davidath/severe-weather-detect",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://ceur-ws.org/Vol-2844/ainst7.pdf",
+      "release_scope": "Official repository for the workshop study. The paper lists the weather dataset in a separate repository.",
+      "commit": "8575f2949bdba20137498f63895cc0055e2478b1"
+    },
+    {
+      "catalog_id": "ref-30125d1a71eb",
+      "url": "https://github.com/ethanweber/IncidentsDataset",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/ethanweber/IncidentsDataset#readme",
+      "release_scope": "Shared project repository. Its documentation cites both Incidents1M and the earlier conference work.",
+      "commit": "7937ee60a8bd500862ef02153b24f978527a64e1"
+    },
+    {
+      "catalog_id": "ref-38e22c90a79e",
+      "url": "https://github.com/ekinugurel/SatMobFusion",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://arxiv.org/pdf/2401.10890",
+      "release_scope": "The paper identifies the SatMobFusion project for event detection using GPS traces and satellite imagery.",
+      "commit": "6af4209c9d0126456829832405165abe2952a793"
+    },
+    {
+      "catalog_id": "ref-ce15bb66ecad",
+      "url": "https://github.com/danielmargerit/pde-matched-asymptotics-sagemath",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://arxiv.org/pdf/2403.00460",
+      "release_scope": "SageMath worksheets for the asymptotic derivation. The repository linked in the paper has been renamed.",
+      "commit": "6e860a26d8ffe64e454d814f07e62a8c8f825501"
+    },
+    {
+      "catalog_id": "ref-b463ac19714c",
+      "url": "https://zenodo.org/records/23037197",
+      "checked_on": "2026-12-27",
+      "check": "Versioned Zenodo deposit and Python file listing in the linked ZIP",
+      "evidence": "https://zenodo.org/records/23037197/files/Vortex_Figure_Reproduction_Package.zip",
+      "sha256": "1b27fb0dfbea64104e734cec7a3edbcd597e7c5cd252071fddb6c31393b65095",
+      "release_scope": "Figure reproduction scripts for the proposed model. The deposit includes a PDF and separate code archives."
+    },
+    {
+      "catalog_id": "ref-1fd0452b5eb9",
+      "url": "https://zenodo.org/records/23656529",
+      "checked_on": "2026-12-27",
+      "check": "Versioned Zenodo deposit and Python file listing in the linked ZIP",
+      "evidence": "https://zenodo.org/records/23656529/files/Bridge_Paper_Lightning_scripts_v1.2.0.zip",
+      "sha256": "fab873d7f90da1a82ab1a06a9224e858359778699ff4f3a046b8873ec289f63e",
+      "release_scope": "Version 1.2.0 analysis scripts for the lightning precursor study. The GitHub library is listed separately as related software."
+    },
+    {
+      "catalog_id": "ref-7235d52e6700",
+      "url": "https://doi.org/10.5281/zenodo.18109118",
+      "checked_on": "2026-12-27",
+      "check": "Article and Zenodo deposit with study title, authors and code files",
+      "evidence": "https://zenodo.org/records/18109118",
+      "release_scope": "Analysis notebooks and supporting data for the cyclone and tornado climatology study."
+    },
+    {
+      "catalog_id": "ref-51cd017faf89",
+      "url": "https://github.com/falettiwx/WoFS-ESA-Manuscript-Code",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75746/noaa_75746_DS1.pdf",
+      "release_scope": "Ensemble-sensitivity calculations, composites and plotting files for the Warn-on-Forecast System study.",
+      "commit": "019bb045b860cb9ba289b09604cd8ff31af0fdd9"
+    },
+    {
+      "catalog_id": "ref-06f8565f3630",
+      "url": "https://github.com/dcandela28/Tornado_LES",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/76037/noaa_76037_DS1.pdf",
+      "release_scope": "CM1 source modifications and namelist parameters. Figure scripts are available on request according to the authors.",
+      "commit": "9282e53a27add4207a4a5794eab6b7b8bdb3ed6d"
+    },
+    {
+      "catalog_id": "ref-770f1b028136",
+      "url": "https://github.com/tuftedal/meso_intensity_scripts",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/76073/noaa_76073_DS1.pdf",
+      "release_scope": "Python scripts for radar and RAP analyses of mesocyclone intensity, including a tornado map. The WDSS-II processing system is separate.",
+      "commit": "4785f094773677d5615cac272754de81a4c8d715"
+    },
+    {
+      "catalog_id": "ref-5d6dffd8d2ba",
+      "url": "https://github.com/NCAR/VAPOR",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/NCAR/VAPOR#readme",
+      "release_scope": "VAPOR software repository. The documentation cites this article and the article links the project.",
+      "commit": "17841a8c8e0ccc090261e67c3597e7c66c2e4efb"
+    },
+    {
+      "catalog_id": "ref-7012bca623c8",
+      "url": "https://github.com/aaddisonalford/processorCorrect",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/47757/noaa_47757_DS1.pdf",
+      "release_scope": "Python implementation of the velocity correction method with example data and code.",
+      "commit": "b88b13ef468224c831912f1cc459af7ae693eb56"
+    },
+    {
+      "catalog_id": "ref-17e247051553",
+      "url": "https://doi.org/10.5281/zenodo.7109050",
+      "checked_on": "2026-12-27",
+      "check": "Journal code availability section and matching DataCite software record",
+      "evidence": "https://gmd.copernicus.org/articles/16/1779/2023/",
+      "release_scope": "Code release for the QLCS observing system experiment. Initial conditions and observations are archived under a second DOI."
+    },
+    {
+      "catalog_id": "ref-03a08333e381",
+      "url": "https://github.com/ahaberlie/PPer_Climo",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/53229/noaa_53229_DS1.pdf",
+      "release_scope": "Practically perfect hindcast data and analysis notebooks, including annual area totals and cumulative days.",
+      "commit": "e1deea5a0599a70cb5a0ccab8868cad0fe5c968d"
+    },
+    {
+      "catalog_id": "ref-8b3f99b854f1",
+      "url": "https://github.com/ahaberlie/SVRIMG",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/57152/noaa_57152_DS1.pdf",
+      "release_scope": "The study points to this data interface. The repository cites the article and provides retrieval code and example analyses, including a tornado case.",
+      "commit": "d306bbf45df720d97074a96c10a497a6ebc4cf41"
+    },
+    {
+      "catalog_id": "ref-5f43a0924b34",
+      "url": "https://github.com/ai2es/hradar2updraft",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/60688/noaa_60688_DS1.pdf",
+      "release_scope": "U-Net radar-to-updraft retrieval and evaluation scripts. The paper specifies separate access for the large training and validation datasets.",
+      "commit": "129103ee2144730a9a4905d832a11964b5b922e2"
+    },
+    {
+      "catalog_id": "ref-d57c0148296e",
+      "url": "https://github.com/mwilson14/ZDRArcAlgorithm",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/atot/38/2/JTECH-D-20-0056.1.xml",
+      "release_scope": "The paper links to this ZDR arc and KDP–ZDR separation algorithm and example files. The repository has changed since publication.",
+      "commit": "478c55729674e4f57e4303c91845e037337e2b91"
+    },
+    {
+      "catalog_id": "ref-7217084a3049",
+      "url": "https://github.com/coreypotvin/wofs_fcst_skill",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/67920/noaa_67920_DS1.pdf",
+      "release_scope": "Scripts for training, predictor reduction, verification and explanation of ensemble forecast skill models (PDF p. 20).",
+      "commit": "6aba513c78dc97d3fd6939ac77143b9a4573cd8e"
+    },
+    {
+      "catalog_id": "ref-919306a998a7",
+      "url": "https://github.com/andrewtornado11/MLSResearch",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/67928/noaa_67928_DS1.pdf",
+      "release_scope": "Analysis notebooks for the model experiment and parcel diagnostics. The authors list CM1 separately.",
+      "commit": "5b08c9fd16e09bfd8d5fae8160ddd2c4fc720345"
+    },
+    {
+      "catalog_id": "ref-b6f85e5b86da",
+      "url": "https://github.com/lisestdenis/ics209plus",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/lisestdenis/ics209plus/releases",
+      "release_scope": "Source for creating the all-hazards incident dataset. The authors' version 2 release covers 1999–2020. Other releases span different years.",
+      "commit": "0acf92dd8be933c8870a925c20d4e2fe38b628c2"
+    },
+    {
+      "catalog_id": "ref-2d208e35ef8f",
+      "url": "https://github.com/ai2es/fronts",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/70617/noaa_70617_DS1.pdf",
+      "release_scope": "The paper points to this project for training and evaluation of the machine learning model. Other analyses may require separate data or scripts.",
+      "commit": "8c2da8855b1c3776b90f9538ba8e6184d2e6a1fd"
+    },
+    {
+      "catalog_id": "ref-2a24ba407775",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/71974/noaa_71974_DS1.pdf",
+      "release_scope": "Operational WoFS-PHI code identified in the data availability statement. The research training configuration can differ from the operational release.",
+      "commit": "e4e60970f8766235dc2cc9f158fdf3288bc51613"
+    },
+    {
+      "catalog_id": "ref-8b2f6be9da60",
+      "url": "https://github.com/mattammon/MWR-D-24-0108",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/72166/noaa_72166_DS1.pdf",
+      "release_scope": "The paper and repository identify analysis and visualization scripts for MWR-D-24-0108. Files include Figure4.py and utils.py.",
+      "commit": "ce6568635e45de42dadab4fde6e7e5fe22872cf2"
+    },
+    {
+      "catalog_id": "ref-72831afb0ef2",
+      "url": "https://github.com/kenpryor67/RMETS_WXCONF_MCS",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/74964/noaa_74964_DS1.pdf",
+      "release_scope": "Three case notebooks for radiosonde, satellite sounding and precipitation analysis of the 23 October 2022 southern England storm.",
+      "commit": "46562427f4ecfd94dd4ad47d3bf983e88acd0075"
+    },
+    {
+      "catalog_id": "ref-f49339efe4f9",
+      "url": "https://github.com/riotrogerriot/CSTAR_Supercell_Appalachians_Modeling",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75317/noaa_75317_DS1.pdf",
+      "release_scope": "Simulation modifications and processing code from the Appalachian supercell modeling study.",
+      "commit": "b71a11ac3857b6b465fbf28757162e596c5c9964"
+    }
+  ],
+  "materials_checks": [
+    {
+      "catalog_id": "maas2024",
+      "url": "https://github.com/malcolmmaas/tornadoarchive-pub",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/69259",
+      "release_scope": "Companion tornado archive data excluding ESWD records."
+    },
+    {
+      "catalog_id": "ref-4f2a12e5a1be",
+      "url": "https://github.com/Janfisch/FischerDahl2022",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://journals.ametsoc.org/view/journals/mwre/151/1/MWR-D-22-0026.1.xml",
+      "release_scope": "Case list, animations and simulation namelists. The current public tree did not establish an analysis-code release."
+    },
+    {
+      "catalog_id": "ref-9d6d7af57059",
+      "url": "https://github.com/abkenyon/HutsonWeiss2022",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-22-0288.1",
+      "release_scope": "Soundings and CM1 namelists for the ensemble experiments."
+    },
+    {
+      "catalog_id": "ref-ece8ce2054bc",
+      "url": "https://github.com/jelsner/SeasonalPrediction",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1371/journal.pone.0166895",
+      "release_scope": "Data and geographic files for the statistical climatology study."
+    },
+    {
+      "catalog_id": "ref-7acedd81004f",
+      "url": "https://github.com/kevingray92/The_Impact_of_Midlevel_Shear_Orientation_namelists_soundings",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/mwr-d-21-0085.1",
+      "release_scope": "Input soundings and namelists for the shear orientation simulations."
+    },
+    {
+      "catalog_id": "ref-8d258fe7c08a",
+      "url": "https://github.com/varunvenkatagiri11/published-research",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.47611/jsrhs.v13i1.5953",
+      "release_scope": "Repository copy of the paper. No code present at review."
+    },
+    {
+      "catalog_id": "ref-f952818d0a4a",
+      "url": "https://github.com/CSUtornado/Experimental-data",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1016/j.awe.2025.100038",
+      "release_scope": "Spreadsheets of measured vortex velocities."
+    },
+    {
+      "catalog_id": "ref-442e5dba2008",
+      "url": "https://github.com/DataScientist248/Master-s-Thesis---Time-Series-Forecasting-and-Data-Mining-of-Tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.17760/d20239505",
+      "release_scope": "The author project describes the thesis objectives. Only the README was visible at review."
+    },
+    {
+      "catalog_id": "ref-f6046a9906a4",
+      "url": "https://github.com/tfricker/KULM-Tornado-Climatology",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1175/jamc-d-24-0184.1",
+      "release_scope": "The paper points here for figure code. The public tree contained a README and .gitignore only at review."
+    },
+    {
+      "catalog_id": "ref-31b726a819ad",
+      "url": "https://doi.org/10.5281/zenodo.23445945",
+      "checked_on": "2026-12-26",
+      "check": "Record authorship, paper file and sample data verified in archive listing",
+      "evidence": "https://zenodo.org/records/23445952/files/tornadoes-research-paper.pdf",
+      "release_scope": "The dataset release includes sample records and coverage tables. The linked Prism client provides API access. Paper-specific analysis scripts were not confirmed there."
+    },
+    {
+      "catalog_id": "ref-25e9a45e1844",
+      "url": "https://ams.confex.com/ams/96Annual/webprogram/Handout/Paper285336/AdamBaker_poster_AMS2016.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/96Annual/webprogram/Paper285336.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-13be06244cac",
+      "url": "https://studio.m-anage.com/ams/pdfpapers/81557.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/11aram22sls/webprogram/Paper81557.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-fde5d4324b30",
+      "url": "https://studio.m-anage.com/ams/pdfpapers/82353.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/11aram22sls/webprogram/Paper82353.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-6ce112d74797",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper300966/28SLS%20Poster1B_19_Faletra_Twisdale_Banik_Final.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper300966.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-32873f1c3ad1",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper300987/28SLS%20Poster1B_20_Faletra_Twisdale.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper300987.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-ed92476ab8e9",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper299924/SLS16poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper299924.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-aca1aa83eefd",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper301609/sea_16_sls_raxpol_poster_lowres.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper301609.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-04e6e5261294",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper300772/Tornado%20Climatology%20Poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper300772.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-80a86b086b63",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper301068/Stratman_Brewster_DataAssimilation_SLS2016.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper301068.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-03c63050647a",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper300749/20161109_Yokota_poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper300749.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-c128a4915fda",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper301752/PosterPresentation_ErwinUpdate.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper301752.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-7a84b91ae1c6",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper300180/Poster-3-89_Stumpf_Greg_PHI_Verification.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper300180.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-e239f5f28106",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper301762/WelchBrittany_Extended%20Abstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper301762.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-8b92300e02e0",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper300964/TDS_poster_RNK.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper300964.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-cd0014a7a7a9",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper300958/SLS_2016_V2.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper300958.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-c3639a6ec769",
+      "url": "https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper301711/Kurnell_tornado%20poster_jt_hxr_28_10.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/28SLS/webprogram/Paper301711.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-02ee9813b61a",
+      "url": "https://studio.m-anage.com/ams/pdfpapers/96111.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper96111.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-9bb15d9f883e",
+      "url": "https://studio.m-anage.com/ams/37RADAR/webprogram/Manuscript/Paper274991/Kuster_Heinselman_37Radar_Extended_Abstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/37RADAR/webprogram/Paper274991.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-f755f92d4198",
+      "url": "https://studio.m-anage.com/ams/93Annual/webprogram/Handout/Paper224580/LaForce_CompCC.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/93Annual/webprogram/Paper224580.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-158c7a087ae7",
+      "url": "https://studio.m-anage.com/ams/93Annual/webprogram/Handout/Paper224636/Henderson%20AMS%20Poster%20Print3.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/93Annual/webprogram/Paper224636.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-112e1a6565b1",
+      "url": "https://studio.m-anage.com/ams/93Annual/webprogram/Handout/Paper222801/AMS_2013_schools_poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/93Annual/webprogram/Paper222801.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-9c2ff5f4234f",
+      "url": "https://studio.m-anage.com/ams/93Annual/webprogram/Handout/Paper217659/ams2013_AIR.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/93Annual/webprogram/Paper217659.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-d12b5cfd5845",
+      "url": "https://studio.m-anage.com/ams/93Annual/webprogram/Handout/Paper219850/Michael_et_al_DifferentiatingTornadicCharacteristics.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/93Annual/webprogram/Paper219850.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-fa286e4b6351",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper313018/poster_torclimo.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper313018.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-0eec91423d49",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper317053/EttenBohm_AMS_poster_2017.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper317053.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-21a25aab3723",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Manuscript/Paper305989/Vacek_AMS_Extended_Abstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper305989.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-b85e9502db2f",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Manuscript/Paper311938/152WaterspoutsAMS2017.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper311938.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-dec5ff7ad4ad",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper312636/French_AMS_Poster_BlackHills_MergerCases.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper312636.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-f75df74f1d1d",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper316438/NilesToChapmanKSTornado_Handout.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper316438.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-0e14a2031161",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper304271/BluesteinHouzeSymp397.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper304271.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-7953d220a4d3",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper304209/3-Wegener-reduced.pptx.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper304209.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-31a2c89da95f",
+      "url": "https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper312550/AMS%20Poster%20Final%20Draft%20PDF.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/97Annual/webprogram/Paper312550.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-6e6045cb836c",
+      "url": "https://studio.m-anage.com/ams/98Annual/webprogram/Manuscript/Paper337549/Finley_Abstract_Final.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/98Annual/webprogram/Paper337549.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-558d0f836743",
+      "url": "https://studio.m-anage.com/ams/98Annual/webprogram/Handout/Paper333570/Waterspout_Poster_IRL.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/98Annual/webprogram/Paper333570.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-aef5c78ad314",
+      "url": "https://studio.m-anage.com/ams/98Annual/webprogram/Handout/Paper327990/AMS%202018%201034%20LS2.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/98Annual/webprogram/Paper327990.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-beca7214ed92",
+      "url": "https://studio.m-anage.com/ams/17MESO/webprogram/Handout/Paper319760/Kevin_Gray_Poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/17MESO/webprogram/Paper319760.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-16d8f4cbdfda",
+      "url": "https://studio.m-anage.com/ams/35Radar/webprogram/Handout/Paper191972/radarposter2011_vRaquel_2.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/35Radar/webprogram/Paper191972.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-466519b8d6f2",
+      "url": "https://studio.m-anage.com/ams/35Radar/webprogram/Handout/Paper190908/35RadarConf_26-29Sept2011_P2.10.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/35Radar/webprogram/Paper190908.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-857067fd9c48",
+      "url": "https://studio.m-anage.com/ams/36Radar/webprogram/Handout/Paper229072/AMSradar2013koba_poster_final.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/36Radar/webprogram/Paper229072.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-0f883d5da8b9",
+      "url": "https://studio.m-anage.com/ams/36Radar/webprogram/Handout/Paper228757/radar_poster_2013.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/36Radar/webprogram/Paper228757.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-803db550d8d4",
+      "url": "https://studio.m-anage.com/ams/38RADAR/webprogram/Manuscript/Paper320750/VSE-Radar-2017-0823jw-2pdf.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/38RADAR/webprogram/Paper320750.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-45c90bbed0c5",
+      "url": "https://studio.m-anage.com/ams/38RADAR/webprogram/Handout/Paper321196/AMS2017_FriedleinClayton.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/38RADAR/webprogram/Paper321196.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-3007bb697c88",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper212031/SLS_2March2012LMA_Poster3.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper212031.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-d37fc50882a9",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper211739/SLS26sassa.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper211739.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-f0f13cc9c7b0",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper212012/horibaSLS26.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper212012.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-a9296454043a",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper220492/gaffinslsposter.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper220492.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-9527da5b3ea0",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper211536/ryanSLS_FINAL.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper211536.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-5ed9a7a54596",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper212695/sels12b.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper212695.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-db196dcea910",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper211575/Extended%20abstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper211575.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-c3d6efa0c3f5",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper215087/tornadoSLS_REVISED.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper215087.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-18c9dbc3d3a7",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper212008/SLS2012_Poster_03Vectors.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper212008.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-900995777f77",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper212024/2012SLSposter.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper212024.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-77476d1308d9",
+      "url": "https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper211754/reflectivity-SLS-2012-1106.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/26SLS/webprogram/Paper211754.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-8571b3ff1fed",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254286/PWP-ExtendedAbstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper254286.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-0fcb671a2a11",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper254499/SLS_poster_haynie.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper254499.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-a817896d934d",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255954/ptds3.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper255954.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-d3cfb59f8438",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper254807/Slow%20Moving%20Supercells%20Poster%20Final.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper254807.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-b66ff4adba6a",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper255350/SLS2014_Weiss_Extabstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper255350.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-2e8127c1650b",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255846/28April_poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper255846.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-3dc37643898c",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255607/19MayPoster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper255607.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-c57882e4c5f7",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper254668/Conditional_Tornado_Probability_IBW_89_poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper254668.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-ae1546408c0e",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255942/14slssmith.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper255942.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-de003bf6b533",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper253395/Wasula_29May2013_AMS_SLS.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper253395.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-7bc98008ea31",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255252/Kingfieldetal-SLS2014-Poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper255252.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-1cc00bfaad3e",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255302/178_Ortega_et_al_tornado_power.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper255302.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-7d4050a3ef22",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254329/Skow%20-%20The%20Art%20of%20Storm%20Surveying%20AMS%20SLS%20Ex%20Abstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper254329.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-13ed160cf915",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper254748/141106_AMS_SLS_Tornado.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper254748.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-635d13d45d66",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper254635/SLS27sassa.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper254635.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-9e54036d6c20",
+      "url": "https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper253832/wolf-SLS-extabstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/27SLS/webprogram/Paper253832.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-1b40936e054e",
+      "url": "https://studio.m-anage.com/ams/29SLS/webprogram/Manuscript/Paper348604/ExtAbstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/29SLS/webprogram/Paper348604.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-b48695c950fa",
+      "url": "https://studio.m-anage.com/ams/29SLS/webprogram/Handout/Paper348555/SLS18poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/29SLS/webprogram/Paper348555.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-df800d057925",
+      "url": "https://studio.m-anage.com/ams/29SLS/webprogram/Manuscript/Paper348256/2018%20SLS%20El%20Reno%20extended%20abstract.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/29SLS/webprogram/Paper348256.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-62e3e2135f9b",
+      "url": "https://studio.m-anage.com/ams/29SLS/webprogram/Handout/Paper348222/SLS_2018_Poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/29SLS/webprogram/Paper348222.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-135240940343",
+      "url": "https://studio.m-anage.com/ams/29SLS/webprogram/Handout/Paper348382/AMS29SLS_TomDolan.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/29SLS/webprogram/Paper348382.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-8c65ee638608",
+      "url": "https://ams.confex.com/ams/94Annual/webprogram/Handout/Paper232807/Cole_Poster_AMS.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ams.confex.com/ams/94Annual/webprogram/Paper232807.html",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-1d0b1d6a597e",
+      "url": "https://mountainscholar.org/bitstreams/0cf5285e-6be8-467e-8b17-76ab67e846fd/download",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://hdl.handle.net/10217/240820",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-9688c9e0e06f",
+      "url": "https://mospace.umsystem.edu/bitstreams/d80458c8-ae5a-46a7-98c6-81ea8b48a211/download",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://hdl.handle.net/10355/784",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-90075b4fbe71",
+      "url": "https://uwo.scholaris.ca/bitstreams/342106a9-1e7d-469a-a2b9-a6c61c58249b/download",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://hdl.handle.net/20.500.14721/9382",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-b2dd139e45b6",
+      "url": "https://uwo.scholaris.ca/bitstreams/211c52e0-0a04-43e9-9811-44e0b304385b/download",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://ir.lib.uwo.ca/csce2016/London/NaturalDisasterMitigation/4",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-8a872be493f4",
+      "url": "https://stacks.cdc.gov/view/cdc/31922/cdc_31922_DS1.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://stacks.cdc.gov/view/cdc/31922",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-ec682428c52b",
+      "url": "https://periodicos.unoesc.edu.br/siepe/article/download/11397/6117",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://periodicos.unoesc.edu.br/siepe/article/view/11397",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-1b7263de3d0a",
+      "url": "https://periodicos.unoesc.edu.br/siepe/article/download/11403/6243",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://periodicos.unoesc.edu.br/siepe/article/view/11403",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-c0e732100c8c",
+      "url": "https://periodicos.unoesc.edu.br/siepe/article/download/15048/8124",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://periodicos.unoesc.edu.br/siepe/article/view/15048",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-53f7318c7053",
+      "url": "https://periodicos.unoesc.edu.br/siepe/article/download/22910/13270",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://periodicos.unoesc.edu.br/siepe/article/view/22910",
+      "release_scope": "Presentation, poster, abstract or supporting material. Excluded from full-paper and code counts."
+    },
+    {
+      "catalog_id": "ref-976f4c9cf963",
+      "url": "https://mountainscholar.org/bitstreams/d3c7b9d8-f77b-4aaf-ba91-e43c6417bd67/download",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.1175/1520-0493%281974%29102%3C0476%3Ahst%3E2.0.co%3B2",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-58c46e750e68",
+      "url": "https://journal.masonrysociety.org/article/142316.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.70803/001c.142316",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-26f2fafe3419",
+      "url": "https://journal.masonrysociety.org/article/140493.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.70803/001c.140493",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-600d8548c65f",
+      "url": "https://journal.masonrysociety.org/article/138874.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.70803/001c.138874",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-553de903cc66",
+      "url": "https://userpages.umbc.edu/~gobbert/papers/Barajas_ICDATA2020_Appendices.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.1007/978-3-030-71704-9_25",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-9ffeade99a6f",
+      "url": "https://zenodo.org/records/21458560/files/ESIP%20Poster.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.5281/zenodo.21458559",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-9c8eec1fbeb4",
+      "url": "https://zenodo.org/records/22663215/files/Tirone_Extended_Abstract_zenodo.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.5281/zenodo.22663214",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-3ea298dc3072",
+      "url": "https://borealisdata.ca/api/access/datafile/1100784",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.5683/sp3/jfyfar",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-1e9457bd10e8",
+      "url": "https://zenodo.org/records/22209648/files/GHRSST27_Presentation_Session4_Fanelli_Waterspouts.pdf",
+      "checked_on": "2026-12-27",
+      "check": "PDF and source metadata review",
+      "evidence": "https://doi.org/10.5281/zenodo.22209647",
+      "release_scope": "Meeting or supporting materials. Excluded from paper PDF and code counts."
+    },
+    {
+      "catalog_id": "ref-5978fdbf74ce",
+      "url": "https://github.com/mdflournoy/tornado-cold-blobs",
+      "checked_on": "2026-12-27",
+      "check": "Paper availability statement and GitHub repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/74040/noaa_74040_DS1.pdf",
+      "release_scope": "CM1 experiment input files including input_sounding, namelist.input and toy.input. Model source and analysis scripts are separate.",
+      "commit": "7140d1545b3836baadb658b59c57748f9313e604"
+    }
+  ],
+  "related_software_checks": [
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/tor-pwr-up",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/jelsner/tor-pwr-up",
+      "release_scope": "The article cites this R project, which also includes later observations and analysis.",
+      "commit": "9b3454defa7c9a682b147d7902536b04586a13fe"
+    },
+    {
+      "catalog_id": "sandmael2023",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/torp",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/48189/noaa_48189_DS1.pdf",
+      "release_scope": "NOAA examples for an unofficial TORP implementation.",
+      "commit": "cbf8aedd676ccd018e7bc846b1ce5ea5702f0b13"
+    },
+    {
+      "catalog_id": "ref-43246c5a5116",
+      "url": "https://github.com/bdgiffin/SWIRL/tree/v0.1-alpha",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://openresearch.okstate.edu/bitstreams/df111ed9-3506-4001-9c73-10b3a6c47b2f/download",
+      "release_scope": "Cited SWIRL library for structural wind-borne debris. This is a dependency.",
+      "commit": "51cdacdbbebefc03a2fa89b85c9148833ee2a465"
+    },
+    {
+      "catalog_id": "ref-32227e0d95b2",
+      "url": "https://github.com/tuan-tran-24/tornadoNET",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://oaktrust.library.tamu.edu/items/bf97ad2f-6b16-4ec4-9617-994dcd5f0e94",
+      "release_scope": "Related tornadoNET implementation by the author. Its correspondence to the entire thesis is unconfirmed.",
+      "commit": "e91290036af01a0341fac3727fbaa71242f491a4"
+    },
+    {
+      "catalog_id": "ref-1fd0452b5eb9",
+      "url": "https://github.com/watabe-masanori/cds-polytope",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://zenodo.org/records/23656529/files/Bridge_Paper_Lightning_Precursor_Audit_v1.2.0.pdf",
+      "release_scope": "General similarity software credited on the preprint title page. Paper-specific scripts are in Zenodo.",
+      "commit": "36f9178a7a2473a5a10523305d54fa70277c858d"
+    },
+    {
+      "catalog_id": "ref-5ae3fe7a9874",
+      "url": "https://github.com/ouradar/SimRadar",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75357/noaa_75357_DS1.pdf",
+      "release_scope": "The cited radar simulator is public. The simulation output and study-specific correction workflow are not established by this software link.",
+      "commit": "ee50b7fd6e85353df6d56645599bb56c825f6408"
+    },
+    {
+      "catalog_id": "ref-6056f380a215",
+      "url": "https://github.com/mwilson14/SPORK-SPIN",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75800/noaa_75800_DS1.pdf",
+      "release_scope": "SPORK implementation used in the size-sorting signature comparison. The other comparison tools and the full evaluation workflow may be separate.",
+      "commit": "4b3d6048d9d27d1ea73668ea22300d83fe6de4d6"
+    },
+    {
+      "catalog_id": "ref-f68ea3c5ce26",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75596/noaa_75596_DS1.pdf",
+      "release_scope": "Object tracking and matching dependency for WoFS. The authors cited its former URL, WarnOnForecast/MontePython.",
+      "commit": "f412b34fdf1281d725f270d08c559b152d2bc398"
+    },
+    {
+      "catalog_id": "ref-6a4481fd2b73",
+      "url": "https://github.com/djgagne/hagelslag",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/26116/noaa_26116_DS1.pdf",
+      "release_scope": "General object segmentation, tracking and verification package referenced by the paper. A paper-specific workflow has not been confirmed.",
+      "commit": "fb443b79834aad9bcb58f99d09ba59d029370225"
+    },
+    {
+      "catalog_id": "ref-940cd96e19d0",
+      "url": "https://github.com/deeplycloudy/lmatools",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/32914/noaa_32914_DS1.pdf",
+      "release_scope": "Lightning Mapping Array processing software. The authors also used the AICS segmentation package linked in Sources.",
+      "commit": "8d55e11dfbbe040f58f9a393f83e33e2a4b84b4c"
+    },
+    {
+      "catalog_id": "ref-bbb58a1b3dce",
+      "url": "https://github.com/NOAA-GFDL/SHiELD_build",
+      "checked_on": "2026-12-27",
+      "check": "Published paper and SHiELD build repository with build scripts and checkout instructions",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/67813/noaa_67813_DS1.pdf",
+      "commit": "734b7b2c5267a9a04111f6cd47d3f952d8b7cf6b",
+      "release_scope": "Build system for the SHiELD and FV3 models used in this research. Study-specific simulations and analyses are separate."
+    },
+    {
+      "catalog_id": "ref-9eb945f2f652",
+      "url": "https://github.com/Unidata/MetPy",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/26108/noaa_26108_DS1.pdf",
+      "release_scope": "Meteorological calculations package cited by the authors. No study-specific code is implied.",
+      "commit": "db468230546b0f2b382d23ef13a5088fc498398c"
+    },
+    {
+      "catalog_id": "ref-c2c4ee5ffdf8",
+      "url": "https://github.com/peterkuma/cl2nc",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/27159/noaa_27159_DS1.pdf",
+      "release_scope": "Ceilometer file converter credited by the authors. Radar analysis and the observational dataset are separate.",
+      "commit": "a9b197150388a9245061d2ea0d40b7313b2649ca"
+    },
+    {
+      "catalog_id": "ref-15ed9da5038e",
+      "url": "https://github.com/nasa/MultiDop",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/31658/noaa_31658_DS1.pdf",
+      "release_scope": "Multiple-Doppler wind retrieval toolkit cited for the variational analysis.",
+      "commit": "86b3818613a51da642e2e510dbe886ef946470e7"
+    },
+    {
+      "catalog_id": "ref-46b66b141a2b",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python#readme",
+      "release_scope": "NOAA’s MontePython includes the seven-category storm classification algorithm from Potvin et al. The README points to the article.",
+      "commit": "f412b34fdf1281d725f270d08c559b152d2bc398"
+    },
+    {
+      "catalog_id": "ref-14910cf234bb",
+      "url": "https://github.com/deeplycloudy/glmtools",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/49620/noaa_49620_DS1.pdf",
+      "release_scope": "Remapping tools for Geostationary Lightning Mapper observations. The paper describes the assimilation scheme separately.",
+      "commit": "d9c495e826bb56c70863990177528b1121e6bd57"
+    },
+    {
+      "catalog_id": "ref-8a7fff1419ab",
+      "url": "https://github.com/wrf-model/WRF",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/50490/noaa_50490_DS1.pdf",
+      "release_scope": "The paper specifies WRF v3.9.1. The project default branch can differ from the model version used.",
+      "commit": "e209f84a1a811424990a8f2f373a0b77c0d35f0d"
+    },
+    {
+      "catalog_id": "ref-1aac0f59c34d",
+      "url": "https://github.com/mwilson14/SPORK-SPIN",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/50555/noaa_50555_DS1.pdf",
+      "release_scope": "Polarimetric and rotation tools credited in the study of Hurricane Ida. The analysis also uses Py-ART.",
+      "commit": "4b3d6048d9d27d1ea73668ea22300d83fe6de4d6"
+    },
+    {
+      "catalog_id": "ref-4201bdd77597",
+      "url": "https://github.com/Unidata/MetPy",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/52690/noaa_52690_DS1.pdf",
+      "release_scope": "Meteorological calculation library referenced by the authors. No case-specific pipeline is implied.",
+      "commit": "db468230546b0f2b382d23ef13a5088fc498398c"
+    },
+    {
+      "catalog_id": "ref-d61a189b3cf8",
+      "url": "https://github.com/gelijergensen/PermutationImportance",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/54051/noaa_54051_DS1.pdf",
+      "release_scope": "The interpretation survey references this package and teaching notebooks for permutation importance and related interpretation methods.",
+      "commit": "7a09a407e42745c223055e0597c5226ff64b2f3c"
+    },
+    {
+      "catalog_id": "ref-f549ce8852f3",
+      "url": "https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/56458/noaa_56458_DS1.pdf",
+      "release_scope": "The authors cite this package for tracking and matching and label_centerlines for centerline extraction.",
+      "commit": "f412b34fdf1281d725f270d08c559b152d2bc398"
+    },
+    {
+      "catalog_id": "ref-553366c51982",
+      "url": "https://github.com/gelijergensen/PermutationImportance",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/60125/noaa_60125_DS1.pdf",
+      "release_scope": "Permutation importance library cited by the authors. The full study workflow is not established.",
+      "commit": "7a09a407e42745c223055e0597c5226ff64b2f3c"
+    },
+    {
+      "catalog_id": "ref-bee8c069a4e5",
+      "url": "https://github.com/mwilson14/SPORK",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/60497/noaa_60497_DS1.pdf",
+      "release_scope": "The paper names SPORK and its author's GitHub profile. This repository contains the named algorithm. The exact revision and case selection used in the study are unspecified.",
+      "commit": "b668992a766b2030291904ed86345c840b6c99ee"
+    },
+    {
+      "catalog_id": "ref-af0febb283fa",
+      "url": "https://github.com/deeplycloudy/lmatools",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/60793/noaa_60793_DS1.pdf",
+      "release_scope": "VHF lightning source clustering library used to form flashes. The study cites its archived version.",
+      "commit": "8d55e11dfbbe040f58f9a393f83e33e2a4b84b4c"
+    },
+    {
+      "catalog_id": "ref-be600c09d2fc",
+      "url": "https://github.com/sharppy/SHARPpy",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/67501/noaa_67501_DS1.pdf",
+      "release_scope": "Sounding analysis software referenced through the SHARPpy documentation. The paper reports storm and environment diagnostics.",
+      "commit": "357a14e87b656723204dba03cb60be031201b141"
+    },
+    {
+      "catalog_id": "ref-812020ab6187",
+      "url": "https://github.com/wrf-model/WRF",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/67538/noaa_67538_DS1.pdf",
+      "release_scope": "The authors point to WRF version 3.9. The default branch may use a different configuration and version.",
+      "commit": "e209f84a1a811424990a8f2f373a0b77c0d35f0d"
+    },
+    {
+      "catalog_id": "ref-726d32ef0cc9",
+      "url": "https://github.com/wrf-model/WRF",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/67918/noaa_67918_DS1.pdf",
+      "release_scope": "The authors reference WRF version 3.7.1 as a model dependency.",
+      "commit": "e209f84a1a811424990a8f2f373a0b77c0d35f0d"
+    },
+    {
+      "catalog_id": "ref-7217084a3049",
+      "url": "https://github.com/leeprevost/OrdinalClassifier",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/67920/noaa_67920_DS1.pdf",
+      "release_scope": "Ordinal classification implementation used to decompose the multiclass task (PDF p. 10).",
+      "commit": "a6a31325b5361dedc9c5eccc863c722e7bdb8a0b"
+    },
+    {
+      "catalog_id": "ref-f0d23374d9ca",
+      "url": "https://github.com/tsupinie/wk-profiles",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/69365/noaa_69365_DS1.pdf",
+      "release_scope": "Python package used to generate the Weisman–Klemp thermodynamic profiles for initialization.",
+      "commit": "b7b17c3a2aaa8f477e2eb3a4f19c1b8445926553"
+    },
+    {
+      "catalog_id": "ref-82ae12705528",
+      "url": "https://github.com/NOAA-GSL/ufs-weather-model",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/70619/noaa_70619_DS1.pdf",
+      "release_scope": "Model source identified by the authors. The cited checkout dates to March 2022. Forecast evaluation code is separate.",
+      "commit": "a5fd3cfc75b95df0c473c2473a43361377edef09"
+    },
+    {
+      "catalog_id": "ref-2c229a728bd5",
+      "url": "https://github.com/deeplycloudy/lmatools",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/70846/noaa_70846_DS1.pdf",
+      "release_scope": "Lightning event grouping library used to process VHF sources.",
+      "commit": "8d55e11dfbbe040f58f9a393f83e33e2a4b84b4c"
+    },
+    {
+      "catalog_id": "ref-72831afb0ef2",
+      "url": "https://github.com/sharppy/SHARPpy",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/74964/noaa_74964_DS1.pdf",
+      "release_scope": "Sounding analysis package used to produce the profiles in this case study (PDF p. 5).",
+      "commit": "357a14e87b656723204dba03cb60be031201b141"
+    },
+    {
+      "catalog_id": "ref-a0b3dff51108",
+      "url": "https://github.com/ippra/wxsurveypubs",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75202/noaa_75202_DS1.pdf",
+      "release_scope": "The survey project linked by the authors redirects to this collection. No script folder specific to this language comparison was confirmed.",
+      "commit": "64c3e004ed93367425935006155f8aef77f577be"
+    },
+    {
+      "catalog_id": "ref-81be11192f31",
+      "url": "https://github.com/OAR-atmospheric-observations/WINDoe",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/75702/noaa_75702_DS1.pdf",
+      "release_scope": "Wind profile retrieval software cited by the lidar study. Access to the case data is separate.",
+      "commit": "c4693ba1dc9cb100fa53d4024e9b5074ac88bbc2"
+    },
+    {
+      "catalog_id": "ref-e8d7a748948d",
+      "url": "https://github.com/Unidata/gempak",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/76031/noaa_76031_DS1.pdf",
+      "release_scope": "Meteorological analysis and graphics software used for the study. The article lists version 6.10.",
+      "commit": "3407da92f35accf276393cf4f15a90dfe6979fca"
+    },
+    {
+      "catalog_id": "ref-6546ebab2b88",
+      "url": "https://github.com/NCAR/DART",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/76866/noaa_76866_DS1.pdf",
+      "release_scope": "Data Assimilation Research Testbed for the radar observing system experiments.",
+      "commit": "ef421c546d7188968e5def9440bc7b3b0462f85c"
+    },
+    {
+      "catalog_id": "ref-942ec3c46717",
+      "url": "https://github.com/YueYang-OU/GSI",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/78176/noaa_78176_DS1.pdf",
+      "release_scope": "Source for the GSI EnVar/EnSRF assimilation system used in the experiments. Separate training code for the ML covariance model was not verified.",
+      "commit": "bf5d51eaca93618dd11f8bef4232d1bb828ae204"
+    },
+    {
+      "catalog_id": "ref-14e5547740ce",
+      "url": "https://github.com/mwilson14/SPORK-SPIN",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/78308/noaa_78308_DS1.pdf",
+      "release_scope": "Polarimetric radar diagnostic package cited for signature extraction. The authors list separate data access conditions.",
+      "commit": "4b3d6048d9d27d1ea73668ea22300d83fe6de4d6"
+    },
+    {
+      "catalog_id": "ref-2d2b7730762b",
+      "url": "https://github.com/ouradar/SimRadar",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://repository.library.noaa.gov/view/noaa/60241/noaa_60241_DS1.pdf",
+      "release_scope": "Polarimetric radar emulator named in the availability statement. Request project-specific code and data from the authors.",
+      "commit": "ee50b7fd6e85353df6d56645599bb56c825f6408"
+    }
+  ],
+  "additional_repositories": [
+    {
+      "catalog_id": "ref-31b726a819ad",
+      "url": "https://github.com/fliarbi/prism-news-api",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://zenodo.org/records/23445952/files/tornadoes-research-paper.pdf",
+      "release_scope": "Prism news API client cited by the working paper. This is a platform dependency, not verified article-specific analysis code."
+    },
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/IncreasingTornadoPower",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1029/2018gl080819",
+      "release_scope": "Earlier supporting R Markdown analysis. The tor-pwr-up repository remains the primary code link."
+    },
+    {
+      "catalog_id": "ref-b087bf74adc0",
+      "url": "https://github.com/jelsner/get_NARR",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1029/2018gl080819",
+      "release_scope": "Reanalysis retrieval in R Markdown."
+    },
+    {
+      "catalog_id": "ref-10c7b48a7af2",
+      "url": "https://github.com/arread/census-fema-tornadoes",
+      "checked_on": "2026-12-26",
+      "check": "Public GitHub repository, paper citation or project description and file listing",
+      "evidence": "https://doi.org/10.1007/s11111-025-00502-w",
+      "release_scope": "Related tutorial for the study data preparation rather than the full analysis."
+    },
+    {
+      "catalog_id": "ref-c9ede2663d0d",
+      "url": "https://github.com/kuiper2000/seasonal_tornado_forecast_demo",
+      "checked_on": "2026-12-27",
+      "check": "Public GitHub project, attribution and repository file listing",
+      "evidence": "https://doi.org/10.5281/zenodo.20110306",
+      "release_scope": "Separate demonstration of seasonal forecasting with sea surface temperature components. The primary code link remains on the paper.",
+      "commit": "1184ea33741ed7b74aa44cd60167bf3ef0a09fc3"
+    }
+  ],
+  "github_queries": [
+    {
+      "query": "\"龙卷\" \"雷达\" in:readme language:Python is:public",
+      "reported": 19,
+      "retrieved": 19
+    },
+    {
+      "query": "\"龙卷\" \"强对流\" in:readme is:public",
+      "reported": 13,
+      "retrieved": 13
+    },
+    {
+      "query": "\"龙卷\" \"中气旋\" in:readme is:public",
+      "reported": 9,
+      "retrieved": 9
+    },
+    {
+      "query": "\"龙卷识别\" in:readme is:public",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"龙卷检测\" in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"龙卷预警\" in:readme is:public",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"龙卷风识别\" in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"风暴\" \"龙卷\" \"多普勒\" in:readme is:public",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"tornado\" \"Foshan\" radar in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"Jiangsu\" in:readme is:public",
+      "reported": 7,
+      "retrieved": 7
+    },
+    {
+      "query": "\"tornado\" \"phased array\" China in:readme is:public",
+      "reported": 4,
+      "retrieved": 4
+    },
+    {
+      "query": "\"tornado\" \"CINRAD\" in:readme is:public",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"CMA\" \"China\" in:readme is:public",
+      "reported": 44,
+      "retrieved": 44
+    },
+    {
+      "query": "\"tornado\" \"Chinese tornado\" in:readme is:public",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"tornado\" \"双偏振\" in:readme is:public",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"Jilin\" weather in:readme is:public",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"Funing\" in:readme is:public",
+      "reported": 1900,
+      "retrieved": 100
+    },
+    {
+      "query": "\"tornado\" \"Kaiyuan\" in:readme is:public",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"Qing\" radar detection in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"TORNADO\" \"Foshan\" in:readme is:public",
+      "reported": 3,
+      "retrieved": 3
+    },
+    {
+      "query": "\"tornado detection algorithm\" China in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"tornado\" \"hook echo\" China in:readme is:public",
+      "reported": 1,
+      "retrieved": 1
+    },
+    {
+      "query": "\"tornado\" \"radar network\" random forest China in:readme is:public",
+      "reported": 2,
+      "retrieved": 2
+    },
+    {
+      "query": "\"tornado\" \"Yongguang\" China in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"基于人工智能的龙卷识别算法研究\" in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    },
+    {
+      "query": "\"基于随机森林的组网雷达龙卷检测算法\" in:readme is:public",
+      "reported": 0,
+      "retrieved": 0
+    }
+  ],
+  "new_by_status": {
+    "book": 1,
+    "journal": 152,
+    "thesis": 4
+  },
+  "new_by_category": {
+    "climatology": 19,
+    "evaluation": 2,
+    "forecast": 14,
+    "foundations": 61,
+    "impacts": 2,
+    "ml": 1,
+    "radar": 46,
+    "rating": 9,
+    "sensing": 3
+  },
+  "new_by_record_type": {
+    "annotated": 35,
+    "bibliographic": 122
+  },
+  "new_by_scope": {
+    "context": 21,
+    "direct": 136
+  }
+}

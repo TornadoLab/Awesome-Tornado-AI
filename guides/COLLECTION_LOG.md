@@ -1,5 +1,19 @@
 # Collection log / 检索与搜集记录
 
+## 2026-12-27 · 0.8.0 · 8,633 records
+
+[查看 157 条新增中文文献](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.8.0) · [只看本轮新增且有公开 PDF 的文献](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.8.0&pdf=1) · [筛查清单](../data/curation/2026-12-27-r4-screen.csv) · [来源及核验记录](../data/curation/2026-12-27-r4-search.json)
+
+本轮从 61 篇文献的参考文献表、[《气象科技进展》](https://cmalibrary.cn/amst/)等期刊目录、作者主页和中文题录中核对 226 条线索。136 条新增记录直接研究龙卷，21 条提供背景。另有 69 条与同一研究的其他记录关联。更新了 94 条已有记录，包括补充出处、作者和 [28 份公开 PDF](../data/curation/2026-12-27-r4-pdf-checks.csv)。
+
+**如何读年度数据**　[2018 年](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?q=2018年中国龙卷活动特征)的评述把 10 次天气过程和 22 个龙卷分开统计。[2023 年](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?q=2023年中国龙卷活动及灾情特征)的评述分别统计陆龙卷、水龙卷和可以确定灾损等级的样本。跨年份比较之前，先检查分母及强度阈值。[2018—2025 年的八篇年度研究](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=china-annual)均有独立的中英文导读。2024 年对应的[《气象》论文](https://doi.org/10.7519/j.issn.1000-0526.2026.050701)和 [2025 年评述](https://qxkz.cbpt.cnki.net/portal/journal/portal/client/paper/956e32bdc857af8ba60c44ac0c041d5b)均在 2026 年发表。
+
+**如何理解链接**　[只找到引文的 7 条记录](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=reference)可追溯到已发表文献中的参考文献表。网站和 BibTeX 均标明来源性质。[排除题录索引和二手引文](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=source)后，部分期刊仍可能要求订阅。
+
+The [publications and candidate sources](../data/curation/2026-12-27-r4-screen.csv) were compared using author names, original and translated titles, issue information, pagination and DOI registrations. Examples include the [Funing intensity study](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?q=ref-01b05bc3bdca) and the [2009 Taiwan Strait article](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?q=ref-c01f771fa5fe), whose Chinese edition has a different year and DOI.
+
+The [resource directory](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) now includes [DeepTornado-Benchmark](https://github.com/Tornado-AI/DeepTornado-Benchmark) and [JTang420/tornado](https://github.com/JTang420/tornado). Neither project was attributed to a publication. The separate code index still contains 115 works with a documented link to code.
+
 ## 2026-12-27 · 0.7.0 · 8,476 records
 
 [本轮新增 455 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.7.0)，包括 305 篇期刊文章、149 份报告和 1 部会议文集。243 条直接研究龙卷，212 条提供相关背景。[查看附有可读 PDF 的新增文献](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.7.0&pdf=1)。

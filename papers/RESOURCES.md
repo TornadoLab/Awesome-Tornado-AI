@@ -1,6 +1,6 @@
 # Datasets and software / 数据与工具
 
-[Search 128 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
+[Search 130 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
 
 Entries describe releases, including distinct versions. They are separate from publication totals. Follow the provider for access, licensing and changes. A GitHub link can point to data, a demo or a dependency.
 
@@ -11,6 +11,8 @@ Entries describe releases, including distinct versions. They are separate from p
 | Type | Release | 用途与范围 | Links |
 |---|---|---|---|
 | Dataset | [DeepTornado: A Tornado Radar Dataset over China](https://doi.org/10.57760/sciencedb.j00264.00015) | 中国 CINRAD 雷达数据，覆盖 2017 至 2024 年的 143 次确认龙卷。含 2,064 个标注样本和 5,314 个背景样本，网格间距 250 米。WRN 类没有确认龙卷报告。 | [Source](https://www.scidb.cn/detail?dataSetId=69f36cf11d964e5cb7d8551d36b4a279) |
+| Software | [DeepTornado-Benchmark · Chinese radar detection](https://github.com/Tornado-AI/DeepTornado-Benchmark) | 中国龙卷雷达数据的检测基线，含数据加载、可视化和模型选择代码。仓库说明论文在投，未确认与已发表论文的对应关系。 | — |
+| Software | [Decision trees for tornadic mesocyclones](https://github.com/JTang420/tornado) | 用决策树区分龙卷和非龙卷中气旋，查看误判样本、切变与空间分布。未确认对应论文。 | — |
 | Dataset | [TorNet · MIT Lincoln Laboratory](https://github.com/mit-ll/tornet) | 全分辨率双偏振天气雷达龙卷识别与预测基准，含参考代码。 | [Paper](data.md#tornet2025) |
 | Software | [Xunxingle/PhyFormer-Tornado-Detection: PhyFormer v1.0.0](https://doi.org/10.5281/zenodo.24567792) | PhyFormer 提供基于雷达的龙卷候选验证、预训练权重与推理示例。公开包未包含完整训练流程。 | [GitHub](https://github.com/Xunxingle/PhyFormer-Tornado-Detection) |
 | Dataset | [MYRORSS Storm Cluster Dataset for Tornado Detection and Climatology (2005–2011)](https://doi.org/10.5281/zenodo.19644585) | MYRORSS 多雷达风暴簇数据。题名标注 2005 至 2011 年，数据说明为 2006 至 2011 年，使用前请核对起止年份。 | — |

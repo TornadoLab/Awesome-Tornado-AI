@@ -19,19 +19,23 @@ python -m http.server 8000 --directory docs
 # 浏览器打开 http://localhost:8000
 ```
 
-网页带有中英文关键词搜索、研究方向/年份/研究范围/发表状态/代码筛选、随机追论文、三条阅读路线、浏览器本地阅读清单及筛选结果 BibTeX 导出。不需要 npm、服务器数据库或 API key。配色与矢量图围绕雷达、涡旋和科研观测站设计；图案是装饰性原创图，不冒充实测雷达图。
+网页带有中英文关键词搜索、研究方向/年份/研究范围/发表状态/代码筛选、随机追论文、{{ROUTE_COUNT}} 条阅读路线、浏览器本地阅读清单及筛选结果 BibTeX 导出。不需要 npm、服务器数据库或 API key。配色与矢量图围绕雷达、涡旋和科研观测站设计；图案是装饰性原创图，不冒充实测雷达图。
 
 网站已通过 **GitHub Pages 上线**，启用 HTTPS，并从 `main` 分支的 `docs/` 目录发布。更新和本地预览步骤见 [SETUP.zh-CN.md](SETUP.zh-CN.md)。
 
 龙卷图包含旋转流线、漏斗摆动和尘粒动画，支持播放、暂停及离屏暂停。系统开启“减少动态效果”时默认暂停，仍可点击 **Play tornado** 主动播放。README 的 SVG 横幅也包含动画；不支持 SVG 动画的阅读器仍能显示静态图。
 
-**第 {{EDITION}} 版** · [核对 NOAA 馆藏的 {{REVIEW_COUNT}} 条候选](data/curation/{{CURATION_PREFIX}}-screen.csv)，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})，合并 {{VERSION_COUNT}} 个版本，关联 {{COMPANION_COUNT}} 条配套记录，排除 {{EXCLUDED_COUNT}} 条。[新增清单 CSV](papers/NEW_PAPERS.csv) · [1,742 条候选的去向](data/curation/2026-12-26-r2-screen.csv) · [4,325 条搁置及无 DOI 记录](data/curation/2026-12-27-screen.csv) · [5,064 条复核记录](data/curation/2026-12-27-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
+[中国龙卷年度研究 2018—2025]({{WEBSITE_URL}}#collection?route=china-annual) 按龙卷发生年份排列。比较强度分布前，请先看各年的天气过程数、龙卷总数和有强度分级的样本数。
+
+**第 {{EDITION}} 版** · [核对 {{REVIEW_COUNT}} 条中文文献和匹配记录](data/curation/{{CURATION_PREFIX}}-screen.csv)，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})，另将 {{VERSION_COUNT}} 条引文或版本与目录中的文献关联。[新增清单 CSV](papers/NEW_PAPERS.csv) · [950 条 NOAA 馆藏记录](data/curation/2026-12-27-r3-screen.csv) · [1,742 条候选的去向](data/curation/2026-12-26-r2-screen.csv) · [4,325 条搁置及无 DOI 记录](data/curation/2026-12-27-screen.csv) · [5,064 条复核记录](data/curation/2026-12-27-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
 
 [检索 {{RESOURCE_COUNT}} 份数据、软件与配套资料]({{WEBSITE_URL}}#resources) · [按用途浏览](papers/RESOURCES.md) · [下载资源目录](papers/RESOURCES.csv)。资源与文献分开计数。可用旧题名、arXiv 编号和 DOI 搜索合并后的论文。
 
-**查找全文和代码** · 全库 [{{PDF_COUNT}} 条有公开 PDF]({{WEBSITE_URL}}#collection?pdf=1)，含预印本。[{{CODE_COUNT}} 条有作者或机构的代码入口]({{WEBSITE_URL}}#collection?code=1)，其中 [{{GITHUB_COUNT}} 条指向 GitHub]({{WEBSITE_URL}}#collection?github=1)，涉及 {{GITHUB_REPOS}} 个不同仓库。[{{NEW_CODE_COUNT}} 条新增或更新的代码链接](papers/NEW_CODE_LINKS.csv) · [{{MATERIALS_COUNT}} 条配套资料及 {{RELATED_COUNT}} 条相关软件链接](papers/CODE_INDEX.md)
+[从结果中排除只有索引或引文出处的条目]({{WEBSITE_URL}}#collection?curation=source)
 
-全库含 [{{ABSTRACT_COUNT}} 条会议摘要或报告]({{WEBSITE_URL}}#collection?status=abstract)，可[从结果中排除]({{WEBSITE_URL}}#collection?status=nonabstract)。有 {{INDEX_COUNT}} 条尚未确认可用的出版页面，主链接指向 OpenAlex 索引。
+**查找全文和代码** · 全库 [{{PDF_COUNT}} 条有公开 PDF]({{WEBSITE_URL}}#collection?pdf=1)，含预印本。[{{CODE_COUNT}} 条有作者或机构的代码入口]({{WEBSITE_URL}}#collection?code=1)，其中 [{{GITHUB_COUNT}} 条指向 GitHub]({{WEBSITE_URL}}#collection?github=1)，涉及 {{GITHUB_REPOS}} 个不同仓库。[检索数据与工具]({{WEBSITE_URL}}#resources) · [{{MATERIALS_COUNT}} 条配套资料及 {{RELATED_COUNT}} 条相关软件链接](papers/CODE_INDEX.md)
+
+全库含 [{{ABSTRACT_COUNT}} 条会议摘要或报告]({{WEBSITE_URL}}#collection?status=abstract)，可[从结果中排除]({{WEBSITE_URL}}#collection?status=nonabstract)。[{{INDEX_COUNT}} 条的主链接指向题录索引]({{WEBSITE_URL}}#collection?curation=index)。另有 [{{REFERENCE_COUNT}} 条]({{WEBSITE_URL}}#collection?curation=reference)只查到已发表文章中的引文，可点 **Citing article** 查看引用出处。
 
 **本轮选读** · 从[多普勒速度显示与实时预警](papers/radar.md#ref-63d40075c7bd)读到[神经模糊检测](papers/ml.md#ref-8bde6cc15414)和[基于 WSR-88D 的随机森林](papers/ml.md#ref-c49f7dc93f22)。再比较[按路径长宽推断强度](papers/ml.md#ref-29471c0875ed)、[卫星影像灾损测绘](papers/impacts.md#ref-53311bd78af2)与[街景影像灾后追踪](papers/dl.md#ref-32227e0d95b2)。
 
@@ -53,7 +57,7 @@ python -m http.server 8000 --directory docs
 
 例如，[TorNet](papers/data.md#tornet2025) 是 MIT Lincoln Laboratory 的雷达数据集；[AgentCaster](papers/agents.md#agentcaster2025) 研究的是带气象背景的区域龙卷预报；[RadarQA](papers/agents.md#radarqa2025) 评估雷达预报质量；[2026 年的概率反射率临近预报研究](papers/forecast.md#erickson2026)预测龙卷风暴中的雷达回波演变。它们都值得收录，但不是同一个标签、尺度与时间窗上的模型竞赛。
 
-从 [1953 年钩状回波观测](papers/radar.md#stout1953)、[1970 年多普勒涡旋识别](papers/radar.md#donaldson1970)、[1971 年藤田原始报告](papers/rating.md#fujita1971)、[1978 年脉冲多普勒检测](papers/radar.md#brown1978)、[1996 年神经网络预测](papers/ml.md#marzban1996)，到 [三维多尺度深度学习](papers/dl.md#lagerquist2020)、[TPA](papers/ml.md#sandmael2023)、[TorDet](papers/dl.md#tordet2025)、[跨国雷达泛化评估](papers/evaluation.md#jiang2026) 和 [AgentCaster](papers/agents.md#agentcaster2025)，可以沿着方法谱系阅读，也可以从 [三条学习路线](guides/READING_ROUTES.md) 开始。
+从 [1953 年钩状回波观测](papers/radar.md#stout1953)、[1970 年多普勒涡旋识别](papers/radar.md#donaldson1970)、[1971 年藤田原始报告](papers/rating.md#fujita1971)、[1978 年脉冲多普勒检测](papers/radar.md#brown1978)、[1996 年神经网络预测](papers/ml.md#marzban1996)，到 [三维多尺度深度学习](papers/dl.md#lagerquist2020)、[TPA](papers/ml.md#sandmael2023)、[TorDet](papers/dl.md#tordet2025)、[跨国雷达泛化评估](papers/evaluation.md#jiang2026) 和 [AgentCaster](papers/agents.md#agentcaster2025)，可以沿着方法谱系阅读，也可以从 [{{ROUTE_COUNT}} 条学习路线](guides/READING_ROUTES.md) 开始。
 
 物理与传统方法还包括 [实验室涡旋](papers/foundations.md#ward1972)、[非超级单体龙卷模拟](papers/foundations.md#lee1997b)、[中国龙卷雷达同化](papers/forecast.md#chen2019funing)、[强度分级制度](papers/rating.md#doswell2009) 和 [预警长期检验](papers/evaluation.md#brooks2018)。近期智能方法包含 [ASTRA](papers/impacts.md#umeike2026)、[TORAL (formerly TornadoNet)](papers/impacts.md#tornadonet2026) 与 [视觉语言灾损解释](papers/agents.md#shakya2026)；灾后损伤识别与龙卷发生预测分别标注。
 

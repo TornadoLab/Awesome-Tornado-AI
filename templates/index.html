@@ -37,7 +37,7 @@
   <div><strong id="stat-count">—</strong><span>INDEXED RECORDS</span></div><div><strong id="stat-categories">—</strong><span>RESEARCH DIRECTIONS</span></div><div><strong id="stat-years">—</strong><span>FOUNDATIONS → FRONTIER</span></div><div class="snapshot"><span class="eyebrow">CATALOG SNAPSHOT</span><strong id="stat-date">—</strong><span>GROWING ATLAS · NOT EXHAUSTIVE</span></div>
 </section>
 <section id="routes" class="routes-section" aria-labelledby="routes-title">
-  <div class="section-title"><div><div class="eyebrow muted">CHOOSE YOUR ENTRY POINT</div><h2 id="routes-title">Every storm has a starting point.</h2></div><span class="section-number" aria-hidden="true">01—03</span></div>
+  <div class="section-title"><div><div class="eyebrow muted">CHOOSE YOUR ENTRY POINT</div><h2 id="routes-title">Every storm has a starting point.</h2></div><span class="section-number" aria-hidden="true">01—{{LAST_ROUTE}}</span></div>
   <div id="route-cards" class="route-grid"></div>
 </section>
 <section id="collection" class="collection-section" aria-labelledby="collection-title">
@@ -51,7 +51,7 @@
         <label>Scope<select id="scope"><option value="">All scopes</option><option value="direct">Direct tornado research</option><option value="context">Storm / operational context</option><option value="transfer">Transferable weather AI</option></select></label>
         <label>Year<select id="year"><option value="">All years</option></select></label>
         <label>Publication<select id="status"><option value="">All statuses</option><option value="nonabstract">Exclude meeting abstracts</option><option value="journal">Journal</option><option value="conference">Conference paper</option><option value="abstract">Meeting abstract / presentation</option><option value="book">Book</option><option value="preprint">Preprint</option><option value="report">Report</option><option value="chapter">Chapter</option><option value="thesis">Thesis</option></select></label>
-        <label>Entry detail<select id="curation"><option value="">All entries</option><option value="annotated">With annotations</option><option value="bibliographic">Bibliographic records</option></select></label>
+        <label>Entry detail<select id="curation"><option value="">All entries</option><option value="annotated">With annotations</option><option value="bibliographic">Bibliographic records</option><option value="source">Exclude index and citation only</option><option value="index">Index only</option><option value="reference">Citing article only</option></select></label>
         <label>Added in<select id="edition"><option value="">All updates</option></select></label>
         <label>Order<select id="sort"><option value="newest">Year: newest</option><option value="oldest">Year: oldest</option><option value="title">Title: A–Z</option></select></label>
       </div>
@@ -60,7 +60,7 @@
       <div id="active-route" class="active-route" hidden></div>
       <div id="papers" class="paper-grid"></div>
       <div class="load-row"><button class="button ghost" id="load-more">More signals ↓</button></div>
-      <div class="evidence-note"><span aria-hidden="true">ⓘ</span><p><strong>Read the entry detail.</strong> Annotated papers describe methods, inputs and targets. Bibliographic records provide source metadata and topic indexing while detailed reading is pending. Open PDFs may link to a preprint. Check Details for related materials and the scope of each code release. Experiments have not been independently reproduced.</p></div>
+      <div class="evidence-note"><span aria-hidden="true">ⓘ</span><p><strong>Read the entry detail.</strong> Annotated papers describe methods, inputs and targets. Bibliographic records provide source metadata and topic indexing while detailed reading is pending. “Citing article” opens a published reference list. Open PDFs may link to a preprint. Check Details for related materials and the scope of each code release. Experiments have not been independently reproduced.</p></div>
     </div>
   </div>
 </section>

@@ -1,6 +1,6 @@
 # Statistical & classical ML
 
-统计学习与传统机器学习 · 94 records · snapshot 2026-12-27
+统计学习与传统机器学习 · 95 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -355,6 +355,17 @@ A direct probabilistic tornado-circulation detector, distinct from long-lead env
 [Primary source](https://repository.library.noaa.gov/view/noaa/48189) · [DOI](https://doi.org/10.1175/WAF-D-22-0123.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48189/noaa_48189_DS1.pdf) · [Related software](https://github.com/NOAA-National-Severe-Storms-Laboratory/torp) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0123.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-0efc062190fb"></a>
+**2023 · 基于人工智能的龙卷识别算法研究**
+
+卿智鹏 · *成都信息工程大学* · `thesis` · `direct` · `bibliographic`
+
+[Citing article](https://castjournals.cast.org.cn/joweb/kxjsygc/CN/1333087644885561656#:~:text=%E5%9F%BA%E4%BA%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9A%84%E9%BE%99%E5%8D%B7%E8%AF%86%E5%88%AB%E7%AE%97%E6%B3%95%E7%A0%94%E7%A9%B6) · [Evidence](https://castjournals.cast.org.cn/joweb/kxjsygc/CN/1333087644885561656)
+
+Secondary citation. Verify the title and byline against the original publication before citing.
 
 ---
 

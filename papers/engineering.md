@@ -5395,11 +5395,13 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-e4eef41800a3"></a>
 **2015 · Numerical simulations on pressure of gable roof of high-rise building under equivalent moving tornado**
 
-Wang Zhaoyon et al. (author metadata incomplete) · *Jianzhu jiegou xuebao · CNKI JZJB201501021* · `journal` · `direct` · `bibliographic`
+Also indexed as *不同平移速度龙卷风对高层双坡屋面的作用研究*
 
-[Bibliographic index](https://openalex.org/W2373007854)
+王兆勇; 汤卓; 吕令毅 · *建筑结构学报 · CNKI JZJB201501021* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-JZJB201501021.htm) · [Evidence](https://openalex.org/W2373007854)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -5846,11 +5848,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-7725b6d4c434"></a>
 **2014 · Stochastic response and structure reliability of nuclear power plant main house under tornado loads**
 
-Song Tu et al. (author metadata incomplete) · *Jianzhu jiegou xuebao · CNKI JZJB201405021* · `journal` · `direct` · `bibliographic`
+Also indexed as *龙卷风作用核电常规岛主厂房随机响应及结构体系可靠度*
 
-[Bibliographic index](https://openalex.org/W2351512260)
+宋拓; 吕令毅 · *建筑结构学报 · CNKI JZJB201405021* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-JZJB201405021.htm) · [Evidence](https://openalex.org/W2351512260)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6231,11 +6235,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-f5b932ade72a"></a>
 **2012 · Characteristics of Temporal Distribution and Design Basis of the Tornado around Wan'an Nuclear Power Plant in Jiangxi**
 
-Kong Xin-hong et al. (author metadata incomplete) · *Energy Research and Management · CNKI HXLY201203016* · `journal` · `direct` · `bibliographic`
+Also indexed as *万安核电厂址区域龙卷风分布特征及设计基准*
 
-[Bibliographic index](https://openalex.org/W2359487312)
+孔新红 · *能源研究与管理 · CNKI HXLY201203016* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-HXLY201203016.htm) · [Evidence](https://openalex.org/W2359487312)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6495,9 +6501,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 汤卓; 张源; 吕令毅 · *建筑结构学报 · vol. 33 · no. 3 · pp. 104–110 · CNKI JZJB201203018* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://www.oalib.com/research/4216448) · [Evidence](https://pubs.cstam.org.cn/data/article/kqdlxxb/preview/pdf/2021-5-catalog.pdf#page=137) · [Evidence](https://openalex.org/W2383485780)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-JZJB201203018.htm) · [Evidence](https://www.oalib.com/research/4216448) · [Evidence](https://pubs.cstam.org.cn/data/article/kqdlxxb/preview/pdf/2021-5-catalog.pdf#page=137) · [Evidence](https://openalex.org/W2383485780)
 
-English index title: Study on tornado model and tornado-induced wind loads.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6678,11 +6684,13 @@ Index entry only. A working publication page was not confirmed.
 <a id="ref-562ccaec295c"></a>
 **2011 · Infuluence of Near-Ground Translational Gradient on the Tornado-Induced Wind-field Around a Low-rise Building**
 
-Tong Xiao-long et al. (author metadata incomplete) · *Journal of Zhengzhou University · CNKI ZZGY201104005* · `journal` · `direct` · `bibliographic`
+Also indexed as *龙卷风近地移动梯度对低层房屋风场影响*
 
-[Bibliographic index](https://openalex.org/W2356376988)
+甘文举; 何益斌; 童小龙 · *郑州大学学报(工学版) · CNKI ZZGY201104005* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZZGY201104005.htm) · [Evidence](https://openalex.org/W2356376988)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6766,11 +6774,13 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-6458a5d835a9"></a>
 **2010 · Analysis on house tornado load under transitional model of funnel structure**
 
-Gang Qin-gu et al. (author metadata incomplete) · *Shanxi Architecture · CNKI JZSX201035000* · `journal` · `direct` · `bibliographic`
+Also indexed as *漏斗结构平移模型下房屋龙卷风荷载的分析*
 
-[Bibliographic index](https://openalex.org/W2383749457)
+刘伟; 张博; 刚芹果 · *山西建筑 · CNKI JZSX201035000* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-JZSX201035000.htm) · [Evidence](https://openalex.org/W2383749457)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6953,11 +6963,13 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-721577abba8f"></a>
 **2009 · Analysis of tornado forces on low-rise buildings according to the model of transmitting Rankine vortex**
 
-Yibin He et al. (author metadata incomplete) · *Sichuan Building Science · CNKI ACZJ200901022* · `journal` · `direct` · `bibliographic`
+Also indexed as *Rankine涡平移模型下低层房屋龙卷风荷载的分析*
 
-[Bibliographic index](https://openalex.org/W2376338518)
+甘文举; 何益斌 · *四川建筑科学研究 · CNKI ACZJ200901022* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ACZJ200901022.htm) · [Evidence](https://openalex.org/W2376338518)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -7054,9 +7066,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 陈正洪; 刘来林; 袁业畅 · *南京气象学院学报 · vol. 32 · no. 2 · pp. 333–337 · CNKI NJQX200902022* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2385454795) · [Evidence](https://gzqx.ijournals.cn/gzqx/article/html/230320071)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-NJQX200902022.htm) · [Evidence](https://openalex.org/W2385454795) · [Evidence](https://gzqx.ijournals.cn/gzqx/article/html/230320071)
 
-Index entry only. A working publication page was not confirmed. English index title: Calculation and Analysis of Tornado Parameters around Dafan Nuclear Power Plant in Tongshan,Hubei.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -7228,11 +7240,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-fe9049aa6b3f"></a>
 **2008 · The Discussion on Design Basis Tornado for NPP**
 
-Tianzhu Zhang et al. (author metadata incomplete) · *Nuclear safety · CNKI HAQY200803009* · `journal` · `direct` · `bibliographic`
+Also indexed as *核电厂厂址选择中龙卷风有关问题的探讨*
 
-[Bibliographic index](https://openalex.org/W2359088274)
+张天祝 · *核安全 · CNKI HAQY200803009* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-HAQY200803009.htm) · [Evidence](https://openalex.org/W2359088274)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -7501,11 +7515,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-c83f7328f4e5"></a>
 **2005 · Tornado Effects on Large Span Cable-Stayed Bridges**
 
-Zhiyong Zhou et al. (author metadata incomplete) · *Journal of Tongji University · CNKI TJDZ200505001* · `journal` · `direct` · `bibliographic`
+Also indexed as *大跨径斜拉桥在龙卷风作用下的响应分析*
 
-[Bibliographic index](https://openalex.org/W2379102184)
+陈艾荣; 刘志文; 周志勇 · *同济大学学报(自然科学版) · CNKI TJDZ200505001* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-TJDZ200505001.htm) · [Evidence](https://openalex.org/W2379102184)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 

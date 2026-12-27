@@ -1,6 +1,6 @@
-# Three routes into the storm
+# Reading routes / 阅读路线
 
-Routes are editorial suggestions, not quality rankings. Read primary papers and inspect data availability before implementing.
+These suggested sequences group studies by topic. Read primary papers and inspect data availability before implementing.
 
 ### SCOUT / 01 · First contact / 从零进入龙卷研究
 
@@ -42,5 +42,18 @@ Explore reasoning, regional emulators and new benchmarks—without confusing the
 7. [2026 — ASTRA: Architectural inSights for post-ToRnado damAge recognition](../papers/impacts.md#umeike2026)
 8. [2026 — TORAL: Transfer of ORdinal supervision Across reaL-time detectors for building damage assessment](../papers/impacts.md#tornadonet2026)
 9. [2026 — From Pixels to Semantics: A Multi-Stage AI Framework for Structural Damage Detection in Satellite Imagery](../papers/agents.md#shakya2026)
+
+### CHINA / 04 · Tornadoes in China / 中国龙卷年度研究
+
+Follow eight annual studies from 2018 to 2025. Compare storm counts, damage ratings and gaps in reporting. 按龙卷发生年份阅读 2018—2025 年的八篇年度研究。区分天气过程、陆龙卷、水龙卷和可定级样本。最后两篇均发表于 2026 年。
+
+1. [2019 — 2018年中国龙卷活动特征](../papers/climatology.md#ref-a0ec4625d5c1)
+2. [2020 — 2019年中国龙卷等强对流大风过程及灾情特征](../papers/climatology.md#ref-e8c0bc51471b)
+3. [2021 — 2020年中国龙卷过程及灾情特征](../papers/climatology.md#ref-ad6d8424981d)
+4. [2022 — 2021年中国龙卷活动及灾情特征](../papers/climatology.md#ref-42cff0db152a)
+5. [2023 — 2022年中国龙卷活动及灾情特征](../papers/climatology.md#ref-fce12a83eddb)
+6. [2024 — 2023年中国龙卷活动及灾情特征](../papers/climatology.md#ref-5b94039a831d)
+7. [2026 — 2024年中国龙卷时空分布和典型案例分析](../papers/climatology.md#ref-0d4ad9bbe19f)
+8. [2026 — 2025年中国龙卷活动及灾情特征](../papers/climatology.md#cai2026china)
 
 **Do not skip the timestamp audit.** A convincing model can still learn from observations unavailable at its claimed forecast issue time.

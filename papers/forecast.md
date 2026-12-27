@@ -1,6 +1,6 @@
 # Probabilistic guidance & operations
 
-概率预报、数值模式与业务应用 · 575 records · snapshot 2026-12-27
+概率预报、数值模式与业务应用 · 589 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -802,6 +802,17 @@ Background research. Bibliographic metadata only. Methods and results have not b
 Burkely T. Gallo; Adam J. Clark; Israel Jirak; David Imy; Brett Roberts; Jacob Vancil; Kent Knopfmeier; Patrick Burke · *Weather and Forecasting · vol. 39 · no. 3 · pp. 485–500* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.1175/waf-d-23-0033.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67721/noaa_67721_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67721)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-e593d7447775"></a>
+**2023 · 2020年江苏高邮EF2级龙卷多尺度特征分析和预警思考**
+
+王磊; 王啸华; 李杨; 张静; 王易; 吕润清 · *气象 · vol. 49 · no. 3 · pp. 291–303 · CNKI QXXX202303004* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202303004.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -1943,6 +1954,46 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-3949fa5a5947"></a>
+### 2020 · 珠江三角洲台风龙卷预警技术与2018年两次龙卷预警试验
+
+黄先香; 伍志方; 炎利军; 蔡康龙; 李兆明 · *气象科技 · vol. 48 · no. 1 · pp. 88–96 · CNKI QXKJ202001014* · **journal** · `direct` · `annotated`
+
+The authors derive environmental and radar indicators and describe how forecasters applied them in two 2018 warning trials.
+
+作者从珠三角台风龙卷的环境场与雷达观测中提炼预警指标，介绍了 2018 年两次预警试验的使用流程。
+
+- **Method / input:** Conceptual model and warning trials / Doppler radar and surface and upper-air observations.
+- **Target & horizon:** Typhoon tornado warnings in the Pearl River Delta.
+- **Reading caution:** Two trials provide limited evidence of performance across different typhoons.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKJ202001014.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2024.028) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2022/6/825) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-a95261983f89"></a>
+### 2020 · 瞬时扰动法在佛山一次台风龙卷的环境背景分析和模式预报中的应用
+
+顾伯辉; 黄先香; 张少婷; 植江玲 · *气象科技进展 · vol. 10 · no. 6 · pp. 43–52* · **journal** · `direct` · `annotated`
+
+Extracts atmospheric disturbances ahead of Typhoon Mangkhut and evaluates the forecast representation of the environment before the Foshan event.
+
+研究从 ERA5 再分析中分离出台风“山竹”影响佛山前的天气扰动，再用模式输出检验对龙卷发生环境的预报能力。
+
+- **Method / input:** Instantaneous anomaly analysis / ERA5 reanalysis and ECMWF S2D model output.
+- **Target & horizon:** Environmental precursors to a Foshan typhoon tornado.
+- **Reading caution:** A precursor analysis does not measure direct tornado detection skill.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210127_158954.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.009) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210127563291013377.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-c5b80f3da8a6"></a>
 **2020 · 竜巻のアンサンブル予報 (竜巻を識る) -- (竜巻予測の現状と展望)**
 
@@ -1951,6 +2002,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 [Primary source](https://cir.nii.ac.jp/crid/1520290882589694080) · [Evidence](https://openalex.org/W3211484613)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9700b98fb1d9"></a>
+**2020 · 豫东龙卷的环境条件和雷达监测预警分析**
+
+张一平; 梁俊平; 牛淑贞; 曹明明; 栗晗; 王迪 · *高原气象 · vol. 39 · no. 5 · pp. 1089–1101 · CNKI GYQX202005017* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7522/j.issn.1000-0534.2019.00101) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX202005017.htm) · [Evidence](https://www.sdkx.net/EN/10.3976/j.issn.1002-4026.2025131) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-16c9776c3f6c"></a>
+**2020 · 龙卷预报预警体系建设——气象现代化的前沿挑战**
+
+姚聃 · *气象科技进展 · vol. 10 · no. 6 · pp. 19–22* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/tx/202101/t20210122_158910.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.005) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/tx/202101/P020210122404392937564.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2767,6 +2840,108 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d54a15f23eb1"></a>
+### 2018 · 强天气综合报警追踪平台功能设计及龙卷预警中的应用
+
+王啸华; 郑媛媛; 濮梅娟; 宗培书; 禹梁玉 · *气象科技进展 · vol. 8 · no. 3 · pp. 61–69* · **journal** · `direct` · `annotated`
+
+Documents how Jiangsu forecasters used SWATCH to share storm tracks and issue coordinated warnings, including during the Funing event.
+
+文章介绍江苏省、市、县三级气象台如何利用 SWATCH 共享风暴追踪信息、协调发布预警，并回顾阜宁龙卷过程中的应用。
+
+- **Method / input:** Operational platform case study / Multisource observations, storm identification and extrapolation products.
+- **Target & horizon:** Coordination of severe-weather warnings across three administrative levels.
+- **Reading caution:** The platform description does not isolate the effect of any individual algorithm.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2018/201803/yjlw/yjjz/201806/t20180625_107633.htm) · [Open PDF](https://cmalibrary.cn/amst/2018/201803/yjlw/yjjz/201806/P020180625580316717958.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201803/) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-ed53dec753f7"></a>
+### 2018 · 用瞬时扰动法考察龙卷环境系统的模式预报
+
+钱维宏; 梁卓轩; 罗未萌; 杜钧 · *气象科技进展 · vol. 8 · no. 2 · pp. 36–43* · **journal** · `direct` · `annotated`
+
+Compares predictions of pressure and temperature anomalies around the 2016 Funing tornado and the April 2011 southern US outbreak.
+
+研究比较两套全球模式对阜宁龙卷和美国南部龙卷暴发过程的环境场预报，考察高低层气压扰动与冷暖气团的演变。
+
+- **Method / input:** Instantaneous anomaly analysis / ECMWF and GFS global forecasts.
+- **Target & horizon:** Large-scale precursors to two tornado episodes.
+- **Reading caution:** A forecast of a favorable environment cannot be interpreted as a warning for an individual tornado.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104881.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2018.02.004) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606340060010436.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201802/)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-69638937a8b7"></a>
+**2018 · 研发中的美国强天气（龙卷、大冰雹和局地强降水）预报系统FACETs**
+
+杜钧; 薛明 · *气象科技进展 · vol. 8 · no. 2 · pp. 6–7* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2018/201802/kxgc/texie/201806/t20180606_104889.htm) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/kxgc/texie/201806/P020180606356922685429.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201802/)
+
+Two-page feature introducing FACETs and U.S. severe-weather warning research.
+
+---
+
+<a id="ref-1137ad64318c"></a>
+**2018 · 雷暴大风与龙卷的预报预警和灾害现场调查**
+
+郑永光; 田付友; 周康辉; 朱文剑 · *气象科技进展 · vol. 8 · no. 2 · pp. 55–61* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104887.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2018.02.006) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606349179159277.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201802/) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.077)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-49667a518ecb"></a>
+### 2018 · 雷达资料同化在可致龙卷的强暴雨系统分析中的一些应用
+
+傅承浩; 郜吉东; 王云恒; 唐杰; 周长青; 叶成志; 庄照荣 · *气象科技进展 · vol. 8 · no. 3 · pp. 19–37* · **journal** · `direct` · `annotated`
+
+Describes a 1 km moving analysis domain that follows active weather and updates wind estimates for Warn-on-Forecast research.
+
+研究把雷达径向速度、反射率和常规观测纳入三维变分同化，在随天气系统移动的区域内，以 1 公里网格每 5 分钟更新一次风场。
+
+- **Method / input:** Three-dimensional variational assimilation / Radar radial velocity, reflectivity and conventional observations.
+- **Target & horizon:** Storm-scale wind analyses every five minutes.
+- **Reading caution:** The update interval describes analysis cadence. It gives no direct estimate of warning lead time.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2018/201803/yjlw/yjjz/201806/t20180625_107636.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2018.03.002) · [Open PDF](https://cmalibrary.cn/amst/2018/201803/yjlw/yjjz/201806/P020180625611593828233.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201803/)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-0af144708210"></a>
+### 2017 · 2016年6月23日江苏阜宁龙卷的高分辨快速更新同化预报与分析
+
+李佳; 陈葆德; 张旭; 黄伟 · *大气科学 · vol. 41 · no. 6 · pp. 1221–1233 · CNKI DQXK201706008* · **journal** · `direct` · `annotated`
+
+Compares rapid-update forecasts and follows helicity through the parent storm’s development.
+
+对比同化与未同化两组预报，利用螺旋度随时间的变化分析阜宁龙卷母风暴的发展。
+
+- **Method / input:** Rapid-update assimilation comparison / 3 km East China model forecasts with and without assimilation.
+- **Target & horizon:** Evolution of the parent storm of the 2016 Funing tornado.
+- **Reading caution:** A storm forecast on this grid does not resolve the near-ground tornado vortex.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-DQXK201706008.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019025.htm)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-4a40cb32b1e5"></a>
 **2017 · A Severe Weather Quick Observing System Simulation Experiment (QuickOSSE) of Global Navigation Satellite System (GNSS) Radio Occultation (RO) Superconstellations**
 
@@ -3095,6 +3270,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-2c63b0e7f9d5"></a>
+**2017 · 扰动变量在强对流天气分析和模式评估中的应用——以苏北里下河地区引发龙卷的扰动系统为例**
+
+钱维宏; 梁卓轩; 金荣花; 符娇兰; 吴芳芳; 邝珠江; 杜钧 · *气象 · vol. 43 · no. 2 · pp. 166–180 · CNKI QXXX201702004* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2017.02.004) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201702004.htm) · [Evidence](https://html.rhhz.net/dqwlxb/2021-5-1531.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019055.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-ea8dfe3a2098"></a>
 **2017 · 江苏省“16-6”龙卷风过程的数值模拟研究**
 
@@ -3103,6 +3289,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 [Bibliographic index](https://openalex.org/W7206489228)
 
 Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-fbf68630cfc1"></a>
+**2017 · 龙卷风研究进展及预警业务现状**
+
+黄大鹏; 高歌; 叶殿秀; 肖潺 · *科技导报 · vol. 35 · no. 5 · pp. 45–53 · CNKI KJDB201705016* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://castjournals.cast.org.cn/joweb/kjdb/CN/1242135808333918628) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-KJDB201705016.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2024/1/33)
+
+The article page carries a DOI that did not resolve in the registration check. Follow the journal link.
 
 ---
 
@@ -4677,14 +4874,34 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ca0cd6e4bacb"></a>
+### 2012 · 夏季安徽槽前形势下龙卷和非龙卷型强对流天气的环境条件对比研究
+
+王毅; 郑媛媛; 张晓美; 郝莹; 曹卫卫 · *气象 · vol. 38 · no. 12 · pp. 1473–1481 · CNKI QXXX201212005* · **journal** · `direct` · `annotated`
+
+Compares trough structure, thermodynamics and wind profiles ahead of summer troughs in ten severe-weather cases.
+
+研究选取安徽夏季槽前的龙卷与非龙卷强对流各 5 例，比较高空槽结构、热力条件和风场差异。
+
+- **Method / input:** Matched case comparison / NCEP reanalysis over Anhui.
+- **Target & horizon:** Five tornadic and five nontornadic summertime severe-weather cases.
+- **Reading caution:** The balanced case sample cannot estimate the natural tornado frequency.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201212005.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-764704f180f4"></a>
 **2012 · 安徽龙卷发生的环境条件和临近预警**
 
-姚叶青; 郝莹; 张义军 et al. (author metadata incomplete) · *高原气象 · vol. 31 · no. 6 · pp. 1721–1730 · CNKI GYQX201206027* · `journal` · `direct` · `bibliographic`
+姚叶青; 郝莹; 张义军; 李劲; 刘高平; 邱学兴; 余金龙; 刘远永 · *高原气象 · vol. 31 · no. 6 · pp. 1721–1730 · CNKI GYQX201206027* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2373949020) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2019.031)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201206027.htm) · [Evidence](https://openalex.org/W2373949020) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2019.031)
 
-Index entry only. A working publication page was not confirmed. English index title: Synoptic Situation and Pre-Warning of Anhui Tornado.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -4757,11 +4974,13 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-8ed6f01124ca"></a>
 **2011 · Paraphrase of Tornado Strong Convective Weather Using a Local Analysis Prediction System**
 
-Yong Huang et al. (author metadata incomplete) · *Keji daobao · CNKI KJDB201102016* · `journal` · `direct` · `bibliographic`
+Also indexed as *局地分析预报系统在龙卷强对流天气分析中的应用*
 
-[Bibliographic index](https://openalex.org/W2386782506)
+官莉; 王雪芹; 黄勇 · *科技导报 · CNKI KJDB201102016* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-KJDB201102016.htm) · [Evidence](https://openalex.org/W2386782506)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -5182,11 +5401,11 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-dd62168cb480"></a>
 **2009 · 强龙卷超级单体风暴特征分析与预警研究**
 
-郑媛媛; 朱红芳; 方翔 et al. (author metadata incomplete) · *高原气象 · vol. 28 · no. 3 · pp. 617–625 · CNKI GYQX200903017* · `journal` · `direct` · `bibliographic`
+郑媛媛; 朱红芳; 方翔; 张雪晨; 方翀; 姚晨; 郝莹 · *高原气象 · vol. 28 · no. 3 · pp. 617–625 · CNKI GYQX200903017* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://www.ablesci.com/scholar/paper?id=3xRQekXO8) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2017.087) · [Evidence](https://openalex.org/W2380894638)
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GYQX200903017.htm) · [Evidence](https://www.ablesci.com/scholar/paper?id=3xRQekXO8) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2017.087) · [Evidence](https://openalex.org/W2380894638)
 
-English index title: Characteristic Analysis and Early-Warning of Tornado Supercell Storm.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 

@@ -1,6 +1,6 @@
 # Novel sensing & observation
 
-新型观测与传感 · 427 records · snapshot 2026-12-27
+新型观测与传感 · 430 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -840,6 +840,37 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-7c802391bac6"></a>
+### 2022 · 辽宁开原强龙卷的卫星云图和雷达回波演变特征分析
+
+贾旭轩; 李得勤; 冯呈呈; 张立鹏 · *气象与环境学报 · vol. 38 · no. 3 · pp. 11–18 · CNKI LNQX202203002* · **journal** · `direct` · `annotated`
+
+Relates changes in satellite cloud imagery and radar echoes to the circulation surrounding the Kaiyuan tornado.
+
+研究对照葵花八号卫星云图与沈阳雷达回波的变化，结合 ERA5 和常规观测还原开原强龙卷的环流背景。
+
+- **Method / input:** Satellite and radar event reconstruction / Himawari-8, Shenyang weather radar, ERA5 and conventional observations.
+- **Target & horizon:** Evolution of the 3 July 2019 Kaiyuan storm.
+- **Reading caution:** The sensors observe different heights and spatial scales. This is an event analysis.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-LNQX202203002.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-9591f41015a3"></a>
+**2021 · 2019年辽宁开原龙卷风观测事实分析**
+
+阎琦; 张爱忠; 沈历都; 崔锦; 赵梓淇 · *灾害学 · vol. 36 · no. 1 · pp. 112–116 · CNKI ZHXU202101022* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZHXU202101022.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-77625e63207c"></a>
 **2021 · Frugal Learning for Interactive Satellite Image Change Detection**
 
@@ -1101,6 +1132,26 @@ Brian Elbing; Christopher Petrin · *ESS Open Archive* · `abstract` · `direct`
 [DOI](https://doi.org/10.1002/essoar.10504829.1) · [Evidence](https://openalex.org/W3197608908)
 
 Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a535e15f549b"></a>
+### 2020 · 网络媒体信息在海南8.29龙卷灾情调查中的应用分析
+
+褚红星; 李兆明; 麦文强; 杨云茜 · *气象科技进展 · vol. 10 · no. 6 · pp. 90–94* · **journal** · `direct` · `annotated`
+
+The authors compare reports available online with the field survey. Images of heavily damaged areas helped estimate intensity but covered only part of the affected area.
+
+研究将海南龙卷的网络报道与实地调查相对照。重灾区影像有助于初步分级，但对全部受灾范围的覆盖有限。
+
+- **Method / input:** Online and field survey comparison / Media imagery, weather observations and field evidence.
+- **Target & horizon:** Damage extent and intensity after the 29 August 2019 Hainan tornado.
+- **Reading caution:** One event cannot establish the reliability of online reports in sparsely covered areas.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210129_158964.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.016) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210129582542085131.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/)
+
+Code availability: not verified in this snapshot.
 
 ---
 

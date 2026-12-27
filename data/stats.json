@@ -1,51 +1,51 @@
 {
-  "records": 8476,
+  "records": 8633,
   "categories": 15,
   "by_scope": {
-    "context": 618,
-    "direct": 7847,
+    "context": 640,
+    "direct": 7982,
     "transfer": 11
   },
   "by_category": {
     "agents": 8,
-    "climatology": 1124,
+    "climatology": 1143,
     "data": 67,
     "dl": 32,
     "engineering": 944,
-    "evaluation": 278,
-    "forecast": 575,
-    "foundations": 2637,
-    "impacts": 455,
-    "ml": 94,
-    "radar": 732,
-    "rating": 166,
-    "sensing": 427,
+    "evaluation": 280,
+    "forecast": 589,
+    "foundations": 2698,
+    "impacts": 457,
+    "ml": 95,
+    "radar": 778,
+    "rating": 175,
+    "sensing": 430,
     "social": 931,
     "transfer": 6
   },
   "by_record_type": {
-    "annotated": 381,
-    "bibliographic": 8095
+    "annotated": 417,
+    "bibliographic": 8216
   },
   "by_status": {
     "abstract": 1110,
-    "book": 31,
+    "book": 32,
     "chapter": 262,
     "conference": 678,
-    "journal": 5236,
+    "journal": 5388,
     "preprint": 135,
     "report": 585,
-    "thesis": 439
+    "thesis": 443
   },
-  "doi_links": 5547,
+  "doi_links": 5625,
   "arxiv_links": 139,
   "github_links": 100,
   "github_repositories": 93,
-  "edition": "0.7.0",
-  "new_records": 455,
-  "new_code_links": 15,
+  "edition": "0.8.0",
+  "new_records": 157,
+  "new_code_links": 0,
   "code_links": 115,
-  "open_pdf_links": 2093,
+  "open_pdf_links": 2157,
   "pdf_versions": {
     "arxiv": 75,
     "manuscript": 26,
@@ -53,10 +53,11 @@
     "proceedings": 1,
     "report": 3
   },
-  "resources": 128,
+  "resources": 130,
   "resources_with_paper": 74,
   "materials_links": 104,
   "related_software_links": 39,
-  "index_only": 95,
+  "index_only": 161,
+  "reference_only": 7,
   "snapshot": "2026-12-27"
 }

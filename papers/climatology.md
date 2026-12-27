@@ -1,22 +1,44 @@
 # Climatology & environments
 
-气候统计、环境与区域研究 · 1124 records · snapshot 2026-12-27
+气候统计、环境与区域研究 · 1143 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-0d4ad9bbe19f"></a>
+### 2026 · 2024年中国龙卷时空分布和典型案例分析
+
+Also indexed as *Spatio-Temporal Distribution and Case Analysis of the Tornado Events in China in 2024*
+
+张泽宇; 李彩玲; 陈柏纬; 白兰强; 蔡康龙; 黄舒婷; 黄先香; 杨磊; 徐纵横; 王秀明; 张涛 · *气象 · vol. 52 · no. 6 · pp. 726–741* · **journal** · `direct` · `annotated`
+
+The authors identify 78 tornadoes over land and 40 waterspouts. Of 51 land events with intensity estimates, nine reached EF2 and four EF3.
+
+研究记录到 78 个陆龙卷和 40 个水龙卷。51 个陆龙卷获得强度估计，其中 9 个为 EF2 级、4 个为 EF3 级。
+
+- **Method / input:** National tornado inventory and case analysis / Multisource event reports and on-site wind damage surveys.
+- **Target & horizon:** 2024 tornado and waterspout activity in China.
+- **Reading caution:** Observation coverage and public reporting affect the inventory. Rating percentages should use the 51 assessed events as the denominator.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2026.050701) · [Evidence](https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120260702187866) · [Evidence](https://coaa.istic.ac.cn/openjournal/periodical/qx?activeIssue=006&activeYear=2026&prePage=1) · [Evidence](https://eurekamag.com/research/108/167/108167691.php)
+
+Code availability: not verified in this snapshot.
+
+---
 
 <a id="cai2026china"></a>
 ### 2026 · 2025年中国龙卷活动及灾情特征
 
-蔡康龙; 李彩玲; 白兰强; 方翀; 李兆明; 黄舒婷; 张泽宇; 张礼宝; 唐凯; 徐纵横 · *气象科技进展* · **journal** · `direct` · `annotated`
+蔡康龙; 李彩玲; 白兰强; 方翀; 李兆明; 黄舒婷; 张泽宇; 张礼宝; 唐凯; 徐纵横 · *气象科技进展 · vol. 16 · no. 3 · pp. 2–15* · **journal** · `direct` · `annotated`
 
-Synthesizes multiple observation sources into an annual account of Chinese land tornadoes and waterspouts, including sampling limitations.
+The review identifies 117 land tornadoes and 48 waterspouts in 2025. EF2 was the highest reported intensity. It discusses observational limits and the identification of tornado families.
 
-综合多源信息回顾2025年中国陆龙卷、水龙卷和灾情特征，并讨论弱龙卷遗漏及调查覆盖不足。
+研究记录了 2025 年中国的 117 个陆龙卷和 48 个水龙卷，最高报告强度为 EF2 级，并讨论了龙卷家族的识别与弱龙卷漏报问题。
 
 - **Method / input:** Annual multi-source event inventory / Damage surveys, radar and other event evidence.
 - **Target & horizon:** Retrospective 2025 Chinese tornado activity and damage characteristics.
-- **Reading caution:** Published 20 June 2026 in volume 16, issue 3. Annual reported counts are affected by observation and reporting coverage; they are not a complete physical event census. No DOI was supplied on the checked journal page.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Reading caution:** Published in June 2026. Observations and reporting affect the count of confirmed events, particularly weak tornadoes. The journal page lists no DOI.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
 [Primary source](https://qxkz.cbpt.cnki.net/portal/journal/portal/client/paper/956e32bdc857af8ba60c44ac0c041d5b)
 
@@ -1161,6 +1183,26 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5b94039a831d"></a>
+### 2024 · 2023年中国龙卷活动及灾情特征
+
+张晶晶; 黄先香; 蔡康龙; 植江玲; 黄舒婷; 徐纵横 · *气象科技进展 · vol. 14 · no. 1 · pp. 15–24* · **journal** · `direct` · `annotated`
+
+The authors report 56 land tornadoes and 20 waterspouts. Of 28 events with an assigned damage rating, eight reached EF2 or higher.
+
+作者分别统计 2023 年的 56 个陆龙卷和 20 个水龙卷。有 28 个龙卷能确定灾损强度，其中 8 个达到 EF2 级及以上。
+
+- **Method / input:** Annual land and water event inventory / Wind damage surveys and online reports.
+- **Target & horizon:** 2023 tornadoes and waterspouts in China.
+- **Reading caution:** An unrated event cannot be counted as weak. The rated subset has a different denominator.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2024/202401/ndsp/202404/t20240411_164938.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2024.01.003) · [Open PDF](https://cmalibrary.cn/amst/2024/202401/ndsp/202404/P020240411770367094219.pdf) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.6052/j.issn.1000-4750.2024.11.0853?viewType=HTML) · [Evidence](https://cmalibrary.cn/amst/2024/202401/) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-ce490048bbfb"></a>
 **2024 · A Comparison between the Only Two Documented Tornado Outbreak Events in China: Tropical Cyclone versus Extratropical Cyclone Environments**
 
@@ -1590,6 +1632,46 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-d1f2e05d4e74"></a>
+### 2023 · 1971—2020年辽宁龙卷的气候特征及环境条件分析
+
+袁潮; 杨文艳; 李得勤; 杨磊; 王式功 · *气象 · vol. 49 · no. 11 · pp. 1285–1298 · CNKI QXXX202311001* · **journal** · `direct` · `annotated`
+
+Classifies reported tornadoes by the Enhanced Fujita scale, maps their distribution and compares regional environments with those in tornado-prone areas of the United States.
+
+研究按改进藤田分级整理辽宁半个世纪的龙卷记录，分析时空分布，并与美国龙卷高发区的环境条件作比较。
+
+- **Method / input:** Regional climatology and environmental comparison / Historical disaster compilations, yearbooks and environmental records.
+- **Target & horizon:** Liaoning tornadoes from 1971 through 2020.
+- **Reading caution:** Reporting coverage and the evidence available for damage ratings change over time.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2023.032601) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202311001.htm) · [Evidence](https://www.sdkx.net/CN/abstract/abstract1850.shtml) · [Evidence](https://m.fx361.com/news/2023/1208/23617089.html)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-fce12a83eddb"></a>
+### 2023 · 2022年中国龙卷活动及灾情特征
+
+黄舒婷; 李兆明; 白兰强; 黄先香; 植江玲; 徐纵横; 刘屹靖 · *气象科技进展 · vol. 13 · no. 1 · pp. 23–32* · **journal** · `direct` · `annotated`
+
+The authors identify 45 confirmed tornadoes and classify 15 as EF1 or higher. The Typhoon Chaba episode illustrates how multiple vortices can form within one weather system.
+
+作者确认 2022 年有 45 个龙卷，其中 15 个达到 EF1 级及以上，并以台风“暹芭”为例讨论同一环流背景下的多龙卷过程。
+
+- **Method / input:** Annual event inventory / Tornado reports and associated circulation patterns.
+- **Target & horizon:** 2022 tornado occurrence and intensity in China.
+- **Reading caution:** The threshold here is EF1. Comparing with EF2 counts requires regrouping the ratings.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2023/202301/ndps/202304/t20230414_161768.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2023.01.004) · [Open PDF](https://cmalibrary.cn/amst/2023/202301/ndps/202304/P020230417549732474685.pdf) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.6052/j.issn.1000-4750.2024.11.0853?viewType=HTML) · [Evidence](https://cmalibrary.cn/amst/2023/202301/)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-535f26541e89"></a>
 **2023 · A case study of South Australia’s severe thunderstorm and tornado outbreak 28 September 2016**
 
@@ -1992,6 +2074,26 @@ Weihong Qian; Jun Du; Jeremy Cheuk-Hin Leung; Weijing Li; Fangfang Wu; Banglin Z
 [DOI](https://doi.org/10.1016/j.wace.2023.100633) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63568/noaa_63568_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/63568)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-42cff0db152a"></a>
+### 2022 · 2021年中国龙卷活动及灾情特征
+
+植江玲; 黄先香; 白兰强; 蔡康龙; 李彩玲; 李兆明; 张晶晶; 关良; 盛杰; 周康辉; 徐纵横; 何秋蕊; 麦文强; 彭斯琪 · *气象科技进展 · vol. 12 · no. 1 · pp. 26–36* · **journal** · `direct` · `annotated`
+
+The review identifies 58 tornadoes in 39 weather episodes. Sixteen reached EF2 or higher, including six rated EF3.
+
+2021 年确认的 39 次天气过程共产生 58 个龙卷，其中 16 个达到 EF2 级及以上，含 6 个 EF3 级龙卷。
+
+- **Method / input:** Annual event inventory / Confirmed events, intensity ratings and damage reports.
+- **Target & horizon:** 2021 tornado occurrence and intensity in China.
+- **Reading caution:** Counts describe the review’s confirmed sample. Coverage of weak events can vary.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2022/202201/ndpy/202203/t20220331_161074.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2022.01.004) · [Open PDF](https://cmalibrary.cn/amst/2022/202201/ndpy/202203/P020220331590658233874.pdf) · [Evidence](https://cmalibrary.cn/amst/2022/202201/)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -2408,6 +2510,26 @@ Examines Liaoning tornadoes associated with cold vortices and compares environme
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
 [Primary source](https://qxxb.cmsjournal.net/cn/article/pdf/preview/10.11676/qxxb2021.063.pdf) · [DOI](https://doi.org/10.11676/qxxb2021.063)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-ad6d8424981d"></a>
+### 2021 · 2020年中国龙卷过程及灾情特征
+
+蔡康龙; 黄先香; 李彩玲; 炎利军; 李兆明; 顾伯辉; 何秋蕊; 张晶晶 · *气象科技进展 · vol. 11 · no. 1 · pp. 40–45, 53 · CNKI QXKZ202101008* · **journal** · `direct` · `annotated`
+
+The review counts 20 tornadoes in 13 weather episodes. Seven were rated EF2 and one EF3. All were associated with westerly weather systems.
+
+2020 年确认的 13 次天气过程共产生 20 个龙卷，包括 7 个 EF2 级和 1 个 EF3 级。作者将这些过程都归为西风带系统。
+
+- **Method / input:** Annual event and track inventory / Tornado reports, intensity ratings and damage surveys.
+- **Target & horizon:** 2020 tornado occurrence and intensity in China.
+- **Reading caution:** Reporting and confirmation practices may differ across annual reviews.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2021/202101/ndps/202104/t20210406_159646.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2021.01.007) · [Open PDF](https://cmalibrary.cn/amst/2021/202101/ndps/202104/P020210406588379997879.pdf) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXKZ202101008.htm) · [Evidence](https://cmalibrary.cn/amst/2021/202101/) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068)
 
 Code availability: not verified in this snapshot.
 
@@ -3045,7 +3167,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 赵海军; 潘玲; 曹张驰; 王庆华 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.069)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.069) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=cd1df72b-e624-4a49-8d91-fb98b2501b29)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -3056,7 +3178,7 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 俞小鼎; 赵娟; 范雯杰 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.064) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.064)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.064) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.064) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=054ffc94-43b0-41a3-aa9b-32d0f8ab2c18)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -3067,9 +3189,20 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 黄先香; 炎利军; 顾伯辉; 植江玲; 蔡康龙; 张晶晶; 张少婷; 李婉仪 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.067)
+[Primary source](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.067) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=14d748ff-83ac-47a8-b834-2349595c6be2)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4d0071755910"></a>
+**2021 · 江苏龙卷时空分布及风暴形态特征**
+
+徐芬; 郑媛媛; 孙康远 · *气象 · vol. 47 · no. 5 · pp. 517–528 · CNKI QXXX202105001* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202105001.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3081,6 +3214,28 @@ publisher metadata. Study design, results and code execution remain unverified.
 [Primary source](https://html.rhhz.net/dqwlxb/2021-5-1531.htm) · [DOI](https://doi.org/10.6038/cjg2021o0180)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e8c0bc51471b"></a>
+### 2020 · 2019年中国龙卷等强对流大风过程及灾情特征
+
+Also indexed as *2019年中国龙卷等对流大风过程及灾情特征*
+
+李彩玲; 黄先香; 蔡康龙; 炎利军; 李兆明 · *气象科技进展 · vol. 10 · no. 1 · pp. 7–14* · **journal** · `direct` · `annotated`
+
+The review counts nine tornadoes in eight weather episodes. Four reached EF2 or higher, including one EF4 event.
+
+2019 年确认的 8 次天气过程共产生 9 个龙卷，其中 4 个达到 EF2 级及以上，包括 1 个 EF4 级龙卷。
+
+- **Method / input:** Annual damage review / Confirmed events and severe wind impact reports.
+- **Target & horizon:** 2019 tornado occurrence and intensity in China.
+- **Reading caution:** Counts refer to confirmed tornadoes in the review. The paper also covers other damaging winds.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2020/202001/ndps/202004/t20200426_123317.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.01.003) · [Open PDF](https://cmalibrary.cn/amst/2020/202001/ndps/202004/P020200426508669042745.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202001/) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -3606,6 +3761,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5129ecf31a1d"></a>
+**2020 · 中国龙卷气候特征和环境条件研究进展综述**
+
+郑永光 · *气象科技进展 · vol. 10 · no. 6 · pp. 69–75* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210128_158959.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.012) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210128575863332568.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/) · [Evidence](https://html.rhhz.net/BYZH/html/2809.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-4576df6259d9"></a>
 **2020 · 支部報より 文久二(1862)年の自然事象観察記録 : 台風・竜巻・流星群・地震・月食 桐生新居家文書から**
 
@@ -3614,6 +3780,46 @@ Crossref metadata. Study design, results and code execution remain unverified.
 [Primary source](https://cir.nii.ac.jp/crid/1520009407043818752) · [Evidence](https://openalex.org/W3116707778)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c942711b38a4"></a>
+### 2020 · 海南龙卷统计特征
+
+郑艳; 林正扬; 蒋贤玲 · *气象科技进展 · vol. 10 · no. 6 · pp. 76–79, 89* · **journal** · `direct` · `annotated`
+
+Separates land tornadoes and coastal waterspouts, then compares land events with and without a tropical cyclone.
+
+文章先区分海南岛陆龙卷和沿海水龙卷，再按影响系统把陆龙卷分组，比较不同类型龙卷的季节和日变化。
+
+- **Method / input:** Tropical cyclone stratification / Hainan tornado and waterspout reports for 2004–2019.
+- **Target & horizon:** Annual and diurnal distributions by storm type.
+- **Reading caution:** The geographic scope excludes the open South China Sea.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210129_158961.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.013) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210129570844057640.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-a0ec4625d5c1"></a>
+### 2019 · 2018年中国龙卷活动特征
+
+黄先香; 炎利军; 蔡康龙; 李兆明 · *气象科技进展 · vol. 9 · no. 1 · pp. 50–55* · **journal** · `direct` · `annotated`
+
+The review identifies 22 tornadoes in 10 weather episodes. Sixteen tornadoes were associated with typhoons, including 11 related to Yagi.
+
+2018 年确认的 10 次天气过程共产生 22 个龙卷，其中 16 个与台风有关。仅台风“摩羯”外围就记录到 11 个。
+
+- **Method / input:** Annual event inventory / Confirmed tornado reports in China.
+- **Target & horizon:** 2018 tornado episodes and typhoon associations.
+- **Reading caution:** A single typhoon can account for many tornado reports.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2019/201901/ndps/201903/t20190314_115924.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2019.01.009) · [Open PDF](https://cmalibrary.cn/amst/2019/201901/ndps/201903/P020190314373930287812.pdf) · [Evidence](https://cmalibrary.cn/amst/2019/201901/) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -4665,6 +4871,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-bad09b74c772"></a>
+**2018 · 中国与欧美龙卷统计特征比较分析及研究进展**
+
+王东海; 李兆慧; 高枞亭; 柳崇健; 朱建军; 炎利军; 杜钧 · *气象科技进展 · vol. 8 · no. 2 · pp. 8–23* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104878.htm) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606328050510077.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201802/) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-485d59026686"></a>
 **2017 · A Climatology of Tornado Outbreaks from Narrow Cold-Frontal Rainbands in the UK**
 
@@ -5058,9 +5275,9 @@ Compares tornado distributions and environmental parameters across three tornado
 - **Method / input:** Regional climatology and environmental composites / Chinese Meteorological Disasters Yearbook, 2004–2012, and CFSR reanalysis.
 - **Target & horizon:** Regional tornado distributions and associated environments; retrospective analysis.
 - **Reading caution:** Historical reports are incomplete and region-dependent. Composite environmental associations are not a prospective classifier or universally calibrated warning threshold.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2017.04.010) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2017.04.010)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2017.04.010) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2017.04.010) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=465214de-82ce-4276-bfc4-204e6d7783ce)
 
 Code availability: not verified in this snapshot.
 
@@ -5515,6 +5732,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-fca46fbb84d4"></a>
+**2015 · 1956—2011年黑龙江省龙卷风气候特征**
+
+朱红蕊; 张洪玲; 孙爽; 王春丽; 姚俊英 · *气象与环境学报 · vol. 31 · no. 3 · pp. 98–103 · CNKI LNQX201503015* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-LNQX201503015.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-5e8f2f90c84f"></a>
 **2015 · A Spatiotemporal Analysis and Description of Hurricane Ivan's (2004) Tornado Clusters**
 
@@ -5954,9 +6182,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-73ba921ea42a"></a>
 **2015 · 中国东北龙卷研究:环境特征分析**
 
-王秀明; 俞小鼎; 周小刚 · *气象学报* · `journal` · `direct` · `bibliographic`
+王秀明; 俞小鼎; 周小刚 · *气象学报 · no. 3 · CNKI QXXB201503002* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://html.rhhz.net/qxxb_cn/html/2015031.htm) · [DOI](https://doi.org/10.11676/qxxb2015.031)
+[Primary source](https://html.rhhz.net/qxxb_cn/html/2015031.htm) · [DOI](https://doi.org/10.11676/qxxb2015.031) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB201503002.htm)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -5967,9 +6195,9 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 范雯杰; 俞小鼎 · *气象 · vol. 41 · no. 7 · pp. 793–805 · CNKI QXXX201507001* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W2350943049) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030)
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2015.07.001) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML) · [Evidence](https://openalex.org/W2350943049) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201507001.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030)
 
-Index entry only. A working publication page was not confirmed. English index title: Characteristics of Spatial-Temporal Distribution of Tornadoes in China.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6062,11 +6290,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-4eb768d9180b"></a>
 **2014 · Analysis of the Characteristics of Tornados in Foshan City and Their Circulation Background**
 
-Huang Xian-xian et al. (author metadata incomplete) · *Guangdong Meteorology · CNKI GDCX201403004* · `journal` · `direct` · `bibliographic`
+Also indexed as *佛山市龙卷风活动的特征及环流背景分析*
 
-[Bibliographic index](https://openalex.org/W2391030977)
+黄先香; 炎利军; 王硕甫; 程正泉 · *广东气象 · vol. 36 · no. 3 · pp. 1–6 · CNKI GDCX201403004* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GDCX201403004.htm) · [Evidence](https://openalex.org/W2391030977) · [Evidence](https://html.rhhz.net/yyqxxb/html/20180107.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -6527,6 +6757,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 [Primary source](https://cir.nii.ac.jp/crid/1521980705621055872) · [Evidence](https://openalex.org/W573398417)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b5faecdb7488"></a>
+**2014 · 中国大陆龙卷时空分布特征及典型个例研究**
+
+周超 · *兰州大学* · `thesis` · `direct` · `bibliographic`
+
+[Bibliographic index](https://cdmd.cnki.com.cn/Article/CDMD-10730-1014302205.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -7004,11 +7245,22 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-49cb76c1904b"></a>
 **2013 · 黑龙江省龙卷风气候特征及其环流背景分析**
 
-姚俊英; 朱红蕊; 孙爽 et al. (author metadata incomplete) · *黑龙江气象 · vol. 30 · no. 2 · pp. 1–5 · CNKI HLJQ201302003* · `journal` · `direct` · `bibliographic`
+姚俊英; 朱红蕊; 孙爽; 王春丽; 刘玉霞 · *黑龙江气象 · vol. 30 · no. 2 · pp. 1–5 · CNKI HLJQ201302003* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3969/j.issn.1002-252X.2013.02.001) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://openalex.org/W2370731424)
+[DOI](https://doi.org/10.3969/j.issn.1002-252X.2013.02.001) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-HLJQ201302003.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://openalex.org/W2370731424)
 
 English index title: Analysis of the climate characteristics and atmospheric circulation background about tornadoes in Heilongjiang province.
+
+---
+
+<a id="ref-e59fe94111ea"></a>
+**2012 · 1980—2009年我国龙卷事件变化**
+
+冯婧; 周伟灿; 徐影 · *气候变化研究进展 · vol. 8 · no. 3 · pp. 183–189 · CNKI QHBH201203006* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1673-1719.2012.03.005) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QHBH201203006.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2015031.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -8502,6 +8754,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-32c9388dff32"></a>
+**2007 · 山西省域龙卷风发生特征及相关分析**
+
+张红雨 · *太原科技 · no. 8 · pp. 39–40, 42* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1674-9146.2007.08.020) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f20c6abc6aa0"></a>
 **2006 · A Climatology of Synoptic Conditions Associated with Significant Tornadoes across the Southern Appalachian Region**
 
@@ -9249,7 +9512,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 薛德强; 杨成芳 · *山东气象 · vol. 23 · no. 4 · pp. 9–11 · CNKI SDQX200304002* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3969/j.issn.1005-0582.2003.04.003) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://openalex.org/W2387556490)
+[DOI](https://doi.org/10.3969/j.issn.1005-0582.2003.04.003) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-SDQX200304002.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://openalex.org/W2387556490)
 
 English index title: Features of Tornadoes Distribution in Shandong Province.
 
@@ -10168,6 +10431,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-3a4326b766dc"></a>
+**1996 · 福建龙卷风的活动特点**
+
+鹿世瑾 · *气象 · vol. 22 · no. 7 · pp. 36–39 · CNKI QXXX199607008* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX199607008.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-b52c06ddada8"></a>
 **1995 · A Severe weather, hurricane, and flood climatology for the Austin/San Antonio WFO County Warning Area**
 
@@ -10242,6 +10516,17 @@ Tresté Huse et al. (author metadata incomplete) · *National Oceanic and Atmos
 [Primary source](https://repository.library.noaa.gov/view/noaa/14485) · [Open PDF](https://repository.library.noaa.gov/view/noaa/14485/noaa_14485_DS1.pdf) · [Evidence](https://openalex.org/W2791786942)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e979751cf4a1"></a>
+**1995 · 中国龙卷风的若干特征**
+
+魏文秀; 赵亚民 · *气象 · vol. 21 · no. 5 · pp. 36–40* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.1995.05.008) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2775.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -11869,6 +12154,17 @@ William E. Hardy · *Weatherwise · vol. 17 · no. 1 · pp. 24–29* · `journal
 [DOI](https://doi.org/10.1080/00431672.1964.9927015)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-dc4494d25233"></a>
+**1964 · 上海地区龙卷风的初步分析**
+
+包澄澜; 赵刚然 · *南京大学学报（自然科学版） · vol. 8 · no. 1 · pp. 168–192* · `journal` · `direct` · `bibliographic`
+
+[Citing article](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067#b20) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067)
+
+Secondary citation. Verify the title and byline against the original publication before citing.
 
 ---
 

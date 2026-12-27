@@ -1,6 +1,6 @@
 # Damage recognition & impacts
 
-灾后视觉识别与影响评估 · 455 records · snapshot 2026-12-27
+灾后视觉识别与影响评估 · 457 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -973,7 +973,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 黎立页; 孟智勇; 白兰强; 李巍; 马小林; 韩经纬; 炎利军; 姚聃; 程银琳 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.046) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2023.046)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.046) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2023.046) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=fe2518e3-d353-4c36-90b8-5d0284a0a0b8)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -1268,7 +1268,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 李彩玲; 谭浩波; 蔡康龙; 白兰强; 黄先香; 炎利军; 李兆明; 植江玲; 张晶晶 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.068)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.068) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=5d33bc8f-90f1-4a9e-882e-f3fcb0e4d408)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -3764,7 +3764,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 许遐祯; 潘文卓; 缪启龙 · *大气科学学报 · vol. 32 · no. 6 · pp. 792–797 · CNKI NJQX200906007* · `journal` · `direct` · `bibliographic`
 
-[Open PDF](https://www.sciengine.com/doi/pdf/41DEC977C2434AB7AC5853E373357095) · [Evidence](https://openalex.org/W2390595836)
+[Open PDF](https://www.sciengine.com/doi/pdf/41DEC977C2434AB7AC5853E373357095) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-NJQX200906007.htm) · [Evidence](https://openalex.org/W2390595836)
 
 English index title: Disaster Risk Assessment of Tornado in Jiangsu Province.
 
@@ -3883,11 +3883,13 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-394a4ab4f98e"></a>
 **2008 · Research on Characteristics of Disasters and Temporal Distribution of the Tornadoes Around the Nuclear Power Plant in Tongshan,Hubei**
 
-Liu Lai-lin et al. (author metadata incomplete) · *Torrential Rain and Disasters · CNKI HBQX200801013* · `journal` · `direct` · `bibliographic`
+Also indexed as *核电站周边地区龙卷风时间分布与灾害特征*
 
-[Bibliographic index](https://openalex.org/W2366223850)
+陈正洪; 刘来林 · *暴雨灾害 · CNKI HBQX200801013* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-HBQX200801013.htm) · [Evidence](https://openalex.org/W2366223850)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -4616,11 +4618,11 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-1e01c327513d"></a>
 **1995 · “6.9”南海,广州龙卷风灾情调查**
 
-林志强 et al. (author metadata incomplete) · *Guangdong Meteorology · no. 1 · pp. 36–38* · `journal` · `direct` · `bibliographic`
+林志强 et al. (author metadata incomplete) · *Guangdong Meteorology · no. 1 · pp. 36–38 · CNKI GDCX199501015* · `journal` · `direct` · `bibliographic`
 
-[Bibliographic index](https://openalex.org/W580377914)
+[Bibliographic index](https://openalex.org/W580377914) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GDCX199501015.htm)
 
-Index entry only. A working publication page was not confirmed.
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -4797,6 +4799,30 @@ Joseph B. Perry Jr. · *International Journal of Mass Emergencies & Disasters* �
 [DOI](https://doi.org/10.1177/028072708800600304) · [Evidence](https://api.crossref.org/works/10.1177%2F028072708800600304)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b4116d1a84f8"></a>
+**1988 · 一九八七年我国龙卷灾害**
+
+Also indexed as *一九八七年我国龙卷风灾害*
+
+徐良炎 · *灾害学 · vol. 3 · no. 2 · pp. 60–62 · CNKI ZHXU198802014* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZHXU198802014.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-7c380c065632"></a>
+**1988 · 龙卷风灾害研究刍议**
+
+吴越; 沈明刚 · *灾害学 · no. 2 · CNKI ZHXU198802013* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZHXU198802013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 

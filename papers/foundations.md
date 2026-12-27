@@ -1,6 +1,6 @@
 # Foundations & dynamics
 
-物理基础与龙卷动力学 · 2637 records · snapshot 2026-12-27
+物理基础与龙卷动力学 · 2698 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -20,7 +20,7 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 黎煜满; 陈超; 吴乃庚; 韦凯华; 吴林; 兰宇; 麦冰瑶 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2026.025)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2026.025) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=d5ddf917-c220-489a-90d7-79fbc70b6ad7)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -1608,7 +1608,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 管理; 尹春光; 朱家恺; 张丽娟 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2025.030)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2025.030) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=4ac4409a-3a15-4b76-b3d4-59bd2e19e63a)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -2710,6 +2710,39 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-add2a94b3c45"></a>
+**2023 · 多个超级单体风暴诱发的EF3级强龙卷特征分析**
+
+张桂莲; 李一平; 江靖; 常欣; 霍志丽; 仲夏; 郭炳瑶; 贾克寒 · *气象 · vol. 49 · no. 11 · pp. 1315–1327 · CNKI QXXX202311009* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202311009.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-0409593ac83d"></a>
+**2023 · 江淮地区一次超级单体龙卷风数值模拟与形成机制研究**
+
+王仕奇 · *南京信息工程大学* · `thesis` · `direct` · `bibliographic`
+
+[Citing article](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML#b5) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Secondary citation. Verify the title and byline against the original publication before citing.
+
+---
+
+<a id="ref-c008502f6888"></a>
+**2022 · 2019年7月3日辽宁开原伴随EF4级强龙卷的超级单体风暴分析**
+
+耿世波; 才奎志; 王瀛; 周福然; 肖光梁; 黄海亮; 柴晓玲 · *气象与环境学报 · vol. 38 · no. 3 · pp. 1–10 · CNKI LNQX202203001* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-LNQX202203001.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-ada0f29e70d5"></a>
 **2022 · A 15-m resolution numerical simulation of a tornado in South China: Structure and vorticity budget of the suction vortices**
 
@@ -3097,6 +3130,48 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-a8535ec5c903"></a>
+### 2022 · 广东两次超级单体导致不同类型强风天气对比分析
+
+植江玲; 黄先香; 顾伯辉; 蔡康龙; 李彩玲; 张晶晶; 李兆明 · *气象 · vol. 48 · no. 7 · pp. 813–825 · CNKI QXXX202207010* · **journal** · `direct` · `annotated`
+
+Compares two April 2019 supercells, one producing severe winds in the Pearl River Delta and the other a tornado in Xuwen.
+
+文章对比 2019 年 4 月 11 日珠三角雷暴大风与 13 日徐闻强龙卷，分析两场超级单体的触发条件、风暴结构和致风机制。
+
+- **Method / input:** Paired case comparison / Multisource storm and environmental observations.
+- **Target & horizon:** Damaging thunderstorm winds versus a strong tornado in Guangdong.
+- **Reading caution:** The two cases illustrate different wind hazards without estimating population frequencies.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202207010.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-e25147f5d4c7"></a>
+**2022 · 江苏阜宁EF4级龙卷的高分辨率数值模拟研究**
+
+朱皓清; 赵宇 · *高原气象 · vol. 41 · no. 6 · pp. 1599–1614 · CNKI GYQX202206020* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7522/j.issn.1000-0534.2021.00095) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX202206020.htm) · [Evidence](https://ebook.xml-journal.net/gyqx/2022/06/files/basic-html/page236.html) · [Evidence](https://faculty.nuist.edu.cn/zhaoyu/zh_CN/index.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-71ae65258c06"></a>
+**2021 · "0612" 高邮龙卷母体风暴演变特征分析及龙卷形成机理初探**
+
+唐佳佳; 唐晓文; 徐芬; 张福贵; 李峰 · *热带气象学报 · vol. 37 · no. 5/6 · pp. 824–835* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.076) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.076) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=cb3d05ad-8afe-47a3-8319-e414f63461da) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067) · [Evidence](https://arttechpress.com/journal/TACS/3/7/10.61369/TACS.2026070048)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-121b296e75dc"></a>
 **2021 · 10 BLUE HOLES, FLYING FERRIES, TORNADOES, AND DUST DEVILS**
 
@@ -3115,16 +3190,27 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 郭鲁彦; 万宇; 于佳琪; 齐佳慧 · *中低纬山地气象* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://gzqx.ijournals.cn/gzqx/article/abstract/20210109)
+[Primary source](https://gzqx.ijournals.cn/gzqx/article/abstract/20210109) · [Open PDF](https://gzqx.ijournals.cn/gzqx/article/pdf/20210109)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e4337d466cd7"></a>
+**2021 · 2016年阜宁龙卷超级单体风暴及龙卷的数值模拟研究**
+
+朱皓清 · *南京信息工程大学* · `thesis` · `direct` · `bibliographic`
+
+[Citing article](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML#b1) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Secondary citation. Verify the title and byline against the original publication before citing.
 
 ---
 
 <a id="ref-fb2fd554a1cb"></a>
 ### 2021 · 2019 年 7 月 3 日开原龙卷形成环境背景及机理探究
 
-袁潮; 王式功; 马湘宜; 杨磊; 陈丽楠 · *高原气象* · **journal** · `direct` · `annotated`
+袁潮; 王式功; 马湘宜; 杨磊; 陈丽楠 · *高原气象 · vol. 40 · no. 2 · pp. 384–393 · CNKI GYQX202102015* · **journal** · `direct` · `annotated`
 
 Reconstructs the July 2019 Kaiyuan storm from the synoptic setting through boundary interaction to the radar structure of the parent supercell.
 
@@ -3133,11 +3219,22 @@ Reconstructs the July 2019 Kaiyuan storm from the synoptic setting through bound
 - **Method / input:** Multiscale case analysis / High-frequency observations and Doppler radar.
 - **Target & horizon:** Storm initiation and tornadogenesis in Kaiyuan.
 - **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.7522/j.issn.1000-0534.2020.00061) · [Evidence](https://openalex.org/W3176860455)
+[DOI](https://doi.org/10.7522/j.issn.1000-0534.2020.00061) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX202102015.htm) · [Evidence](https://pubs.cstam.org.cn/article/id/qxxb_12a8e5a4-9a33-4e28-817e-4bd7de05b7d8) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://openalex.org/W3176860455)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-901655826c9d"></a>
+**2021 · 2019年4月13日广东徐闻强龙卷天气分析**
+
+黄先香; 俞小鼎; 炎利军; 蔡康龙; 植江玲; 王硕甫 · *气象 · vol. 47 · no. 2 · pp. 216–229 · CNKI QXXX202102008* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202102008.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.072) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2024.028)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3146,7 +3243,7 @@ Code availability: not verified in this snapshot.
 
 慕瑞琪; 吴海英; 李杨; 王啸华; 吕润清; 孙康远 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.070?viewType=HTML) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.070)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.070?viewType=HTML) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.070) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=be36de53-932c-4c4c-9544-c6e0628dcea6)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -3816,9 +3913,31 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 张晶晶; 黄先香; 蔡康龙; 顾伯辉; 植江玲; 张弘豪; 白兰强 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.072) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.072)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.072) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.072) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=565dc5cc-0771-4318-a92a-b9f060c66adf)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-14af273f1a8d"></a>
+**2021 · 两次台风衍生龙卷的环境背景和雷达特征对比分析**
+
+谌志刚; 李海燕; 肖柳斯; 傅佩玲; 周芯玉 · *气象科学 · vol. 41 · no. 1 · pp. 99–107 · CNKI QXKX202101010* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKX202101010.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2024.028)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-6b4eb5bb6fb6"></a>
+**2021 · 中国龙卷研究进展**
+
+郑永光; 刘菲凡; 张恒进 · *气象 · vol. 47 · no. 11 · pp. 1319–1335 · CNKI QXXX202111002* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2021.11.002) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202111002.htm) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2022.063?viewType=HTML) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML) · [Evidence](https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0314) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3827,7 +3946,7 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 戴建华; 王国荣; 龚剑; 宋宇辰; 朱家恺; 陈浩君; 乔丹; 罗川; 赵长健; 陆海荣; 管理; 孙敏; 邵一巳 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.065)
+[Primary source](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065) · [DOI](https://doi.org/10.16032/j.issn.1004-4965.2021.065) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=3022b053-e787-4f64-a397-e16c1274beef)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -3841,6 +3960,17 @@ publisher metadata. Study design, results and code execution remain unverified.
 [Primary source](https://html.rhhz.net/BYZH/html/2775.htm) · [DOI](https://doi.org/10.3969/j.issn.1004-9045.2021.05.010)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d18037f5a513"></a>
+**2020 · 11月初北黄海一次海龙卷风暴的中尺度特征分析**
+
+周淑玲; 闫景鹏; 丛美环 · *海洋气象学报 · vol. 40 · no. 4 · pp. 42–51 · CNKI SDQX202004005* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-SDQX202004005.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3885,6 +4015,70 @@ Bibliographic metadata only. No independent assessment of methods or results.
 [Primary source](https://cir.nii.ac.jp/crid/1520009408546351360) · [Evidence](https://openalex.org/W3096744686)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e50c3097be43"></a>
+**2020 · 2017年8月13日东洞庭湖水龙卷特征**
+
+杨伟; 方阳; 蒋帅; 袁泉; 林南 · *应用气象学报 · vol. 31 · no. 3 · pp. 328–338 · CNKI YYQX202003007* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.11898/1001-7313.20200307) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-YYQX202003007.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-431e78dfe367"></a>
+### 2020 · 2019年7月3日辽宁开原EF4级强龙卷形成条件、演变特征和机理
+
+郑永光; 蓝渝; 曹艳察; 张小玲; 陈传雷; 朱文剑; 张小雯; 关良; 盛杰; 唐文苑; 周晓敏; 杨波; 张涛; 方翀 · *气象 · vol. 46 · no. 5 · pp. 589–602 · CNKI QXXX202005001* · **journal** · `direct` · `annotated`
+
+Traces the synoptic setting, initiation of convection and development of the parent storm during the Kaiyuan event.
+
+利用多源观测，将开原 EF4 级龙卷发生时的环流形势、对流触发、母风暴演变和龙卷消散过程联系起来。
+
+- **Method / input:** Multisensor event reconstruction / High-resolution observations from multiple platforms.
+- **Target & horizon:** Initiation and dissipation of the 3 July 2019 Kaiyuan EF4 tornado.
+- **Reading caution:** This retrospective case study cannot establish prospective forecast performance.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2020.05.001) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202005001.htm) · [Evidence](https://pubs.cstam.org.cn/article/id/qxxb_12a8e5a4-9a33-4e28-817e-4bd7de05b7d8) · [Evidence](https://html.rhhz.net/BYZH/html/2811.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b21cae48cd7c"></a>
+**2020 · 2020年5月31日佛山超级单体龙卷过程分析**
+
+李婉仪; 黄先香; 蔡康龙; 植江玲; 张晶晶; 周晓仪; 田良钰 · *气象科技进展 · vol. 10 · no. 6 · pp. 23–27, 68* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210126_158951.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.006) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210126573465447647.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/) · [Evidence](https://html.rhhz.net/BYZH/html/2809.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2022/6/825)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-d138769da392"></a>
+### 2020 · 2020年梅雨期江苏两次龙卷过程环境背景和龙卷母风暴形态特征分析
+
+Also indexed as *2020年梅雨期江苏两次龙卷过程环境背景和龙卷母体风暴形态特征分析*
+
+周晓敏; 郑永光 · *气象科技进展 · vol. 10 · no. 6 · pp. 34–42* · **journal** · `direct` · `annotated`
+
+Compares an isolated storm outside the main rainband on 12 June with convection embedded at the southern end of the band on 22 July. Both showed supercell signatures.
+
+6 月 12 日的风暴独立于主雨带，7 月 22 日的风暴则嵌在雨带南端。两次江苏梅雨期过程都呈现超级单体特征。
+
+- **Method / input:** Two-event environmental analysis / Radar imagery, conventional observations and reanalysis.
+- **Target & horizon:** Parent-storm morphology in the 2020 Jiangsu Meiyu season.
+- **Reading caution:** Two event histories do not determine how often either morphology produces tornadoes.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210126_158953.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.008) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210126596577119314.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -4530,6 +4724,39 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 [Primary source](https://cir.nii.ac.jp/crid/1520290882020404096) · [Evidence](https://openalex.org/W3095024841)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-df053dbca789"></a>
+**2020 · 台风“摩羯”螺旋雨带中衍生龙卷的非超级单体特征**
+
+朱义青; 王庆华 · *干旱气象 · vol. 38 · no. 2 · pp. 263–270 · CNKI GSQX202002012* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GSQX202002012.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2809.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-789e746b949a"></a>
+**2020 · 线状对流中EF3级强龙卷的多尺度机理研究**
+
+张楠; 杨晓君; 林晓萌; 李彩玲; 王莹 · *气象 · vol. 46 · no. 7 · pp. 873–884 · CNKI QXXX202007001* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX202007001.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-66f405f4db73"></a>
+**2020 · 雷州半岛一次台风外围龙卷天气过程分析**
+
+植江玲; 李彩玲; 蔡康龙; 黄先香 · *气象科技进展 · vol. 10 · no. 6 · pp. 28–33* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/t20210126_158952.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2020.06.007) · [Open PDF](https://cmalibrary.cn/amst/2020/202006/yjjz_1/202101/P020210126588648884392.pdf) · [Evidence](https://cmalibrary.cn/amst/2020/202006/) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.072) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -5195,6 +5422,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-5d95d6f86cb4"></a>
+**2019 · 广东佛山EF3级龙卷超级单体风暴高分辨率数值模拟**
+
+唐嘉蕙; 冉令坤; 沈新勇; 炎利军 · *地球物理学报 · vol. 62 · no. 11 · pp. 4082–4097* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/dqwlxb/2019-11-4082.htm) · [DOI](https://doi.org/10.6038/cjg2019M0478) · [Evidence](https://html.rhhz.net/BYZH/html/2775.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-b12d373a7da4"></a>
 **2019 · 热带一次致灾龙卷形成物理过程研究**
 
@@ -5203,6 +5441,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 [Primary source](https://html.rhhz.net/qxxb_cn/html/2019031.htm) · [DOI](https://doi.org/10.11676/qxxb2019.031)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d328008f37b7"></a>
+**2019 · 珠江三角洲台风龙卷的活动特征及环境条件分析**
+
+黄先香; 俞小鼎; 炎利军; 李彩玲; 李兆明 · *气象 · vol. 45 · no. 6 · pp. 777–790 · CNKI QXXX201906004* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201906004.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2775.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2022/6/825) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2023/5/664)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -5217,6 +5466,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-25f3388d81f4"></a>
+**2018 · 1415号“海鸥”台风龙卷天气过程分析**
+
+黄先香; 炎利军; 蔡康龙; 麦雪湖; 余乐福 · *灾害学 · vol. 33 · no. 4 · pp. 114–121 · CNKI ZHXU201804020* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://files.sciengine.com/pdfs/1000-811X/AB9E1E5487734C888F48CD864200C302.pdf) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-ZHXU201804020.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2775.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.077)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-7ee28443993e"></a>
+**2018 · 1713号台风“天鸽”外围龙卷特征及成因分析**
+
+黄荣; 黄晴; 屈梅芳; 赖珍权 · *气象研究与应用 · vol. 39 · no. 1 · pp. 28–32, 90, 154 · CNKI GXQX201801007* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GXQX201801007.htm) · [Evidence](https://arttechpress.com/journal/TACS/3/7/10.61369/TACS.2026070048)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-b2b35f21595b"></a>
 **2018 · 1984 Ivanovo tornado outbreak: Determination of actual tornado tracks with satellite data**
 
@@ -5225,6 +5496,28 @@ Alexander Chernokulsky; Andrey Shikhov · *Atmospheric Research* · `journal` ·
 [DOI](https://doi.org/10.1016/j.atmosres.2018.02.011) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2018.02.011)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-dbf63bd41e12"></a>
+**2018 · 2015年“东方之星”翻沉事件和2016年阜宁EF4级龙卷对流风暴环境条件、结构特征和机理**
+
+郑永光; 朱文剑; 田付友 · *气象科技进展 · vol. 8 · no. 2 · pp. 44–54* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104882.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2018.02.005) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606345047968698.pdf) · [Evidence](https://cmalibrary.cn/amst/2018/201802/) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019031.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.068)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-e2cb8e32e887"></a>
+**2018 · 2016年6月江苏阜宁一次超强龙卷的特征分析**
+
+顾瑜; 孙即霖; 楚合涛 · *中国海洋大学学报（自然科学版） · vol. 48 · no. 2 · pp. 11–21 · CNKI QDHY201802002* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://qdhy.cbpt.cnki.net/portal/journal/portal/client/paper/750afea523841938e01cad4cb5a4190d) · [DOI](https://doi.org/10.16441/j.cnki.hdxb.20170094) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QDHY201802002.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2023.071)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -6197,6 +6490,39 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-676f88382dbb"></a>
+**2018 · 鄂西北一次超级单体风暴过程的观测分析**
+
+黄俊杰; 苟阿宁 · *暴雨灾害 · vol. 37 · no. 5 · pp. 462–469* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://html.rhhz.net/BYZH/html/2524.htm) · [DOI](https://doi.org/10.3969/j.issn.1004-9045.2018.05.009) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2026.025?viewType=HTML)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-ddc37f13a5f1"></a>
+**2018 · 龙卷形成过程及母体风暴结构与演变研究进展**
+
+唐晓文; 李峰; 刘高平 · *成都信息工程大学学报 · vol. 33 · no. 6 · pp. 599–605 · CNKI CDQX201806001* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-CDQX201806001.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-d1cf6d58a1fe"></a>
+**2018 · 龙卷生成动力学初探**
+
+高守亭; 左群杰; 杨帅 · *气象科技进展 · vol. 8 · no. 2 · pp. 24–27, 35* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/t20180606_104879.htm) · [DOI](https://doi.org/10.3969/j.issn.2095-1973.2018.02.002) · [Open PDF](https://cmalibrary.cn/amst/2018/201802/yjlw/yjjz/201806/P020180606336067195883.pdf) · [Evidence](https://dds.sciengine.com/cfs/files/pdfs/1006-9895/1CF15256D67E4C13825631C238F7F14D.pdf#page=11) · [Evidence](https://cmalibrary.cn/amst/2018/201802/) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2025.066)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-7953d220a4d3"></a>
 **2017 · 100 Years after Alfred Wegener's Opus on Tornadoes in Europe**
 
@@ -6222,9 +6548,9 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 <a id="ref-96519d9935da"></a>
 **2017 · 2015年10月4日佛山龙卷过程的观测分析**
 
-李兆慧; 王东海; 麦雪湖; 吴凯露; 刘英; 王红艳; 朱建军; 炎利军; 李彩玲; 陈慧娴; 龙妍妍 · *气象学报* · `journal` · `direct` · `bibliographic`
+李兆慧; 王东海; 麦雪湖; 吴凯露; 刘英; 王红艳; 朱建军; 炎利军; 李彩玲; 陈慧娴; 龙妍妍 · *气象学报 · no. 2 · CNKI QXXB201702008* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [DOI](https://doi.org/10.11676/qxxb2017.013)
+[Primary source](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [DOI](https://doi.org/10.11676/qxxb2017.013) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB201702008.htm)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -7124,6 +7450,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-271895d1bc28"></a>
+**2017 · 东北冷涡背景下两类龙卷形成机制的对比分析**
+
+王婷婷; 王宁; 姚瑶; 张梦远; 付冬雪; 杨雪艳 · *气象与环境学报 · vol. 33 · no. 6 · pp. 9–15 · CNKI LNQX201706002* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1673-503X.2017.06.002) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-LNQX201706002.htm) · [Evidence](https://html.rhhz.net/dqwlxb/2021-5-1531.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-2aa69de19617"></a>
+**2017 · 广西两次系列龙卷过程多尺度对比分析**
+
+李向红; 胡静; 伍静; 刘锋; 郑传新 · *灾害学 · vol. 32 · no. 3 · pp. 71–79 · CNKI ZHXU201703013* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZHXU201703013.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.077)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-6a246e299356"></a>
 **2017 · 强台风“彩虹”衍生的龙卷风特征分析**
 
@@ -7135,12 +7483,23 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-695dc0227bd5"></a>
+**2017 · 海南一次超级单体引发的强烈龙卷过程观测分析**
+
+郑艳; 俞小鼎; 任福民; 蔡亲波 · *气象 · vol. 43 · no. 6 · pp. 675–685 · CNKI QXXX201706004* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201706004.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.069) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-dd60f4bf9242"></a>
 **2016 · 1522号台风“彩虹”外围佛山强龙卷特征分析**
 
-李彩玲; 炎利军; 李兆慧; 麦雪湖; 黄先香 · *热带气象学报* · `journal` · `direct` · `bibliographic`
+李彩玲; 炎利军; 李兆慧; 麦雪湖; 黄先香 · *热带气象学报 · no. 3 · CNKI RDQX201603013* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/id/20160313?st=alljournals) · [Evidence](https://openalex.org/W2539630035)
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/20160313?st=alljournals) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-RDQX201603013.htm) · [Evidence](https://openalex.org/W2539630035)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -7400,9 +7759,11 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-35e6da0e1ca0"></a>
 **2016 · Analysis of the EF4 Tornado in Funing County, Jiangsu Province on 23 June 2016**
 
-Zhang Xiaoling; Bo Yang; Zhu Wenjian; Fang Chong; Xinhua Liu; Kanghui Zhou; Lan Yu; Fuyou Tian et al. (author metadata incomplete) · *气象 · vol. 42 · no. 11 · p. 1314* · `journal` · `direct` · `bibliographic`
+Also indexed as *2016年6月23日江苏阜宁EF4级龙卷天气分析*
 
-[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702276522016361) · [Evidence](https://openalex.org/W2751562430)
+张小玲; 杨波; 朱文剑; 方翀; 刘鑫华; 周康辉; 蓝渝; 田付友 · *气象 · vol. 42 · no. 11 · pp. 1304–1314 · CNKI QXXX201611002* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2016.11.002) · [Evidence](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702276522016361) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201611002.htm) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2019.025?viewType=HTML) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019025.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019031.htm) · [Evidence](https://html.rhhz.net/dqwlxb/2018-9-3617.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019055.htm) · [Evidence](https://openalex.org/W2751562430)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -8123,6 +8484,28 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-8a7928f9ecec"></a>
+**2016 · 梅雨期龙卷环境条件与典型龙卷对流风暴结构特征分析**
+
+曾明剑; 吴海英; 王晓峰; 蒋义芳 · *气象 · vol. 42 · no. 3 · pp. 280–293 · CNKI QXXX201603003* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2016.03.003) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201603003.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.070?viewType=HTML) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2025.030)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-f2bd0bb1418a"></a>
+**2016 · 非超级单体龙卷风暴低层流场特征及模拟分析**
+
+赵海军; 刁秀广; 王庆华; 朱义青 · *山东气象 · vol. 36 · no. 2 · pp. 1–8 · CNKI SDQX201602001* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-SDQX201602001.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2022.031)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-a4f21e297e03"></a>
 **2015 · 1522号强台风“彩虹”环流中的龙卷风过程分析**
 
@@ -8760,9 +9143,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-d8dac7a46149"></a>
 **2015 · 强台风“山神”外围超级单体引发的龙卷分析**
 
-吴俞; 薛谌彬; 郝丽清; 冯文 · *热带气象学报 · vol. 31 · no. 2 · pp. 213–222* · `journal` · `direct` · `bibliographic`
+吴俞; 薛谌彬; 郝丽清; 冯文 · *热带气象学报 · vol. 31 · no. 2 · pp. 213–222 · CNKI RDQX201502008* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/id/20150208) · [Evidence](https://openalex.org/W1486876743)
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/20150208) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-RDQX201502008.htm) · [Evidence](https://openalex.org/W1486876743)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -8798,6 +9181,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 [DOI](https://doi.org/10.20653/pesjtaikai.31.0_21) · [Open PDF](https://www.jstage.jst.go.jp/article/pesjtaikai/31/0/31_21/_pdf) · [Evidence](https://www.jstage.jst.go.jp/article/pesjtaikai/31/0/31_21/_article/-char/ja/) · [Evidence](https://openalex.org/W623980719)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-32337f1044a8"></a>
+**2014 · 2012年4月广东左移和飑线内超级单体的环境条件和结构对比分析**
+
+伍志方; 庞古乾; 贺汉青; 叶爱芬; 刘运策 · *气象 · vol. 40 · no. 6 · pp. 655–667 · CNKI QXXX201406002* · `journal` · `context` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201406002.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.005)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-3357eb4738c8"></a>
+**2014 · 2013年7月7日苏皖龙卷环境场与雷达特征分析**
+
+周后福; 施丹平; 刁秀广; 张家国 · *干旱气象 · vol. 32 · no. 3 · pp. 415–423 · CNKI GSQX201403016* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GSQX201403016.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2021/4/541) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017087.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -9941,12 +10346,23 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-59e7f74c53a8"></a>
+**2014 · 一次龙卷风天气的特征分析**
+
+李改琴; 许庆娥; 吴丽敏; 董建设; 钟天华 · *气象 · vol. 40 · no. 5 · pp. 628–636 · CNKI QXXX201405014* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2014.05.014) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX201405014.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20160308.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2361.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-4c2c0e251e84"></a>
 **2014 · 东北冷涡背景下一次龙卷过程的观测分析**
 
-王宁; 王婷婷; 张硕; 慕秀香; 杨秀峰 · *应用气象学报* · `journal` · `direct` · `bibliographic`
+王宁; 王婷婷; 张硕; 慕秀香; 杨秀峰 · *应用气象学报 · no. 4 · CNKI YYQX201404009* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://html.rhhz.net/yyqxxb/html/20140409.htm)
+[Primary source](https://html.rhhz.net/yyqxxb/html/20140409.htm) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-YYQX201404009.htm)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -9957,7 +10373,7 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 王锦; 周强; 曹曙阳; 操金鑫 · *同济大学学报（自然科学版） · vol. 42 · no. 11 · pp. 1654–1659 · CNKI TJDZ201411004* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://tjdz.cbpt.cnki.net/WKE3/WebPublication/wkTextContent.aspx?colType=4&contentID=&st=11&yt=2014) · [Evidence](https://kqdlxxb.xml-journal.net/cn/article/doi/10.7638/kqdlxxb-2018.0246?viewType=HTML) · [Evidence](https://openalex.org/W2391697919)
+[Primary source](https://tjdz.cbpt.cnki.net/WKE3/WebPublication/wkTextContent.aspx?colType=4&contentID=&st=11&yt=2014) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-TJDZ201411004.htm) · [Evidence](https://kqdlxxb.xml-journal.net/cn/article/doi/10.7638/kqdlxxb-2018.0246?viewType=HTML) · [Evidence](https://openalex.org/W2391697919)
 
 English index title: Physical Study on Tornado-like Flow Based on Tornado Vortex Simulator.
 
@@ -9979,7 +10395,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 张劲梅; 莫伟强 · *暴雨灾害 · vol. 32 · no. 4 · pp. 330–337 · CNKI HBQX201304005* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3969/j.issn.1004-9045.2013.04.005) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://openalex.org/W2381133914)
+[DOI](https://doi.org/10.3969/j.issn.1004-9045.2013.04.005) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-HBQX201304005.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://openalex.org/W2381133914)
 
 English index title: Analysis of a rare hail-producing tornado event on 20 March 2013 in Dongguan,Guangdong Province.
 
@@ -10239,11 +10655,13 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-bb01c2f83bcc"></a>
 **2013 · CFD numerical simulation of tornado wind field characteristics**
 
-Feng Xu et al. (author metadata incomplete) · *Kongqi donglixue xuebao · CNKI KQDX201303016* · `journal` · `direct` · `bibliographic`
+Also indexed as *龙卷风风场特性的CFD数值模拟*
 
-[Bibliographic index](https://openalex.org/W2387254398)
+徐枫; 肖仪清; 李波; 欧进萍 · *空气动力学学报 · CNKI KQDX201303016* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-KQDX201303016.htm) · [Evidence](https://openalex.org/W2387254398)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -10797,6 +11215,19 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-eae2aadc8be3"></a>
+**2013 · 苏北地区超级单体风暴环境条件与雷达回波特征**
+
+Also indexed as *苏北地区超级单体风暴环境条件与雷达回波特征分析*
+
+吴芳芳; 俞小鼎; 张志刚; 周小刚; 韦莹莹 · *气象学报 · vol. 71 · no. 2 · pp. 209–227 · CNKI QXXB201302005* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb2013.016) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB201302005.htm) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2013.016) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-4506f3dd10b4"></a>
 **2012 · 20058 数値流体計算による竜巻状旋回気流に与える地形影響の評価 : その1 単純地形条件下で移動する渦の再現(地形の影響,構造I,2012年度大会(東海)学術講演会・建築デザイン発表会)**
 
@@ -10819,12 +11250,23 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-1e6328176e68"></a>
+**2012 · 2010年福建一次早春强降雹超级单体风暴对比分析**
+
+冯晋勤; 俞小鼎; 傅伟辉; 曹长尧 · *高原气象 · vol. 31 · no. 1 · pp. 239–250 · CNKI GYQX201201026* · `journal` · `context` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201201026.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.004)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f5730efbf95e"></a>
 **2012 · 2011年6月16日汕头龙卷天气过程分析**
 
 许薇; 梁宏升; 陈欢欢 · *暴雨灾害 · vol. 31 · no. 2 · pp. 176–181 · CNKI HBQX201202012* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3969/j.issn.1004-9045.2012.02.012) · [Evidence](https://html.rhhz.net/BYZH/html/2810.htm) · [Evidence](https://openalex.org/W2391530655)
+[DOI](https://doi.org/10.3969/j.issn.1004-9045.2012.02.012) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-HBQX201202012.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2810.htm) · [Evidence](https://openalex.org/W2391530655)
 
 English index title: Analysis of a tornado process over Shantou on 16 June 2011.
 
@@ -10932,9 +11374,11 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-bbb1dc2a639b"></a>
 **2012 · Analysis on a Severe Storm of Wenzhou Similar Tornado in TheOuter-Region of the Super Typhoon ‘Sepat’**
 
-郑峰; 钟建锋; 张灵杰 et al. (author metadata incomplete) · *Gaoyuan qixiang · vol. 31 · no. 1 · pp. 231–238* · `journal` · `direct` · `bibliographic`
+Also indexed as *超强台风“圣帕”引发温州类龙卷的特征分析*
 
-[Primary source](https://www.gyqx.ac.cn/CN/abstract/abstract3098.shtml) · [Evidence](https://openalex.org/W2346037967)
+郑峰; 钟建锋; 张灵杰 · *高原气象 · vol. 31 · no. 1 · pp. 231–238 · CNKI GYQX201201025* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.gyqx.ac.cn/CN/abstract/abstract3098.shtml) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201201025.htm) · [Evidence](https://openalex.org/W2346037967)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -11578,6 +12022,17 @@ Index entry only. A working publication page was not confirmed.
 
 ---
 
+<a id="ref-736e8e3131e6"></a>
+**2012 · 一次罕见飑前强降雹超级单体风暴特征分析**
+
+戴建华; 陶岚; 丁杨; 王元; 陈雷 · *气象学报 · vol. 70 · no. 4 · pp. 609–627 · CNKI QXXB201204003* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb2012.050) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB201204003.htm) · [Evidence](https://pubs.cstam.org.cn/article/id/qxxb_20120401) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019055.htm)
+
+Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-90179389ed8e"></a>
 **2012 · 区域暴雨过程中两次龙卷风事件分析**
 
@@ -11586,6 +12041,26 @@ Index entry only. A working publication page was not confirmed.
 [Primary source](https://html.rhhz.net/qxxb_cn/html/20120505.htm) · [DOI](https://doi.org/10.11676/qxxb2012.081)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-65f3aca470a6"></a>
+### 2012 · 基于雷达资料四维变分同化和三维云模式对一次超级单体风暴发展维持热动力机制的模拟分析
+
+陈明轩; 王迎春; 肖现; 高峰 · *大气科学 · vol. 36 · no. 5 · pp. 929–944* · **journal** · `context` · `annotated`
+
+Examines how the changing near-storm environment and vertical wind shear help sustain the rotating updraft.
+
+研究将雷达资料做四维变分同化，结合探空和自动站观测，分析风暴附近环境和垂直风切变怎样影响旋转上升气流的维持。
+
+- **Method / input:** Cloud-model simulation with four-dimensional variational assimilation / Radar, enhanced soundings and automatic weather stations.
+- **Target & horizon:** Development of a heavy-precipitation supercell over North China.
+- **Reading caution:** Background simulation of one supercell. The endpoint is storm development.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.3878/j.issn.1006-9895.2012.11132) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2018.04.005) · [Evidence](https://www.oalib.com/research/1558867)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -11608,6 +12083,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 [Primary source](https://cir.nii.ac.jp/crid/1523106604578249344) · [Evidence](https://openalex.org/W599737656)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-48602d78e758"></a>
+**2012 · 皖北两次龙卷过程对比分析**
+
+王德育; 张学贤 · *气象科技 · vol. 40 · no. 2 · pp. 268–273 · CNKI QXKJ201202023* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKJ201202023.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -12034,9 +12520,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 周宏伟; 王群; 夏文梅; 仓粟 · *大气科学学报 · vol. 34 · no. 6 · pp. 763–768 · CNKI NJQX201106017* · `journal` · `direct` · `bibliographic`
 
-[Open PDF](https://www.sciengine.com/doi/pdf/C469BDEA6E69424D9721966A407636FB) · [DOI](https://doi.org/10.13878/j.cnki.dqkxxb.2011.06.014) · [Evidence](https://openalex.org/W2388806045)
+[Open PDF](https://www.sciengine.com/doi/pdf/C469BDEA6E69424D9721966A407636FB) · [DOI](https://doi.org/10.13878/j.cnki.dqkxxb.2011.06.014) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-NJQX201106017.htm) · [Evidence](https://openalex.org/W2388806045)
 
 English index title: Ground and mesoscale analysis of a tornado and heavy rainfall and their radar echo characteristics in Yancheng.
+
+---
+
+<a id="ref-f3e0c0f48fa9"></a>
+**2011 · 科左后旗甘镇一次龙卷风的天气过程分析**
+
+严华; 董长海 · *内蒙古气象 · no. 6 · pp. 18–19 · CNKI NMQX201106007* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-NMQX201106007.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -12175,11 +12672,13 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-3a3f37e4ad01"></a>
 **2010 · Analysis on the Tornado in Outer Periphery of Typhoon Prapiroon**
 
-HE Wei-fen et al. (author metadata incomplete) · *Anhui nongye kexue · CNKI AHNY201018102* · `journal` · `direct` · `bibliographic`
+Also indexed as *台风派比安外围龙卷天气分析*
 
-[Bibliographic index](https://openalex.org/W2369579429)
+何伟芬; 郭媚媚; 彭端; 何华庆 · *安徽农业科学 · CNKI AHNY201018102* · `journal` · `direct` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-AHNY201018102.htm) · [Evidence](https://openalex.org/W2369579429)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -12731,6 +13230,26 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-27367dadfdcf"></a>
+### 2010 · 一次强降水超级单体风暴多普勒天气雷达特征
+
+吴芳芳; 俞小鼎; 王慧; 周小刚; 韦莹莹 · *大气科学学报 · vol. 33 · no. 3 · pp. 285–298 · CNKI NJQX201003003* · **journal** · `direct` · `annotated`
+
+Follows the storm from a linear echo through kidney-shaped and bowing stages during the 6 August event.
+
+研究结合盐城雷达与自动站资料，分析 2006 年 8 月 6 日伴有暴雨和龙卷的超级单体，追踪回波从条状、肾形到弓状的演变。
+
+- **Method / input:** Storm evolution analysis / Yancheng Doppler radar and automatic weather stations.
+- **Target & horizon:** Rainfall and tornado production in a 2006 high-precipitation supercell.
+- **Reading caution:** The observed sequence comes from a single high-precipitation storm.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.3969/j.issn.1674-7097.2010.03.004) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-NJQX201003003.htm) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2019.057) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.070?viewType=HTML)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-8acbf785bc93"></a>
 **2010 · 圣帕（0709）台风外围温州强龙卷风特征分析**
 
@@ -12742,6 +13261,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-1ead191b9bdc"></a>
+**2010 · 我国近30年龙卷风研究进展**
+
+郑峰; 谢海华 · *气象科技 · vol. 38 · no. 3 · pp. 295–299 · CNKI QXKJ201003004* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1671-6345.2010.03.004) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXKJ201003004.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-c37e382a216c"></a>
 **2010 · 数値流体解析による竜巻状渦内の三次元流れ場及びその形成メカニズムの解明（要旨）**
 
@@ -12750,6 +13280,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 [Primary source](https://repository.dl.itc.u-tokyo.ac.jp/records/969) · [Evidence](https://openalex.org/W7208627119)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b4a3ec022bab"></a>
+**2009 · 0808号台风凤凰前部龙卷的环境场和雷达回波分析**
+
+蒋义芳; 吴海英; 沈树勤; 刘安宁 · *气象 · vol. 35 · no. 4 · pp. 68–75 · CNKI QXXX200904010* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2009.04.009) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200904010.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20140409.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2361.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.064)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -13399,6 +13940,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 [Primary source](https://ci.nii.ac.jp/naid/110008459810) · [Evidence](https://openalex.org/W359853580)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fd3361db1194"></a>
+**2009 · 超级单体引发的龙卷天气过程分析**
+
+金巍; 曲岩; 安来友 · *气象 · vol. 35 · no. 3 · pp. 36–43 · CNKI QXXX200903006* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.2009.03.005) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200903006.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20140409.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/20200250.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2015031.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-1381031b82d7"></a>
+**2009 · 龙卷诱发原因的实例分析**
+
+吴海英; 沈树勤; 蒋义芳; 王卫芳; 周其军 · *气象科学 · vol. 29 · no. 3 · pp. 335–341 · CNKI QXKX200903010* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXKX200903010.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20140409.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.070?viewType=HTML)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -14263,9 +14826,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-f4e3a0d6bb76"></a>
 **2008 · 一次伴随强烈龙卷的强降水超级单体风暴研究**
 
-俞小鼎; 郑媛媛; 廖玉芳 et al. (author metadata incomplete) · *大气科学 · vol. 32 · no. 3 · pp. 508–522 · CNKI DQXK200803007* · `journal` · `direct` · `bibliographic`
+俞小鼎; 郑媛媛; 廖玉芳; 姚叶青; 方翀 · *大气科学 · vol. 32 · no. 3 · pp. 508–522 · CNKI DQXK200803007* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3878/j.issn.1006-9895.2008.03.08) · [Evidence](https://graduate.camscma.cn/article/3/40.html) · [Evidence](https://openalex.org/W2366619397)
+[DOI](https://doi.org/10.3878/j.issn.1006-9895.2008.03.08) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-DQXK200803007.htm) · [Evidence](https://graduate.camscma.cn/article/3/40.html) · [Evidence](https://openalex.org/W2366619397)
 
 English index title: Observational Investigation of a Tornadic Heavy Precipitation Supercell Storm.
 
@@ -14301,6 +14864,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 [Primary source](https://cir.nii.ac.jp/crid/2050870367045617664) · [Evidence](https://openalex.org/W150674963)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4f9b1c950534"></a>
+**2008 · 辽宁省朝阳县2005年6月10日龙卷风天气过程分析**
+
+霍星远; 刘鹏飞; 尹洪涛; 谢华光 · *安徽农业科学 · no. 4 · pp. 1514–1515, 1518 · CNKI AHNY200804107* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-AHNY200804107.htm) · [Evidence](https://pdf.hanspub.org/ag2024147_21771800.pdf#page=13)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -14953,6 +15527,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-5c38110c1ee2"></a>
+**2007 · 一次台风暴雨中的龙卷风天气**
+
+李彩玲; 杨宇声; 郑启康; 张小霞 · *广东气象 · vol. 29 · no. 3 · pp. 26–29 · CNKI GDCX200703010* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GDCX200703010.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20180107.htm) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2017.04.010) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [Evidence](https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2021.067)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-c9fbf5a909e6"></a>
 **2007 · 移動する竜巻に伴う下層風の変動(大気・海洋・惑星の流れ(2),一般講演)**
 
@@ -14967,9 +15552,11 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-0ef2c4651b42"></a>
 **2007 · 辽宁省2005年6月龙卷风过程的诊断与数值模拟**
 
-刘宁微; 马雁军; 刘晓梅; 戴萍 · *自然灾害学报 · vol. 16 · no. 5 · pp. 84–90* · `journal` · `direct` · `bibliographic`
+Also indexed as *辽宁省“05-6”龙卷风过程的诊断与数值模拟*
 
-[Primary source](https://www.airitilibrary.com/Publication/alDetailedMesh?DocID=10044574-200710-16-5-84-90-a) · [Evidence](https://html.rhhz.net/yyqxxb/html/20160308.htm) · [Evidence](https://openalex.org/W1036011582)
+刘宁微; 马雁军; 刘晓梅; 戴萍 · *自然灾害学报 · vol. 16 · no. 5 · pp. 84–90 · CNKI ZRZH200705016* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.airitilibrary.com/Publication/alDetailedMesh?DocID=10044574-200710-16-5-84-90-a) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-ZRZH200705016.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20160308.htm) · [Evidence](https://openalex.org/W1036011582)
 
 English index title: Diagnosis and numerical simulation of a tornado course in Liaoning Province in June 2005.
 
@@ -15876,11 +16463,13 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-8906d851dbce"></a>
 **2005 · Tornado-like vortices generation and its aerodynamic characteristics**
 
-Xingang Liang et al. (author metadata incomplete) · *Kongqi donglixue xuebao · CNKI KQDX200502007* · `journal` · `context` · `bibliographic`
+Also indexed as *羊角涡结构及其特性*
 
-[Bibliographic index](https://openalex.org/W2349735016)
+王刚; 梁新刚 · *空气动力学学报 · CNKI KQDX200502007* · `journal` · `context` · `bibliographic`
 
-Index entry only. A working publication page was not confirmed.
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-KQDX200502007.htm) · [Evidence](https://openalex.org/W2349735016)
+
+Bibliographic record. The byline was checked against the journal index. Full text access may require a subscription.
 
 ---
 
@@ -16426,11 +17015,13 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-9e41ddba94ac"></a>
 **2004 · Theory on the Funnel Structure of Tornado**
 
+Also indexed as *龙卷风的漏斗结构理论*
+
 Shi-Kuo LIU; Zun-Tao FU; Shi-Da LIU; Huan-Bin XU; Guo-Jun Xin; Fu-Ming LIANG · *Chinese Journal of Geophysics · vol. 47 · no. 6 · pp. 1079–1084* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/cjg2.590)
+[DOI](https://doi.org/10.1002/cjg2.590) · [Evidence](https://doi.org/10.3321/j.issn%3A0001-5733.2004.06.004) · [Evidence](https://doi.org/10.3321/j.issn:0001-5733.2004.06.004) · [Evidence](https://html.rhhz.net/dqwlxb/2018-9-3617.htm)
 
-Metadata and topic checked. Results and code execution remain unverified.
+English publication. The Chinese article is in vol. 47(6), pp. 959–963, with a separate DOI. Both versions are linked in the sources.
 
 ---
 
@@ -16814,6 +17405,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 [Primary source](https://cir.nii.ac.jp/crid/1520853833935266048) · [Evidence](https://openalex.org/W602014646)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-eb8936cf1be7"></a>
+**2003 · 龙卷风生成机制的探讨**
+
+纪文君; 刘正奇; 郭湘平 et al. (author metadata incomplete) · *海洋预报 · vol. 20 · no. 1 · pp. 14–19* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.11737/j.issn.1003-0239.2003.01.003) · [Evidence](https://html.rhhz.net/yyqxxb/html/20140409.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -17299,6 +17901,17 @@ Richard M. Schlenker; Karl R. Schlenker · *Science Activities: Classroom Projec
 [DOI](https://doi.org/10.1080/00368120109603617)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-d832eefef37d"></a>
+**2001 · 登陆热带气旋引发的龙卷过程之个例分析**
+
+徐继业; 姚祖庆 · *气象 · vol. 27 · no. 7 · pp. 27–29 · CNKI QXXX200107006* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1000-0526.2001.07.007) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200107006.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2019055.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -17907,6 +18520,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-c39d7b5d00a7"></a>
+**2000 · 上海一次龙卷风过程分析**
+
+陈永林 · *气象 · vol. 26 · no. 9 · pp. 19–23 · CNKI QXXX200009004* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-QXXX200009004.htm) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://www.casb.org.cn/CN/abstract/abstract5925.shtml)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-0201abba76d4"></a>
 **1999 · 1988年9月22日千歳竜巻のライフサイクル : 1997年度山本・正野論文賞受賞記念講演**
 
@@ -18213,6 +18837,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-6dca4eaf2d92"></a>
+**1998 · 一次飑线过程中龙卷及飑锋生成的中尺度分析**
+
+刘勇; 刘子臣; 马廷标; 乔旭霞 · *大气科学 · vol. 22 · no. 3 · pp. 326–335* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3878/j.issn.1006-9895.1998.03.08) · [Evidence](https://www.oalib.com/research/4880137) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2021.065)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-5036f29f1802"></a>
 **1998 · 东洞庭湖湖洲“98,5”龙卷风分析**
 
@@ -18495,6 +19130,17 @@ Index entry only. A working publication page was not confirmed.
 
 ---
 
+<a id="ref-1641037cb08c"></a>
+**1997 · 龙卷型强风暴——1995年4月19日洪奇沥龙卷风剖析**
+
+蒋汝庚 · *应用气象学报 · vol. 8 · no. 4 · pp. 492–497* · `journal` · `direct` · `bibliographic`
+
+[Citing article](https://html.rhhz.net/BYZH/html/2324.htm#:~:text=%E9%BE%99%E5%8D%B7%E5%9E%8B%E5%BC%BA%E9%A3%8E%E6%9A%B4%3A1995%E5%B9%B44%E6%9C%8819%E6%97%A5%E6%B4%AA%E5%A5%87%E6%B2%A5%E9%BE%99%E5%8D%B7%E9%A3%8E%E5%89%96%E6%9E%90) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm)
+
+Secondary citation. Verify the title and byline against the original publication before citing.
+
+---
+
 <a id="ref-e405582f9937"></a>
 **1996 · 7月5日午後、千葉市周辺で発生した竜巻(速報そのI) : 被害から見た竜巻の特徴と、大気環境の特徴**
 
@@ -18616,17 +19262,6 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
-<a id="ref-c20f568bbf73"></a>
-**1996 · ON ENVIRONMENTAL CONDITIONS OF THE GENESIS OF TORNADO IN THE ZHUJIANG RIVER DELTA IN SPRING**
-
-王沛霖 et al. (author metadata incomplete) · *热带气象学报：英文版 · no. 1 · pp. 98–103* · `journal` · `direct` · `bibliographic`
-
-[Bibliographic index](https://openalex.org/W1001334662)
-
-Index entry only. A working publication page was not confirmed.
-
----
-
 <a id="ref-9359b7f8f64e"></a>
 **1996 · The 6 July and 9 July 1995 severe weather events in the northwestern United States: recent examples of SSWEs**
 
@@ -18646,6 +19281,30 @@ Thomas W. Schmidlin; Yuichi Ono et al. (author metadata incomplete) · *Digital 
 [Primary source](https://digitalcommons.usf.edu/fmhi_pub/76) · [Evidence](https://openalex.org/W1518586797)
 
 Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-c20f568bbf73"></a>
+**1996 · 珠江三角洲春季龙卷发生的环境条件**
+
+Also indexed as *ON ENVIRONMENTAL CONDITIONS OF THE GENESIS OF TORNADO IN THE ZHUJIANG RIVER DELTA IN SPRING*
+
+王沛霖 · *热带气象学报 · vol. 12 · no. 1 · pp. 60–64* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/19960108) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=19960108) · [Evidence](https://openalex.org/W1001334662) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2017.04.010)
+
+The PDF and publication details refer to the Chinese article. The corresponding English issue is indexed separately at pp. 98–103.
+
+---
+
+<a id="ref-045d31d93575"></a>
+**1995 · 9403号强热带风暴外围龙卷风分析**
+
+林仲青; 李献洲 · *广东气象 · no. 3 · pp. 11–13 · CNKI GDCX199503003* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-GDCX199503003.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20180107.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -19602,6 +20261,17 @@ Index entry only. A working publication page was not confirmed.
 
 ---
 
+<a id="ref-0e5bdb87a8d8"></a>
+**1990 · 台风前部龙卷风的一般特征及其萌发条件的初步分析**
+
+沈树勤 · *气象 · vol. 16 · no. 1 · pp. 11–16 · CNKI QXXX199001002* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.1990.01.002) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX199001002.htm) · [Evidence](https://html.rhhz.net/yyqxxb/html/20180107.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm) · [Evidence](https://rdqxxb.itmm.org.cn//article/RDQXXB/2019/4/458) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2015031.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-f2191c3119be"></a>
 **1989 · A Case Study of Nonmesocyclone Tornado Development in Northeast Colorado: Similarities to Waterspout Formation**
 
@@ -19738,6 +20408,39 @@ Repository or technical item. Publication format and peer review may be unspecif
 T. Theodore Fujita · *Monthly Weather Review · vol. 117 · no. 9 · pp. 1913–1940* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.1175/1520-0493%281989%29117%3C1913%3Attytoj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2178406247)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-64b6826bf989"></a>
+**1989 · 在不同粗糙表面上龙卷涡旋特性的实验室模拟实验研究**
+
+文字信贵; 王允宽 · *气象学报 · vol. 47 · no. 1 · pp. 34–42 · CNKI QXXB198901004* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.11676/qxxb1989.005) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXB198901004.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-7a6601db9c04"></a>
+**1989 · 鲁中地区一种龙卷天气学条件的分析**
+
+黎清才; 刘可先 · *气象 · vol. 15 · no. 3 · pp. 29–33 · CNKI QXXX198903007* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.1989.03.006) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-QXXX198903007.htm) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-c1689d696976"></a>
+**1989 · 龙卷族活动的分析**
+
+黄新华 · *热带气象 · vol. 5 · no. 4 · pp. 364–369 · CNKI RDQX198904010* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/19890411) · [Open PDF](https://rdqxxb.itmm.org.cn/article/exportPdf?id=19890411) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-RDQX198904010.htm) · [Evidence](https://rdqxxb.itmm.org.cn/article/1989/4) · [Evidence](https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.041)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -20026,6 +20729,28 @@ Anna Everling · *Weatherwise · vol. 40 · no. 4 · pp. 206–208* · `journal`
 [DOI](https://doi.org/10.1080/00431672.1987.9933371)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-b0dacbffc688"></a>
+**1987 · 湖南湘阴“83.4”龙卷风分析**
+
+李连方 · *灾害学 · no. 2 · pp. 54–56 · CNKI ZHXU198702009* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://www.cnki.com.cn/Article/CJFDTotal-ZHXU198702009.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-a3237d321e30"></a>
+**1987 · 珠海市86.5大暴雨和龙卷天气的初步分析**
+
+戴秀君; 黄大文 · *气象 · vol. 13 · no. 7 · pp. 53–54* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.1987.07.014) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -20790,6 +21515,17 @@ Places tornadoes and downbursts in a hierarchy of atmospheric motion scales usin
 [DOI](https://doi.org/10.1175/1520-0469%281981%29038%3C1511%3Ataditc%3E2.0.co%3B2) · [Open PDF](https://ntrs.nasa.gov/api/citations/19820008786/downloads/19820008786.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281981%29038%3C1511%3Ataditc%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-0a653a8f4e9d"></a>
+**1981 · 河北涞水的一次龙卷风**
+
+张军 · *气象 · vol. 7 · no. 11 · p. 32* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7519/j.issn.1000-0526.1981.11.019) · [Evidence](https://html.rhhz.net/qxxb_cn/html/2017013.htm)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 

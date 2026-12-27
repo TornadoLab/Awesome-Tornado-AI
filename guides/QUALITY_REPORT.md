@@ -2,6 +2,18 @@
 
 The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
 
+## Edition 0.8.0
+
+| Check | Observed result |
+|---|---|
+| Coverage | 8,633 records. 7,982 direct, 640 context and 11 transferable. 5,625 DOI fields and 139 arXiv IDs can overlap. |
+| Screening | The [Chinese-language review](../data/curation/2026-12-27-r4-screen.csv) links 226 targeted records to 157 additions and 69 version or metadata matches. The additions cover 152 periodical contributions, four theses and one book. The original 1,742 deferred decisions remain in their [separate ledger](../data/curation/2026-12-26-r2-screen.csv). |
+| Reading | 417 annotated and 8,216 bibliographic records. This release adds 36 bilingual reading notes, including one for a previously indexed paper. No claim of reproduction. |
+| Access | Among the 157 additions, 88 have a publication or document link, 62 link to a bibliographic index and seven link to a published reference list. Two additions have partial bylines. The entire catalog has 224 records without a byline, 161 index links and seven secondary citations. |
+| PDF | [64 document checks](../data/curation/2026-12-27-r4-pdf-checks.csv) cover 36 new records and 28 older works. Each entry has a source, page count and SHA-256 digest. There are now 2,157 open PDF links. |
+| Code | The [search manifest](../data/curation/2026-12-27-r4-search.json) records 26 GitHub searches and 204 distinct returned projects. Two enter the resource directory with public file listings and commit identifiers. The [code index](../papers/CODE_INDEX.md) remains at 115 works, of which 100 link to 93 distinct GitHub repositories. |
+| Resources | 130 resources, 74 linked to papers. The collection also distinguishes 104 materials links from 39 links to related software. |
+
 ## Edition 0.7.0
 
 | Check | Observed result |

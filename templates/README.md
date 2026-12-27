@@ -12,7 +12,7 @@
 
 **Browse the scholarship:** [Full catalog](papers/ALL_PAPERS.md) · [Paper + GitHub/code index](papers/CODE_INDEX.md) · [BibTeX](papers/references.bib) · [CSV](papers/catalog.csv).
 
-**Explore the interactive atlas:** [open the website]({{WEBSITE_URL}}), open `docs/index.html` locally, or serve it with the command below. It includes search in English and Chinese, year/task-family/scope/publication/annotation filters, direct paper and code links, random paper discovery, three reading routes, a local reading list and filtered BibTeX export. It has no frontend dependencies, analytics, external fonts or live data calls.
+**Explore the interactive atlas:** [open the website]({{WEBSITE_URL}}), open `docs/index.html` locally, or serve it with the command below. It includes search in English and Chinese, year/task-family/scope/publication/annotation filters, direct paper and code links, random paper discovery, {{ROUTE_COUNT}} reading routes, a local reading list and filtered BibTeX export. It has no frontend dependencies, analytics, external fonts or live data calls.
 
 ```bash
 python -m http.server 8000 --directory docs
@@ -23,13 +23,15 @@ The site is published on **GitHub Pages**, with HTTPS enforced, from the `main` 
 
 The vortex rotates, sways and carries drifting particles. The site has a pause/play control and pauses artwork when offscreen. Reduced-motion visitors start with paused artwork and can choose **Play tornado**. The SVG banner also contains animation; hosts that suppress SVG motion show its static fallback.
 
-**Edition {{EDITION}}** · [Screened {{REVIEW_COUNT}} NOAA archive records](data/curation/{{CURATION_PREFIX}}-screen.csv), [added {{ADDED_COUNT}} publications]({{WEBSITE_URL}}#collection?edition={{EDITION}}), matched {{VERSION_COUNT}} alternate versions, linked {{COMPANION_COUNT}} companion and excluded {{EXCLUDED_COUNT}}. [New entries](papers/NEW_PAPERS.csv) · [1,742 deferred decisions](data/curation/2026-12-26-r2-screen.csv) · [4,325 withheld and non-DOI checks](data/curation/2026-12-27-screen.csv) · [5,064 second reviews](data/curation/2026-12-27-r2-screen.csv) · [Search log](guides/COLLECTION_LOG.md)
+[China’s 2018–2025 annual tornado studies]({{WEBSITE_URL}}#collection?route=china-annual) follow the event year. Compare storm counts and rating coverage before comparing intensity distributions.
+
+**Edition {{EDITION}}** · [Reviewed {{REVIEW_COUNT}} Chinese literature records and matches](data/curation/{{CURATION_PREFIX}}-screen.csv), [added {{ADDED_COUNT}} publications]({{WEBSITE_URL}}#collection?edition={{EDITION}}), and linked {{VERSION_COUNT}} references or alternate versions to catalog entries. [New entries](papers/NEW_PAPERS.csv) · [950 NOAA records](data/curation/2026-12-27-r3-screen.csv) · [1,742 deferred decisions](data/curation/2026-12-26-r2-screen.csv) · [4,325 withheld and non-DOI checks](data/curation/2026-12-27-screen.csv) · [5,064 second reviews](data/curation/2026-12-27-r2-screen.csv) · [Search log](guides/COLLECTION_LOG.md)
 
 [Search {{RESOURCE_COUNT}} datasets, software releases and supporting files]({{WEBSITE_URL}}#resources) · [Browse by use](papers/RESOURCES.md) · [Resource CSV](papers/RESOURCES.csv). These releases have a separate index and do not increase the publication count.
 
-**What you can open** · [{{PDF_COUNT}} open PDFs]({{WEBSITE_URL}}#collection?pdf=1) include preprints. Among [{{CODE_COUNT}} records with author-linked code]({{WEBSITE_URL}}#collection?code=1), [{{GITHUB_COUNT}} link to GitHub]({{WEBSITE_URL}}#collection?github=1) across {{GITHUB_REPOS}} distinct repositories. [{{NEW_CODE_COUNT}} new or revised code links](papers/NEW_CODE_LINKS.csv) · [{{MATERIALS_COUNT}} supporting materials and {{RELATED_COUNT}} related software links](papers/CODE_INDEX.md)
+**What you can open** · [{{PDF_COUNT}} open PDFs]({{WEBSITE_URL}}#collection?pdf=1) include preprints. Among [{{CODE_COUNT}} records with author-linked code]({{WEBSITE_URL}}#collection?code=1), [{{GITHUB_COUNT}} link to GitHub]({{WEBSITE_URL}}#collection?github=1) across {{GITHUB_REPOS}} distinct repositories. [Search software and data]({{WEBSITE_URL}}#resources) · [{{MATERIALS_COUNT}} supporting materials and {{RELATED_COUNT}} related software links](papers/CODE_INDEX.md)
 
-The collection includes [{{ABSTRACT_COUNT}} meeting abstracts or presentations]({{WEBSITE_URL}}#collection?status=abstract). You can [exclude them]({{WEBSITE_URL}}#collection?status=nonabstract). For {{INDEX_COUNT}} entries the main link opens an OpenAlex index record because a working publication page could not be confirmed.
+The collection includes [{{ABSTRACT_COUNT}} meeting abstracts or presentations]({{WEBSITE_URL}}#collection?status=abstract). You can [exclude them]({{WEBSITE_URL}}#collection?status=nonabstract). [{{INDEX_COUNT}} entries point to a bibliographic index]({{WEBSITE_URL}}#collection?curation=index). For [{{REFERENCE_COUNT}} entries]({{WEBSITE_URL}}#collection?curation=reference) only a citation has been located. The **Citing article** button opens its source. [Exclude both groups]({{WEBSITE_URL}}#collection?curation=source).
 
 **Reading path** · Trace the shift from [real-time Doppler display warnings](papers/radar.md#ref-63d40075c7bd) to [neuro-fuzzy detection](papers/ml.md#ref-8bde6cc15414) and [random forests for WSR-88D](papers/ml.md#ref-c49f7dc93f22). Compare [path-based intensity classification](papers/ml.md#ref-29471c0875ed) with [satellite damage mapping](papers/impacts.md#ref-53311bd78af2) and [street-view recovery tracking](papers/dl.md#ref-32227e0d95b2).
 

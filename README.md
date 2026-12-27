@@ -4,15 +4,15 @@
 <p align="center"><strong>A living research atlas for understanding, detecting, rating and anticipating tornadoes.</strong><br>Physics → Radar → Statistics → Deep Learning → Multimodal Reasoning</p>
 <p align="center"><a href="https://tornadolab.github.io/Awesome-Tornado-AI/">Live website</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="papers/README.md">Paper atlas</a> · <a href="guides/READING_ROUTES.md">Reading routes</a> · <a href="RESOURCES.md">Data & tools</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 
-> **8476 source-linked records · 15 directions · 1786–2026 · checked 2026-12-27**
+> **8633 source-linked records · 15 directions · 1786–2026 · checked 2026-12-27**
 >
-> **381 annotated entries · 8095 bibliography-only entries · 115 entries with code links.** 7847 tornado-specific records, 618 severe-storm/operational-context records and 11 transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
+> **417 annotated entries · 8216 bibliography-only entries · 115 entries with code links.** 7982 tornado-specific records, 640 severe-storm/operational-context records and 11 transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
 
 ## Enter the observatory
 
 **Browse the scholarship:** [Full catalog](papers/ALL_PAPERS.md) · [Paper + GitHub/code index](papers/CODE_INDEX.md) · [BibTeX](papers/references.bib) · [CSV](papers/catalog.csv).
 
-**Explore the interactive atlas:** [open the website](https://tornadolab.github.io/Awesome-Tornado-AI/), open `docs/index.html` locally, or serve it with the command below. It includes search in English and Chinese, year/task-family/scope/publication/annotation filters, direct paper and code links, random paper discovery, three reading routes, a local reading list and filtered BibTeX export. It has no frontend dependencies, analytics, external fonts or live data calls.
+**Explore the interactive atlas:** [open the website](https://tornadolab.github.io/Awesome-Tornado-AI/), open `docs/index.html` locally, or serve it with the command below. It includes search in English and Chinese, year/task-family/scope/publication/annotation filters, direct paper and code links, random paper discovery, 4 reading routes, a local reading list and filtered BibTeX export. It has no frontend dependencies, analytics, external fonts or live data calls.
 
 ```bash
 python -m http.server 8000 --directory docs
@@ -23,13 +23,15 @@ The site is published on **GitHub Pages**, with HTTPS enforced, from the `main` 
 
 The vortex rotates, sways and carries drifting particles. The site has a pause/play control and pauses artwork when offscreen. Reduced-motion visitors start with paused artwork and can choose **Play tornado**. The SVG banner also contains animation; hosts that suppress SVG motion show its static fallback.
 
-**Edition 0.7.0** · [Screened 950 NOAA archive records](data/curation/2026-12-27-r3-screen.csv), [added 455 publications](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.7.0), matched 370 alternate versions, linked 1 companion and excluded 124. [New entries](papers/NEW_PAPERS.csv) · [1,742 deferred decisions](data/curation/2026-12-26-r2-screen.csv) · [4,325 withheld and non-DOI checks](data/curation/2026-12-27-screen.csv) · [5,064 second reviews](data/curation/2026-12-27-r2-screen.csv) · [Search log](guides/COLLECTION_LOG.md)
+[China’s 2018–2025 annual tornado studies](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=china-annual) follow the event year. Compare storm counts and rating coverage before comparing intensity distributions.
 
-[Search 128 datasets, software releases and supporting files](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [Browse by use](papers/RESOURCES.md) · [Resource CSV](papers/RESOURCES.csv). These releases have a separate index and do not increase the publication count.
+**Edition 0.8.0** · [Reviewed 226 Chinese literature records and matches](data/curation/2026-12-27-r4-screen.csv), [added 157 publications](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.8.0), and linked 69 references or alternate versions to catalog entries. [New entries](papers/NEW_PAPERS.csv) · [950 NOAA records](data/curation/2026-12-27-r3-screen.csv) · [1,742 deferred decisions](data/curation/2026-12-26-r2-screen.csv) · [4,325 withheld and non-DOI checks](data/curation/2026-12-27-screen.csv) · [5,064 second reviews](data/curation/2026-12-27-r2-screen.csv) · [Search log](guides/COLLECTION_LOG.md)
 
-**What you can open** · [2093 open PDFs](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1) include preprints. Among [115 records with author-linked code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1), [100 link to GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1) across 93 distinct repositories. [15 new or revised code links](papers/NEW_CODE_LINKS.csv) · [104 supporting materials and 39 related software links](papers/CODE_INDEX.md)
+[Search 130 datasets, software releases and supporting files](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [Browse by use](papers/RESOURCES.md) · [Resource CSV](papers/RESOURCES.csv). These releases have a separate index and do not increase the publication count.
 
-The collection includes [1110 meeting abstracts or presentations](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract). You can [exclude them](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract). For 95 entries the main link opens an OpenAlex index record because a working publication page could not be confirmed.
+**What you can open** · [2157 open PDFs](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1) include preprints. Among [115 records with author-linked code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1), [100 link to GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1) across 93 distinct repositories. [Search software and data](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [104 supporting materials and 39 related software links](papers/CODE_INDEX.md)
+
+The collection includes [1110 meeting abstracts or presentations](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract). You can [exclude them](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract). [161 entries point to a bibliographic index](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=index). For [7 entries](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=reference) only a citation has been located. The **Citing article** button opens its source. [Exclude both groups](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=source).
 
 **Reading path** · Trace the shift from [real-time Doppler display warnings](papers/radar.md#ref-63d40075c7bd) to [neuro-fuzzy detection](papers/ml.md#ref-8bde6cc15414) and [random forests for WSR-88D](papers/ml.md#ref-c49f7dc93f22). Compare [path-based intensity classification](papers/ml.md#ref-29471c0875ed) with [satellite damage mapping](papers/impacts.md#ref-53311bd78af2) and [street-view recovery tracking](papers/dl.md#ref-32227e0d95b2).
 
@@ -41,18 +43,18 @@ Try [early observations](papers/foundations.md#perkins1786), [NOAA’s revised d
 
 | # | Research direction | Records |
 |---|---|---:|
-| 01 | [Foundations & dynamics](papers/foundations.md) | 2637 |
-| 02 | [Climatology & environments](papers/climatology.md) | 1124 |
-| 03 | [Radar signatures & tracking](papers/radar.md) | 732 |
-| 04 | [Intensity & damage-based rating](papers/rating.md) | 166 |
-| 05 | [Statistical & classical ML](papers/ml.md) | 94 |
+| 01 | [Foundations & dynamics](papers/foundations.md) | 2698 |
+| 02 | [Climatology & environments](papers/climatology.md) | 1143 |
+| 03 | [Radar signatures & tracking](papers/radar.md) | 778 |
+| 04 | [Intensity & damage-based rating](papers/rating.md) | 175 |
+| 05 | [Statistical & classical ML](papers/ml.md) | 95 |
 | 06 | [Deep tornado detection & prediction](papers/dl.md) | 32 |
-| 07 | [Probabilistic guidance & operations](papers/forecast.md) | 575 |
+| 07 | [Probabilistic guidance & operations](papers/forecast.md) | 589 |
 | 08 | [Datasets & benchmarks](papers/data.md) | 67 |
 | 09 | [Multimodal reasoning & agents](papers/agents.md) | 8 |
-| 10 | [Damage recognition & impacts](papers/impacts.md) | 455 |
-| 11 | [Novel sensing & observation](papers/sensing.md) | 427 |
-| 12 | [Evaluation, uncertainty & reviews](papers/evaluation.md) | 278 |
+| 10 | [Damage recognition & impacts](papers/impacts.md) | 457 |
+| 11 | [Novel sensing & observation](papers/sensing.md) | 430 |
+| 12 | [Evaluation, uncertainty & reviews](papers/evaluation.md) | 280 |
 | 13 | [Transferable weather AI](papers/transfer.md) | 6 |
 | 14 | [Wind engineering & structural resilience](papers/engineering.md) | 944 |
 | 15 | [Warnings, health & social response](papers/social.md) | 931 |
