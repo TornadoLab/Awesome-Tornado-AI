@@ -1,6 +1,6 @@
 # Curation and search protocol
 
-**Edition 0.8.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.9.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
 
 ## Sources and retrieval
 
@@ -29,7 +29,7 @@ For edition 0.4.0, select only `decision=deferred` from the original ledger. Kee
 | `companion` | Material such as a correction, companion document or research highlight. Point to the underlying work and retain both sources. |
 | `excluded` | Record the reason in the ledger. Examples include nonmeteorological homonyms, reviews of books and standalone datasets. Related resources can still be useful in [RESOURCES](../RESOURCES.md). |
 
-Screen with titles, publication details, original scripts and available source metadata. Use abstracts, issue tables, author pages and full-text excerpts for ambiguity or to support specific annotations. For generic historical titles such as *Tornadoes*, retain distinct accounts only when a source, date, byline, volume or page separates them. Set `title_disambiguation` on each matching record. Preserve a missing byline as an empty list with `authors_complete: false` only when the source is identifiable via DOI, PubMed, PMC or a documented CNKI ID with an index record. Omit the author field from BibTeX in that case. Do not infer the author from a neighboring article.
+Screen with titles, publication details, original scripts and available source metadata. Use abstracts, issue tables, author pages and full-text excerpts for ambiguity or to support specific annotations. For generic historical titles such as *Tornadoes*, retain distinct accounts only when a source, date, byline, volume or page separates them. Set `title_disambiguation` on each matching record. Preserve a missing byline as an empty list with `authors_complete: false` only when the source is identifiable via DOI, PubMed, PMC, a documented CNKI ID with an index record, or a page-specific NOAA scan of a Monthly Weather Review note with matching year, volume, issue and printed page. Omit the author field from BibTeX in that case. Do not infer the author from a neighboring article.
 
 For a broken DOI, keep its index key in the ledger and caveat, link a working journal or institutional record and leave an unregistered DOI out of the citation field. If the DOI is registered but the destination file has disappeared, use a metadata page with an explicit access caveat. The [manifest](../data/curation/2026-12-26-r2-search.json) records the exceptions.
 
@@ -60,6 +60,14 @@ Edition 0.8.0 combines 61 source articles, 13 issues of [Advances in Meteorologi
 The offline validator checks title aliases and CNKI identifiers across records. It flags shared journal pages for review. Compare original and translated titles with bylines in Chinese and romanized form. Check shared publication year, volume, issue and page numbers even when one index gives only the last page. Confirm the identity of the study before merging. Similar names and descriptions of the same storm can also identify different studies. Preserve title variants and earlier catalog identifiers. Use the DOI, year and pagination for a single edition in the exported citation. Keep identifiers of translated editions in the evidence links.
 
 Use `index_only` when the best available entry is an index record. When an original title is known only from a published reference list, set `reference_only`. Link to the citation in the referring article and mark it as secondary in the site, CSV and BibTeX. Section anchors and text fragments depend on the browser and source page. If the jump fails, search the page for the title or author. A secondary reference cannot have a method annotation or a claimed primary identifier, document or software release.
+
+### Monthly Weather Review and the original queue
+
+Edition 0.9.0 compares DOI identifiers and searches titles in the journal records returned by Crossref for 1873–2026. The [report](../data/curation/2026-12-27-r5-search.json) records interval counts and the search expression. Additional checks use selected pages from the NOAA author and subject index and the original scans. The candidate ledger is the union of previously unmatched title hits, selected page overlaps and individually headed notes. It does not describe a full-text review of all journal content.
+
+Retain the printed section title and registration when a section includes several accounts. Name the relevant account and page in the reading note. If an adjacent article has a DOI but the note is separate, use the heading and a permanent scan location including `#page=` instead. Never infer a tornado touchdown from a funnel description. Print page ranges exclude unrelated tables when the scan clearly shows the end of the contribution. A partial file is a materials link with a continuation source when available.
+
+The [1,742-row export](../papers/REVIEW_1742.csv) joins the immutable 0.4.0 ledger to the current catalog by identifier. Original columns preserve the candidate. Columns beginning with `matched_` describe the linked publication. Do not count them again on companion rows. Exclusions have no matched publication. The [GitHub checks](../data/curation/2026-12-27-r5-github.csv) cover the other rows. Searches use the full DOI, or the source title if a DOI is unavailable, with up to 30 file results per query. A repository name in the results is a lead. Verify attribution against the paper, publication list, repository contents or release notes before attaching code. A no-hit result leaves availability unresolved.
 
 ## Identity, time and relevance
 

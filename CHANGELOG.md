@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0 — 2026-12-27
+
+- Added [193 Monthly Weather Review records](papers/NEW_PAPERS.csv) from 245 candidates. Checked 400 earlier [NOAA scans](data/curation/2026-12-27-r5-archive.csv) and recovered 25 bylines. The catalog now contains 8,826 entries, including 2,625 with open PDFs.
+- Published [all 1,742 original decisions with current links](papers/REVIEW_1742.csv) and [GitHub file checks](data/curation/2026-12-27-r5-github.csv) for 1,118 linked records. Added three author code links and 84 related software links.
+- Added reading routes for [historical evidence](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=archive) and [papers with GitHub code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=code). The site supports a separate [related software filter](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?related=1) and searches the publication year.
+
 ## 0.8.0 — 2026-12-27
 
 - Reviewed [226 Chinese-language candidates](data/curation/2026-12-27-r4-screen.csv). Added 157 publications and linked 69 references to matching studies. Updated 94 earlier entries. The catalog contains 8,633 works.

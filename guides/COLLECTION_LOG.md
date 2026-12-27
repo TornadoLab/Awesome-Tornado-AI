@@ -1,5 +1,34 @@
 # Collection log / 检索与搜集记录
 
+## 2026-12-27 · 0.9.0 · 8,826 records
+
+[新增 193 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.9.0) · [245 条筛选决定](../data/curation/2026-12-27-r5-screen.csv) · [400 份旧刊档案](../data/curation/2026-12-27-r5-archive.csv) · [PDF 核验](../data/curation/2026-12-27-r5-pdf-checks.csv) · [检索与代码证据](../data/curation/2026-12-27-r5-search.json)
+
+### 从目击记录到雷达观测
+
+本轮按 DOI 比对 [Crossref 的 Monthly Weather Review 题录](https://api.crossref.org/journals/1520-0493/works)，检索 1873—2026 年返回的 41,788 条题名，原目录中有 807 个该刊 DOI。再按 [NOAA 作者与主题索引](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/MWRAuthorSubjectIndex1873_1935.pdf#page=351) 追查选定卷页。只查题名容易漏掉短讯。这些记录往往藏在 “Winds” 或 “Notes, Abstracts, and Reviews” 等栏目里。
+
+| 线索 | 候选 | 新增 | 同作版本 | 排除 |
+|---|---:|---:|---:|---:|
+| 题名命中且 DOI 未列为主标识 | 163 | 140 | 5 | 18 |
+| 索引、卷期及相邻页追查 | 78 | 49 | 0 | 29 |
+| 印刷标题独立、未找到单独 DOI 的短讯 | 4 | 4 | 0 | 0 |
+| 合计 | 245 | 193 | 5 | 47 |
+
+108 条直接涉及龙卷，85 条涉及母风暴、观测、数值试验或术语背景。[阅读路线](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=archive) 从 [1878 年广州龙卷短讯](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/006/mwr-006-06-0005.pdf#page=2) 出发。1922 年得克萨斯州的 [11 条报告](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/050/mwr-050-04-0184b.pdf) 可能包含跨县重复上报。戈申县同一场风暴也有两篇分别分析[观测演变](https://doi.org/10.1175/MWR-D-11-00336.1)和[低层环流来源](https://doi.org/10.1175/MWR-D-11-00337.1)的论文。请分别统计文献、风暴、龙卷和报告。
+
+另有 469 条旧记录得到更新。400 份历史档案中，399 份链接到完整记录，25 份据印刷版补充署名。卡斯伯特龙卷报告分在[第 110 页](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0110b.pdf)和[第 111 页](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0111a.pdf)，只计为资料。另补 4 份 UMBC 相关的论文公开副本。加上新增记录中的 65 份，全库增加 468 个 PDF 入口。
+
+### 原 1,742 条候选的链接复核
+
+[逐条决定及最新链接](../papers/REVIEW_1742.csv) 保留原始顺序、候选题名和排除或收录理由。以 `matched_` 开头的列指向目录里对应的正式记录。配套材料与论文可能有不同的作者或 DOI。
+
+当时新增的 1,021 条文献里，967 条直接研究龙卷，54 条提供背景。全部有来源链接，1,018 条有 DOI，350 条有公开 PDF，850 条能列出作者或机构。三个未能确认 DOI 的条目保留期刊或高校页面。两条有已确认的代码，分别为 [UMBC 第八组](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8) 和 [TwisterForge](https://gitlab.inria.fr/geomerix/public/twisterforge)。另有三条关联教学或第三方软件。代码数量取决于可核查的归属证据。
+
+[GitHub 逐条检索](../data/curation/2026-12-27-r5-github.csv) 覆盖 1,021 条新增、63 条版本和 34 条配套材料，共 1,118 条。用 1,115 个 DOI 和 3 个题名分别检索，68 次查询命中 198 项文件结果。很多结果是引文清单。另查了 59 个题名片段以及作者网页、课程和公开 PDF。[UMBC 项目页](https://cybertraining.umbc.edu/2020-program/) 将报告和后续论文与同一团队目录关联。团队代码含 13 个 Python 文件，未确定所有原始数据和图表脚本都在仓库内。
+
+新增的三条作者代码链接包括这两篇 UMBC 文献和 [Kingfisher 冰雹轨迹模型](https://github.com/adams-selin/cm1_4dhailcast)。[相关软件](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?related=1) 单独筛选。其中包括依据 [NCAR 使用清单](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md) 关联 CM1 模型的 77 条文献。作者代码、基础模型、数据材料、第三方实现和实验复现是不同层次的证据。
+
 ## 2026-12-27 · 0.8.0 · 8,633 records
 
 [查看 157 条新增中文文献](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.8.0) · [只看本轮新增且有公开 PDF 的文献](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.8.0&pdf=1) · [筛查清单](../data/curation/2026-12-27-r4-screen.csv) · [来源及核验记录](../data/curation/2026-12-27-r4-search.json)

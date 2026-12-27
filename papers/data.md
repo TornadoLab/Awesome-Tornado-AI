@@ -383,13 +383,22 @@ Metadata and topic checked. Results and code execution remain unverified.
 ---
 
 <a id="ref-37449ae127d8"></a>
-**2021 · Performance Benchmarking of Parallel Hyperparameter Tuning for Deep Learning Based Tornado Predictions**
+### 2021 · Performance Benchmarking of Parallel Hyperparameter Tuning for Deep Learning Based Tornado Predictions
 
-Jonathan N. Basalyga; Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Big Data Research* · `journal` · `direct` · `bibliographic`
+Jonathan N. Basalyga; Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Big Data Research* · **journal** · `direct` · `annotated`
 
-[DOI](https://doi.org/10.1016/j.bdr.2021.100212) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.bdr.2021.100212)
+The study compares parallel strategies for training and tuning storm prediction networks. It distinguishes time per training run from the time needed to evaluate many configurations.
 
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+研究比较风暴预测网络的并行训练和超参数搜索策略，分别考察一次训练耗时与测试多组配置所需的总时间。
+
+- **Method / input:** Parallel hyperparameter search / Storm patches from the AMS machine learning course.
+- **Target & horizon:** Throughput and accuracy of convolutional network configurations.
+- **Reading caution:** The authors’ PGML link in reference 8 returned HTTP 404. The linked software is a course notebook for the input data.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1016/j.bdr.2021.100212) · [Open PDF](https://hpcf-files.umbc.edu/research/papers/Barajas_BDR2021.pdf) · [Related software](https://github.com/djgagne/ams-ml-python-course/blob/6f3cf91739d1f60e9d204270a7348c9210ffc59e/module_2/ML_Short_Course_Module_2_Basic.ipynb) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.bdr.2021.100212)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -799,7 +808,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 4 · pp. 212–213* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C212b%3Appcsot%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4229688669)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C212b%3Appcsot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0212b.pdf) · [Evidence](https://openalex.org/W4229688669)
 
 No reliable author byline in the available metadata.
 
@@ -810,7 +819,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 26 · no. 5 · p. c9* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%29265%5Bc9%3Acitota%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4254419049)
+[DOI](https://doi.org/10.1175/1520-0493%281898%29265%5Bc9%3Acitota%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-05-c9.pdf) · [Evidence](https://openalex.org/W4254419049)
 
 No reliable author byline in the available metadata.
 
@@ -821,7 +830,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 26 · no. 5 · p. c10* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%29265%5Bc10%3Acxtota%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4249545060)
+[DOI](https://doi.org/10.1175/1520-0493%281898%29265%5Bc10%3Acxtota%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-05-c10.pdf) · [Evidence](https://openalex.org/W4249545060)
 
 No reliable author byline in the available metadata.
 
@@ -832,7 +841,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 23 · no. 5 · p. c8* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281895%29235%5Bc8%3Acvttom%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4244323621)
+[DOI](https://doi.org/10.1175/1520-0493%281895%29235%5Bc8%3Acvttom%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/023/mwr-023-05-c8.pdf) · [Evidence](https://openalex.org/W4244323621)
 
 No reliable author byline in the available metadata.
 
@@ -843,6 +852,6 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 20 · no. 3 · p. c7* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281892%29203%5Bc7%3Acviiaw%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4242889380)
+[DOI](https://doi.org/10.1175/1520-0493%281892%29203%5Bc7%3Acviiaw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/020/mwr-020-03-c7.pdf) · [Evidence](https://openalex.org/W4242889380)
 
 No reliable author byline in the available metadata.

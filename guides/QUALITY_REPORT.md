@@ -2,6 +2,18 @@
 
 The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
 
+## Edition 0.9.0
+
+| Check | Observed result |
+|---|---|
+| Coverage | 8,826 entries. 8,090 direct, 725 context, 11 transfer. The 5,581 journal contributions include notes and charts. The catalog also includes 1,110 meeting abstracts or presentations. |
+| Review | [245 candidates](../data/curation/2026-12-27-r5-screen.csv) yielded 193 new entries, five alternate versions and 47 exclusions. The DOI Handle service returned targets for all 241 candidate DOIs. Four separately headed notes have scan links and no independent DOI. |
+| Reading | 498 annotated, 8,328 bibliographic. This round adds 77 new notes and annotates four earlier entries. The archive review also recovered 25 printed credits. Across the collection 226 bylines remain unidentified. |
+| Access | 5,814 DOI fields, 139 arXiv IDs, 2,625 public PDF links and 105 materials links. [469 document checks](../data/curation/2026-12-27-r5-pdf-checks.csv) cover 468 additional public PDFs and one two-part article whose first scan is filed under materials. [The archive ledger](../data/curation/2026-12-27-r5-archive.csv) includes the continuation URL and checksum. |
+| Software | 118 author or institutional code links. 103 link to 95 distinct public GitHub repositories. The [access check](../data/curation/2026-12-27-r5-search.json) records 8 nonempty subdirectories and one archived repository. The 123 related software links are counted separately. |
+| Original queue | [1,742 decisions with current links](../papers/REVIEW_1742.csv). The [file search ledger](../data/curation/2026-12-27-r5-github.csv) covers all 1,118 linked decisions. Files returned by a keyword search can be citations alone. |
+| Navigation | Two new routes cover historical evidence and twelve papers with GitHub implementations. The related software filter persists across refreshes. Published links may change. A working link does not establish reproducibility. |
+
 ## Edition 0.8.0
 
 | Check | Observed result |

@@ -382,13 +382,22 @@ Crossref metadata. Study design, results and code execution remain unverified.
 ---
 
 <a id="ref-553de903cc66"></a>
-**2021 · Tornado Storm Data Synthesization Using Deep Convolutional Generative Adversarial Network**
+### 2021 · Tornado Storm Data Synthesization Using Deep Convolutional Generative Adversarial Network
 
-Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Transactions on Computational Science and Computational Intelligence* · `chapter` · `direct` · `bibliographic`
+Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Transactions on Computational Science and Computational Intelligence* · **chapter** · `direct` · `annotated`
 
-[DOI](https://doi.org/10.1007/978-3-030-71704-9_25) · [Research materials](https://userpages.umbc.edu/~gobbert/papers/Barajas_ICDATA2020_Appendices.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-71704-9_25) · [Evidence](https://doi.org/10.13016/m2gglo-btj5)
+The authors compare synthetic storm samples with observed fields. This study concerns data generation. Operational tornado forecast skill would need separate evaluation.
 
-The linked UMBC technical report HPCF–2020–19 contains related work and implementation details. The chapter is the publication of record. No paper-specific code was confirmed.
+作者用深度卷积生成对抗网络合成风暴样本，与原始资料作比较。这项研究考察数据生成，实际龙卷预报效果还需要另行检验。
+
+- **Method / input:** Deep convolutional generative adversarial network / Storm fields from the AMS course.
+- **Target & horizon:** Synthesis of storm samples for data augmentation.
+- **Reading caution:** The manuscript is the authors’ conference copy. The linked technical report contains appendices. The course notebook supplies background on the inputs.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1007/978-3-030-71704-9_25) · [Manuscript PDF](https://hpcf-files.umbc.edu/research/papers/Barajas_ICDATA2020.pdf) · [Research materials](https://userpages.umbc.edu/~gobbert/papers/Barajas_ICDATA2020_Appendices.pdf) · [Related software](https://github.com/djgagne/ams-ml-python-course/blob/6f3cf91739d1f60e9d204270a7348c9210ffc59e/module_2/ML_Short_Course_Module_2_Basic.ipynb) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-71704-9_25) · [Evidence](https://doi.org/10.13016/m2gglo-btj5)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -423,10 +432,10 @@ The thesis varies training batch size and GPU count to study how parallel traini
 
 - **Method / input:** Parallel convolutional network training / Tornado classification data and GPU training runs.
 - **Target & horizon:** Sensitivity of classifier accuracy to training configuration.
-- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified. The linked notebook accompanies the source data.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.13016/m2eu9l-tokn) · [Open PDF](https://hpcf-files.umbc.edu/research/papers/Basalyga_SeniorThesis2020.pdf) · [Evidence](https://openalex.org/W3045714066)
+[DOI](https://doi.org/10.13016/m2eu9l-tokn) · [Open PDF](https://hpcf-files.umbc.edu/research/papers/Basalyga_SeniorThesis2020.pdf) · [Related software](https://github.com/djgagne/ams-ml-python-course/blob/6f3cf91739d1f60e9d204270a7348c9210ffc59e/module_2/ML_Short_Course_Module_2_Basic.ipynb) · [Evidence](https://openalex.org/W3045714066)
 
 Code availability: not verified in this snapshot.
 
@@ -444,13 +453,22 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 ---
 
 <a id="ref-8763d1a7a16f"></a>
-**2019 · Performance Benchmarking of Data Augmentation and Deep Learning for Tornado Prediction**
+### 2019 · Performance Benchmarking of Data Augmentation and Deep Learning for Tornado Prediction
 
-Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *2019 IEEE International Conference on Big Data (Big Data)* · `conference` · `direct` · `bibliographic`
+Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *2019 IEEE International Conference on Big Data (Big Data)* · **conference** · `direct` · `annotated`
 
-[DOI](https://doi.org/10.1109/bigdata47090.2019.9006531) · [Evidence](https://api.crossref.org/works/10.1109%2Fbigdata47090.2019.9006531)
+The authors test data augmentation and compare CPU and GPU training as the dataset grows. The timing measurements describe the tested hardware and workload.
 
-Crossref metadata. Study design, results and code execution remain unverified.
+作者测试数据增强方法，并比较训练集扩大时 CPU 与 GPU 的训练耗时。文中计时结果取决于所用硬件和计算任务。
+
+- **Method / input:** Data augmentation and hardware benchmarking / Storm patches and low-level vorticity from the AMS course.
+- **Target & horizon:** Effect of dataset size and computing hardware on training.
+- **Reading caution:** The study uses storm data supplied with the AMS course. The notebook is a cited teaching resource. Study-specific training code is separate.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1109/bigdata47090.2019.9006531) · [Manuscript PDF](https://hpcf-files.umbc.edu/research/papers/Barajas_BPOD2019.pdf) · [Related software](https://github.com/djgagne/ams-ml-python-course/blob/6f3cf91739d1f60e9d204270a7348c9210ffc59e/module_2/ML_Short_Course_Module_2_Basic.ipynb) · [Evidence](https://api.crossref.org/works/10.1109%2Fbigdata47090.2019.9006531)
+
+Code availability: not verified in this snapshot.
 
 ---
 

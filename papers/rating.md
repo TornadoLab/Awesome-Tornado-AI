@@ -384,7 +384,7 @@ Also indexed as *The impact of human-induced climate change on potential tornado
 
 Matthew J. Woods; Robert J. Trapp; Holly M. Mallinson · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2023gl104796) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63578/noaa_63578_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/63578) · [Evidence](https://doi.org/10.22541/essoar.168626398.81098928/v1) · [Evidence](https://doi.org/10.22541/essoar.167397443.39838795/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl104796)
+[DOI](https://doi.org/10.1029/2023gl104796) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63578/noaa_63578_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/63578) · [Evidence](https://doi.org/10.22541/essoar.168626398.81098928/v1) · [Evidence](https://doi.org/10.22541/essoar.167397443.39838795/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl104796) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L108)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -448,7 +448,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Geoffrey R. Marion; Robert J. Trapp · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-20-0164.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60122/noaa_60122_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60122) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-20-0164.1)
+[DOI](https://doi.org/10.1175/jas-d-20-0164.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60122/noaa_60122_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/60122) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-20-0164.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L298)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -662,7 +662,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Brice E. Coffer; Paul M. Markowski · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-18-0170.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-18-0170.1)
+[DOI](https://doi.org/10.1175/jas-d-18-0170.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-18-0170.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L565)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -836,7 +836,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 Robert J. Trapp; Geoffrey R. Marion; Stephen W. Nesbitt · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-16-0331.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0331.1)
+[DOI](https://doi.org/10.1175/jas-d-16-0331.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0331.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L638)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -880,7 +880,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Nathan A. Dahl; David S. Nolan; George H. Bryan; Richard Rotunno · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-16-0346.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0346.1)
+[DOI](https://doi.org/10.1175/mwr-d-16-0346.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0346.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L672)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2063,7 +2063,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Paul Dergarabedian; Francis Fendell · *Monthly Weather Review · vol. 99 · no. 2 · pp. 143–145* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0143%3Aamfreo%3E2.3.co%3B2) · [Evidence](https://openalex.org/W2153663545)
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0143%3Aamfreo%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/099/mwr-099-02-0143.pdf) · [Evidence](https://openalex.org/W2153663545)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -2127,7 +2127,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 29 · no. 9 · p. 419* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B419a%3Awfit%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4232725240)
+[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B419a%3Awfit%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/029/mwr-029-09-0419a.pdf) · [Evidence](https://openalex.org/W4232725240)
 
 No reliable author byline in the available metadata.
 

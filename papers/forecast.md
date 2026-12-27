@@ -1,6 +1,6 @@
 # Probabilistic guidance & operations
 
-概率预报、数值模式与业务应用 · 589 records · snapshot 2026-12-27
+概率预报、数值模式与业务应用 · 614 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -118,6 +118,17 @@ Grace Cohen; Junshi Ito · *ResearchGate* · `preprint` · `direct` · `bibliogr
 [DOI](https://doi.org/10.13140/rg.2.2.17807.14242) · [Evidence](https://openalex.org/W7154585050)
 
 Repository manuscript. No peer-reviewed edition verified. The repository attribution may represent a poster, abstract or working paper.
+
+---
+
+<a id="ref-d468c599e35f"></a>
+**2026 · Evaluating Parameterized Vertical Transport in Varying Deep Convective Modes: A Comparative Analysis of Supercell vs MCS**
+
+Cansu Düzgün; Henry Fuelberg; Rebecca Adams-Selin; Nicholas Heath · *Monthly Weather Review · vol. 154 · no. 1 · pp. 119–135* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0113.1) · [Evidence](https://openalex.org/W7117468203)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -302,6 +313,26 @@ Preprint. Check for later revisions and independent evidence before citing the r
 
 ---
 
+<a id="ref-59eea6c0ed11"></a>
+### 2026 · The Combined Impacts of Midlevel Humidity and Low-Level Shear on Supercell Evolution on 22 May 2019
+
+Kyle D. Pittman; Adam L. Houston · *Monthly Weather Review · vol. 154 · no. 5 · pp. 915–936* · **journal** · `direct` · `annotated`
+
+No tornado formed in the southwestern watch area. Several supercells produced tornadoes farther northeast. The study examines how midlevel humidity, buoyancy and low-level shear differed across the warm sector.
+
+俄克拉何马州西南部监视区没有出现龙卷，东北部却有多个超级单体产生龙卷。作者分析暖区内中层湿度、浮力和低层风切变的差异。
+
+- **Method / input:** Comparison of two watch areas / High-Resolution Rapid Refresh analyses over Oklahoma on 22 May 2019.
+- **Target & horizon:** Storm severity and differences between forecast areas.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0081.1) · [Evidence](https://openalex.org/W7140705930)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-51cd017faf89"></a>
 ### 2026 · Using Ensemble Sensitivity to Diagnose Environmental Modulation of Mesocyclone Intensity in the Warn-on-Forecast System
 
@@ -418,6 +449,17 @@ Noah T. Carpenter; Jidong Gao; Adam Clark; Patrick Burke; Patrick Skinner; Yunhe
 [DOI](https://doi.org/10.1175/waf-d-24-0143.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67538/noaa_67538_DS1.pdf) · [Related software](https://github.com/wrf-model/WRF) · [Evidence](https://repository.library.noaa.gov/view/noaa/67538)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-57ef1368c1af"></a>
+**2025 · Examining the Impact of Assimilating Surface, PBL, and Free Atmosphere Observations from TORUS on Analyses and Forecasts of Two Supercells on 8 June 2019**
+
+Matthew B. Wilson; Adam L. Houston · *Monthly Weather Review · vol. 153 · no. 6 · pp. 1105–1128* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0247.1) · [Evidence](https://openalex.org/W4399291744)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -579,6 +621,26 @@ Matthew J. Bunkers; Matthew S. Van Den Broeke; John T. Allen · *Weather and For
 [DOI](https://doi.org/10.1175/waf-d-24-0028.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69383/noaa_69383_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69383) · [Evidence](https://doi.org/10.5281/zenodo.10551964)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-cee7ebe12de0"></a>
+### 2024 · Analysis of Hail Production via Simulated Hailstone Trajectories in the 29 May 2012 Kingfisher, Oklahoma, Supercell
+
+Lauren E. Pounds; Conrad L. Ziegler; Rebecca D. Adams-Selin; Michael I. Biggerstaff · *Monthly Weather Review · vol. 152 · no. 1 · pp. 245–276* · **journal** · `context` · `annotated`
+
+Simulated large hail followed several pathways. A region near the updraft allowed long residence times and substantial growth. The linked code implements the hail trajectory model.
+
+模拟显示大冰雹可以沿多条路径生长。上升气流附近有一片区域能让冰雹在空中停留更久。链接代码实现的是冰雹轨迹模型。
+
+- **Method / input:** Trajectory clustering and hail growth modeling / Multi-Doppler winds and reflectivity with Lagrangian retrievals in the 29 May 2012 Kingfisher supercell.
+- **Target & horizon:** Hail growth pathways in a supercell.
+- **Reading caution:** Supercell hail study. The authors link the CM1 implementation of 4D HAILCAST. The repository does not establish availability of every analysis script or input.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0073.1) · [Code](https://github.com/adams-selin/cm1_4dhailcast) · [Evidence](https://openalex.org/W4388262398) · [Evidence](https://github.com/adams-selin/cm1_4dhailcast/blob/0edf4f44630d311482fef9abbc275c96c0d1c20f/readme.md)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -1315,6 +1377,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-d0f1abca72c8"></a>
+**2021 · A Fast Linear Semi-Lagrangian Advection Scheme Coupled with Spectral (bin) Microphysics to Simulate an Idealized Super Cell Storm in WRF**
+
+Barry Lynn; Ehud Gavze; Jimy Dudhia; David Gill; Alexander Khain · *Monthly Weather Review · pp. 3063–3084* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0244.1) · [Evidence](https://openalex.org/W3166637825)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-b52fbc267c19"></a>
 **2021 · A Study of Two Impactful Heavy Rainfall Events in the Southern Appalachian Mountains during Early 2020, Part I; Societal Impacts, Synoptic Overview, and Historical Context**
 
@@ -1937,7 +2010,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Paul M. Markowski · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0076.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0076.1)
+[DOI](https://doi.org/10.1175/mwr-d-20-0076.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0076.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L441)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2408,6 +2481,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8f63f184144e"></a>
+**2019 · The Relative Impact of Ice Fall Speeds and Microphysics Parameterization Complexity on Supercell Evolution**
+
+Nicholas M. Falk; Adele L. Igel; Matthew R. Igel · *Monthly Weather Review · vol. 147 · no. 7 · pp. 2403–2415* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-18-0417.1) · [Evidence](https://openalex.org/W2944387556)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-c3ee24a2f8c6"></a>
 **2019 · The Temporal Evolution of Tornadic and Non-Tornadic VORTEX2 Near-Storm Environments**
 
@@ -2596,7 +2680,7 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 Derek R. Stratman; Corey K. Potvin; Louis J. Wicker · *Monthly Weather Review · vol. 146 · no. 7 · pp. 2125–2145* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-17-0357.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25697/noaa_25697_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25697)
+[DOI](https://doi.org/10.1175/mwr-d-17-0357.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25697/noaa_25697_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/25697) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L593)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -2621,6 +2705,17 @@ Benjamin A. Schenkel; Rebecca Paulsen Edwards; Nusrat Yussouf et al. (author met
 [Meeting record](https://ui.adsabs.harvard.edu/abs/2018AGUFM.A51F..02S/abstract) · [Evidence](https://openalex.org/W3017106922)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2ac07fb57ab9"></a>
+**2018 · Ensemble Sensitivity Analysis for Targeted Observations of Supercell Thunderstorms**
+
+George L. Limpert; Adam L. Houston · *Monthly Weather Review · vol. 146 · no. 6 · pp. 1705–1721* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-17-0029.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W2793186045) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L609)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -2953,6 +3048,17 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-f7afe5d56de1"></a>
+**2017 · A Stochastic Perturbed Parameterization Tendency Scheme for Diffusion (SPPTD) and Its Application to an Idealized Supercell Simulation**
+
+Xiaoshi Qiao; Shizhang Wang; Jinzhong Min · *Monthly Weather Review · vol. 145 · no. 6 · pp. 2119–2139* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-16-0307.1) · [Evidence](https://openalex.org/W2590831896)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-1132aff6d48e"></a>
 ### 2017 · A Study of Supercell Tornadogenesis Using Data Assimilation and High-resolution Ensemble Forecasts
 
@@ -3215,6 +3321,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-e408f18ef909"></a>
+**2017 · The Impact of a Stochastically Perturbing Microphysics Scheme on an Idealized Supercell Storm**
+
+Xiaoshi Qiao; Shizhang Wang; Jinzhong Min · *Monthly Weather Review · vol. 146 · no. 1 · pp. 95–118* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-17-0064.1) · [Evidence](https://openalex.org/W2767979316)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-9ddf7de3528a"></a>
 **2017 · Tornado and Flash Flood (TORFF) Warnings: Operational Challenges during Multiple Hazards (Invited Presentation)**
 
@@ -3390,6 +3507,17 @@ Eunsil Jung; Ben P Kirtman · *Environmental Research Letters · vol. 11 · no. 
 [DOI](https://doi.org/10.1088/1748-9326/11/7/074018) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26078/noaa_26078_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/26078)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-2afcae87cfb1"></a>
+**2016 · Comparison of Simulated Polarimetric Signatures in Idealized Supercell Storms Using Two-Moment Bulk Microphysics Schemes in WRF**
+
+Marcus Johnson; Youngsun Jung; Daniel T. Dawson; Ming Xue · *Monthly Weather Review · vol. 144 · no. 3 · pp. 971–996* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0233.1) · [Evidence](https://openalex.org/W2213781776)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -3798,6 +3926,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-93648538177e"></a>
+**2015 · Assimilation of Cloud-Top Temperature and Radar Observations of an Idealized Splitting Supercell Using an Observing System Simulation Experiment**
+
+Christopher A. Kerr; David J. Stensrud; Xuguang Wang · *Monthly Weather Review · vol. 143 · no. 4 · pp. 1018–1034* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00146.1) · [Evidence](https://openalex.org/W2062428824)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-16205a17dfb7"></a>
 **2015 · Assimilation of Polarimetric Radar Data to Improve the Microphysical State of Tornadic Supercells Using the Ensemble Kalman Filter**
 
@@ -3949,6 +4088,28 @@ Hongli Jiang; Steve Albers; Yuanfu Xie; Zoltan Toth; Isidora Jankov; Michael Sco
 [DOI](https://doi.org/10.1175/bams-d-13-00185.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/15152/noaa_15152_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/15152)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-9377baad14f0"></a>
+**2015 · Resolution Dependence of Initiation and Upscale Growth of Deep Convection in Convection-Allowing Forecasts of the 31 May–1 June 2013 Supercell and MCS**
+
+Russ S. Schumacher · *Monthly Weather Review · vol. 143 · no. 11 · pp. 4331–4354* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0179.1) · [Evidence](https://openalex.org/W1883386903)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-cb11d27a0085"></a>
+**2015 · Sensitivity of Idealized Supercell Simulations to Horizontal Grid Spacing: Implications for Warn-on-Forecast**
+
+Corey K. Potvin; Montgomery L. Flora · *Monthly Weather Review · vol. 143 · no. 8 · pp. 2998–3024* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00416.1) · [Evidence](https://openalex.org/W1981362957)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -4469,6 +4630,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-f6239c9106b8"></a>
+**2013 · EnKF Assimilation of High-Resolution, Mobile Doppler Radar Data of the 4 May 2007 Greensburg, Kansas, Supercell into a Numerical Cloud Model**
+
+Robin L. Tanamachi; Louis J. Wicker; David C. Dowell; Howard B. Bluestein; Daniel T. Dawson; Ming Xue · *Monthly Weather Review · vol. 141 · no. 2 · pp. 625–648* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00099.1) · [Evidence](https://openalex.org/W2085812666)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-6b6894d3ecb4"></a>
 **2013 · Entropic Balance Theory and Radar Observation for Prospective Tornado Data Assimilation**
 
@@ -4521,6 +4693,17 @@ Guoqing Ge; Jidong Gao; Ming Xue · *Advances in Meteorology* · `journal` · `d
 [DOI](https://doi.org/10.1155/2013/947874) · [Evidence](https://api.crossref.org/works/10.1155%2F2013%2F947874)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ee635e8f5da3"></a>
+**2013 · Impacts of Assimilating Measurements of Different State Variables with a Simulated Supercell Storm and Three-Dimensional Variational Method**
+
+Guoqing Ge; Jidong Gao; Ming Xue · *Monthly Weather Review · vol. 141 · no. 8 · pp. 2759–2777* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00193.1) · [Evidence](https://openalex.org/W2094102455)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -4927,6 +5110,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-0e7a7f0cc863"></a>
+**2011 · Comparison of Two-Moment Bulk Microphysics Schemes in Idealized Supercell Thunderstorm Simulations**
+
+Hugh Morrison; Jason Milbrandt · *Monthly Weather Review · vol. 139 · no. 4 · pp. 1103–1130* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2010mwr3433.1) · [Evidence](https://openalex.org/W1976653998)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-ccb1deca5ad3"></a>
 **2011 · Conditional Probability Estimation for Significant Tornadoes Based on Rapid Update Cycle (RUC) Profiles**
 
@@ -4935,6 +5129,17 @@ William E. Togstad; Jonathan M. Davies; Sarah J. Corfidi; David R. Bright; Andre
 [DOI](https://doi.org/10.1175/2011waf2222440.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2011waf2222440.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-be3b90d6eade"></a>
+**2011 · Ensemble Kalman Filter Assimilation of Radar Observations of the 8 May 2003 Oklahoma City Supercell: Influences of Reflectivity Observations on Storm-Scale Analyses**
+
+David C. Dowell; Louis J. Wicker; Chris Snyder · *Monthly Weather Review · vol. 139 · no. 1 · pp. 272–294* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2010mwr3438.1) · [Evidence](https://openalex.org/W2031776013)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -5034,6 +5239,17 @@ The authors use a 2 km model grid to test what two radar networks add to a mesos
 [DOI](https://doi.org/10.1175/2010mwr3336.1) · [Open PDF](https://twister.caps.ou.edu/papers/SchenkmanEtal_MWR2011a.pdf) · [Evidence](https://twister.caps.ou.edu/papers/SchenkmanEtal_MWR2010a.pdf) · [Evidence](https://openalex.org/W2184516380) · [Evidence](https://api.crossref.org/works/10.1175%2F2010mwr3336.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-65831526cb2b"></a>
+**2011 · The Impact of Size Distribution Assumptions in a Bulk One-Moment Microphysics Scheme on Simulated Surface Precipitation and Storm Dynamics during a Low-Topped Supercell Case in Belgium**
+
+Kwinten Van Weverberg; Nicole P. M. van Lipzig; Laurent Delobbe · *Monthly Weather Review · vol. 139 · no. 4 · pp. 1131–1147* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2010mwr3481.1) · [Open PDF](https://biblio.ugent.be/publication/8772892/file/8772914.pdf) · [Evidence](https://openalex.org/W2152676704)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -5825,6 +6041,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-f9d134741aea"></a>
+**2005 · Initialization and Numerical Forecasting of a Supercell Storm Observed during STEPS**
+
+Juanzhen Sun · *Monthly Weather Review · vol. 133 · no. 4 · pp. 793–813* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr2887.1) · [Evidence](https://openalex.org/W2150405573)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
+<a id="ref-05e21c99594a"></a>
+**2005 · The Dependence of Numerically Simulated Cyclic Mesocyclogenesis upon Environmental Vertical Wind Shear**
+
+Edwin J. Adlerman; Kelvin K. Droegemeier · *Monthly Weather Review · vol. 133 · no. 12 · pp. 3595–3623* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3039.1) · [Evidence](https://openalex.org/W1964240382)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-0f2e46424b86"></a>
 **2004 · A Multi-Platform Approach to Forecasting Supercell Tornado Potential**
 
@@ -5866,6 +6104,17 @@ Felecia L Evans · *ThinkTech (Texas Tech University)* · `thesis` · `direct` �
 [Primary source](https://hdl.handle.net/2346/11617) · [Evidence](https://openalex.org/W2273288772)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5affad6513a4"></a>
+**2004 · Wind and Temperature Retrievals in the 17 May 1981 Arcadia, Oklahoma, Supercell: Ensemble Kalman Filter Experiments**
+
+David C. Dowell; Fuqing Zhang; Louis J. Wicker; Chris Snyder; N. Andrew Crook · *Monthly Weather Review · vol. 132 · no. 8 · pp. 1982–2005* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282004%29132%3C1982%3Awatrit%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2176340475)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -5946,6 +6195,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d6b9d42d9ec6"></a>
+**2002 · Retrieval of Model Initial Fields from Single-Doppler Observations of a Supercell Thunderstorm. Part I: Single-Doppler Velocity Retrieval**
+
+Stephen S. Weygandt; Alan Shapiro; Kelvin K. Droegemeier · *Monthly Weather Review · vol. 130 · no. 3 · pp. 433–453* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C0433%3Aromiff%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2174204014)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
+<a id="ref-f8084353ebe7"></a>
+**2002 · Retrieval of Model Initial Fields from Single-Doppler Observations of a Supercell Thunderstorm. Part II: Thermodynamic Retrieval and Numerical Prediction**
+
+Stephen S. Weygandt; Alan Shapiro; Kelvin K. Droegemeier · *Monthly Weather Review · vol. 130 · no. 3 · pp. 454–476* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C0454%3Aromiff%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2173611391)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-c3aef539dd55"></a>
 **2002 · Storm Prediction Center Forecasting Issues Related to the 3 May 1999 Tornado Outbreak**
 
@@ -5954,6 +6225,17 @@ Roger Edwards; Stephen F. Corfidi; Richard L. Thompson; Jeffry S. Evans; Jeffrey
 [DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0544%3Aspcfir%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C0544%3Aspcfir%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-aa6fdbd7ea13"></a>
+**2002 · The Sensitivity of Numerically Simulated Cyclic Mesocyclogenesis to Variations in Model Physical and Computational Parameters**
+
+Edwin J. Adlerman; Kelvin K. Droegemeier · *Monthly Weather Review · vol. 130 · no. 11 · pp. 2671–2691* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C2671%3Atsonsc%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2173635830)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -5976,6 +6258,17 @@ A. Dasgupta; D.W. Callahan · *Vehicular Technology Conference. IEEE 55th Vehicu
 [DOI](https://doi.org/10.1109/vtc.2002.1002551) · [Evidence](https://api.crossref.org/works/10.1109%2Fvtc.2002.1002551) · [Evidence](https://openalex.org/W1542816491)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
+
+---
+
+<a id="ref-57c8dfddf13d"></a>
+**2001 · The Sensitivity of Simulated Supercell Structure and Intensity to Variations in the Shapes of Environmental Buoyancy and Shear Profiles**
+
+Eugene W. McCaul; Morris L. Weisman · *Monthly Weather Review · vol. 129 · no. 4 · pp. 664–687* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282001%29129%3C0664%3Atsosss%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2151243537)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -6567,7 +6860,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 R. M. Endlich; R. L. Mancuso · *Monthly Weather Review · vol. 96 · no. 6 · pp. 342–350* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281968%29096%3C0342%3Aoaoeca%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2086829014)
+[DOI](https://doi.org/10.1175/1520-0493%281968%29096%3C0342%3Aoaoeca%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/096/mwr-096-06-0342.pdf) · [Evidence](https://openalex.org/W2086829014)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -6653,9 +6946,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-c6d5026e6064"></a>
 **1957 · A PROCEDURE FOR FORECASTING TORNADOES IN ALABAMA, GEORGIA, AND SOUTH CAROLINA**
 
-A. H. STAKELY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+A. H. STAKELY · *Monthly Weather Review · vol. 85 · no. 5 · pp. 151–158* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281957%29085%3C0151%3Aapffti%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281957%29085%3C0151%3Aapffti%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281957%29085%3C0151%3Aapffti%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/085/mwr-085-05-0151.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281957%29085%3C0151%3Aapffti%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6675,9 +6968,9 @@ No reliable author byline in the available metadata.
 <a id="ref-4cd038551a08"></a>
 **1957 · SOME METEOROLOGICAL RELATIONSHIPS IN THE PREDICTION OF TORNADOES**
 
-R. M. WHITING; R. E. BAILEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. M. WHITING; R. E. BAILEY · *Monthly Weather Review · vol. 85 · no. 5 · pp. 141–150* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281957%29085%3C0141%3Asmritp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281957%29085%3C0141%3Asmritp%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281957%29085%3C0141%3Asmritp%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/085/mwr-085-05-0141.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281957%29085%3C0141%3Asmritp%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6710,7 +7003,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ROBERT G. BEEBE · *Monthly Weather Review · vol. 84 · no. 4 · pp. 127–142* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281956%29084%3C0127%3Atcc%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281956%29084%3C0127%3Atcc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/084/mwr-084-04-0127.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -6719,9 +7012,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-c7bbac341d82"></a>
 **1953 · FORECASTING TORNADOES IN GEORGIA**
 
-HARRY ARMSTRONG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HARRY ARMSTRONG · *Monthly Weather Review · vol. 81 · no. 9 · pp. 290–298* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0290%3Aftig%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0290%3Aftig%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0290%3Aftig%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/081/mwr-081-09-0290.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0290%3Aftig%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6730,9 +7023,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-2796e57b561e"></a>
 **1952 · A PRELIMINARY TORNADO FORECASTING SYSTEM FOR KANSAS AND NEBRASKA**
 
-F. G. SHUMAN; L. P. CARSTENSEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+F. G. SHUMAN; L. P. CARSTENSEN · *Monthly Weather Review · vol. 80 · no. 12 · pp. 233–240* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0233%3Aaptfsf%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0233%3Aaptfsf%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0233%3Aaptfsf%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/080/mwr-080-12-0233.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0233%3Aaptfsf%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -6774,9 +7067,9 @@ No reliable author byline in the available metadata.
 <a id="ref-f777f3b96632"></a>
 **1914 · SQUALLS AND THE PREDICTION OF TORNADOES**
 
-E. DURAND-GRÉVILLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+E. DURAND-GRÉVILLE · *Monthly Weather Review · vol. 42 · no. 2 · pp. 97–99* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281914%2942%3C97%3Asatpot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281914%2942%3C97%3Asatpot%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281914%2942%3C97%3Asatpot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/042/mwr-042-02-0097.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281914%2942%3C97%3Asatpot%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -6787,7 +7080,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 4 · pp. 159–160* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B159%3Atpotat%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4251929973)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B159%3Atpotat%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-04-0159.pdf) · [Evidence](https://openalex.org/W4251929973)
 
 No reliable author byline in the available metadata.
 

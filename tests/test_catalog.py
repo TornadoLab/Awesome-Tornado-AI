@@ -342,6 +342,158 @@ class CatalogTests(unittest.TestCase):
         self.assertRegex(check['commit'],r'^[0-9a-f]{40}$')
         self.assertEqual(check['evidence'],item['open_pdf_url'])
 
+    def test_review_export_keeps_source_and_current_links_separate(self):
+        with (ROOT/'data/curation/2026-12-26-r2-screen.csv').open(encoding='utf-8',newline='') as f:
+            original=list(csv.DictReader(f))
+        with (ROOT/'papers/REVIEW_1742.csv').open(encoding='utf-8',newline='') as f:
+            export=list(csv.DictReader(f))
+        self.assertEqual(len(export),1742)
+        self.assertEqual(Counter(r['decision'] for r in export),
+                         {'added':1021,'version':63,'companion':34,'excluded':624})
+        index = {p['id']:p for p in self.data[0]}
+        for row, source in zip(export,original,strict=True):
+            self.assertFalse(any(v.startswith(('=','+','-','@')) for v in row.values()))
+            for key in row:
+                if not key.startswith('matched_'):
+                    self.assertEqual(row[key],source[key])
+            if row['decision']=='excluded':
+                self.assertFalse(any(v for k,v in row.items() if k.startswith('matched_')))
+                continue
+            p=index[row['catalog_id']]
+            for field in ('doi','url','open_pdf_url','code_url','related_code_url','materials_url'):
+                self.assertEqual(row['matched_'+field],p.get(field) or '')
+        reviewed = {r['catalog_id'] for r in export if r['decision']=='added'}
+        self.assertEqual(reviewed,{k for k,p in index.items() if p.get('added_in')=='0.4.0'})
+
+    def test_mwr_journal_screen_and_archive(self):
+        folder=ROOT/'data'/'curation'
+        report=json.loads((folder/'2026-12-27-r5-search.json').read_text(encoding='utf-8'))
+        index=self.index_at_release(report)
+        scope=report['discovery']
+        self.assertEqual(sum(scope['crossref_intervals'].values()),41788)
+        self.assertEqual(scope['previous_mwr_dois'],807)
+        manifest=folder/report['screening']['manifest']
+        self.assertEqual(hashlib.sha256(manifest.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),
+                         report['screening']['sha256_lf'])
+        with manifest.open(encoding='utf-8',newline='') as f:
+            rows=list(csv.DictReader(f))
+        self.assertEqual(len(rows),245)
+        self.assertEqual(Counter(r['decision'] for r in rows),{'added':193,'excluded':47,'version':5})
+        self.assertEqual(Counter(r['signal'] for r in rows),{'title':163,'journal or index pages':78,'separate note':4})
+        self.assertCountEqual([r['source_doi'] for r in rows if r['source_doi']],
+                              [d['doi'] for d in report['doi_registration_checks']])
+        self.assertEqual(len({d['doi'] for d in report['doi_registration_checks']}),241)
+        self.assertCountEqual([r['catalog_id'] for r in rows if r['decision']=='added'],
+                              [p['id'] for p in index.values() if p.get('added_in')==report['edition']])
+        for i,row in enumerate(rows,1):
+            self.assertEqual(int(row['number']),i)
+            self.assertTrue(row['title'] and row['reason'] and row['metadata'])
+            self.assertTrue(safe_url(row['source_url']))
+            self.assertEqual(bool(row['catalog_id']),row['decision']!='excluded')
+            if not row['catalog_id']:
+                continue
+            p=index[row['catalog_id']]
+            self.assertIn(row['source_url'],p['sources'])
+            self.assertEqual(p['url'],row['catalog_url'])
+            for field in ('open_pdf_url','code_url','related_code_url','materials_url'):
+                self.assertEqual(row[field],p.get(field) or '')
+            if row['signal']=='separate note':
+                self.assertIsNone(p['doi'])
+                self.assertIn('.pdf#page=',p['url'])
+                self.assertEqual(p['url'],p['open_pdf_url'])
+        path=folder/scope['archive_manifest']
+        self.assertEqual(hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),
+                         scope['archive_sha256_lf'])
+        with path.open(encoding='utf-8',newline='') as f:
+            scans=list(csv.DictReader(f))
+        self.assertEqual(len({r['catalog_id'] for r in scans}),400)
+        self.assertEqual(Counter(r['field'] for r in scans),{'open_pdf_url':399,'materials_url':1})
+        self.assertEqual(sum(bool(r['recovered_byline']) for r in scans),25)
+        with (folder/report['open_pdfs']['evidence']).open(encoding='utf-8',newline='') as f:
+            checks={r['catalog_id']:r for r in csv.DictReader(f)}
+        for row in scans:
+            p=index[row['catalog_id']]
+            self.assertNotEqual(p.get('added_in'),report['edition'])
+            self.assertEqual(p[row['field']],row['url'])
+            self.assertEqual(checks[p['id']]['sha256'],row['sha256'])
+            if row['recovered_byline']:
+                self.assertEqual(p['authors'],row['recovered_byline'].split('; '))
+            if row['additional_scan']:
+                self.assertNotIn('open_pdf_url',p)
+                self.assertIn(row['additional_scan'],p['sources'])
+                self.assertRegex(row['additional_sha256'],r'^[0-9a-f]{64}$')
+
+    def test_unsigned_scan_requires_an_exact_print_locator(self):
+        papers,categories,config,_=self.data
+        note=next(p for p in papers if p['id']=='ref-eb4bb08161c9')
+        self.assertIn('p. 24',note['citation_locator'])
+        self.assertFalse(note['authors'])
+        self.assertNotIn('doi =',bibtex(note))
+        self.assertNotIn('author =',bibtex(note))
+        for invalid in (dict(note,citation_locator='vol. 57 · no. 1 · p. 23'),
+                        dict(note,year=1928),dict(note,venue='Other journal'),
+                        dict(note,url=note['url'].replace('#page=2','#page=1'))):
+            self.assertTrue(any('missing byline' in e for e in validate([invalid],categories,config,[])))
+
+    def test_deferred_repository_search_and_team_attribution(self):
+        folder=ROOT/'data'/'curation'
+        report=json.loads((folder/'2026-12-27-r5-search.json').read_text(encoding='utf-8'))
+        index=self.index_at_release(report)
+        search=report['deferred_repository_review']
+        path=folder/search['manifest']
+        self.assertEqual(hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),
+                         search['sha256_lf'])
+        with path.open(encoding='utf-8',newline='') as f:
+            checks=list(csv.DictReader(f))
+        with (folder/'2026-12-26-r2-screen.csv').open(encoding='utf-8',newline='') as f:
+            expected=[r for r in csv.DictReader(f) if r['decision']!='excluded']
+        self.assertEqual(len(checks),1118)
+        self.assertEqual(Counter(r['query_field'] for r in checks),{'doi':1115,'title':3})
+        for row, original in zip(checks,expected,strict=True):
+            for key in ('catalog_id','decision','number','source_key'):
+                self.assertEqual(row[key],original[key])
+            p=index[row['catalog_id']]
+            term=(p.get('doi') or p['title']) if row['decision']=='added' else original['source_key']
+            self.assertEqual(row['query'],term)
+            for field in ('code_url','materials_url','related_code_url'):
+                self.assertEqual(row['matched_'+field],p.get(field) or '')
+        for k in ('ref-e5858abe368e','ref-42ef1c4a9f4b'):
+            p=index[k]
+            self.assertEqual(p['code_url'],'https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8')
+            self.assertIn('https://cybertraining.umbc.edu/2020-program/',p['sources'])
+            self.assertTrue(any(s.endswith('/CNN/cnn1D.py') for s in p['sources']))
+            self.assertTrue(any(s.endswith('/RandomForest/RF_model.py') for s in p['sources']))
+        self.assertFalse(index['ref-37449ae127d8']['code_url'])
+        self.assertTrue(index['ref-37449ae127d8']['related_code_url'].endswith('Basic.ipynb'))
+
+    def test_reading_routes_and_code_evidence(self):
+        papers,_,_,routes=self.data
+        index={p['id']:p for p in papers}
+        code=next(r for r in routes if r['id']=='code')['papers']
+        self.assertEqual(len(set(code)),12)
+        self.assertTrue(all(index[k]['code_url'].startswith('https://github.com/') for k in code))
+        history=next(r for r in routes if r['id']=='archive')['papers']
+        self.assertEqual([index[k]['year'] for k in history],sorted(index[k]['year'] for k in history))
+        first=index[history[0]]
+        self.assertIn('广州',first['summary_zh'])
+        self.assertIn('mwr-006-06-0005.pdf',first['open_pdf_url'])
+        report=json.loads((ROOT/'data/curation/2026-12-27-r5-search.json').read_text(encoding='utf-8'))
+        cm1=[r for r in report['related_software_checks'] if r['url']=='https://github.com/NCAR/CM1']
+        access=report['repository_access']
+        github={p['code_url'] for p in self.index_at_release(report).values()
+                if (p['code_url'] or '').startswith('https://github.com/')}
+        self.assertEqual({'/'.join(u.split('/')[3:5]) for u in github},
+                         {r['repo'] for r in access['repositories'] if r['visibility']=='public'})
+        self.assertEqual({u for u in github if '/tree/' in u},
+                         {r['url'] for r in access['subdirectories'] if r['files']>0})
+        self.assertEqual(len(cm1),77)
+        for r in cm1:
+            p=index[r['catalog_id']]
+            self.assertNotEqual(r['url'],p['code_url'])
+            self.assertRegex(r['evidence'],r'/blob/[0-9a-f]{40}/docs/research_results\.md#L\d+$')
+            self.assertIn(r['evidence'],p['sources'])
+        self.assertEqual(index['ref-cee7ebe12de0']['code_url'],'https://github.com/adams-selin/cm1_4dhailcast')
+
     def test_china_annual_route_uses_event_year(self):
         papers,_,_,routes=self.data
         index={p['id']:p for p in papers}

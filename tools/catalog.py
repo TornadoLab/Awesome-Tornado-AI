@@ -50,6 +50,16 @@ def source_ids(p: dict) -> set[str]:
 def byline_reference(p: dict) -> bool:
     if p.get('doi'):
         return True
+    # Unsigned journal notes can share a scanned page with an unrelated DOI.
+    # Require a page-level NOAA source and a complete, matching print locator.
+    scan = re.fullmatch(
+        r'https://library\.oarcloud\.noaa\.gov/docs\.lib/htdocs/rescue/mwr/(\d{3})/'
+        r'mwr-\1-(\d{2})-(\d{4})[a-z]?\.pdf#page=([1-9]\d*)', str(p.get('url','')))
+    if scan and p.get('venue') == 'Monthly Weather Review' and p.get('publication_status') == 'journal':
+        volume, issue, start, offset = map(int, scan.groups())
+        return (1 <= issue <= 12 and p.get('year') == 1872 + volume
+                and p.get('citation_locator') == f'vol. {volume} · no. {issue} · p. {start + offset - 1}'
+                and p.get('open_pdf_url') == p['url'] and p['url'] in (p.get('sources') or []))
     keys = source_ids(p)
     if any('.ncbi.nlm.nih.gov/' in key for key in keys):
         return True
@@ -294,7 +304,7 @@ def csv_text(papers: list[dict]) -> str:
 def filter_papers(papers: list[dict], query: str = '', category: str = '', scope: str = '') -> list[dict]:
     tokens=query.casefold().split()
     exact_id = tokens[0] if len(tokens)==1 and any(p['id'].casefold()==tokens[0] for p in papers) else None
-    fields=['title','alternate_titles','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id','doi','arxiv','pdf_version','url','code_url','citation_locator','caveat','sources','related_code_url']
+    fields=['title','year','alternate_titles','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id','doi','arxiv','pdf_version','url','code_url','citation_locator','caveat','sources','related_code_url']
     def matches(p):
         if exact_id and p['id'].casefold()!=exact_id:
             return False

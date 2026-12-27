@@ -1,6 +1,6 @@
 # Novel sensing & observation
 
-新型观测与传感 · 430 records · snapshot 2026-12-27
+新型观测与传感 · 483 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -759,7 +759,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Brice E. Coffer; Matthew D. Parker · *The Journal of the Acoustical Society of America* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1121/10.0009400) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71911/noaa_71911_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71911) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0009400)
+[DOI](https://doi.org/10.1121/10.0009400) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71911/noaa_71911_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/71911) · [Evidence](https://api.crossref.org/works/10.1121%2F10.0009400) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L142)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -818,6 +818,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-55c8f788c017"></a>
+**2022 · Supercell Thunderstorm Charge Structure Variability and Influences on Spatial Lightning Flash Relationships with the Updraft**
+
+Sarah M. Stough; Lawrence D. Carey; Christopher J. Schultz; Daniel J. Cecil · *Monthly Weather Review · vol. 150 · no. 4 · pp. 843–861* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-21-0071.1) · [Evidence](https://openalex.org/W4206248754)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-d739e8d4062b"></a>
 **2022 · The Acoustic Nature of “Storm Nose”, “Supercell” Vortices and Tornadoes**
 
@@ -826,6 +837,17 @@ V. I. Pinakov · *SIBERIAN JOURNAL OF PHYSICS* · `journal` · `direct` · `bibl
 [DOI](https://doi.org/10.25205/2541-9447-2021-16-2-71-80) · [Evidence](https://api.crossref.org/works/10.25205%2F2541-9447-2021-16-2-71-80)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7b8dc39c7765"></a>
+**2022 · Three-Dimensional Thermodynamic Observations in Supercell Thunderstorms from Swarms of Balloon-Borne Sondes**
+
+Elissa A. Bartos; Paul M. Markowski; Yvette P. Richardson · *Monthly Weather Review · vol. 150 · no. 7 · pp. 1689–1723* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-21-0122.1) · [Evidence](https://openalex.org/W4220745552)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -1135,6 +1157,17 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-736df901f56e"></a>
+**2020 · Updraft Vertical Velocity Observations and Uncertainties in High Plains Supercells Using Radiosondes and Radars**
+
+Peter J. Marinescu; Patrick C. Kennedy; Michael M. Bell; Aryeh J. Drager; Leah D. Grant; Sean W. Freeman; Susan C. van den Heever · *Monthly Weather Review · vol. 148 · no. 11 · pp. 4435–4452* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0071.1) · [Evidence](https://openalex.org/W3082220926)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-a535e15f549b"></a>
 ### 2020 · 网络媒体信息在海南8.29龙卷灾情调查中的应用分析
 
@@ -1199,7 +1232,7 @@ Describes the design of an unmanned aircraft for hostile weather. The design goa
 
 - **Method / input:** Delta-wing aircraft design / Design requirements for high winds and rain.
 - **Target & horizon:** A research platform for instrument delivery near tornadoes.
-- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
+- **Reading caution:** The publisher lists a correction under DOI 10.2514/6.2019-3136.c1. Review it with the conference paper.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
 [DOI](https://doi.org/10.2514/6.2019-3136) · [Open PDF](https://openresearch.okstate.edu/server/api/core/bitstreams/8c75b4b0-80d5-480e-a1ab-c7c5e0aa9c7e/content) · [Evidence](https://doi.org/10.2514/6.2019-3136.c1)
@@ -1322,6 +1355,17 @@ Alexander Moxon et al. (author metadata incomplete) · *UWM Digital Commons (Uni
 [Primary source](https://dc.uwm.edu/uwsurca/2019/Posters/114) · [Evidence](https://openalex.org/W2948853105)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9f1ffbd5ef60"></a>
+**2019 · Observations of Near-Surface Vertical Wind Profiles and Vertical Momentum Fluxes from VORTEX-SE 2017: Comparisons to Monin–Obukhov Similarity Theory**
+
+Paul M. Markowski; Nathan T. Lis; David D. Turner; Temple R. Lee; Michael S. Buban · *Monthly Weather Review · vol. 147 · no. 10 · pp. 3811–3824* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-19-0091.1) · [Evidence](https://openalex.org/W2968780500)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -2140,6 +2184,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-9ffe56deb660"></a>
+**2014 · Observations of Wall Cloud Formation in Supercell Thunderstorms during VORTEX2**
+
+Nolan T. Atkins; Eva M. Glidden; Timothy M. Nicholson · *Monthly Weather Review · vol. 142 · no. 12 · pp. 4823–4838* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00125.1) · [Evidence](https://openalex.org/W2153185436)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-c984b78e302d"></a>
 **2014 · Particle Image Velocimetry Measurement of Tornado-like Vortices Compared with Doppler Radar Data**
 
@@ -2258,6 +2313,28 @@ Fumiaki Kobayashi; Mika Yamaji et al. (author metadata incomplete) · *Journal o
 [DOI](https://doi.org/10.20965/jdr.2013.p1071) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2013.p1071)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ffb969b79db8"></a>
+**2013 · Drop-Size Distributions in Thunderstorms Measured by Optical Disdrometers during VORTEX2**
+
+Katja Friedrich; Evan A. Kalina; Forrest J. Masters; Carlos R. Lopez · *Monthly Weather Review · vol. 141 · no. 4 · pp. 1182–1203* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00116.1) · [Evidence](https://openalex.org/W2018633042)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
+<a id="ref-a3768e503994"></a>
+**2013 · Evolution of Lightning Activity and Storm Charge Relative to Dual-Doppler Analysis of a High-Precipitation Supercell Storm**
+
+Kristin M. Calhoun; Donald R. MacGorman; Conrad L. Ziegler; Michael I. Biggerstaff · *Monthly Weather Review · vol. 141 · no. 7 · pp. 2199–2223* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00258.1) · [Evidence](https://openalex.org/W1993191162)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -2456,6 +2533,17 @@ David A. Schecter · *Dynamics of Atmospheres and Oceans* · `journal` · `direc
 [DOI](https://doi.org/10.1016/j.dynatmoce.2012.06.001) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.dynatmoce.2012.06.001)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ee4a61d35b96"></a>
+**2012 · Lightning in the Anvils of Supercell Thunderstorms**
+
+Stephanie A. Weiss; Donald R. MacGorman; Kristin M. Calhoun · *Monthly Weather Review · vol. 140 · no. 7 · pp. 2064–2079* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-11-00312.1) · [Evidence](https://openalex.org/W2071666866)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -2741,6 +2829,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-a58adf9de4d9"></a>
+**2010 · Formation of Charge Structures in a Supercell**
+
+Eric C. Bruning; W. David Rust; Donald R. MacGorman; Michael I. Biggerstaff; Terry J. Schuur · *Monthly Weather Review · vol. 138 · no. 10 · pp. 3740–3761* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2010mwr3160.1) · [Evidence](https://openalex.org/W2111876452)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-9857d921fb22"></a>
 **2010 · High Resolution Observation of a Small Tornado, Ardmore, New Zealand**
 
@@ -2811,6 +2910,17 @@ Code availability: not verified in this snapshot.
 [Meeting record](https://ci.nii.ac.jp/naid/110007983551) · [Evidence](https://openalex.org/W578342656)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0d7c13a9d198"></a>
+**2010 · Polarimetric and Electrical Characteristics of a Lightning Ring in a Supercell Storm**
+
+Clark D. Payne; Terry J. Schuur; Donald R. MacGorman; Michael I. Biggerstaff; Kristin M. Kuhlman; W. David Rust · *Monthly Weather Review · vol. 138 · no. 6 · pp. 2405–2425* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2009mwr3210.1) · [Evidence](https://openalex.org/W2023943454)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -2911,6 +3021,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-678bcb3779e8"></a>
+**2008 · A Funnel Cloud in a Convective Cloud Line to the Rear of a Surface Cold Front**
+
+Howard B. Bluestein · *Monthly Weather Review · vol. 136 · no. 7 · pp. 2786–2795* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2007mwr2357.1) · [Evidence](https://openalex.org/W1964316852)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-2bd9ff7a3a8d"></a>
 **2008 · Deployments of a 12-site in situ Wind/T/RH instrument array in tornadoes**
 
@@ -2930,6 +3051,17 @@ Pavel Fiala; Tomas Jirku; Tomas Kriz et al. (author metadata incomplete) · *DSp
 [Primary source](https://hdl.handle.net/10084/84170) · [Evidence](https://openalex.org/W1599005110)
 
 Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-a6aa465797d8"></a>
+**2008 · On the Decay of Supercells through a “Downscale Transition”: Visual Documentation**
+
+Howard B. Bluestein · *Monthly Weather Review · vol. 136 · no. 10 · pp. 4013–4028* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2008mwr2358.1) · [Evidence](https://openalex.org/W1999988739)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -3021,6 +3153,37 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-6cd368c8ca5d"></a>
+### 2007 · Thermodynamic Analysis of Supercell Rear-Flank Downdrafts from Project ANSWERS
+
+Matthew L. Grzych; Bruce D. Lee; Catherine A. Finley · *Monthly Weather Review · vol. 135 · no. 1 · pp. 240–246* · **journal** · `direct` · `annotated`
+
+In this sample, tornadic storms had warmer rear-flank outflow relative to inflow on average, with greater convective available potential energy and less convective inhibition.
+
+在这 10 次个例中，产龙卷超级单体的后侧下沉气流相对入流的降温平均更小，对流有效位能更大、对流抑制更弱。
+
+- **Method / input:** Thermodynamic comparison of rear-flank downdrafts / Ten northern Plains events sampled by Project ANSWERS.
+- **Target & horizon:** Differences between tornadic and nontornadic supercells.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr3288.1) · [Evidence](https://openalex.org/W1995715951)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-ef98a9e8380a"></a>
+**2007 · Total Lightning Signatures of Thunderstorm Intensity over North Texas. Part I: Supercells**
+
+Scott M. Steiger; Richard E. Orville; Lawrence D. Carey · *Monthly Weather Review · vol. 135 · no. 10 · pp. 3281–3302* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3472.1) · [Evidence](https://openalex.org/W1980899703)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-a6a1edf2bcb7"></a>
 **2006 · Analysis and Detection of Tornadoes Associated with Hurricane Emily**
 
@@ -3087,6 +3250,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-1844ff0a4f3c"></a>
+**2006 · Photographic Documentation and Environmental Analysis of an Intense, Anticyclonic Supercell on the Colorado Plains**
+
+Roger Edwards; Stephen J. Hodanish · *Monthly Weather Review · vol. 134 · no. 12 · pp. 3753–3763* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3296.1) · [Evidence](https://openalex.org/W2050900927)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-522d5a97e6b7"></a>
 **2006 · Role for Lightning in Tornadogenesis and Possible Modification**
 
@@ -3095,6 +3269,17 @@ R. W. Armstrong; J. G. Glenn · *The Journal of Weather Modification* · `journa
 [DOI](https://doi.org/10.54782/001c.132981) · [Open PDF](https://journalofweathermodification.scholasticahq.com/article/132981.pdf) · [Evidence](https://api.crossref.org/works/10.54782%2F001c.132981)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-91915f9b1f43"></a>
+**2006 · Surface In Situ Observations within the Outflow of Forward-Flank Downdrafts of Supercell Thunderstorms**
+
+Christopher J. Shabbott; Paul M. Markowski · *Monthly Weather Review · vol. 134 · no. 5 · pp. 1422–1441* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3131.1) · [Evidence](https://openalex.org/W2028285658)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -3151,6 +3336,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-da2727bac83c"></a>
+**2005 · More Observations of Small Funnel Clouds and Other Tubular Clouds**
+
+Howard B. Bluestein · *Monthly Weather Review · vol. 133 · no. 12 · pp. 3714–3720* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3080.1) · [Evidence](https://openalex.org/W1996324752)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-c407f8d2d72b"></a>
 **2005 · Role of Intracloud Lightning in Tornadogenesis**
 
@@ -3159,6 +3355,17 @@ Ronald W. Armstrong · *Defense Technical Information Center (DTIC)* · `report`
 [DOI](https://doi.org/10.21236/ada430937)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-24b00877b12c"></a>
+**2005 · The Electrical Structure of Two Supercell Storms during STEPS**
+
+Donald R. MacGorman; W. David Rust; Paul Krehbiel; William Rison; Eric Bruning; Kyle Wiens · *Monthly Weather Review · vol. 133 · no. 9 · pp. 2583–2607* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr2994.1) · [Evidence](https://openalex.org/W2008068529)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -3569,6 +3776,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-3e26140be9e3"></a>
+**1994 · High-Based Funnel Clouds in the Southern Plains**
+
+Howard B. Bluestein · *Monthly Weather Review · vol. 122 · no. 11 · pp. 2631–2638* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281994%29122%3C2631%3Ahbfcit%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2052669425)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-e26de5037f3b"></a>
+**1994 · Observations of Lightning in Convective Supercells within Tropical Storms and Hurricanes**
+
+Walter A. Lyons; Cecil S. Keen · *Monthly Weather Review · vol. 122 · no. 8 · pp. 1897–1916* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281994%29122%3C1897%3Aoolics%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1964872268)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-ab2c24a4eacd"></a>
 **1994 · Observed Lightning Morphology Relative to Modeled Space Charge and Electric Field Distributions in a Tornadic Storm**
 
@@ -3710,6 +3939,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-391350982d78"></a>
+**1990 · Thermodynamic Measurements under a Wall Cloud**
+
+Howard B. Bluestein; Eugene W. McCaul; Gregory P. Byrd; Robert L. Walko · *Monthly Weather Review · vol. 118 · no. 3 · pp. 794–799* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281990%29118%3C0794%3Atmuawc%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2072589981)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-14e7034b89a8"></a>
 **1989 · Lightning Rates Relative to Tornadic Storm Evolution on 22 May 1981**
 
@@ -3729,6 +3969,17 @@ Mark E. Ewens · *NWS Central Region Technical Attachment 89-23* · `report` · 
 [Primary source](https://repository.library.noaa.gov/view/noaa/26805) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26805/noaa_26805_DS1.pdf)
 
 Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-b8157996aec0"></a>
+**1988 · Funnel Clouds in the San Joaquin Valley, California**
+
+John P. Monteverdi; Scott A. Braun; Thomas C. Trimble · *Monthly Weather Review · vol. 116 · no. 3 · pp. 782–789* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281988%29116%3C0782%3Afcitsj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2032195459)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -3771,6 +4022,28 @@ Mark Ewens · *NWS Central Region Technical Attachment 86-2* · `report` · `dir
 [Primary source](https://repository.library.noaa.gov/view/noaa/33727) · [Open PDF](https://repository.library.noaa.gov/view/noaa/33727/noaa_33727_DS1.pdf)
 
 Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-917124e30736"></a>
+**1985 · A Funnel Cloud in the Eye of Hurricane Norbert?**
+
+Howard B. Bluestein · *Monthly Weather Review · vol. 113 · no. 7 · pp. 1238–1239* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281985%29113%3C1238%3Aafcite%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2043369933)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-b1fa3f77d9d6"></a>
+**1985 · Wall Clouds with Eyes**
+
+Howard B. Bluestein · *Monthly Weather Review · vol. 113 · no. 6 · pp. 1081–1085* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281985%29113%3C1081%3Awcwe%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1983799003)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -4057,6 +4330,26 @@ T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago
 [Primary source](https://hdl.handle.net/10605/261966) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2797608587)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-624a32d918d8"></a>
+### 1978 · Cold Air Funnel Clouds
+
+Jack R. Cooley · *Monthly Weather Review · vol. 106 · no. 9 · pp. 1368–1372* · **journal** · `direct` · `annotated`
+
+Cooley describes funnels behind cold fronts in a small Michigan sample. Few reached the ground, and the radar checks found no tornado signature.
+
+库利分析密歇根州一小组冷锋后漏斗云记录。很少有漏斗触地，雷达也没有发现龙卷特征。
+
+- **Method / input:** Cold-air funnel case series / Michigan reports and radar observations.
+- **Target & horizon:** Funnel occurrence and reported ground contact.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C1368%3Acafc%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2038831744)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -4683,7 +4976,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 William L. Woodley; Joseph H. Golden; Bradley C. Halter; James T. Bunting · *Monthly Weather Review · vol. 95 · no. 11 · pp. 799–803* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0799%3Aaoitiv%3E2.3.co%3B2) · [Evidence](https://openalex.org/W2005561674)
+[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0799%3Aaoitiv%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/095/mwr-095-11-0799.pdf) · [Evidence](https://openalex.org/W2005561674)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4733,6 +5026,26 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-f7245263c414"></a>
+### 1965 · WEATHER NOTE: ATYPICAL FUNNEL CLOUD IN HAWAII
+
+Richard K. Siler · *Monthly Weather Review · vol. 93 · no. 5 · p. 322* · **journal** · `direct` · `annotated`
+
+A 1965 weather note describes an unusual funnel cloud in Hawaii.
+
+1965 年发表的气象短讯描述了夏威夷的一例非典型漏斗云。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0322%3Aafcih%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/093/mwr-093-05-0322.pdf) · [Evidence](https://openalex.org/W2171888728)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-f7e08a8ed53e"></a>
 **1964 · The role of electrical phenomena associated with tornadoes**
 
@@ -4747,9 +5060,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-19578f4eb133"></a>
 **1964 · WEATHER NOTE: AERIAL PHOTOGRAPHS OF A TORNADO PATH IN NEBRASKA, MAY 5, 1964**
 
-NORMAN E. PROSSER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+NORMAN E. PROSSER · *Monthly Weather Review · vol. 92 · no. 12 · pp. 593–598* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0593%3Aapoatp%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0593%3Aapoatp%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0593%3Aapoatp%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/092/mwr-092-12-0593.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0593%3Aapoatp%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4758,9 +5071,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-650bc658b93e"></a>
 **1964 · WEATHER NOTE: UNUSUAL TORNADO PHOTOGRAPHS**
 
-WALTER H. HOECKER JR. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WALTER H. HOECKER JR. · *Monthly Weather Review · vol. 92 · no. 6 · pp. 328–329* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0328%3Autp%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0328%3Autp%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0328%3Autp%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/092/mwr-092-06-0328.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0328%3Autp%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4769,9 +5082,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-7da880d644d6"></a>
 **1964 · WEATHER NOTE: VISUAL OBSERVATIONS BENEATH A DEVELOPING TORNADO**
 
-RALPH J. DONALDSON JR.; WILLIAM E. LAMKIN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+RALPH J. DONALDSON JR.; WILLIAM E. LAMKIN · *Monthly Weather Review · vol. 92 · no. 6 · pp. 326–328* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0326%3Avobadt%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0326%3Avobadt%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0326%3Avobadt%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/092/mwr-092-06-0326.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0326%3Avobadt%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4785,6 +5098,26 @@ F. C. Bates · *Weather* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1002/j.1477-8696.1963.tb05136.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1963.tb05136.x)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a76bd4779690"></a>
+### 1963 · WEATHER NOTE: FUNNEL CLOUDS IN HAWAII
+
+Gerald A. Petersen · *Monthly Weather Review · vol. 91 · no. 4 · pp. 191–192* · **journal** · `direct` · `annotated`
+
+Observations of funnel clouds in Hawaii in a 1963 weather note.
+
+1963 年发表的夏威夷漏斗云观测短讯。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281963%29091%3C0191%3Afcih%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/091/mwr-091-04-0191.pdf) · [Evidence](https://openalex.org/W1994091115)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -4804,7 +5137,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 L. F. HUBERT · *Monthly Weather Review · vol. 90 · p. 525* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfii%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfii%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-12-0525b.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -4815,7 +5148,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 L. F. Hubert · *Monthly Weather Review · vol. 90 · no. 12 · p. 526* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0526%3Afcotfw%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2072311986)
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0526%3Afcotfw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-12-0526.pdf) · [Evidence](https://openalex.org/W2072311986)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4824,11 +5157,31 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-cc93945da573"></a>
 **1962 · SFERICS AMPLITUDE DISTRIBUTION JUMP IDENTIFICATION OF A TORNADO EVENT**
 
-DOUGLAS A. KOHL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+DOUGLAS A. KOHL · *Monthly Weather Review · vol. 90 · no. 11 · pp. 451–456* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0451%3Asadjio%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0451%3Asadjio%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0451%3Asadjio%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-11-0451.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0451%3Asadjio%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-66ff4a9c8fa6"></a>
+### 1962 · WEATHER NOTE: AN OBSERVATION OF ARCUS AND FUNNEL CLOUDS OVER CHESAPEAKE BAY
+
+Paul L. Hexter · *Monthly Weather Review · vol. 90 · no. 6 · pp. 225–230* · **journal** · `direct` · `annotated`
+
+An observer describes an arcus cloud and funnel clouds over Chesapeake Bay.
+
+作者观察并描述了切萨皮克湾上空的弧状云和漏斗云。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0225%3Awnaooa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-06-0225.pdf) · [Evidence](https://openalex.org/W2012442531)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -4877,9 +5230,9 @@ The Weather Bureau tracked individual debris particles between enlarged film fra
 - **Method / input:** Frame-by-frame motion analysis / Film of the Dallas tornado of 2 April 1957.
 - **Target & horizon:** Debris speeds near a visible funnel.
 - **Reading caution:** Institutional credit follows the contemporary citation in Smith and Holmes (1961), reference 2. The 1960 Nature note describes the same event.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0382%3Awnmows%3E2.0.co%3B2) · [Evidence](https://patarnott.com/atms360/pdf_atms360/class2025/Smith_Holmes_1961_CW_radar_for_Tornado_Detection.pdf#page=7) · [Evidence](https://doi.org/10.1038/186360c0) · [Evidence](https://www.nature.com/articles/186360c0)
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0382%3Awnmows%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/087/mwr-087-10-0382a.pdf) · [Evidence](https://patarnott.com/atms360/pdf_atms360/class2025/Smith_Holmes_1961_CW_radar_for_Tornado_Detection.pdf#page=7) · [Evidence](https://doi.org/10.1038/186360c0) · [Evidence](https://www.nature.com/articles/186360c0)
 
 Code availability: not verified in this snapshot.
 
@@ -4962,14 +5315,334 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-532ab44397d9"></a>
+### 1931 · SEVERAL CLOUD SPOUTS
+
+Edward M. Brooks · *Monthly Weather Review · vol. 59 · no. 12 · p. 482* · **journal** · `direct` · `annotated`
+
+An observer describes several cloud spouts in 1931. Their appearance alone cannot establish ground contact.
+
+作者记述 1931 年观测到的多个漏斗状云柱。仅凭外形无法确认是否触地。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C482a%3Ascs%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/059/mwr-059-12-0482a.pdf) · [Evidence](https://openalex.org/W2614946467)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-29daaf884fb7"></a>
+### 1931 · VIOLENT LOCAL STORM IN NEVADA, JULY 24, 1931
+
+J. R. Fulks · *Monthly Weather Review · vol. 59 · no. 9 · p. 353* · **journal** · `direct` · `annotated`
+
+A 24 July 1931 storm at Leonard Creek ranch in Nevada is described as resembling a small tornado.
+
+作者称，1931 年 7 月 24 日内华达州伦纳德溪牧场的风暴形似小型龙卷。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C353%3Avlsinj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/059/mwr-059-09-0353.pdf) · [Evidence](https://openalex.org/W1983402662)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-6d5bcaba1412"></a>
+### 1930 · NOTES, ABSTRACTS, AND REVIEWS
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 58 · no. 3 · pp. 117–119* · **journal** · `direct` · `annotated`
+
+An account of nine waterspouts near the equator appears on p. 117 of the March notes.
+
+3 月刊第 117 页记述赤道附近的九个水龙卷。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** The DOI covers a group of notes. Contributor names in an individual report do not establish authorship of the whole section. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C117%3Anaar%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-03-0117.pdf) · [Evidence](https://openalex.org/W4250887729)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-fc20c1c411ae"></a>
+### 1930 · NOTES, ABSTRACTS, AND REVIEWS
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 58 · no. 6 · pp. 252–256* · **journal** · `direct` · `annotated`
+
+C. E. Linney describes a tornado near Wagon Mound, New Mexico, in the June notes (pp. 254–256).
+
+6 月刊第 254–256 页收录林尼对新墨西哥州瓦根芒德附近龙卷的描述。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** The DOI covers a group of notes. Contributor names in an individual report do not establish authorship of the whole section. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C252%3Anaar%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-06-0252.pdf) · [Evidence](https://openalex.org/W4256600326)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-c794c3b96e72"></a>
+### 1929 · NORTH ATLANTIC OCEAN
+
+F. A. Young · *Monthly Weather Review · vol. 57 · no. 3 · p. 119* · **journal** · `direct` · `annotated`
+
+The March 1929 North Atlantic report describes a waterspout alongside the steamship Iroquois.
+
+1929 年 3 月北大西洋报告描述了“易洛魁号”轮船旁的水龙卷。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C119%3Anao%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-03-0119.pdf) · [Evidence](https://openalex.org/W4245442095)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b830d95e82b8"></a>
+### 1929 · NORTH ATLANTIC OCEAN
+
+F. A. Young · *Monthly Weather Review · vol. 57 · no. 2 · pp. 76–77* · **journal** · `direct` · `annotated`
+
+The February 1929 North Atlantic report includes an illustrated account of a waterspout in the Florida Straits.
+
+1929 年 2 月北大西洋报告收录佛罗里达海峡的水龙卷观测和图像。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C76%3Anao%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-02-0076.pdf) · [Evidence](https://openalex.org/W4247931673)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-9d68476aad47"></a>
+### 1929 · NOTES, ABSTRACTS, AND REVIEWS
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 57 · no. 5 · pp. 204–209* · **journal** · `direct` · `annotated`
+
+Within the May notes, Truman G. Shipman describes the Fort Smith, Arkansas, tornado of 1 May 1929. The scan covers his account on pp. 207–208.
+
+5 月刊第 207–208 页收录特鲁曼·希普曼对 1929 年 5 月 1 日阿肯色州史密斯堡龙卷的观察。扫描件对应这篇短讯。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** The DOI covers the May notes on pp. 204–209. The scan opens the complete Shipman account on pp. 207–208. The rest of the section has other contributors. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C204%3Anaar%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-05-0207b.pdf) · [Evidence](https://openalex.org/W4233030627)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-eb4bb08161c9"></a>
+### 1929 · Tornadoes and line squalls on January 18, 1929
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 57 · no. 1 · p. 24* · **journal** · `direct` · `annotated`
+
+The right column on p. 24 distinguishes a Scott County, Missouri, tornado from a Kentucky squall on the same day.
+
+第 24 页右栏把密苏里州斯科特县的龙卷与同日肯塔基州的飑线分开记录。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Separate note on a shared page. Cite the printed heading and page. No independent DOI was located. No confirmed byline for this entry.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-01-0023.pdf#page=2)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-856dd91704d2"></a>
+### 1928 · NORTH PACIFIC OCEAN
+
+Willis E. Hurd · *Monthly Weather Review · vol. 56 · no. 10 · p. 427* · **journal** · `direct` · `annotated`
+
+A ship observer reports a North Pacific waterspout on 11 October 1928.
+
+船上观测员记述 1928 年 10 月 11 日北太平洋的水龙卷。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C427%3Anpo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-10-0427.pdf) · [Evidence](https://openalex.org/W4237896729)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-d718ddd6f364"></a>
+### 1928 · NORTH PACIFIC OCEAN
+
+Willis E. Hurd · *Monthly Weather Review · vol. 56 · no. 11 · p. 478* · **journal** · `direct` · `annotated`
+
+Shipboard observations of North Pacific waterspouts on 4 November 1928.
+
+1928 年 11 月 4 日北太平洋水龙卷的船舶观测记录。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C478%3Anpo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-11-0478.pdf) · [Evidence](https://openalex.org/W4243549697)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-bb970bd8087f"></a>
+### 1928 · Tornado in Wyoming, June 29, 1928
+
+A. J. H. · *Monthly Weather Review · vol. 56 · no. 7 · p. 282* · **journal** · `direct` · `annotated`
+
+The Gillette observer described four funnels. Only one was clearly visible in the photograph discussed on p. 282.
+
+吉列附近的观察员报告看到四个漏斗云，但文中说明照片只有一个清晰可辨，见第 282 页。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Separate note on a shared page. Cite the printed heading and page. No independent DOI was located. The signature consists of initials.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-07-0280.pdf#page=3)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-fc4fcaaacd57"></a>
+### 1920 · FUNNEL CLOUD OVER LAKE MICHIGAN, JUNE 29, 1920
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 7 · p. 399* · **journal** · `direct` · `annotated`
+
+A funnel cloud observed over Lake Michigan. The cloud shape alone cannot establish surface contact.
+
+密歇根湖上空的漏斗云观测。仅凭云形无法确认涡旋是否接触水面。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C399a%3Afcolmj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-07-0399a.pdf) · [Evidence](https://openalex.org/W4254605307)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-0cb323d26b1a"></a>
+### 1920 · Waterspouts on the Southern California Coast
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 2 · p. 94* · **journal** · `direct` · `annotated`
+
+The note on p. 94 compares local accounts of waterspouts approaching the coast around Avila and Pismo.
+
+第 94 页右栏汇集了加利福尼亚州阿维拉和皮斯莫附近水龙卷接近海岸的目击记录。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Separate note on a shared page. Cite the printed heading and page. No independent DOI was located. No confirmed byline for this entry.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-02-0094.pdf#page=1)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-2900ee90b667"></a>
+### 1919 · Waterspouts on Lake Erie, August 19, 1919
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 47 · no. 8 · p. 566* · **journal** · `direct` · `annotated`
+
+Capt. W. J. Willoughby describes two waterspouts seen from the Fleetwood near Buffalo. Read the lower left column on p. 566.
+
+“弗利特伍德号”船长威洛比记录从船上看到的两个水龙卷，地点在布法罗附近。见第 566 页左下。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Separate note on a shared page. Cite the printed heading and page. No independent DOI was located. No confirmed byline for this entry.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-08-0565.pdf#page=2)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-64a74907f062"></a>
+### 1918 · WHIRLWIND OF JANUARY 26, 1918, AT PASADENA, CAL
+
+Ford Ashman Carpenter · *Monthly Weather Review · vol. 46 · no. 4 · pp. 178–179* · **journal** · `direct` · `annotated`
+
+An account of a whirlwind exhibiting tornado-like features at Pasadena on 26 January 1918.
+
+作者记录 1918 年 1 月 26 日帕萨迪纳一场具有龙卷特征的旋风。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C178%3Awojapc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/046/mwr-046-04-0178.pdf) · [Evidence](https://openalex.org/W2028303463)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-eee88045a99b"></a>
 **1917 · PHOTOGRAPHS OF THE ANTLER, N. DAK., TORNADO OF AUGUST 20, 1911**
 
 Howard E. Simpson · *Monthly Weather Review · vol. 45 · no. 5 · pp. 237–238* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C237%3Apotand%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2079521086)
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C237%3Apotand%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/045/mwr-045-05-0237.pdf) · [Evidence](https://openalex.org/W2079521086)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-89d511fd653c"></a>
+### 1914 · NOTES ON BALLOON OBSERVATIONS AND ON WATER-SPOUTS FROM THE VOYAGE OF LA PÉROUSE
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 42 · no. 8 · p. 503* · **journal** · `direct` · `annotated`
+
+Historical waterspout observations from the La Pérouse voyage.
+
+文中整理了拉彼鲁兹航行期间的水龙卷观测。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281914%2942%3C503b%3Anoboao%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/042/mwr-042-08-0503b.pdf) · [Evidence](https://openalex.org/W4243136869)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -4978,7 +5651,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Albred J. Henry · *Monthly Weather Review · vol. 27 · no. 5 · pp. 203–204* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B203b%3Astp%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B203b%3Astp%5D2.0.co%3B2) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/27/5/mwre.27.issue-5.xml)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B203b%3Astp%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-05-0203b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B203b%3Astp%5D2.0.co%3B2) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/27/5/mwre.27.issue-5.xml)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -4989,9 +5662,109 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 7 · p. 313* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B313b%3Astp%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4247297650) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/27/7/mwre.27.issue-7.xml)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B313b%3Astp%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-07-0313b.pdf) · [Evidence](https://openalex.org/W4247297650) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/27/7/mwre.27.issue-7.xml)
 
 No reliable author byline in the available metadata.
+
+---
+
+<a id="ref-702d91fc904e"></a>
+### 1896 · LOCAL STORMS
+
+A. J. Henry · *Monthly Weather Review · vol. 24 · no. 11 · pp. 398–399* · **journal** · `direct` · `annotated`
+
+The local storm report describes a waterspout at New Orleans on 29 November 1896 (p. 399).
+
+地方风暴报告记述 1896 年 11 月 29 日新奥尔良水龙卷，见第 399 页。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B398%3Als%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/024/mwr-024-11-0398.pdf) · [Evidence](https://openalex.org/W4234243664)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-1163a6e5407e"></a>
+### 1895 · SPECIAL CONTRIBUTIONS
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 23 · no. 3 · pp. 92–93* · **journal** · `direct` · `annotated`
+
+Separate accounts of March 1895 tornadoes in Albany, New York, and Augusta, Georgia (pp. 92–93).
+
+第 92–93 页分别记录 1895 年 3 月纽约州奥尔巴尼和佐治亚州奥古斯塔的龙卷。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281895%2923%5B92%3Asc%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/023/mwr-023-03-0092.pdf) · [Evidence](https://openalex.org/W4243375320)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-a6d25a4a56f2"></a>
+### 1894 · NOTES BY THE EDITOR
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 22 · no. 3 · pp. 126–128* · **journal** · `direct` · `annotated`
+
+The editor’s notes describe the appearance of a tornado cloud on 4 March 1894 (p. 127).
+
+编者记述了 1894 年 3 月 4 日龙卷云的外形，见第 127 页。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry. Page range follows the scan of this contribution.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281894%2922%5B126c%3Anbte%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/022/mwr-022-03-0126c.pdf) · [Evidence](https://openalex.org/W4240010004)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-74108fe31cf6"></a>
+### 1894 · WIND
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 22 · no. 10 · pp. 413–414* · **journal** · `direct` · `annotated`
+
+An account of the 2 October 1894 Little Rock tornado appears on p. 413.
+
+第 413 页记录了 1894 年 10 月 2 日小石城龙卷。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281894%2922%5B413%3Aw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/022/mwr-022-10-0413.pdf) · [Evidence](https://openalex.org/W4248285018)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-4dbe6009eb5e"></a>
+### 1892 · CONTRIBUTIONS AND ORIGINAL ARTICLES
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 20 · no. 11 · pp. 309–310* · **journal** · `direct` · `annotated`
+
+Accounts from Eagles Mere, Pennsylvania, and Galveston, Texas, in 1892 (pp. 309–310).
+
+第 309–310 页收录 1892 年宾夕法尼亚州伊格尔斯米尔和得克萨斯州加尔维斯顿的记录。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281892%2920%5B309%3Acaoa%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/020/mwr-020-11-0309.pdf) · [Evidence](https://openalex.org/W4255340886)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -5014,6 +5787,86 @@ EDWARD S. HOLDEN · *Nature · vol. 31 · no. 788 · p. 106* · `journal` · `di
 [DOI](https://doi.org/10.1038/031106a0)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-047014bb2e50"></a>
+### 1884 · MISCELLANEOUS PHENOMENA
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 12 · no. 5 · pp. 134–136* · **journal** · `direct` · `annotated`
+
+Lake Ontario waterspouts in the May 1884 issue (p. 135).
+
+1884 年 5 月刊记录安大略湖水龙卷，见第 135 页。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281884%2912%5B134%3Amp%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/012/mwr-012-05-0134.pdf) · [Evidence](https://openalex.org/W4236213575)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-0a9627d1477f"></a>
+### 1884 · MISCELLANEOUS PHENOMENA
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 12 · no. 7 · pp. 176–178* · **journal** · `direct` · `annotated`
+
+A waterspout near Toledo on Lake Erie (p. 177).
+
+伊利湖托莱多附近的水龙卷，见第 177 页。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281884%2912%5B176%3Amp%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/012/mwr-012-07-0176.pdf) · [Evidence](https://openalex.org/W4230823718)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-c5e6efdc6086"></a>
+### 1878 · INTERNATIONAL METEOROLOGY
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 6 · no. 6 · pp. 5–6* · **journal** · `direct` · `annotated`
+
+The “Tornado in China” notice on p. 6 describes the track through Canton (Guangzhou) on 11 April.
+
+第 6 页的“Tornado in China”记载了 4 月 11 日广州龙卷的移动方向和路径宽度。
+
+- **Method / input:** Historical observation or report / Contemporary international weather reports, p. 6.
+- **Target & horizon:** Reported path through Canton, China.
+- **Reading caution:** The account reports a width of 600 feet and motion from southwest to northeast. It supplies no modern intensity rating. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281878%2966%5B5%3Aim%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/006/mwr-006-06-0005.pdf) · [Evidence](https://openalex.org/W4238034588)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-47a36d8a4b19"></a>
+### 1876 · MISCELLANEOUS PHENOMENA
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 4 · no. 9 · pp. 7–8* · **journal** · `direct` · `annotated`
+
+Waterspout on the New River, North Carolina, 13 September 1876 (p. 8).
+
+1876 年 9 月 13 日，美国北卡罗来纳州新河的水龙卷目击记录，见第 8 页。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281876%2949%5B7b%3Amp%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/004/mwr-004-09-0007b.pdf) · [Evidence](https://openalex.org/W4229511298)
+
+Code availability: not verified in this snapshot.
 
 ---
 

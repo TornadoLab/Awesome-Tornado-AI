@@ -56,4 +56,38 @@ Follow eight annual studies from 2018 to 2025. Compare storm counts, damage rati
 7. [2026 — 2024年中国龙卷时空分布和典型案例分析](../papers/climatology.md#ref-0d4ad9bbe19f)
 8. [2026 — 2025年中国龙卷活动及灾情特征](../papers/climatology.md#cai2026china)
 
+### HISTORY / 05 · From eyewitness to radar / 从目击记录到雷达观测
+
+Follow reports, maps and radar signatures through two centuries of changing evidence. See how a single tornado can leave multiple reports. 从广州龙卷短讯和奥古斯塔路径图读到戈申县移动雷达观测。留意同一龙卷怎样产生多条报告，以及有旋转却未触地的反例。
+
+1. [1878 — INTERNATIONAL METEOROLOGY](../papers/sensing.md#ref-c5e6efdc6086)
+2. [1895 — SPECIAL CONTRIBUTIONS](../papers/sensing.md#ref-1163a6e5407e)
+3. [1895 — Chart VIII. Path of tornado, Augusta, GA, March 20, 1895](../papers/foundations.md#ref-0866a92e20ab)
+4. [1922 — IN TEXAS](../papers/climatology.md#ref-a71bff6bee76)
+5. [1928 — Tornado in Wyoming, June 29, 1928](../papers/sensing.md#ref-bb970bd8087f)
+6. [1929 — NOTES, ABSTRACTS, AND REVIEWS](../papers/sensing.md#ref-9d68476aad47)
+7. [1963 — WEATHER NOTE: COMMENTS ON A RADAR HOOK ECHO OF THE “REVERSE 6” TYPE](../papers/radar.md#ref-bc66c4f3c14e)
+8. [1978 — Oklahoma Thunderstorms on 29–30 April 1970. Part II: Radar-Observed Merger of Twin Hook Echoes](../papers/radar.md#ref-901b610af35f)
+9. [2000 — Analysis of a Nontornadic Storm during VORTEX 95](../papers/radar.md#ref-78b9bfa37cf1)
+10. [2012 — The Pretornadic Phase of the Goshen County, Wyoming, Supercell of 5 June 2009 Intercepted by VORTEX2. Part I: Evolution of Kinematic and Surface Thermodynamic Fields](../papers/foundations.md#ref-d40990e82d4c)
+11. [2012 — The Pretornadic Phase of the Goshen County, Wyoming, Supercell of 5 June 2009 Intercepted by VORTEX2. Part II: Intensification of Low-Level Rotation](../papers/foundations.md#ref-a82255a150ff)
+12. [2026 — The Combined Impacts of Midlevel Humidity and Low-Level Shear on Supercell Evolution on 22 May 2019](../papers/forecast.md#ref-59eea6c0ed11)
+
+### CODE / 06 · Papers with GitHub code / 论文与配套代码
+
+Trace radar inputs, detection, intensity estimates and forecasts to their GitHub repositories. Check what each team released before comparing methods. 从双偏振雷达资料出发，依次看检测、分级、预报和多模态分析。每篇都链接作者或机构发布的 GitHub 仓库。先对照代码用途、观测单位和预报时效，再比较方法。
+
+1. [2025 — Dual‐Polarization Phased Array Radar Observations of Quasi‐Linear Convective System Tornadic Mesovortices](../papers/radar.md#ref-68d1ca0f7c2b)
+2. [2026 — Bulk Analysis of Radar-Derived Mesocyclone Intensity and Transience Preceding Supercell Tornadogenesis and Tornadogenesis Failure](../papers/radar.md#ref-770f1b028136)
+3. [2025 — A Benchmark Dataset for Tornado Detection and Prediction using Full-Resolution Polarimetric Weather Radar Data](../papers/data.md#tornet2025)
+4. [2026 — TorDet: A Refined Two-Stage Deep Learning Approach for Radar-Based Tornado Detection](../papers/dl.md#tordet2025)
+5. [2026 — TorViNet: A spatiotemporal deep learning network for tornado detection in user-captured social media videos](../papers/dl.md#ref-85ea1b95b91a)
+6. [2019 — Tornado Damage Ratings Estimated with Cumulative Logistic Regression](../papers/rating.md#ref-fdd46d8c8cf4)
+7. [2025 — The Prediction of Potential Tornado Damage Intensity Using Machine Learning](../papers/rating.md#sessa2025)
+8. [2020 — Deep Learning on Three-Dimensional Multiscale Data for Next-Hour Tornado Prediction](../papers/dl.md#lagerquist2020)
+9. [2024 — ProbSevere Version 3: Improved Exploitation of Data Fusion and Machine Learning for Nowcasting Severe Weather](../papers/forecast.md#cintineo2024)
+10. [2020 — Using Machine Learning Techniques for Supercell Tornado Prediction with Environmental Sounding Data](../papers/ml.md#ref-e5858abe368e)
+11. [2025 — AgentCaster: Reasoning-Guided Tornado Forecasting](../papers/agents.md#agentcaster2025)
+12. [2026 — From Pixels to Semantics: A Multi-Stage AI Framework for Structural Damage Detection in Satellite Imagery](../papers/agents.md#shakya2026)
+
 **Do not skip the timestamp audit.** A convincing model can still learn from observations unavailable at its claimed forecast issue time.

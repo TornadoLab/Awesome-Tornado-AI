@@ -262,6 +262,36 @@ def main() -> None:
             assert page.locator('.paper-card').count()==0
             page.locator('#clear-filters').click()
             record('Software used or discussed is separate from author-linked code')
+            page.locator('#related-only').check()
+            n_related = sum(bool(p.get('related_code_url')) for p in papers)
+            assert page.locator('#result-count').inner_text().startswith(f'{n_related} ')
+            assert 'related=1' in page.url
+            page.reload(wait_until='networkidle')
+            assert page.locator('#related-only').is_checked()
+            page.locator('#clear-filters').click()
+            assert not page.locator('#related-only').is_checked()
+            page.locator('#edition').select_option('0.4.0')
+            page.locator('#pdf-only').check()
+            n_reviewed = sum(p.get('added_in')=='0.4.0' and bool(p.get('open_pdf_url')) for p in papers)
+            assert page.locator('#result-count').inner_text().startswith(f'{n_reviewed} ')
+            page.locator('#pdf-only').uncheck()
+            page.locator('#github-only').check()
+            cohort = [p for p in github if p.get('added_in')=='0.4.0']
+            assert page.locator('#result-count').inner_text().startswith(f'{len(cohort)} ')
+            page.locator('[data-open="ref-e5858abe368e"]').first.click()
+            assert page.locator('.dialog-links a[href$="year-3-projects/team-8"]').count()==1
+            assert page.locator('.resource-ref a[href$="year-3-projects/team-8"]').count()==0
+            page.locator('#close-dialog').click()
+            record('Team-level source code opens from the reviewed cohort, without duplicate actions')
+            page.locator('#clear-filters').click()
+            page.locator('#search').fill('Tornado in China 广州 1878')
+            page.locator('#papers [data-open="ref-c5e6efdc6086"]').first.click()
+            assert page.locator('.dialog-links a[href$="mwr-006-06-0005.pdf"]').count()==1
+            page.locator('#close-dialog').click()
+            page.locator('#search').fill('ref-bb970bd8087f')
+            assert page.locator('.paper-card a[href$="0280.pdf#page=3"]').count()==1
+            page.locator('#clear-filters').click()
+            record('Related models, original review PDFs, bilingual archive search and scan-page link')
             abstract = next(p for p in papers if p['publication_status']=='abstract' and p.get('materials_url'))
             page.locator('#search').fill(abstract['id'])
             page.locator('#papers [data-open]').first.click()
@@ -339,6 +369,13 @@ def main() -> None:
             assert page.locator('.paper-card').count()==1
             assert page.locator('.paper-card').get_attribute('data-id')=='ref-553de903cc66'
             page.locator('#search').fill('10.1175/1520-0493(1909)37[112b:tim]2.0.co;2')
+            assert 'W. S. Belden' in page.locator('.paper-author').first.inner_text()
+            page.locator('#papers [data-open]').first.click()
+            assert 'author = {W. S. Belden}' in page.locator('.bib-box').text_content()
+            assert page.locator('.dialog-links a[href$="0112b.pdf"]').count()==1
+            page.locator('#close-dialog').click()
+            unsigned = next(p for p in papers if not p['authors'] and p.get('doi'))
+            page.locator('#search').fill(unsigned['id'])
             assert 'Byline unavailable' in page.locator('.paper-author').first.inner_text()
             page.locator('#papers [data-open]').first.click()
             assert 'Author not identified' in page.locator('.dialog-authors').inner_text()
@@ -349,7 +386,7 @@ def main() -> None:
             assert page.locator('#paper-dialog a').filter(has_text='Research materials').count()==1
             page.locator('#close-dialog').click()
             page.locator('#clear-filters').click()
-            record('Companion DOI search, missing byline rendering and separate research materials')
+            record('Companion DOI, restored scan credit, unsigned citation and separate research materials')
             page.locator('#code-only').check()
             assert page.locator('.paper-card').count() > 0
             assert page.evaluate("[...document.querySelectorAll('.paper-card')].every(e=>!!TORNADO_CATALOG.papers.find(p=>p.id===e.dataset.id).code_url)")
@@ -469,7 +506,7 @@ def main() -> None:
             assert bp.locator('#result-count').inner_text().startswith(f'{len(expected_new)} ')
             assert abs(bp.locator('#collection').evaluate('e=>e.getBoundingClientRect().top')) < 75
             destinations = bp.locator('.edition-links a').evaluate_all('links=>links.map(a=>a.href)')
-            for suffix in ['papers/NEW_PAPERS.csv', f"data/curation/{config['curation_prefix']}-screen.csv", 'papers/CODE_INDEX.md']:
+            for suffix in ['papers/NEW_PAPERS.csv', 'papers/REVIEW_1742.csv', f"data/curation/{config['curation_prefix']}-screen.csv", 'papers/CODE_INDEX.md']:
                 assert any(url.endswith('/'+suffix) for url in destinations)
             bp.locator('#clear-filters').click()
             record('Fresh edition link opens at the filtered atlas with current CSV and code destinations')

@@ -1,6 +1,8 @@
 """Deterministic generation from data/*.json. Use --check in CI."""
 from __future__ import annotations
 import argparse
+import csv
+import io
 import json
 from collections import Counter
 from pathlib import Path
@@ -89,6 +91,31 @@ def resource_markdown(data: dict, papers: dict, site: str) -> str:
         lines.append('')
     return '\n'.join(lines)
 
+def review_csv(root: Path, byid: dict) -> str:
+    """Keep the original screening decision separate from the linked work's current data."""
+    source = root/'data'/'curation'/'2026-12-26-r2-screen.csv'
+    original = ['number','source_key','decision','reason','title','year','venue','source_url','catalog_id']
+    current = ['title','authors','year','venue','citation_locator','doi','url','open_pdf_url',
+               'code_url','related_code_url','materials_url','scope','publication_status']
+    buf = io.StringIO(newline='')
+    writer = csv.DictWriter(buf, fieldnames=original + ['matched_'+key for key in current],
+                            lineterminator='\n')
+    writer.writeheader()
+    with source.open(encoding='utf-8', newline='') as handle:
+        for row in csv.DictReader(handle):
+            result = {key:row[key] for key in original}
+            if row['catalog_id']:
+                paper = byid[row['catalog_id']]
+                for key in current:
+                    value = paper.get(key)
+                    if key == 'authors':
+                        value = '; '.join(value) + (' et al.' if value and not paper['authors_complete'] else '')
+                    result['matched_'+key] = value
+            writer.writerow({k: "'" + v if isinstance(v,str) and v.startswith(('=','+','-','@')) else v
+                             for k,v in result.items()})
+    return buf.getvalue()
+
+
 def outputs(root: Path = ROOT) -> dict[str,str]:
     papers,categories,config,routes=load(root)
     errors=validate(papers,categories,config,routes)
@@ -130,6 +157,7 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
          'papers/references.bib':'% Generated bibliography. Partial author records explicitly use "and others".\n% For missing bylines, the author field is omitted. Check publisher metadata before manuscript submission.\n\n'+'\n'.join(bibtex(p) for p in ordered),
          'papers/catalog.csv':csv_text(ordered),
          'papers/NEW_PAPERS.csv':csv_text(latest),
+         'papers/REVIEW_1742.csv':review_csv(root,byid),
          'papers/RESOURCES.csv':resource_csv(resources),
          'papers/RESOURCES.md':resource_markdown(resources,byid,config['website_url'])}
     toc='\n'.join(f"- [{c['number']} · {c['name']} ({counts[c['id']]})]({c['id']}.md)" for c in categories)

@@ -72,5 +72,49 @@
       "ref-0d4ad9bbe19f",
       "cai2026china"
     ]
+  },
+  {
+    "id": "archive",
+    "name": "From eyewitness to radar",
+    "name_zh": "从目击记录到雷达观测",
+    "level": "HISTORY / 05",
+    "description": "Follow reports, maps and radar signatures through two centuries of changing evidence. See how a single tornado can leave multiple reports.",
+    "description_zh": "从广州龙卷短讯和奥古斯塔路径图读到戈申县移动雷达观测。留意同一龙卷怎样产生多条报告，以及有旋转却未触地的反例。",
+    "papers": [
+      "ref-c5e6efdc6086",
+      "ref-1163a6e5407e",
+      "ref-0866a92e20ab",
+      "ref-a71bff6bee76",
+      "ref-bb970bd8087f",
+      "ref-9d68476aad47",
+      "ref-bc66c4f3c14e",
+      "ref-901b610af35f",
+      "ref-78b9bfa37cf1",
+      "ref-d40990e82d4c",
+      "ref-a82255a150ff",
+      "ref-59eea6c0ed11"
+    ]
+  },
+  {
+    "id": "code",
+    "name": "Papers with GitHub code",
+    "name_zh": "论文与配套代码",
+    "level": "CODE / 06",
+    "description": "Trace radar inputs, detection, intensity estimates and forecasts to their GitHub repositories. Check what each team released before comparing methods.",
+    "description_zh": "从双偏振雷达资料出发，依次看检测、分级、预报和多模态分析。每篇都链接作者或机构发布的 GitHub 仓库。先对照代码用途、观测单位和预报时效，再比较方法。",
+    "papers": [
+      "ref-68d1ca0f7c2b",
+      "ref-770f1b028136",
+      "tornet2025",
+      "tordet2025",
+      "ref-85ea1b95b91a",
+      "ref-fdd46d8c8cf4",
+      "sessa2025",
+      "lagerquist2020",
+      "cintineo2024",
+      "ref-e5858abe368e",
+      "agentcaster2025",
+      "shakya2026"
+    ]
   }
 ]

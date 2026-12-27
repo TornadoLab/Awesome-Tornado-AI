@@ -1,6 +1,6 @@
 # Damage recognition & impacts
 
-灾后视觉识别与影响评估 · 457 records · snapshot 2026-12-27
+灾后视觉识别与影响评估 · 459 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -5040,7 +5040,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Lawrence A. Hughes · *Monthly Weather Review · vol. 96 · no. 3 · pp. 186–187* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281968%29096%3C0186%3Acotdpi%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2014629509)
+[DOI](https://doi.org/10.1175/1520-0493%281968%29096%3C0186%3Acotdpi%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/096/mwr-096-03-0186.pdf) · [Evidence](https://openalex.org/W2014629509)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -5060,9 +5060,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-414e0910a5c0"></a>
 **1967 · TORNADO DAMAGE PATTERNS IN TOPEKA, KANSAS, JUNE 8, 1966**
 
-JOE R. EAGLEMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+JOE R. EAGLEMAN · *Monthly Weather Review · vol. 95 · no. 6 · pp. 370–374* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0370%3Atdpitk%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0370%3Atdpitk%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0370%3Atdpitk%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/095/mwr-095-06-0370.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0370%3Atdpitk%3E2.3.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -5104,9 +5104,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-e8136cca13b2"></a>
 **1964 · WEATHER NOTE: GROUND DAMAGE BY TORNADO**
 
-C. R. GRAY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+C. R. GRAY · *Monthly Weather Review · vol. 92 · no. 10 · p. 476* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0476%3Agdbt%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0476%3Agdbt%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0476%3Agdbt%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/092/mwr-092-10-0476.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0476%3Agdbt%3E2.3.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -5115,9 +5115,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-48cb16338270"></a>
 **1959 · A SEQUENCE OF TORNADO DAMAGE PATTERNS**
 
-Ferguson Hall; Robert D. Brewer · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+Ferguson Hall; Robert D. Brewer · *Monthly Weather Review · vol. 87 · no. 6 · pp. 207–216* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0207%3Aasotdp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0207%3Aasotdp%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0207%3Aasotdp%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/087/mwr-087-06-0207.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0207%3Aasotdp%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -5170,11 +5170,11 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-acb618d42ca0"></a>
 **1955 · WEATHER NOTES: TORNADOES OF BLACKWELL, OKLA.-UDALL, KANS., MAY 25, 1955**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 83 · no. 10 · p. 224* · `journal` · `direct` · `bibliographic`
+Victor V. Phillips; Joseph G. Galway; Donald M. Hanson · *Monthly Weather Review · vol. 83 · no. 10 · p. 224* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0224%3Awntobo%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4235382536)
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0224%3Awntobo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/083/mwr-083-10-0224.pdf) · [Evidence](https://openalex.org/W4235382536)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -5225,9 +5225,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-99868157219b"></a>
 **1936 · TORNADO DISASTERS IN THE SOUTHEASTERN STATES, APRIL 1936**
 
-J. B. KINCER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. B. KINCER · *Monthly Weather Review · vol. 64 · no. 5 · pp. 168–171* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281936%2964%3C168%3Atditss%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281936%2964%3C168%3Atditss%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281936%2964%3C168%3Atditss%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/064/mwr-064-05-0168.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281936%2964%3C168%3Atditss%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -5244,12 +5244,52 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-14934cd7729e"></a>
+### 1921 · LOCAL STORMS IN MISSISSIPPI
+
+R. T. Lindley · *Monthly Weather Review · vol. 49 · no. 4 · p. 197* · **journal** · `direct` · `annotated`
+
+Lindley distinguishes possible nocturnal tornadoes on 15–16 April from the 26 April storm at Braxton, Mississippi, using damage and witness reports.
+
+林德利结合灾损和目击记录，区分 4 月 15–16 日夜间疑似龙卷与 26 日密西西比州布拉克斯顿的风暴。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C197a%3Alsim%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-04-0197a.pdf) · [Evidence](https://openalex.org/W2073291077)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-065aa9c02a47"></a>
+### 1912 · NOTE ON LOCAL STORMS IN ILLINOIS ON NOVEMBER 12, 1912
+
+Clarence J. Root · *Monthly Weather Review · vol. 40 · no. 11 · p. 1659* · **journal** · `direct` · `annotated`
+
+The Illinois report discusses local tornadic storms on 12 November 1912.
+
+作者汇集 1912 年 11 月 12 日伊利诺伊州多地的龙卷风暴记录。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. Page range follows the scan of this contribution.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1659%3Anolsii%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-11-1659.pdf) · [Evidence](https://openalex.org/W1988206205)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-28907027fec8"></a>
 **1905 · TORNADO INSURANCE.**
 
 HOWARD E. SIMPSON · *Monthly Weather Review · vol. 33 · no. 12 · pp. 534–539* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C534%3Ati%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C534%3Ati%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-12-0534.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -5258,9 +5298,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-22ef7f40fc11"></a>
 **1904 · TORNADO AT MOUNDVILLE, ALA**
 
-FRANK P. CHAFFEE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANK P. CHAFFEE · *Monthly Weather Review · vol. 32 · no. 1 · pp. 12–13* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C12%3Atama%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281904%2932%3C12%3Atama%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C12%3Atama%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/032/mwr-032-01-0012.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281904%2932%3C12%3Atama%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 

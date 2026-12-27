@@ -8,7 +8,7 @@
   const exactIds = new Set(papers.map(p=>p.id.toLowerCase()));
   const categoryNames = new Map(categories.map(c => [c.id, c.name]));
   const editions = [...new Set(papers.map(p=>p.added_in).filter(Boolean))].sort((a,b)=>b.localeCompare(a,'en',{numeric:true}));
-  const state = {q:'', category:'', scope:'', year:'', status:'', curation:'', edition:'', sort:'newest', code:false,github:false, recent:false, pdf:false, saved:false, route:'', limit:12};
+  const state = {q:'', category:'', scope:'', year:'', status:'', curation:'', edition:'', sort:'newest', code:false,github:false,related:false, recent:false, pdf:false, saved:false, route:'', limit:12};
   const storageKey = 'tornadolab-reading-list-v1';
   let saved = new Set();
   let toastTimer;
@@ -26,7 +26,7 @@
   const statusLabel = p => ({abstract:'Meeting abstract / presentation', conference:'Conference paper'}[p.publication_status] || p.publication_status);
   const linkLabel = p => p.open_pdf_url===p.url ? pdfLabel(p) : p.reference_only ? 'Citing article' : p.index_only ? 'Index' : p.publication_status==='abstract' ? 'Abstract' : p.publication_status==='thesis' ? 'Thesis' : p.publication_status==='book' ? 'Book' : p.publication_status==='report' ? 'Report' : 'Paper';
   const venueLine = p => [p.venue,p.citation_locator].filter(Boolean).join(' · ');
-  const plainSearch = p => [p.id,p.title,...(p.alternate_titles||[]),...p.authors,p.venue,p.doi,p.arxiv,p.pdf_version,p.url,p.code_url,p.citation_locator,p.caveat,...p.sources,...p.sources.map(decodeSource),p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
+  const plainSearch = p => [p.id,p.year,p.title,...(p.alternate_titles||[]),...p.authors,p.venue,p.doi,p.arxiv,p.pdf_version,p.url,p.code_url,p.citation_locator,p.caveat,...p.sources,...p.sources.map(decodeSource),p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
   const searchIndex = new Map(papers.map(p => [p.id,plainSearch(p)]));
   // A release can have its own DOI, be linked to a paper, or stand on its own.
   // This separate view never changes the publication count or BibTeX export.
@@ -46,7 +46,7 @@
   const resourceLink = (url,label) => url ? `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)} ↗</a>` : '';
   function relatedResources(p) {
     const matches = releasesByPaper.get(p.id) || [];
-    const relevant = matches.filter(r=>r.url!==p.code_url && r.url!==p.materials_url);
+    const relevant = matches.filter(r=>r.url!==p.code_url && r.url!==p.materials_url && r.url!==p.related_code_url);
     if (!relevant.length) return '';
     return '<div class="resource-ref"><strong>Datasets and supporting releases</strong>' +
       relevant.map(r=>`<div>${resourceLink(r.url,r.title)}</div>`).join('')+'</div>';
@@ -107,7 +107,7 @@
     const params = new URLSearchParams();
     for (const key of ['q','category','scope','year','status','curation','edition','route']) if (state[key]) params.set(key,state[key]);
     if (state.sort !== 'newest') params.set('sort',state.sort);
-    for (const key of ['code','github','recent','pdf']) if (state[key]) params.set(key,'1');
+    for (const key of ['code','github','related','recent','pdf']) if (state[key]) params.set(key,'1');
     if (state.saved) params.set('saved','1');
     try { history.replaceState(null,'',location.pathname + location.search + '#collection' + (params.size ? '?' + params.toString() : '')); }
     catch (_) { /* file:// history policy varies between browsers. */ }
@@ -117,7 +117,7 @@
     if (!query || !location.hash.startsWith('#collection?')) return;
     const params = new URLSearchParams(query);
     for (const key of ['q','category','scope','year','status','curation','edition','route']) state[key] = params.get(key) || '';
-    for (const key of ['code','github','saved','recent','pdf']) state[key] = params.get(key) === '1';
+    for (const key of ['code','github','related','saved','recent','pdf']) state[key] = params.get(key) === '1';
     state.sort = ['newest','oldest','title'].includes(params.get('sort')) ? params.get('sort') : 'newest';
     if (!categories.some(c => c.id === state.category)) state.category = '';
     if (!routes.some(r => r.id === state.route)) state.route = '';
@@ -130,7 +130,7 @@
   function syncControls() {
     $('search').value = state.q;
     for (const key of ['scope','year','status','curation','edition','sort']) $(key).value = state[key];
-    for (const key of ['code','github','recent','pdf']) $(key+'-only').checked = state[key];
+    for (const key of ['code','github','related','recent','pdf']) $(key+'-only').checked = state[key];
     $('saved-toggle').setAttribute('aria-pressed',String(state.saved));
     $('saved-count').textContent = saved.size;
   }
@@ -143,7 +143,7 @@
     const credit = p.title_disambiguation || !p.authors.length ? shortAuthor+' · '+venueLine(p) : shortAuthor;
     return `<article class="paper-card" data-id="${p.id}">
       <button class="save-button ${saved.has(p.id)?'saved':''}" data-save="${p.id}" aria-pressed="${saved.has(p.id)}" aria-label="${saved.has(p.id)?'Remove from':'Add to'} reading list: ${escape(p.title)}">${saved.has(p.id)?'★':'☆'}</button>
-      <div class="paper-meta"><span class="year">${p.year}</span><span>/</span><span>${escape(statusLabel(p).toUpperCase())}</span><span>· ${escape(p.record_type.toUpperCase())}</span>${p.code_url?'<span>· CODE</span>':''}${p.open_pdf_url?'<span>· PDF</span>':''}</div>
+      <div class="paper-meta"><span class="year">${p.year}</span><span>/</span><span>${escape(statusLabel(p).toUpperCase())}</span><span>· ${escape(p.record_type.toUpperCase())}</span>${p.code_url?'<span>· CODE</span>':''}${p.related_code_url?'<span>· SOFTWARE</span>':''}${p.open_pdf_url?'<span>· PDF</span>':''}</div>
       <h3><button data-open="${p.id}">${escape(p.title)}</button></h3>
       <p class="paper-author">${escape(credit)} · ${escape(categoryNames.get(p.category))}</p>
       <p class="paper-summary">${escape(p.summary)}</p>
@@ -163,7 +163,7 @@
         (state.curation==='source' && !p.index_only && !p.reference_only)) &&
       (!state.edition || (state.edition==='earlier' ? !p.added_in : p.added_in===state.edition)) &&
       (!state.recent || p.added_in===config.edition) && (!state.pdf || p.open_pdf_url) &&
-      (!state.code || p.code_url) && (!state.github || isGitHub(p)) &&
+      (!state.code || p.code_url) && (!state.github || isGitHub(p)) && (!state.related || p.related_code_url) &&
       (!state.saved || saved.has(p.id)) && (!route || route.papers.includes(p.id)));
     filtered.sort((a,b) => state.sort==='title' ? a.title.localeCompare(b.title) :
       (state.sort==='oldest' ? a.year-b.year : b.year-a.year) ||
@@ -185,7 +185,7 @@
     if (updateHash) syncHash();
   }
   function reset() {
-    Object.assign(state,{q:'',category:'',scope:'',year:'',status:'',curation:'',edition:'',sort:'newest',code:false,github:false,recent:false,pdf:false,saved:false,route:'',limit:12});
+    Object.assign(state,{q:'',category:'',scope:'',year:'',status:'',curation:'',edition:'',sort:'newest',code:false,github:false,related:false,recent:false,pdf:false,saved:false,route:'',limit:12});
     render();
   }
   function savePaper(id) {
@@ -232,7 +232,7 @@
   });
   $('search').addEventListener('input',e=>{state.q=e.target.value;state.limit=12;render();});
   for(const key of ['scope','year','status','curation','edition','sort']) $(key).addEventListener('change',e=>{state[key]=e.target.value;if (key==='edition' && state.edition) state.recent=false;state.limit=12;render();});
-  for (const key of ['code','github','recent','pdf']) $(key+'-only').addEventListener('change',e=>{state[key]=e.target.checked;if (key==='recent' && state.recent) state.edition='';state.limit=12;render();});
+  for (const key of ['code','github','related','recent','pdf']) $(key+'-only').addEventListener('change',e=>{state[key]=e.target.checked;if (key==='recent' && state.recent) state.edition='';state.limit=12;render();});
   $('saved-toggle').addEventListener('click',()=>{state.saved=!state.saved;state.limit=12;render();});
   $('clear-filters').addEventListener('click',reset);
   $('load-more').addEventListener('click',()=>{state.limit+=12;render(false);});
@@ -259,7 +259,7 @@
   $('stat-categories').textContent=categories.length;
   $('stat-years').textContent=`${Math.min(...papers.map(p=>p.year))}—${Math.max(...papers.map(p=>p.year))}`;
   $('stat-date').textContent=config.snapshot_date;
-  $('curation-counts').textContent=`${papers.filter(p=>p.record_type==='annotated').length} annotated papers · ${papers.filter(p=>p.record_type==='bibliographic').length} bibliographic records · ${papers.filter(p=>p.publication_status==='abstract').length} meeting abstracts or presentations · ${papers.filter(p=>p.code_url).length} with code (${papers.filter(isGitHub).length} on GitHub) · ${papers.filter(p=>p.open_pdf_url).length} open PDFs`;
+  $('curation-counts').textContent=`${papers.filter(p=>p.record_type==='annotated').length} annotated papers · ${papers.filter(p=>p.record_type==='bibliographic').length} bibliographic records · ${papers.filter(p=>p.publication_status==='abstract').length} meeting abstracts or presentations · ${papers.filter(p=>p.code_url).length} with code (${papers.filter(isGitHub).length} on GitHub) · ${papers.filter(p=>p.related_code_url).length} with related software · ${papers.filter(p=>p.open_pdf_url).length} open PDFs`;
   for (const edition of editions) $('edition').add(new Option('Version '+edition,edition));
   if (papers.some(p=>!p.added_in)) $('edition').add(new Option('Earlier entries','earlier'));
   $('year').innerHTML+=[...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a).map(y=>`<option value="${y}">${y}</option>`).join('');

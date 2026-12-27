@@ -27,7 +27,11 @@ python -m http.server 8000 --directory docs
 
 [中国龙卷年度研究 2018—2025]({{WEBSITE_URL}}#collection?route=china-annual) 按龙卷发生年份排列。比较强度分布前，请先看各年的天气过程数、龙卷总数和有强度分级的样本数。
 
-**第 {{EDITION}} 版** · [核对 {{REVIEW_COUNT}} 条中文文献和匹配记录](data/curation/{{CURATION_PREFIX}}-screen.csv)，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})，另将 {{VERSION_COUNT}} 条引文或版本与目录中的文献关联。[新增清单 CSV](papers/NEW_PAPERS.csv) · [950 条 NOAA 馆藏记录](data/curation/2026-12-27-r3-screen.csv) · [1,742 条候选的去向](data/curation/2026-12-26-r2-screen.csv) · [4,325 条搁置及无 DOI 记录](data/curation/2026-12-27-screen.csv) · [5,064 条复核记录](data/curation/2026-12-27-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
+**第 {{EDITION}} 版** · [核对 {{REVIEW_COUNT}} 条《Monthly Weather Review》候选](data/curation/{{CURATION_PREFIX}}-screen.csv)，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})，合并 {{VERSION_COUNT}} 条同作版本，排除 {{EXCLUDED_COUNT}} 条。另为 [400 条原有文献核对扫描件](data/curation/2026-12-27-r5-archive.csv)。[从目击记录到雷达观测]({{WEBSITE_URL}}#collection?route=archive) 串联广州龙卷短讯、路径图、地面调查和移动雷达观测。
+
+[原 1,742 条候选及最新链接](papers/REVIEW_1742.csv) 保留每条的判断依据。1,021 条新增、63 条版本、34 条配套材料、624 条排除。`matched_` 列属于所关联的文献。[浏览这批新增文献]({{WEBSITE_URL}}#collection?edition=0.4.0) · [GitHub 逐条检索清单](data/curation/2026-12-27-r5-github.csv) · [仅看有 GitHub 配套代码的条目]({{WEBSITE_URL}}#collection?edition=0.4.0&github=1) · [仅看有公开 PDF 的条目]({{WEBSITE_URL}}#collection?edition=0.4.0&pdf=1) · [12 篇带 GitHub 代码的论文]({{WEBSITE_URL}}#collection?route=code) · [检索相关软件]({{WEBSITE_URL}}#collection?related=1)
+
+[本轮新增清单](papers/NEW_PAPERS.csv) · [226 条中文文献与匹配记录](data/curation/2026-12-27-r4-screen.csv) · [950 条 NOAA 馆藏记录](data/curation/2026-12-27-r3-screen.csv) · [4,325 条搁置及无 DOI 记录](data/curation/2026-12-27-screen.csv) · [5,064 条复核记录](data/curation/2026-12-27-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
 
 [检索 {{RESOURCE_COUNT}} 份数据、软件与配套资料]({{WEBSITE_URL}}#resources) · [按用途浏览](papers/RESOURCES.md) · [下载资源目录](papers/RESOURCES.csv)。资源与文献分开计数。可用旧题名、arXiv 编号和 DOI 搜索合并后的论文。
 

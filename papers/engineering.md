@@ -2537,7 +2537,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Kevin Gray; Jeffrey Frame · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-21-0085.1) · [Research materials](https://github.com/kevingray92/The_Impact_of_Midlevel_Shear_Orientation_namelists_soundings) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0085.1)
+[DOI](https://doi.org/10.1175/mwr-d-21-0085.1) · [Research materials](https://github.com/kevingray92/The_Impact_of_Midlevel_Shear_Orientation_namelists_soundings) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-21-0085.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L270)
 
 Crossref metadata. Study design, results and code execution remain unverified. Input soundings and namelists for the shear orientation simulations.
 
@@ -3351,9 +3351,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Abdullah M. Braik; Abdullahi M. Salman; Yue Li · *Journal of Aerospace Engineering · vol. 32 · no. 4* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1061/%28asce%29as.1943-5525.0001029)
+[DOI](https://doi.org/10.1061/%28asce%29as.1943-5525.0001029) · [Related software](https://github.com/vaduraes/TemoaHurricane_V2/blob/cfe014564e53c18675f510bb6d7e926f2fd359dc/CreateDB_NC/InputData/FragilityCurvesData/fragility_curves_2023.py#L499)
 
-Metadata and topic checked. Results and code execution remain unverified.
+Independent code cites the paper at the distribution pole fragility curve. This does not reproduce the entire reliability and cost analysis.
 
 ---
 
@@ -4044,7 +4044,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 George H. Bryan; Nathan A. Dahl; David S. Nolan; Richard Rotunno · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-16-0339.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0339.1)
+[DOI](https://doi.org/10.1175/mwr-d-16-0339.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0339.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L676)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4869,9 +4869,9 @@ Research or institutional deposit. The metadata does not confirm a peer-reviewed
 
 Vipin U. Unnikrishnan; John W. van de Lindt · *Sustainable and Resilient Infrastructure · vol. 1 · no. 3-4 · pp. 137–152* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1080/23789689.2016.1254998)
+[DOI](https://doi.org/10.1080/23789689.2016.1254998) · [Related software](https://github.com/IN-CORE/pyincore/blob/37ede3cc4056b04f1dedf72586e03b6d4e0311de/pyincore/analyses/tornadoepndamage/tornadoepndamage.py#L27) · [Evidence](https://github.com/IN-CORE/incore-docs/blob/13b4c996977b73efeeec4d437fb698982cfe91f9/manual_jb/content/analyses/tornadoepn_dmg.md#L17)
 
-Metadata and topic checked. Results and code execution remain unverified.
+The IN-CORE manual cites the network performance paper. The linked Python class models tornado damage to electric networks. This is an independent implementation.
 
 ---
 
@@ -10267,9 +10267,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-d428868892b6"></a>
 **1964 · WEATHER NOTE: TRAIN DERAILMENTS BY TORNADOES**
 
-WILLIAM E. HARDY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIAM E. HARDY · *Monthly Weather Review · vol. 92 · no. 11 · pp. 533–534* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0534%3Atdbt%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0534%3Atdbt%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0534%3Atdbt%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/092/mwr-092-11-0533.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0534%3Atdbt%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -10335,7 +10335,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 36 · no. 4 · pp. 101–102* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C101%3Acwpat%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4253625995)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C101%3Acwpat%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-04-0101.pdf) · [Evidence](https://openalex.org/W4253625995)
 
 No reliable author byline in the available metadata.
 

@@ -4,9 +4,9 @@
 <p align="center"><strong>一张持续生长的龙卷研究地图：理解、识别、检测、分级、预测与推理。</strong><br>物理机制 → 雷达证据 → 传统统计 → 深度学习 → 多模态智能体</p>
 <p align="center"><a href="https://tornadolab.github.io/Awesome-Tornado-AI/">在线网站</a> · <a href="README.md">English</a> · <a href="papers/README.md">论文地图</a> · <a href="guides/READING_ROUTES.md">阅读路线</a> · <a href="RESOURCES.md">数据与工具</a> · <a href="SETUP.zh-CN.md">部署说明</a></p>
 
-> **已收录 8633 条文献 · 15 个研究方向 · 1786—2026 · 检索快照 2026-12-27**
+> **已收录 8826 条文献 · 15 个研究方向 · 1786—2026 · 检索快照 2026-12-27**
 >
-> **417 条已有方法注释，8216 条为待深入阅读的书目记录，115 条有作者或机构提供的代码入口。** 龙卷直接相关 7982 条、强对流与业务背景 640 条、可迁移天气 AI 11 条。检索范围广，但**尚未穷尽全领域**；元数据核验不等于全文精读或独立复现。
+> **498 条已有方法注释，8328 条为待深入阅读的书目记录，118 条有作者或机构提供的代码入口。** 龙卷直接相关 8090 条、强对流与业务背景 725 条、可迁移天气 AI 11 条。检索范围广，但**尚未穷尽全领域**；元数据核验不等于全文精读或独立复现。
 
 ## 不只是一个很长的 README
 
@@ -19,7 +19,7 @@ python -m http.server 8000 --directory docs
 # 浏览器打开 http://localhost:8000
 ```
 
-网页带有中英文关键词搜索、研究方向/年份/研究范围/发表状态/代码筛选、随机追论文、4 条阅读路线、浏览器本地阅读清单及筛选结果 BibTeX 导出。不需要 npm、服务器数据库或 API key。配色与矢量图围绕雷达、涡旋和科研观测站设计；图案是装饰性原创图，不冒充实测雷达图。
+网页带有中英文关键词搜索、研究方向/年份/研究范围/发表状态/代码筛选、随机追论文、6 条阅读路线、浏览器本地阅读清单及筛选结果 BibTeX 导出。不需要 npm、服务器数据库或 API key。配色与矢量图围绕雷达、涡旋和科研观测站设计；图案是装饰性原创图，不冒充实测雷达图。
 
 网站已通过 **GitHub Pages 上线**，启用 HTTPS，并从 `main` 分支的 `docs/` 目录发布。更新和本地预览步骤见 [SETUP.zh-CN.md](SETUP.zh-CN.md)。
 
@@ -27,13 +27,17 @@ python -m http.server 8000 --directory docs
 
 [中国龙卷年度研究 2018—2025](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=china-annual) 按龙卷发生年份排列。比较强度分布前，请先看各年的天气过程数、龙卷总数和有强度分级的样本数。
 
-**第 0.8.0 版** · [核对 226 条中文文献和匹配记录](data/curation/2026-12-27-r4-screen.csv)，[新增 157 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.8.0)，另将 69 条引文或版本与目录中的文献关联。[新增清单 CSV](papers/NEW_PAPERS.csv) · [950 条 NOAA 馆藏记录](data/curation/2026-12-27-r3-screen.csv) · [1,742 条候选的去向](data/curation/2026-12-26-r2-screen.csv) · [4,325 条搁置及无 DOI 记录](data/curation/2026-12-27-screen.csv) · [5,064 条复核记录](data/curation/2026-12-27-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
+**第 0.9.0 版** · [核对 245 条《Monthly Weather Review》候选](data/curation/2026-12-27-r5-screen.csv)，[新增 193 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.9.0)，合并 5 条同作版本，排除 47 条。另为 [400 条原有文献核对扫描件](data/curation/2026-12-27-r5-archive.csv)。[从目击记录到雷达观测](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=archive) 串联广州龙卷短讯、路径图、地面调查和移动雷达观测。
 
-[检索 130 份数据、软件与配套资料](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [按用途浏览](papers/RESOURCES.md) · [下载资源目录](papers/RESOURCES.csv)。资源与文献分开计数。可用旧题名、arXiv 编号和 DOI 搜索合并后的论文。
+[原 1,742 条候选及最新链接](papers/REVIEW_1742.csv) 保留每条的判断依据。1,021 条新增、63 条版本、34 条配套材料、624 条排除。`matched_` 列属于所关联的文献。[浏览这批新增文献](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.4.0) · [GitHub 逐条检索清单](data/curation/2026-12-27-r5-github.csv) · [仅看有 GitHub 配套代码的条目](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.4.0&github=1) · [仅看有公开 PDF 的条目](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.4.0&pdf=1) · [12 篇带 GitHub 代码的论文](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=code) · [检索相关软件](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?related=1)
+
+[本轮新增清单](papers/NEW_PAPERS.csv) · [226 条中文文献与匹配记录](data/curation/2026-12-27-r4-screen.csv) · [950 条 NOAA 馆藏记录](data/curation/2026-12-27-r3-screen.csv) · [4,325 条搁置及无 DOI 记录](data/curation/2026-12-27-screen.csv) · [5,064 条复核记录](data/curation/2026-12-27-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
+
+[检索 139 份数据、软件与配套资料](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [按用途浏览](papers/RESOURCES.md) · [下载资源目录](papers/RESOURCES.csv)。资源与文献分开计数。可用旧题名、arXiv 编号和 DOI 搜索合并后的论文。
 
 [从结果中排除只有索引或引文出处的条目](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=source)
 
-**查找全文和代码** · 全库 [2157 条有公开 PDF](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1)，含预印本。[115 条有作者或机构的代码入口](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1)，其中 [100 条指向 GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1)，涉及 93 个不同仓库。[检索数据与工具](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [104 条配套资料及 39 条相关软件链接](papers/CODE_INDEX.md)
+**查找全文和代码** · 全库 [2625 条有公开 PDF](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1)，含预印本。[118 条有作者或机构的代码入口](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1)，其中 [103 条指向 GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1)，涉及 95 个不同仓库。[检索数据与工具](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [105 条配套资料及 123 条相关软件链接](papers/CODE_INDEX.md)
 
 全库含 [1110 条会议摘要或报告](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract)，可[从结果中排除](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract)。[161 条的主链接指向题录索引](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=index)。另有 [7 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=reference)只查到已发表文章中的引文，可点 **Citing article** 查看引用出处。
 
@@ -47,18 +51,18 @@ python -m http.server 8000 --directory docs
 
 | # | 研究方向 | 条目 |
 |---|---|---:|
-| 01 | [物理基础与龙卷动力学](papers/foundations.md) | 2698 |
-| 02 | [气候统计、环境与区域研究](papers/climatology.md) | 1143 |
-| 03 | [雷达特征、识别与追踪](papers/radar.md) | 778 |
+| 01 | [物理基础与龙卷动力学](papers/foundations.md) | 2738 |
+| 02 | [气候统计、环境与区域研究](papers/climatology.md) | 1190 |
+| 03 | [雷达特征、识别与追踪](papers/radar.md) | 803 |
 | 04 | [强度估计与灾损分级](papers/rating.md) | 175 |
 | 05 | [统计学习与传统机器学习](papers/ml.md) | 95 |
 | 06 | [深度学习检测与发生预测](papers/dl.md) | 32 |
-| 07 | [概率预报、数值模式与业务应用](papers/forecast.md) | 589 |
+| 07 | [概率预报、数值模式与业务应用](papers/forecast.md) | 614 |
 | 08 | [数据集与基准](papers/data.md) | 67 |
 | 09 | [多模态推理与智能体](papers/agents.md) | 8 |
-| 10 | [灾后视觉识别与影响评估](papers/impacts.md) | 457 |
-| 11 | [新型观测与传感](papers/sensing.md) | 430 |
-| 12 | [评估、不确定性与综述](papers/evaluation.md) | 280 |
+| 10 | [灾后视觉识别与影响评估](papers/impacts.md) | 459 |
+| 11 | [新型观测与传感](papers/sensing.md) | 483 |
+| 12 | [评估、不确定性与综述](papers/evaluation.md) | 281 |
 | 13 | [可迁移的天气 AI 方法](papers/transfer.md) | 6 |
 | 14 | [风工程、结构荷载与抗灾设计](papers/engineering.md) | 944 |
 | 15 | [预警传播、健康与社会响应](papers/social.md) | 931 |
@@ -71,7 +75,7 @@ python -m http.server 8000 --directory docs
 
 例如，[TorNet](papers/data.md#tornet2025) 是 MIT Lincoln Laboratory 的雷达数据集；[AgentCaster](papers/agents.md#agentcaster2025) 研究的是带气象背景的区域龙卷预报；[RadarQA](papers/agents.md#radarqa2025) 评估雷达预报质量；[2026 年的概率反射率临近预报研究](papers/forecast.md#erickson2026)预测龙卷风暴中的雷达回波演变。它们都值得收录，但不是同一个标签、尺度与时间窗上的模型竞赛。
 
-从 [1953 年钩状回波观测](papers/radar.md#stout1953)、[1970 年多普勒涡旋识别](papers/radar.md#donaldson1970)、[1971 年藤田原始报告](papers/rating.md#fujita1971)、[1978 年脉冲多普勒检测](papers/radar.md#brown1978)、[1996 年神经网络预测](papers/ml.md#marzban1996)，到 [三维多尺度深度学习](papers/dl.md#lagerquist2020)、[TPA](papers/ml.md#sandmael2023)、[TorDet](papers/dl.md#tordet2025)、[跨国雷达泛化评估](papers/evaluation.md#jiang2026) 和 [AgentCaster](papers/agents.md#agentcaster2025)，可以沿着方法谱系阅读，也可以从 [4 条学习路线](guides/READING_ROUTES.md) 开始。
+从 [1953 年钩状回波观测](papers/radar.md#stout1953)、[1970 年多普勒涡旋识别](papers/radar.md#donaldson1970)、[1971 年藤田原始报告](papers/rating.md#fujita1971)、[1978 年脉冲多普勒检测](papers/radar.md#brown1978)、[1996 年神经网络预测](papers/ml.md#marzban1996)，到 [三维多尺度深度学习](papers/dl.md#lagerquist2020)、[TPA](papers/ml.md#sandmael2023)、[TorDet](papers/dl.md#tordet2025)、[跨国雷达泛化评估](papers/evaluation.md#jiang2026) 和 [AgentCaster](papers/agents.md#agentcaster2025)，可以沿着方法谱系阅读，也可以从 [6 条学习路线](guides/READING_ROUTES.md) 开始。
 
 物理与传统方法还包括 [实验室涡旋](papers/foundations.md#ward1972)、[非超级单体龙卷模拟](papers/foundations.md#lee1997b)、[中国龙卷雷达同化](papers/forecast.md#chen2019funing)、[强度分级制度](papers/rating.md#doswell2009) 和 [预警长期检验](papers/evaluation.md#brooks2018)。近期智能方法包含 [ASTRA](papers/impacts.md#umeike2026)、[TORAL (formerly TornadoNet)](papers/impacts.md#tornadonet2026) 与 [视觉语言灾损解释](papers/agents.md#shakya2026)；灾后损伤识别与龙卷发生预测分别标注。
 

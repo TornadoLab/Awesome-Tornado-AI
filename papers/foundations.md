@@ -1,6 +1,6 @@
 # Foundations & dynamics
 
-物理基础与龙卷动力学 · 2698 records · snapshot 2026-12-27
+物理基础与龙卷动力学 · 2738 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -267,6 +267,26 @@ Tomasz Lamparski; Maciej Dutkiewicz · *Applied Sciences* · `journal` · `direc
 [DOI](https://doi.org/10.3390/app16157653) · [Evidence](https://api.crossref.org/works/10.3390%2Fapp16157653)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-9740ff9174bc"></a>
+### 2026 · Characteristics of Streamwise Vorticity Currents in Simulated Supercell Thunderstorms Using Free-Slip and Semislip Lower Boundary Conditions
+
+Kevin T. Gray; Jeffrey W. Frame · *Monthly Weather Review · vol. 154 · no. 9 · pp. 1865–1892* · **journal** · `direct` · `annotated`
+
+Omitting surface drag led to stronger streamwise vorticity currents. The authors caution that free-slip simulations can overestimate their strength.
+
+作者比较自由滑移与考虑地表拖曳的模拟，发现忽略拖曳可能高估顺流涡度带的强度。
+
+- **Method / input:** Sensitivity experiments on the lower boundary / Supercell simulations with free slip and surface drag.
+- **Target & horizon:** Strength and structure of streamwise vorticity currents.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0195.1) · [Evidence](https://openalex.org/W7170713705)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -811,6 +831,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-47078fdffba3"></a>
+**2026 · The Influence of Relative Humidity on Cold Pools in Simulated Supercells with Modified Model Analysis Soundings**
+
+David R. Topping; Christopher J. Nowotarski; Erik R. Nielsen · *Monthly Weather Review · vol. 154 · no. 8 · pp. 1591–1612* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0088.1) · [Evidence](https://openalex.org/W7166824323)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-5832bf22ea95"></a>
 **2026 · The May 24, 2016 Jagodina landspout: Insights from Serbia’s most documented tornadic event**
 
@@ -1306,6 +1337,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-903b41ecdc34"></a>
+### 2025 · Interactions between Supercells in Multistorm Simulations
+
+Adam D. Werkema; Matthew D. Parker; Brice E. Coffer · *Monthly Weather Review · vol. 153 · no. 10 · pp. 2045–2067* · **journal** · `direct` · `annotated`
+
+One supercell can change the conditions encountered by another. The modeled changes increased or decreased the likelihood of tornado formation depending on location.
+
+模拟中，一个超级单体改变了邻近风暴所处的环境。随着相对位置变化，这种影响既可能有利于龙卷形成，也可能抑制龙卷形成。
+
+- **Method / input:** Multistorm simulation comparison / Numerical experiments with neighboring supercells.
+- **Target & horizon:** Changes in the environment favorable for tornadogenesis.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-24-0175.1) · [Evidence](https://openalex.org/W4413178016)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-0527cfd7f39b"></a>
 **2025 · INVIERNO: 11 de febrero de 2025, Tornado en el litoral de Huelva**
 
@@ -1790,6 +1841,17 @@ Classroom demonstration. No detector or atmospheric forecast was evaluated.
 
 ---
 
+<a id="ref-ea4d56ec40aa"></a>
+**2024 · How Does Vertical Wind Shear Influence Updraft Characteristics and Hydrometeor Distributions in Supercell Thunderstorms?**
+
+Jake P. Mulholland; Christopher J. Nowotarski; John M. Peters; Hugh Morrison; Erik R. Nielsen · *Monthly Weather Review · vol. 152 · no. 7 · pp. 1663–1687* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0166.1) · [Evidence](https://openalex.org/W4396592875)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-f0d23374d9ca"></a>
 **2024 · Influence of Low-Level Shear Orientation and Magnitude on the Evolution and Rotation of Idealized Squall Lines. Part I: Storm Morphology and Bulk Updraft/Mesovortex Attributes**
 
@@ -1958,7 +2020,7 @@ The analysis separates rotation supplied by the ambient wind profile from horizo
 - **Reading caution:** The work concerns simulated supercell dynamics. Tornado occurrence is not the evaluation target.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/jas-d-23-0082.1) · [Code](https://github.com/andrewtornado11/MLSResearch) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67928/noaa_67928_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67928) · [Evidence](https://journals.ametsoc.org/view/journals/atsc/81/1/JAS-D-23-0082.1.xml)
+[DOI](https://doi.org/10.1175/jas-d-23-0082.1) · [Code](https://github.com/andrewtornado11/MLSResearch) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67928/noaa_67928_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/67928) · [Evidence](https://journals.ametsoc.org/view/journals/atsc/81/1/JAS-D-23-0082.1.xml) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L28)
 
 Code availability: author-linked release above.
 
@@ -1983,6 +2045,17 @@ Kristen L. Axon; Adam L. Houston; Conrad L. Ziegler; Christopher C. Weiss; Erik 
 [DOI](https://doi.org/10.1175/mwr-d-23-0007.1) · [Open PDF](https://www.osti.gov/servlets/purl/2274733) · [Evidence](https://repository.library.noaa.gov/view/noaa/56669) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0007.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9feaa354afe4"></a>
+**2024 · The Sensitivity of Supercell Cold Pools to the Lifting Condensation Level and the Predicted Particle Properties Microphysics Scheme**
+
+Shawn S. Murdzek; Yvette P. Richardson; Paul M. Markowski · *Monthly Weather Review · vol. 152 · no. 5 · pp. 1179–1200* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-23-0092.1) · [Evidence](https://openalex.org/W4392658403)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -2099,7 +2172,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Jonathan D. Labriola; Jeremy A. Gibbs; Louis J. Wicker · *Geoscientific Model Development · vol. 16 · no. 6 · pp. 1779–1799* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/gmd-16-1779-2023) · [Code](https://doi.org/10.5281/zenodo.7109050) · [Open PDF](https://repository.library.noaa.gov/view/noaa/49623/noaa_49623_DS1.pdf) · [Evidence](https://gmd.copernicus.org/articles/16/1779/2023/) · [Evidence](https://doi.org/10.5281/zenodo.7126769) · [Evidence](https://repository.library.noaa.gov/view/noaa/49623)
+[DOI](https://doi.org/10.5194/gmd-16-1779-2023) · [Code](https://doi.org/10.5281/zenodo.7109050) · [Open PDF](https://repository.library.noaa.gov/view/noaa/49623/noaa_49623_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://gmd.copernicus.org/articles/16/1779/2023/) · [Evidence](https://doi.org/10.5281/zenodo.7126769) · [Evidence](https://repository.library.noaa.gov/view/noaa/49623) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L118)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -2176,7 +2249,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 John M. Peters; Brice E. Coffer; Matthew D. Parker; Christopher J. Nowotarski; Jake P. Mulholland; Cameron J. Nixon; John T. Allen · *Journal of the Atmospheric Sciences* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-22-0114.1) · [Open PDF](https://www.osti.gov/servlets/purl/2417817) · [Evidence](https://repository.library.noaa.gov/view/noaa/60498) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0114.1)
+[DOI](https://doi.org/10.1175/jas-d-22-0114.1) · [Open PDF](https://www.osti.gov/servlets/purl/2417817) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/60498) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0114.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L126)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2310,7 +2383,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Matthew D. Parker · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-22-0195.1) · [Code](https://doi.org/10.5281/zenodo.7668281) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0195.1) · [Evidence](https://zenodo.org/records/7668281) · [Evidence](https://doi.org/10.5061/dryad.mcvdnck4n)
+[DOI](https://doi.org/10.1175/jas-d-22-0195.1) · [Code](https://doi.org/10.5281/zenodo.7668281) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0195.1) · [Evidence](https://zenodo.org/records/7668281) · [Evidence](https://doi.org/10.5061/dryad.mcvdnck4n) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L88)
 
 Crossref metadata. Study design, results and code execution remain unverified. Analysis scripts for the surface vorticity study. Zenodo links the article DOI and the separate simulation data.
 
@@ -2321,9 +2394,20 @@ Crossref metadata. Study design, results and code execution remain unverified. A
 
 Catherine A. Finley; Michelle Elmore; Leigh Orf; Bruce D. Lee · *Geophysical Research Letters* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2022gl100005) · [Code](https://doi.org/10.5281/zenodo.7268931) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53129/noaa_53129_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/53129) · [Evidence](https://doi.org/10.5281/zenodo.7268890) · [Evidence](https://api.crossref.org/works/10.1029%2F2022gl100005) · [Evidence](https://zenodo.org/records/7268931)
+[DOI](https://doi.org/10.1029/2022gl100005) · [Code](https://doi.org/10.5281/zenodo.7268931) · [Open PDF](https://repository.library.noaa.gov/view/noaa/53129/noaa_53129_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/53129) · [Evidence](https://doi.org/10.5281/zenodo.7268890) · [Evidence](https://api.crossref.org/works/10.1029%2F2022gl100005) · [Evidence](https://zenodo.org/records/7268931) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L112)
 
 Crossref metadata. Study design, results and code execution remain unverified. Version 1 deposit of CM1 source, sounding and namelist inputs, and model-output averaging software.
+
+---
+
+<a id="ref-7ff70997924b"></a>
+**2023 · Investigating the Development and Characteristics of Streamwise Vorticity Currents Produced by Outflow Surges in Simulated Supercell Thunderstorms**
+
+Kevin T. Gray; Jeffrey W. Frame · *Monthly Weather Review · vol. 151 · no. 12 · pp. 3089–3111* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-22-0309.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W4387256887) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L52)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -2365,7 +2449,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Aaron Wang; Ying Pan; George H. Bryan; Paul M. Markowski · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-22-0060.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0060.1)
+[DOI](https://doi.org/10.1175/mwr-d-22-0060.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0060.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L86)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2453,7 +2537,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Johannes M. L. Dahl; Jannick Fischer · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-22-0145.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0145.1)
+[DOI](https://doi.org/10.1175/jas-d-22-0145.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-22-0145.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L90)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -2552,7 +2636,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Brice E. Coffer; Matthew D. Parker; John M. Peters; Andrew R. Wade · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-22-0269.1) · [arXiv](https://arxiv.org/abs/2210.03715) · [arXiv PDF](https://arxiv.org/pdf/2210.03715) · [Evidence](https://repository.library.noaa.gov/view/noaa/52890) · [Evidence](https://doi.org/10.5194/ecss2023-14) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0269.1)
+[DOI](https://doi.org/10.1175/mwr-d-22-0269.1) · [arXiv](https://arxiv.org/abs/2210.03715) · [arXiv PDF](https://arxiv.org/pdf/2210.03715) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/52890) · [Evidence](https://doi.org/10.5194/ecss2023-14) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0269.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L70)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2563,7 +2647,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jannick Fischer; Johannes M. L. Dahl · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-22-0026.1) · [Research materials](https://github.com/Janfisch/FischerDahl2022) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0026.1) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/151/1/MWR-D-22-0026.1.xml)
+[DOI](https://doi.org/10.1175/mwr-d-22-0026.1) · [Research materials](https://github.com/Janfisch/FischerDahl2022) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0026.1) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/151/1/MWR-D-22-0026.1.xml) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L124)
 
 Crossref metadata. Study design, results and code execution remain unverified. Case list, animations and simulation namelists. The current public tree did not establish an analysis-code release.
 
@@ -2585,7 +2669,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Qin Jiang; Daniel T. Dawson · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-23-0050.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0050.1)
+[DOI](https://doi.org/10.1175/mwr-d-23-0050.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0050.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L50)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2607,7 +2691,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Matthew D. Flournoy; Erik N. Rasmussen · *Monthly Weather Review · vol. 151 · no. 9 · pp. 2179–2203* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-22-0069.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60245/noaa_60245_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60245)
+[DOI](https://doi.org/10.1175/mwr-d-22-0069.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60245/noaa_60245_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/60245) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L72)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -2682,7 +2766,7 @@ Code availability: not verified in this snapshot.
 
 Abby Hutson; Christopher Weiss · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-22-0288.1) · [Research materials](https://github.com/abkenyon/HutsonWeiss2022) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0288.1)
+[DOI](https://doi.org/10.1175/mwr-d-22-0288.1) · [Research materials](https://github.com/abkenyon/HutsonWeiss2022) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0288.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L48)
 
 Crossref metadata. Study design, results and code execution remain unverified. Soundings and CM1 namelists for the ensemble experiments.
 
@@ -2992,7 +3076,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Levi T. Lovell; Matthew D. Parker · *Weather and Forecasting · vol. 37 · no. 6 · pp. 989–1012* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-21-0133.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60062/noaa_60062_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60062)
+[DOI](https://doi.org/10.1175/waf-d-21-0133.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60062/noaa_60062_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/60062) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L186)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -3091,7 +3175,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jannick Fischer; Johannes M. L. Dahl · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-21-0181.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-21-0181.1)
+[DOI](https://doi.org/10.1175/jas-d-21-0181.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-21-0181.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L226)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3287,7 +3371,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Daniel R Chavas; Daniel T Dawson · *Journal of the Atmospheric Sciences · vol. 78 · no. 2 · pp. 653–670* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-20-0120.1) · [arXiv](https://arxiv.org/abs/2004.11636) · [arXiv PDF](https://arxiv.org/pdf/2004.11636) · [Evidence](https://repository.library.noaa.gov/view/noaa/64910) · [Evidence](https://openalex.org/W3020450181)
+[DOI](https://doi.org/10.1175/jas-d-20-0120.1) · [arXiv](https://arxiv.org/abs/2004.11636) · [arXiv PDF](https://arxiv.org/pdf/2004.11636) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/64910) · [Evidence](https://openalex.org/W3020450181) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L342)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -3416,9 +3500,20 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ROBERT DAVIES-JONES; PAUL M. MARKOWSKI · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-21-0020.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52955/noaa_52955_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52955) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-21-0020.1)
+[DOI](https://doi.org/10.1175/jas-d-21-0020.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52955/noaa_52955_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/52955) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-21-0020.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L280)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b4d8b98e2f51"></a>
+**2021 · Comparing Observations and Simulations of the Streamwise Vorticity Current and the Forward Flank Convergence Boundary in a Supercell Storm**
+
+Alex Schueth; Christopher Weiss; Johannes M.L. Dahl · *Monthly Weather Review · pp. 1651–1671* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0251.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W3134146976) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L320)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -3460,7 +3555,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Andrew R. Wade; Matthew D. Parker · *Journal of the Atmospheric Sciences · vol. 78 · no. 5 · pp. 1389–1410* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-20-0117.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64909/noaa_64909_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/64909)
+[DOI](https://doi.org/10.1175/jas-d-20-0117.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/64909/noaa_64909_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/64909) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L336)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4380,7 +4475,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Johannes M. L. Dahl · *Monthly Weather Review · vol. 148 · no. 8 · pp. 3533–3547* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0080.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52372/noaa_52372_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52372)
+[DOI](https://doi.org/10.1175/mwr-d-20-0080.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52372/noaa_52372_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/52372) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L411)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4490,7 +4585,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Matthew D. Parker; Brett S. Borchardt; Rachel L. Miller; Conrad L. Ziegler · *Monthly Weather Review · vol. 148 · no. 1 · pp. 183–209* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-19-0072.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26151/noaa_26151_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/26151)
+[DOI](https://doi.org/10.1175/mwr-d-19-0072.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26151/noaa_26151_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/26151) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L459)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4545,7 +4640,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Aaron Wang; Ying Pan; Paul M. Markowski · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0031.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0031.1)
+[DOI](https://doi.org/10.1175/mwr-d-20-0031.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0031.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L389)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4556,9 +4651,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 John M. Peters; Christopher J. Nowotarski; Jake P. Mulholland; Richard L. Thompson · *Journal of the Atmospheric Sciences · vol. 77 · no. 9 · pp. 3033–3057* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-19-0355.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54336/noaa_54336_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54336)
+[DOI](https://doi.org/10.1175/jas-d-19-0355.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54336/noaa_54336_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/54336) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L437)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-33723093349c"></a>
+**2020 · The Mechanisms Responsible for Large Near-Surface Vertical Vorticity within Simulated Supercells and Quasi-Linear Storms**
+
+Christian H. Boyer; Johannes M. L. Dahl · *Monthly Weather Review · vol. 148 · no. 10 · pp. 4281–4297* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0082.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W3075064875) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L403)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4567,7 +4673,7 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 Jannick Fischer; Johannes M. L. Dahl · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-20-0126.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-20-0126.1)
+[DOI](https://doi.org/10.1175/jas-d-20-0126.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-20-0126.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L385)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4798,7 +4904,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Daniel T. Dawson II; Brett Roberts; Ming Xue · *Monthly Weather Review · vol. 147 · no. 11 · pp. 3935–3954* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-18-0462.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26108/noaa_26108_DS1.pdf) · [Related software](https://github.com/Unidata/MetPy) · [Evidence](https://repository.library.noaa.gov/view/noaa/26108)
+[DOI](https://doi.org/10.1175/mwr-d-18-0462.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26108/noaa_26108_DS1.pdf) · [Related software](https://github.com/Unidata/MetPy) · [Evidence](https://repository.library.noaa.gov/view/noaa/26108) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L490)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4930,7 +5036,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Casey E. Davenport; Conrad L. Ziegler; Michael I. Biggerstaff · *Monthly Weather Review · vol. 147 · no. 11 · pp. 4177–4198* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-18-0447.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32208/noaa_32208_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32208)
+[DOI](https://doi.org/10.1175/mwr-d-18-0447.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32208/noaa_32208_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/32208) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L486)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -4985,7 +5091,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Dan Yao; Zhiyong Meng; Ming Xue · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos10050236) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10050236)
+[DOI](https://doi.org/10.3390/atmos10050236) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10050236) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L506)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5249,7 +5355,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Keith D. Sherburn; Matthew D. Parker · *Monthly Weather Review · vol. 147 · no. 6 · pp. 2189–2216* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-18-0246.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60384/noaa_60384_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60384)
+[DOI](https://doi.org/10.1175/mwr-d-18-0246.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60384/noaa_60384_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/60384) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L520)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -5812,7 +5918,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Erik R. Nielsen; Russ S. Schumacher · *Journal of the Atmospheric Sciences · vol. 75 · no. 9 · pp. 2983–3009* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-17-0385.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48314/noaa_48314_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/48314)
+[DOI](https://doi.org/10.1175/jas-d-17-0385.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48314/noaa_48314_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/48314) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L591)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -5966,7 +6072,7 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 Dan Yao; Haile Xue; Jinfang Yin; Jisong Sun; Xudong Liang; Jianping Guo · *Journal of Meteorological Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s13351-018-7083-0) · [Evidence](https://api.crossref.org/works/10.1007%2Fs13351-018-7083-0)
+[DOI](https://doi.org/10.1007/s13351-018-7083-0) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1007%2Fs13351-018-7083-0) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L587)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6121,7 +6227,7 @@ Also indexed as *Possible Implications of a Vortex Gas Model and Self-Similarity
 
 Pavel Bělík; Brittany Dahl; Douglas Dokken; Corey K. Potvin; Kurt Scholz; Mikhail Shvartsman et al. (author metadata incomplete) · *AIMS Mathematics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3934/math.2018.3.365) · [arXiv](https://arxiv.org/abs/1806.04505) · [arXiv PDF](https://arxiv.org/pdf/1806.04505) · [Evidence](https://repository.library.noaa.gov/view/noaa/25663) · [Evidence](https://arxiv.org/abs/1403.0197) · [Evidence](https://doi.org/10.13140/rg.2.1.1817.9605) · [Evidence](https://openalex.org/W2277101734) · [Evidence](https://api.crossref.org/works/10.3934%2Fmath.2018.3.365)
+[DOI](https://doi.org/10.3934/math.2018.3.365) · [arXiv](https://arxiv.org/abs/1806.04505) · [arXiv PDF](https://arxiv.org/pdf/1806.04505) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/25663) · [Evidence](https://arxiv.org/abs/1403.0197) · [Evidence](https://doi.org/10.13140/rg.2.1.1817.9605) · [Evidence](https://openalex.org/W2277101734) · [Evidence](https://api.crossref.org/works/10.3934%2Fmath.2018.3.365) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L559)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6154,7 +6260,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Robert J. Trapp; Geoffrey R. Marion; Stephen W. Nesbitt · *Journal of the Atmospheric Sciences · vol. 75 · no. 11 · pp. 4057–4061* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-18-0276.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59912/noaa_59912_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/59912) · [Evidence](https://openalex.org/W2899361661)
+[DOI](https://doi.org/10.1175/jas-d-18-0276.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59912/noaa_59912_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/59912) · [Evidence](https://openalex.org/W2899361661) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L563)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -6636,7 +6742,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Daniel P. Betten; Michael I. Biggerstaff; Louis J. Wicker · *Journal of Atmospheric and Oceanic Technology · vol. 34 · no. 1 · pp. 33–49* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jtech-d-16-0043.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32613/noaa_32613_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32613)
+[DOI](https://doi.org/10.1175/jtech-d-16-0043.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32613/noaa_32613_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/32613) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L698)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -6951,7 +7057,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Matthew D. Parker · *Weather and Forecasting · vol. 32 · no. 5 · pp. 1937–1957* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-17-0064.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48409/noaa_48409_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/48409)
+[DOI](https://doi.org/10.1175/waf-d-17-0064.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48409/noaa_48409_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/48409) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L640)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -7155,6 +7261,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-03c4934e6b91"></a>
+**2017 · Rear-Flank Outflow Dynamics and Thermodynamics in the 10 June 2010 Last Chance, Colorado, Supercell**
+
+Curtis J. Riganti; Adam L. Houston · *Monthly Weather Review · vol. 145 · no. 7 · pp. 2487–2504* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-16-0128.1) · [Evidence](https://openalex.org/W2195117127)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-e2d9ed452488"></a>
 **2017 · Roles of Streamwise and Transverse Partial-Vorticity Components in Steady Inviscid Isentropic Supercell-Like Flows**
 
@@ -7200,9 +7317,9 @@ Uses observed composite environments to investigate why superficially similar su
 - **Method / input:** Paired idealized supercell simulations / Composite VORTEX2 tornadic and nontornadic soundings.
 - **Target & horizon:** Tornadogenesis versus failure under contrasting environments.
 - **Reading caution:** Composite-environment experiments do not provide population-wide tornado probabilities. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/mwr-d-16-0226.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0226.1)
+[DOI](https://doi.org/10.1175/mwr-d-16-0226.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0226.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L692)
 
 Code availability: not verified in this snapshot.
 
@@ -7249,6 +7366,17 @@ Wataru Mashiko · *97th American Meteorological Society Annual Meeting* · `abst
 [Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper309098.html) · [Evidence](https://openalex.org/W2787161237)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c8b02792990e"></a>
+**2017 · The 6 May 2010 Elevated Supercell during VORTEX2**
+
+Christopher W. MacIntosh; Matthew D. Parker · *Monthly Weather Review · vol. 145 · no. 7 · pp. 2635–2657* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-16-0329.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W2539056944) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L656)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -7356,7 +7484,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 David S. Nolan; Nathan A. Dahl; George H. Bryan; Richard Rotunno · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-16-0258.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0258.1)
+[DOI](https://doi.org/10.1175/jas-d-16-0258.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0258.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L674)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -7737,9 +7865,9 @@ Investigates how surface drag changes the relative contributions of imported, ba
 - **Method / input:** Surface-drag sensitivity experiments / Idealized supercell simulations with contrasting boundary conditions.
 - **Target & horizon:** Contributions to near-surface vertical vorticity.
 - **Reading caution:** Surface drag and free-slip experiments represent different physical assumptions. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/jas-d-16-0150.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0150.1)
+[DOI](https://doi.org/10.1175/jas-d-16-0150.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0150.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L720)
 
 Code availability: not verified in this snapshot.
 
@@ -7785,7 +7913,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Richard Rotunno; George H. Bryan; David S. Nolan; Nathan A. Dahl · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-16-0038.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0038.1)
+[DOI](https://doi.org/10.1175/jas-d-16-0038.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0038.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L734)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -8052,6 +8180,17 @@ Shelby Robertson · *ThinkTech (Texas Tech University)* · `thesis` · `direct` 
 [Primary source](https://hdl.handle.net/2346/73182) · [Evidence](https://openalex.org/W2785253538)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e132cadd3fa9"></a>
+**2016 · Long-Term Morphological Changes in Simulated Supercells Following Mergers with Nascent Supercells in Directionally Varying Shear**
+
+Ryan Hastings; Yvette Richardson · *Monthly Weather Review · vol. 144 · no. 2 · pp. 471–499* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0193.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W2175874465) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L752)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -8434,7 +8573,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Leigh Orf; Robert Wilhelmson; Louis Wicker · *Parallel Computing* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.parco.2015.10.014) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.parco.2015.10.014)
+[DOI](https://doi.org/10.1016/j.parco.2015.10.014) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.parco.2015.10.014) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L758)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -8680,6 +8819,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-8365427b6f0a"></a>
+**2015 · Comments on “Observations of Wall Cloud Formation in Supercell Thunderstorms during VORTEX2”**
+
+Paul Markowski; Yvette Richardson; Matthew Kumjian; Alexandra Anderson-Frey; Giovanni Jimenez; Branden Katona; Alicia Klees; Robert Schrom; Dana Tobin · *Monthly Weather Review · vol. 143 · no. 10 · pp. 4278–4281* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0126.1) · [Evidence](https://openalex.org/W1819616288)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-b4443759f5ab"></a>
 **2015 · CReSS 재현실험을 통한 2014년 6월 10일 고양 용오름 구조 및 특징 분석**
 
@@ -8845,6 +8995,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-dfc0d24ade37"></a>
+**2015 · Near-Ground Rotation in Simulated Supercells: On the Robustness of the Baroclinic Mechanism**
+
+Johannes M. L. Dahl · *Monthly Weather Review · vol. 143 · no. 12 · pp. 4929–4942* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0115.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W1669377946) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L773)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-94ec09d24e5b"></a>
 **2015 · Numerical study of turbulent flow fields and the similarity of tornado vortices using large-eddy simulations**
 
@@ -8867,12 +9028,23 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-370f64a21e34"></a>
+**2015 · On the Mechanisms of Rain Formation in an Idealized Supercell Storm**
+
+Matthew R. Kumjian; Zachary J. Lebo; Hughbert C. Morrison · *Monthly Weather Review · vol. 143 · no. 7 · pp. 2754–2773* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00402.1) · [Evidence](https://openalex.org/W2132454733)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-a1abf5cee257"></a>
 **2015 · On the Use of Advection Correction in Trajectory Calculations**
 
 Alan Shapiro; Stefan Rahimi; Corey K. Potvin; Leigh Orf · *Journal of the Atmospheric Sciences · vol. 72 · no. 11 · pp. 4261–4280* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-15-0095.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32126/noaa_32126_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32126)
+[DOI](https://doi.org/10.1175/jas-d-15-0095.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32126/noaa_32126_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/32126) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L779)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -8960,7 +9132,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Christopher J. Nowotarski; Paul M. Markowski; Yvette P. Richardson; George H. Bryan · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-14-00151.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00151.1)
+[DOI](https://doi.org/10.1175/mwr-d-14-00151.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00151.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L801)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -9832,9 +10004,9 @@ Separates environmental and storm-generated contributions to near-ground vortici
 - **Method / input:** Lagrangian vorticity decomposition / High-resolution simulated supercell and material trajectories.
 - **Target & horizon:** Sources of near-ground vertical vorticity.
 - **Reading caution:** Vorticity-source conclusions depend on the simulated storm and trajectory analysis. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/jas-d-13-0123.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0123.1)
+[DOI](https://doi.org/10.1175/jas-d-13-0123.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0123.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L836)
 
 Code availability: not verified in this snapshot.
 
@@ -9996,6 +10168,28 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-5ca745bc6798"></a>
+**2014 · Numerical Simulations of Bow Echo Formation Following a Squall Line–Supercell Merger**
+
+Adam J. French; Matthew D. Parker · *Monthly Weather Review · vol. 142 · no. 12 · pp. 4791–4822* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-13-00356.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W2034761874) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L818)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
+<a id="ref-a89b7bc6fd88"></a>
+**2014 · Numerical Simulations of Lightning and Storm Charge of the 29–30 May 2004 Geary, Oklahoma, Supercell Thunderstorm Using EnKF Mobile Radar Data Assimilation**
+
+Kristin M. Calhoun; Edward R. Mansell; Donald R. MacGorman; David C. Dowell · *Monthly Weather Review · vol. 142 · no. 11 · pp. 3977–3997* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-13-00403.1) · [Evidence](https://openalex.org/W1987752115)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-aa0cf0dcdcda"></a>
 **2014 · Observations from VORTEX2: The intensification of the Goshen County, Wyoming tornado (05 June 2009)**
 
@@ -10081,6 +10275,17 @@ Maryam Refan · *Western University* · `thesis` · `context` · `bibliographic`
 [DOI](https://doi.org/10.13140/2.1.1272.3840) · [Open PDF](https://uwo.scholaris.ca/bitstreams/893d2c53-1bc4-4e6e-910e-f3361a9caac1/download) · [Evidence](https://openalex.org/W31445709)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-be8d24bdf55a"></a>
+**2014 · Properties of a Simulated Convective Boundary Layer in an Idealized Supercell Thunderstorm Environment**
+
+Christopher J. Nowotarski; Paul M. Markowski; Yvette P. Richardson; George H. Bryan · *Monthly Weather Review · vol. 142 · no. 11 · pp. 3955–3976* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-13-00349.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W1988583000) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L826)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -10214,6 +10419,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-ec910f2b1869"></a>
+**2014 · The Origins of Vortex Sheets in a Simulated Supercell Thunderstorm**
+
+Paul Markowski; Yvette Richardson; George Bryan · *Monthly Weather Review · vol. 142 · no. 11 · pp. 3944–3954* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-14-00162.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W2023163076) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L824)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-e421ff7749a4"></a>
 **2014 · Tornado**
 
@@ -10318,7 +10534,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jason Naylor; Matthew S. Gilmore · *Journal of the Atmospheric Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jas-d-13-0219.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0219.1)
+[DOI](https://doi.org/10.1175/jas-d-13-0219.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-0219.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L852)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -10423,6 +10639,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-097878021b65"></a>
+**2013 · A Supercell Storm Simulation Using a Nonhydrostatic Cloud-Resolving Model Based on a Hybrid Isentropic-Sigma Vertical Coordinate**
+
+Michael D. Toy · *Monthly Weather Review · vol. 141 · no. 4 · pp. 1204–1215* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00215.1) · [Evidence](https://openalex.org/W2161082957)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-112e1a6565b1"></a>
 **2013 · A Tale of Two Schools: A Case Study of Two Oklahoma School Districts during Tornado Events**
 
@@ -10484,6 +10711,17 @@ Compares eight cases in each of four groups to study environments associated wit
 [DOI](https://doi.org/10.32469/10355/43156) · [Open PDF](https://mospace.umsystem.edu/bitstreams/a3975cc6-f8af-4ffd-ab42-d0d3fc973394/download) · [Evidence](https://hdl.handle.net/10355/43156) · [Evidence](https://mospace.umsystem.edu/bitstreams/2cd8a879-cb07-433e-8e8b-aea861f92e86/download) · [Evidence](https://mospace.umsystem.edu/items/9cebcdec-0466-447f-975b-83646af8f8fd)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-4675b48f0cb4"></a>
+**2013 · An Assessment of Low-Level Baroclinity and Vorticity within a Simulated Supercell**
+
+Jeffrey Beck; Christopher Weiss · *Monthly Weather Review · vol. 141 · no. 2 · pp. 649–669* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-11-00115.1) · [Evidence](https://openalex.org/W2048996198)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -10728,6 +10966,17 @@ Ki‐Hong Min; Seonhee Choo; Jong-Seok Kim; Kyung-Eak Kim; GyuWon Lee et al. (au
 [Primary source](https://www.dbpia.co.kr/Article/NODE02296540) · [Evidence](https://openalex.org/W2264224961)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-616aa2731b81"></a>
+**2013 · Dynamical Influences of Anvil Shading on Simulated Supercell Thunderstorms**
+
+Jeffrey Frame; Paul Markowski · *Monthly Weather Review · vol. 141 · no. 8 · pp. 2802–2820* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00146.1) · [Evidence](https://openalex.org/W2124976231)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -11510,7 +11759,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Jason Naylor; Matthew S. Gilmore · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2012gl053041) · [Evidence](https://api.crossref.org/works/10.1029%2F2012gl053041)
+[DOI](https://doi.org/10.1029/2012gl053041) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1029%2F2012gl053041) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L892)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -11590,6 +11839,17 @@ Dan Johnson; Ray Greek · *Proceedings of the Water Environment Federation* · `
 [DOI](https://doi.org/10.2175/193864712811699799) · [Evidence](https://api.crossref.org/works/10.2175%2F193864712811699799)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-28307c1f841c"></a>
+**2012 · Influence of Low-Level Thermodynamic Structure on the Downdraft Properties of Simulated Supercells**
+
+Jason Naylor; Mark A. Askelson; Matthew S. Gilmore · *Monthly Weather Review · vol. 140 · no. 8 · pp. 2575–2589* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-11-00200.1) · [Evidence](https://openalex.org/W1975485443)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -11879,6 +12139,46 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-d40990e82d4c"></a>
+### 2012 · The Pretornadic Phase of the Goshen County, Wyoming, Supercell of 5 June 2009 Intercepted by VORTEX2. Part I: Evolution of Kinematic and Surface Thermodynamic Fields
+
+Paul Markowski; Yvette Richardson; James Marquis; Joshua Wurman; Karen Kosiba; Paul Robinson; David Dowell; Erik Rasmussen; Robert Davies-Jones · *Monthly Weather Review · vol. 140 · no. 9 · pp. 2887–2915* · **journal** · `direct` · `annotated`
+
+A descending reflectivity core preceded an increase in low-level rotation between 2142 and 2148 UTC. Part II examines the sources of circulation.
+
+低层旋转于世界时 21 时 42 分至 48 分增强，此前出现了下沉反射率核。第二篇继续追踪环流的来源。
+
+- **Method / input:** Multi-Doppler and surface analysis / Mobile radars, mesonets and soundings, Goshen County, Wyoming, 5 June 2009.
+- **Target & horizon:** Storm evolution from 2100 to 2148 UTC before tornadogenesis at 2152 UTC.
+- **Reading caution:** The linked third-party example explores the hodograph in Fig. 2b. It is independent of the authors’ research code.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-11-00336.1) · [Related software](https://github.com/murkatopiya/supercell) · [Evidence](https://openalex.org/W1981647074) · [Evidence](https://github.com/murkatopiya/supercell/blob/18823fcb0c940125d571e29211cdad4fd5606a7c/docs/research/sample-goshen-2155-hodograph-reproduction.ts)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-a82255a150ff"></a>
+### 2012 · The Pretornadic Phase of the Goshen County, Wyoming, Supercell of 5 June 2009 Intercepted by VORTEX2. Part II: Intensification of Low-Level Rotation
+
+Paul Markowski; Yvette Richardson; James Marquis; Robert Davies-Jones; Joshua Wurman; Karen Kosiba; Paul Robinson; Erik Rasmussen; David Dowell · *Monthly Weather Review · vol. 140 · no. 9 · pp. 2916–2938* · **journal** · `direct` · `annotated`
+
+Much of the circulation reaching the low-level mesocyclone accumulated along the southern edge of the forward-flank precipitation region. The authors link this to horizontal buoyancy gradients.
+
+进入低层中气旋的环流很大一部分在前侧降水区南缘累积。作者将这一过程与水平浮力梯度联系起来。
+
+- **Method / input:** Material-circuit and angular-momentum analysis / VORTEX2 observations of the 5 June 2009 Goshen County supercell.
+- **Target & horizon:** Sources of low-level circulation before tornadogenesis.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-11-00337.1) · [Evidence](https://openalex.org/W2049022566)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-d5069e4d457f"></a>
 **2012 · The Raymore Tornado of 2 July 2010 - and the Potential Interaction of an Enhanced Horizontal Convective Roll**
 
@@ -12005,7 +12305,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Johannes M. L. Dahl; Matthew D. Parker; Louis J. Wicker · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-12-00131.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-12-00131.1)
+[DOI](https://doi.org/10.1175/mwr-d-12-00131.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-12-00131.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L900)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -12424,6 +12724,17 @@ I. T. Matsangouras; P. T. Nastos; I. Pytharoulis · *Advances in Science and Res
 [DOI](https://doi.org/10.5194/asr-6-187-2011) · [Open PDF](https://asr.copernicus.org/articles/6/187/2011/asr-6-187-2011.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Fasr-6-187-2011)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c6defdd291c6"></a>
+**2011 · The Characteristics of Numerically Simulated Supercell Storms Situated over Statically Stable Boundary Layers**
+
+Christopher J. Nowotarski; Paul M. Markowski; Yvette P. Richardson · *Monthly Weather Review · vol. 139 · no. 10 · pp. 3139–3162* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-10-05087.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W2072385724) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L936)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -12919,6 +13230,17 @@ A. J. Litta; U. C. Mohanty; S. C. Bhan · *Meteorological Applications* · `jour
 [DOI](https://doi.org/10.1002/met.162) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.162)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-43127fa3013e"></a>
+**2010 · Numerical Simulations of Radiative Cooling beneath the Anvils of Supercell Thunderstorms**
+
+Jeffrey Frame; Paul Markowski · *Monthly Weather Review · vol. 138 · no. 8 · pp. 3024–3047* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2010mwr3177.1) · [Evidence](https://openalex.org/W2061100652)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -13511,6 +13833,17 @@ Christopher D. Karstens · *Iowa State University Digital Repository (Iowa State
 [DOI](https://doi.org/10.31274/etd-180810-2271) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/ce67abc5-52ed-498c-9bba-32b89fc86128/content) · [Evidence](https://dr.lib.iastate.edu/entities/publication/5638d745-7a66-4542-b885-305f420365a5)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-7061188ad2b2"></a>
+**2009 · Miniature Supercells in an Offshore Outer Rainband of Hurricane Ivan (2004)**
+
+Matthew D. Eastin; M. Christopher Link · *Monthly Weather Review · vol. 137 · no. 7 · pp. 2081–2104* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2009mwr2753.1) · [Evidence](https://openalex.org/W2074212617)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -15694,6 +16027,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-7072419e7dc9"></a>
+**2006 · Electrification and Lightning in an Idealized Boundary-Crossing Supercell Simulation of 2 June 1995**
+
+Alexandre O. Fierro; Matthew S. Gilmore; Edward R. Mansell; Louis J. Wicker; Jerry M. Straka · *Monthly Weather Review · vol. 134 · no. 11 · pp. 3149–3172* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3231.1) · [Evidence](https://openalex.org/W2053104641)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-9511e4af6cec"></a>
 **2006 · Environmental and Synoptic Conditions Associated with Cool Season Strong and Violent Tornadoes in the North Central United States**
 
@@ -15865,6 +16209,17 @@ Ken Ichi Shimose; Tetsuya Kawano et al. (author metadata incomplete) · *Kyushu 
 [Primary source](https://kyushu-u.pure.elsevier.com/en/publications/numerical-simulation-of-tornadogenesis-in-a-supercell-storm) · [Evidence](https://openalex.org/W2783600690)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d70dbb4ece6d"></a>
+**2006 · Numerically Simulated Electrification and Lightning of the 29 June 2000 STEPS Supercell Storm**
+
+Kristin M. Kuhlman; Conrad L. Ziegler; Edward R. Mansell; Donald R. MacGorman; Jerry M. Straka · *Monthly Weather Review · vol. 134 · no. 10 · pp. 2734–2757* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3217.1) · [Evidence](https://openalex.org/W2072409765)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -17135,6 +17490,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-964e949f9157"></a>
+**2003 · A Numerical Study of a Nontornadic Supercell over France**
+
+Katia Chancibault; Véronique Ducrocq; Jean-Philippe Lafore · *Monthly Weather Review · vol. 131 · no. 10 · pp. 2290–2311* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282003%29131%3C2290%3Aansoan%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2068759524)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-e151bfa6b9b9"></a>
 **2003 · A strong, long-track, Romanian tornado**
 
@@ -18388,6 +18754,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-39edcb3751d2"></a>
+**2000 · The Interaction of Numerically Simulated Supercells Initiated along Lines**
+
+Howard B. Bluestein; Morris L. Weisman · *Monthly Weather Review · vol. 128 · no. 9 · pp. 3128–3149* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C3128%3Ationss%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2176346408)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-77b4b99cd0cc"></a>
 **2000 · The Numerical Simulation of Nonsupercell Tornadogenesis. Part III: Parameter Tests Investigating the Role of CAPE, Vortex Sheet Strength, and Boundary Layer Vertical Shear**
 
@@ -18801,6 +19178,17 @@ Sang‐Ok Han · *OakTrust (Texas A&M University Libraries)* · `thesis` · `dir
 [Primary source](https://hdl.handle.net/1969.1/ETD-TAMU-1998-THESIS-H362) · [Evidence](https://openalex.org/W2301148063)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ad933f0aae36"></a>
+**1998 · The Structure and Evolution of a Numerically Simulated High-Precipitation Supercell Thunderstorm**
+
+Mark S. Kulie; Yuh-Lang Lin · *Monthly Weather Review · vol. 126 · no. 8 · pp. 2090–2116* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281998%29126%3C2090%3Atsaeoa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2141097452)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -19259,6 +19647,17 @@ Roger M. Wakimoto; Nolan T. Atkins · *Monthly Weather Review* · `journal` · `
 [DOI](https://doi.org/10.1175/1520-0493%281996%29124%3C0384%3Aootoor%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281996%29124%3C0384%3Aootoor%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a592cc092421"></a>
+**1996 · Simulations of Shallow Supercell Storms in Landfalling Hurricane Environments**
+
+Eugene W. McCaul; Morris L. Weisman · *Monthly Weather Review · vol. 124 · no. 3 · pp. 408–429* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281996%29124%3C0408%3Asosssi%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2064578626)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -21432,6 +21831,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-97bd81367f68"></a>
+**1981 · On the Evolution of Thunderstorm Rotation**
+
+Richard Rotunno · *Monthly Weather Review · vol. 109 · no. 3 · pp. 577–586* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281981%29109%3C0577%3Aoteotr%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2180280697)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-08cfa1cd5acf"></a>
 **1981 · Prairie tornadoes: Research note**
 
@@ -22114,6 +22524,17 @@ Edward A. Brandes et al. (author metadata incomplete) · *National Oceanic and A
 [Primary source](https://repository.library.noaa.gov/view/noaa/17633) · [Open PDF](https://repository.library.noaa.gov/view/noaa/17633/noaa_17633_DS1.pdf) · [Evidence](https://openalex.org/W2937023382)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3350ddd68ef0"></a>
+**1977 · Some Effects of the Shearing and Veering Environmental Wind on the Internal Dynamics and Structure of a Rotating Supercell Thunderstorm**
+
+Y. J. Lin; P. T. Chang · *Monthly Weather Review · vol. 105 · no. 8 · pp. 987–997* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281977%29105%3C0987%3Aseotsa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1983324491)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -23168,9 +23589,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-478230b6c7d1"></a>
 **1972 · Damaging, Mischievous, and Interesting Whirlwinds and Waterspouts**
 
-JACK R. COOLEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+JACK R. COOLEY · *Monthly Weather Review · vol. 100 · no. 4 · p. 317* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/100/mwr-100-04-0317.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23278,7 +23699,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Harry Gordon · *Monthly Weather Review · vol. 99 · no. 8 · p. 649* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0649%3Acoautr%3E2.3.co%3B2) · [Evidence](https://openalex.org/W1984660662)
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0649%3Acoautr%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/099/mwr-099-08-0649.pdf) · [Evidence](https://openalex.org/W1984660662)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -23353,9 +23774,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-8b759da06ea0"></a>
 **1971 · UNUSUAL FEATURES OBSERVED WITHIN A SERIES OF TORNADO PICTURES**
 
-EARL L. KUEHNAST; DONALD A. HAINES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+EARL L. KUEHNAST; DONALD A. HAINES · *Monthly Weather Review · vol. 99 · no. 6 · pp. 545–548* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0545%3Aufowas%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0545%3Aufowas%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0545%3Aufowas%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/099/mwr-099-06-0545.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0545%3Aufowas%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23364,9 +23785,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-729c097fc998"></a>
 **1971 · WATERSPOUTS AND TORNADOES OVER SOUTH FLORIDA**
 
-JOSEPH H. GOLDEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+JOSEPH H. GOLDEN · *Monthly Weather Review · vol. 99 · no. 2 · pp. 146–154* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0146%3Awatosf%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0146%3Awatosf%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0146%3Awatosf%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/099/mwr-099-02-0146.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0146%3Awatosf%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23551,9 +23972,9 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-1de6e4e33206"></a>
 **1969 · PICTURE OF THE MONTH: Early Summer Tornado Situation**
 
-FRANCES C. PARMENTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANCES C. PARMENTER · *Monthly Weather Review · vol. 97 · no. 10 · pp. 730–731* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281969%29097%3C0730%3Aests%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281969%29097%3C0730%3Aests%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281969%29097%3C0730%3Aests%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/097/mwr-097-10-0730.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281969%29097%3C0730%3Aests%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23672,9 +24093,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-35f7947a4a33"></a>
 **1967 · ON THE ASSOCIATION BETWEEN TORNADOES AND 500-MB. INDICATORS OF JET STREAMS**
 
-RICHARD H. SKAGGS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+RICHARD H. SKAGGS · *Monthly Weather Review · vol. 95 · no. 3 · pp. 107–110* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0107%3Aotabta%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0107%3Aotabta%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0107%3Aotabta%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/095/mwr-095-03-0107.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0107%3Aotabta%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23716,9 +24137,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-e8ab69d86859"></a>
 **1967 · WEATHER NOTE: TORNADOES IN NORTHEASTERN COLORADO, 1965**
 
-AUGUST H. AUER JR. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+AUGUST H. AUER JR. · *Monthly Weather Review · vol. 95 · no. 1 · pp. 32–34* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0032%3Atinc%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0032%3Atinc%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0032%3Atinc%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/095/mwr-095-01-0032.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281967%29095%3C0032%3Atinc%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23859,9 +24280,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-86c92c879167"></a>
 **1966 · THE “MUSICAL” SOUND EMITTED BY A TORNADO**
 
-ABDUL JABBAR ABDULLAH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ABDUL JABBAR ABDULLAH · *Monthly Weather Review · vol. 94 · no. 4 · pp. 213–220* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281966%29094%3C0213%3Atmseba%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281966%29094%3C0213%3Atmseba%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281966%29094%3C0213%3Atmseba%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/094/mwr-094-04-0213.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281966%29094%3C0213%3Atmseba%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23936,9 +24357,9 @@ Repository or technical item. Publication format and peer review may be unspecif
 <a id="ref-32dde4773e31"></a>
 **1965 · HURRICANE-INDUCED TORNADOES AND THEIR DISTRIBUTION**
 
-A. D. PEARSON; A. F. SADOWSKI · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+A. D. PEARSON; A. F. SADOWSKI · *Monthly Weather Review · vol. 93 · no. 7 · pp. 461–464* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0461%3Ahitatd%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281965%29093%3C0461%3Ahitatd%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0461%3Ahitatd%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/093/mwr-093-07-0461.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281965%29093%3C0461%3Ahitatd%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -23971,7 +24392,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 JOHN S. SMITH · *Monthly Weather Review · vol. 93 · no. 7 · pp. 453–459* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0453%3Atht%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0453%3Atht%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/093/mwr-093-07-0453.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -24090,9 +24511,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-cfb1118b6ed0"></a>
 **1964 · RELATIONSHIP AMONG TORNADOES, VORTICITY ACCELERATION, AND AIR MASS STABILITY**
 
-DONALD S. FOSTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+DONALD S. FOSTER · *Monthly Weather Review · vol. 92 · no. 7 · pp. 339–343* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0339%3Aratvaa%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0339%3Aratvaa%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0339%3Aratvaa%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/092/mwr-092-07-0339.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0339%3Aratvaa%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24123,9 +24544,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-fb97495486ec"></a>
 **1964 · TORNADOES DURING HURRICANE CARLA AT GALVESTON**
 
-MILTON I. RUDD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+MILTON I. RUDD · *Monthly Weather Review · vol. 92 · no. 5 · pp. 251–254* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0251%3Atdhcag%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0251%3Atdhcag%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281964%29092%3C0251%3Atdhcag%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/092/mwr-092-05-0251.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281964%29092%3C0251%3Atdhcag%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24176,9 +24597,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-a5a4a05162eb"></a>
 **1963 · SOME TORNADOES, WATERSPOUTS, AND OTHER FUNNEL CLOUDS OF HAWAII**
 
-SAUL PRICE; RICHARD I. SASAKI · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+SAUL PRICE; RICHARD I. SASAKI · *Monthly Weather Review · vol. 91 · no. 4 · pp. 175–190* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281963%29091%3C0175%3Astwaof%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281963%29091%3C0175%3Astwaof%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281963%29091%3C0175%3Astwaof%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/091/mwr-091-04-0175.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281963%29091%3C0175%3Astwaof%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24222,7 +24643,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 DONALD C. GABY · *Monthly Weather Review · vol. 90 · no. 12 · p. 525* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-12-0525a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0525%3Acotfwd%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -24264,9 +24685,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-e893e9f5932b"></a>
 **1962 · TORNADOES IN NORTHEASTERN KANSAS, MAY 19, 1960**
 
-R. A. GARRETT; VAUGHN D. ROCKNEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. A. GARRETT; VAUGHN D. ROCKNEY · *Monthly Weather Review · vol. 90 · no. 6 · pp. 231–240* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0231%3Atinkm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0231%3Atinkm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0231%3Atinkm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-06-0231.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0231%3Atinkm%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24275,9 +24696,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-8746637a21ed"></a>
 **1962 · WEATHER NOTE: THE FIRST WATERSPOUT DISCOVERED ON SATELLITE PHOTOGRAPHS**
 
-L. F. HUBERT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+L. F. HUBERT · *Monthly Weather Review · vol. 90 · no. 9 · pp. 382–384* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-09-0382.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0382%3Awntfwd%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -24341,9 +24762,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-95f2ec3c0bae"></a>
 **1961 · THREE-DIMENSIONAL PRESSURE PATTERN OF THE DALLAS TORNADO AND SOME RESULTANT IMPLICATIONS**
 
-WALTER H. HOECKER JR. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WALTER H. HOECKER JR. · *Monthly Weather Review · vol. 89 · no. 12 · pp. 533–542* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281961%29089%3C0533%3Atppotd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281961%29089%3C0533%3Atppotd%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281961%29089%3C0533%3Atppotd%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/089/mwr-089-12-0533.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281961%29089%3C0533%3Atppotd%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24352,9 +24773,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-52928b4aace8"></a>
 **1961 · WEATHER NOTE: TORNADOES NEAR NAGS HEAD, N.C., IN MAY AND JUNE 1960**
 
-FRANK B. DINWIDDIE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANK B. DINWIDDIE · *Monthly Weather Review · vol. 89 · no. 1 · pp. 20–23* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/089/mwr-089-01-0020.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24462,9 +24883,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-391a2ed50500"></a>
 **1960 · WEATHER NOTE: UNUSUALLY WIDE TORNADO PATH**
 
-DANSY T. WILLIAMS; JOEL J. WOODSIDE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+DANSY T. WILLIAMS; JOEL J. WOODSIDE · *Monthly Weather Review · vol. 88 · no. 6 · pp. 227–228* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0227%3Awnuwtp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0227%3Awnuwtp%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0227%3Awnuwtp%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/088/mwr-088-06-0227.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0227%3Awnuwtp%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24473,9 +24894,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-03a700078544"></a>
 **1960 · WIND SPEED AND AIR FLOW PATTERNS IN THE DALLAS TORNADO OF APRIL 2, 1957**
 
-WALTER H. HOECKER JR. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WALTER H. HOECKER JR. · *Monthly Weather Review · vol. 88 · no. 5 · pp. 167–180* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/088/mwr-088-05-0167.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0167%3Awsaafp%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -24605,9 +25026,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-14bf9406a9c7"></a>
 **1959 · WATERSPOUT-TORNADO STRUCTURE AND BEHAVIOR AT NAGS HEAD, N.C., AUGUST 12, 1952**
 
-FRANK B. DINWIDDIE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANK B. DINWIDDIE · *Monthly Weather Review · vol. 87 · no. 7 · pp. 239–250* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0239%3Awsaban%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0239%3Awsaban%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0239%3Awsaban%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/087/mwr-087-07-0239.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0239%3Awsaban%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24627,9 +25048,9 @@ No reliable author byline in the available metadata.
 <a id="ref-94f2643dc532"></a>
 **1959 · WEATHER NOTE: LUMINOSITY ACCOMPANYING ST. LOUIS TORNADO—FEBRUARY 10, 1959**
 
-BERNARD VONNEGUT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+BERNARD VONNEGUT · *Monthly Weather Review · vol. 87 · no. 2 · p. 64* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0064%3Awnlasl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0064%3Awnlasl%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0064%3Awnlasl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/087/mwr-087-02-0064.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0064%3Awnlasl%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24638,9 +25059,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-f38f54ce9843"></a>
 **1959 · WEATHER NOTE: TORNADOES NEAR NAGS HEAD, N.C. JULY 1959**
 
-FRANK B. DINWIDDIE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANK B. DINWIDDIE · *Monthly Weather Review · vol. 87 · no. 9 · pp. 346–350* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0346%3Awntnnh%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0346%3Awntnnh%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0346%3Awntnnh%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/087/mwr-087-09-0346.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0346%3Awntnnh%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24649,9 +25070,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-e6a6234284e1"></a>
 **1959 · WEATHER NOTE: TORNADOES OF JANUARY 21, 1959—A FEATURE OF A WEATHER SINGULARITY?**
 
-ROBERT R. DICKSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ROBERT R. DICKSON · *Monthly Weather Review · vol. 87 · no. 1 · pp. 40–42* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0040%3Awntoja%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0040%3Awntoja%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281959%29087%3C0040%3Awntoja%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/087/mwr-087-01-0040.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281959%29087%3C0040%3Awntoja%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24792,11 +25213,11 @@ No reliable author byline in the available metadata.
 <a id="ref-48f8f05c815a"></a>
 **1957 · Weather Notes: The Path of the Kansas–Missouri Tornado of May 20, 1957**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 85 · no. 6 · pp. 205–207* · `journal` · `direct` · `bibliographic`
+Richard A. Garrett; Ralph T. Tice · *Monthly Weather Review · vol. 85 · no. 6 · pp. 205–207* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281957%29085%3C0205%3Awntpot%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4237885085)
+[DOI](https://doi.org/10.1175/1520-0493%281957%29085%3C0205%3Awntpot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/085/mwr-085-06-0205.pdf) · [Evidence](https://openalex.org/W4237885085)
 
-The available metadata does not establish a byline.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -24869,9 +25290,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-2f19c1ca999d"></a>
 **1956 · TORNADOES OF APRIL 2 AND 3, 1956**
 
-HOWARD H. HANKS JR.; GEORGINA M. NEUBRAND · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HOWARD H. HANKS JR.; GEORGINA M. NEUBRAND · *Monthly Weather Review · vol. 84 · no. 4 · pp. 155–162* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281956%29084%3C0155%3Atoaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281956%29084%3C0155%3Atoaa%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281956%29084%3C0155%3Atoaa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/084/mwr-084-04-0155.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281956%29084%3C0155%3Atoaa%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24902,9 +25323,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-87b3b3e90af6"></a>
 **1955 · SOME ASPECTS OF THE DYNAMICS OF TORNADOES**
 
-ABDUL JABBAR ABDULLAH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ABDUL JABBAR ABDULLAH · *Monthly Weather Review · vol. 83 · no. 4 · pp. 83–93* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0083%3Asaotdo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0083%3Asaotdo%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0083%3Asaotdo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/083/mwr-083-04-0083.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0083%3Asaotdo%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24913,9 +25334,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-42badb9573a7"></a>
 **1955 · SOME LONGER TORNADO PATHS IN ARKANSAS ABOUT A CENTURY AGO**
 
-M. O. ASP · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+M. O. ASP · *Monthly Weather Review · vol. 83 · no. 6 · pp. 117–118* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0117%3Asltpia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0117%3Asltpia%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0117%3Asltpia%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/083/mwr-083-06-0117.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0117%3Asltpia%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24946,9 +25367,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-7d5d77586319"></a>
 **1955 · THUNDERSTORMS AND TORNADOES OF FEBRUARY 1, 1955**
 
-JEAN T. LEE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+JEAN T. LEE · *Monthly Weather Review · vol. 83 · no. 2 · pp. 45–51* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0045%3Atatof%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0045%3Atatof%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0045%3Atatof%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/083/mwr-083-02-0045.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281955%29083%3C0045%3Atatof%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24957,20 +25378,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-b9491aa5b06b"></a>
 **1955 · WEATHER NOTES: TORNADOES AT BLACKWELL, OKLA., MAY 25, 1955**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 83 · no. 5 · p. 109* · `journal` · `direct` · `bibliographic`
+Floyd C. Montgomery · *Monthly Weather Review · vol. 83 · no. 5 · p. 109* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0109%3Awntabo%3E2.0.co%3B2) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/83/5/1520-0493_1955_083_0109_wntabo_2_0_co_2.xml) · [Evidence](https://openalex.org/W4237429179)
+[DOI](https://doi.org/10.1175/1520-0493%281955%29083%3C0109%3Awntabo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/083/mwr-083-05-0109.pdf) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/83/5/1520-0493_1955_083_0109_wntabo_2_0_co_2.xml) · [Evidence](https://openalex.org/W4237429179)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
 <a id="ref-67e1fc8cf4ae"></a>
 **1954 · A PHYSICAL EXPLANATION OF THE HOLLOW STRUCTURE OF WATERSPOUT TUBES**
 
-PAUL C. KANGIESER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+PAUL C. KANGIESER · *Monthly Weather Review · vol. 82 · no. 6 · pp. 147–152* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0147%3Aapeoth%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0147%3Aapeoth%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0147%3Aapeoth%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/082/mwr-082-06-0147.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0147%3Aapeoth%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -24979,9 +25400,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-46637525f1ed"></a>
 **1954 · OKLAHOMA TORNADOES, MAY 1, 1954**
 
-A. L. Sugg; D. S. Foster · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+A. L. Sugg; D. S. Foster · *Monthly Weather Review · vol. 82 · no. 5 · pp. 131–140* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0131%3Aotm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0131%3Aotm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0131%3Aotm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/082/mwr-082-05-0131.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0131%3Aotm%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -25034,9 +25455,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-e3160db5cbfa"></a>
 **1954 · TORNADO–PRESSURE JUMP LINE SITUATION OF MARCH 18, 1954**
 
-HERMAN NEWSTEIN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HERMAN NEWSTEIN · *Monthly Weather Review · vol. 82 · no. 9 · pp. 255–256* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0255%3Atjlsom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0255%3Atjlsom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281954%29082%3C0255%3Atjlsom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/082/mwr-082-09-0255.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281954%29082%3C0255%3Atjlsom%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -25056,9 +25477,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-ea45cd149a15"></a>
 **1953 · RECORDED PRESSURE DISTRIBUTION IN THE OUTER PORTION OF A TORNADO VORTEX**
 
-WILLIAM LEWIS; PORTER J. PERKINS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIAM LEWIS; PORTER J. PERKINS · *Monthly Weather Review · vol. 81 · no. 12 · pp. 379–385* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/081/mwr-081-12-0379.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0379%3Arpdito%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -25067,9 +25488,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-3e951984f6d6"></a>
 **1953 · SUMMARY OF TORNADOES IN COLORADO, WYOMING, AND NEW MEXICO, 1916–51**
 
-A. W. COOK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+A. W. COOK · *Monthly Weather Review · vol. 81 · no. 3 · pp. 74–76* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0074%3Asoticw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0074%3Asoticw%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0074%3Asoticw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/081/mwr-081-03-0074.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281953%29081%3C0074%3Asoticw%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -25100,9 +25521,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-212473558c55"></a>
 **1953 · THE WEATHER AND CIRCULATION OF MAY 19531—: One of the Worst Tornado Months on Record**
 
-JAY S. WINSTON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+JAY S. WINSTON · *Monthly Weather Review · vol. 81 · no. 5 · pp. 135–140* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0135%3Atwacom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2013769723)
+[DOI](https://doi.org/10.1175/1520-0493%281953%29081%3C0135%3Atwacom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/081/mwr-081-05-0135.pdf) · [Evidence](https://openalex.org/W2013769723)
 
 OpenAlex metadata. Study design, results and code execution remain unverified.
 
@@ -25122,9 +25543,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-e8739e9ddb9d"></a>
 **1952 · A PRELIMINARY REPORT ON THE TORNADOES OF MARCH 21–22, 1952**
 
-J. A. CARR · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. A. CARR · *Monthly Weather Review · vol. 80 · no. 3 · pp. 50–58* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0050%3Aaprott%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0050%3Aaprott%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0050%3Aaprott%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/080/mwr-080-03-0050.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0050%3Aaprott%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -25177,9 +25598,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-9b77ed38ae33"></a>
 **1952 · TORNADO CHARACTERISTICS IN OKLAHOMA**
 
-M. O. ASP · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+M. O. ASP · *Monthly Weather Review · vol. 80 · no. 12 · pp. 241–243* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0241%3Atcio%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0241%3Atcio%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281952%29080%3C0241%3Atcio%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/080/mwr-080-12-0241.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281952%29080%3C0241%3Atcio%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -25276,9 +25697,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-6c2a79ad4f05"></a>
 **1950 · A DECEMBER STORM ACCOMPANIED BY TORNADOES**
 
-J. R. FULKS; CLARENCE D. SMITH Jr. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. R. FULKS; CLARENCE D. SMITH Jr. · *Monthly Weather Review · vol. 78 · no. 12 · pp. 220–225* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0220%3Aadsabt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0220%3Aadsabt%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0220%3Aadsabt%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/078/mwr-078-12-0220.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0220%3Aadsabt%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -25342,9 +25763,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-42414af5b2ae"></a>
 **1950 · TORNADOES IN OKLAHOMA, 1875–1949**
 
-M. O. ASP · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+M. O. ASP · *Monthly Weather Review · vol. 78 · no. 2 · pp. 23–26* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0023%3Atio%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0023%3Atio%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0023%3Atio%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/078/mwr-078-02-0023.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0023%3Atio%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -25485,9 +25906,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-588e34f92ece"></a>
 **1942 · THE DEVELOPMENT AND TRAJECTORIES OF TORNADOES**
 
-J. R. LLOYD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. R. LLOYD · *Monthly Weather Review · vol. 70 · no. 4 · pp. 65–75* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281942%29070%3C0065%3Atdatot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281942%29070%3C0065%3Atdatot%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281942%29070%3C0065%3Atdatot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/070/mwr-070-04-0065.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281942%29070%3C0065%3Atdatot%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25518,9 +25939,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-ea5ad69ad812"></a>
 **1939 · THE CHAMPLIN-ANOKA, MINNESOTA, TORNADO**
 
-M. R. HOVDE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+M. R. HOVDE · *Monthly Weather Review · vol. 67 · no. 6 · pp. 176–178* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281939%2967%3C176%3Atcmt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281939%2967%3C176%3Atcmt%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281939%2967%3C176%3Atcmt%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/067/mwr-067-06-0176.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281939%2967%3C176%3Atcmt%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25529,9 +25950,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-8409759c0434"></a>
 **1938 · SOME METEOROLOGICAL ASPECTS OF NEBRASKA TORNADOES**
 
-HOYT LEMONS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HOYT LEMONS · *Monthly Weather Review · vol. 66 · no. 7 · pp. 205–208* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281938%2966%3C205%3Asmaont%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281938%2966%3C205%3Asmaont%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281938%2966%3C205%3Asmaont%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/066/mwr-066-07-0205.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281938%2966%3C205%3Asmaont%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25551,11 +25972,11 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-b55a23c6eee2"></a>
 **1938 · WATERSPOUT OF OCTOBER 29, 1938, IN THE MEDITERRANEAN SEA**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 66 · p. 435* · `journal` · `direct` · `bibliographic`
+W. E. Hurd · *Monthly Weather Review · vol. 66 · p. 435* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281938%2966%3C435a%3Awooitm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4253854375)
+[DOI](https://doi.org/10.1175/1520-0493%281938%2966%3C435a%3Awooitm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/066/mwr-066-12-0435a.pdf) · [Evidence](https://openalex.org/W4253854375)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -25597,7 +26018,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Grady Norton · *Monthly Weather Review · vol. 62 · no. 3 · pp. 96–97* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281934%2962%3C96%3Atnolto%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1995310554)
+[DOI](https://doi.org/10.1175/1520-0493%281934%2962%3C96%3Atnolto%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/062/mwr-062-03-0096.pdf) · [Evidence](https://openalex.org/W1995310554)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -25617,22 +26038,22 @@ No reliable author byline in the available metadata.
 <a id="ref-ecbbc3a9bcc8"></a>
 **1934 · WATERSPOUT OVER CHESAPEAKE BAY, SEPTEMBER 12, 1934**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 62 · p. 351* · `journal` · `direct` · `bibliographic`
+John J. Murphy · *Monthly Weather Review · vol. 62 · p. 351* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281934%2962%3C351a%3Awocbs%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4241986085)
+[DOI](https://doi.org/10.1175/1520-0493%281934%2962%3C351a%3Awocbs%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/062/mwr-062-09-0351a.pdf) · [Evidence](https://openalex.org/W4241986085)
 
-No reliable author byline in the available metadata.
+Credit follows the named author of the report abstracted in the journal.
 
 ---
 
 <a id="ref-d8c269bebf30"></a>
 **1934 · WATERSPOUTS, OCTOBER 29, 1934, BUFFALO, N. Y., HARBOR**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 62 · no. 10 · p. 380* · `journal` · `direct` · `bibliographic`
+J. H. Spencer · *Monthly Weather Review · vol. 62 · no. 10 · p. 380* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281934%2962%3C380a%3Awobnyh%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4235844969)
+[DOI](https://doi.org/10.1175/1520-0493%281934%2962%3C380a%3Awobnyh%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/062/mwr-062-10-0380a.pdf) · [Evidence](https://openalex.org/W4235844969)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -25663,7 +26084,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Gordon E. Dunn · *Monthly Weather Review · vol. 61 · no. 7 · p. 201* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281933%2961%3C201%3Atdttoj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2039261052)
+[DOI](https://doi.org/10.1175/1520-0493%281933%2961%3C201%3Atdttoj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/061/mwr-061-07-0201.pdf) · [Evidence](https://openalex.org/W2039261052)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -25672,9 +26093,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-cb5a2cd6e7a4"></a>
 **1933 · TORNADO AT NASHVILLE, TENN., ON MARCH 14, 1933**
 
-R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. M. WILLIAMSON · *Monthly Weather Review · vol. 61 · no. 3 · pp. 84–85* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281933%2961%3C84%3Atantom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281933%2961%3C84%3Atantom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281933%2961%3C84%3Atantom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/061/mwr-061-03-0084.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281933%2961%3C84%3Atantom%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25716,9 +26137,9 @@ No reliable author byline in the available metadata.
 <a id="ref-025fcae863d5"></a>
 **1932 · THE TORNADOES OF THE LATTER PART OF MARCH, 1932**
 
-H. C. HUNTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. C. HUNTER · *Monthly Weather Review · vol. 60 · no. 3 · pp. 89–90* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281932%2960%3C89%3Attotlp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281932%2960%3C89%3Attotlp%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281932%2960%3C89%3Attotlp%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/060/mwr-060-03-0089.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281932%2960%3C89%3Attotlp%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25762,9 +26183,9 @@ No reliable author byline in the available metadata.
 <a id="ref-e6a9e7cc9770"></a>
 **1931 · A TORNADO CLOUD IN THE FREE AIR**
 
-ALFRED C. HAWKINS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALFRED C. HAWKINS · *Monthly Weather Review · vol. 59 · no. 12 · p. 482* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C482b%3Aatcitf%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C482b%3Aatcitf%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C482b%3Aatcitf%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/059/mwr-059-12-0482b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C482b%3Aatcitf%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25773,9 +26194,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-f10bd60f4490"></a>
 **1931 · A TORNADO IN NEW MEXICO**
 
-C. E. LINNEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+C. E. LINNEY · *Monthly Weather Review · vol. 59 · no. 6 · p. 243* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/059/mwr-059-06-0243a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C243a%3Aatinm%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -25806,9 +26227,9 @@ No reliable author byline in the available metadata.
 <a id="ref-9fd58e6a600f"></a>
 **1931 · THE GOTHENBURG, NEBR., TORNADOES JUNE 24, 1930**
 
-ALFRED RUSSELL OLIVER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALFRED RUSSELL OLIVER · *Monthly Weather Review · vol. 59 · no. 6 · pp. 225–229* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C225%3Atgntj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C225%3Atgntj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C225%3Atgntj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/059/mwr-059-06-0225.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C225%3Atgntj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25817,9 +26238,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-d330f9f360d3"></a>
 **1931 · TORNADO IN WARREN COUNTY, N. C., JANUARY 5, 1931**
 
-CLARENCE E. SKILLMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+CLARENCE E. SKILLMAN · *Monthly Weather Review · vol. 59 · no. 1 · p. 37* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C37b%3Atiwcnc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C37b%3Atiwcnc%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C37b%3Atiwcnc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/059/mwr-059-01-0037b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C37b%3Atiwcnc%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25828,9 +26249,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-b4c73b7b5cf3"></a>
 **1931 · TORNADO STRIKES SWIFTLY-MOVING TRAIN**
 
-R. J. McCLURG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. J. McCLURG · *Monthly Weather Review · vol. 59 · no. 5 · pp. 198–199* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C198%3Atsst%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C198%3Atsst%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281931%2959%3C198%3Atsst%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/059/mwr-059-05-0198.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281931%2959%3C198%3Atsst%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25861,9 +26282,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-9486be5f5b0f"></a>
 **1930 · SEEING THE INSIDE OF A TORNADO**
 
-ALONZO A. JUSTICE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALONZO A. JUSTICE · *Monthly Weather Review · vol. 58 · no. 5 · pp. 205–206* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C205%3Astioat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C205%3Astioat%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C205%3Astioat%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-05-0205.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C205%3Astioat%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25874,7 +26295,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Ira B. Blackstock · *Monthly Weather Review · vol. 58 · no. 8 · p. 325* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C325%3Athktoj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1985389601)
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C325%3Athktoj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-08-0325.pdf) · [Evidence](https://openalex.org/W1985389601)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -25883,9 +26304,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-7243902b78bb"></a>
 **1930 · TORNADO AT GRAND RAPIDS, MICH., MAY 2, 1930**
 
-WILLIAM H. TRACY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIAM H. TRACY · *Monthly Weather Review · vol. 58 · no. 5 · p. 206* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C206%3Atagrmm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C206%3Atagrmm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C206%3Atagrmm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-05-0206.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C206%3Atagrmm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25894,9 +26315,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-bdf0ef52fe37"></a>
 **1930 · TORNADO AT VERNON, CALIF., MARCH 15, 1930**
 
-MARION E. DICE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+MARION E. DICE · *Monthly Weather Review · vol. 58 · no. 8 · pp. 324–325* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C324%3Atavcm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C324%3Atavcm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C324%3Atavcm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-08-0324.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C324%3Atavcm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25905,9 +26326,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-8aa771dc5d8c"></a>
 **1930 · TORNADOES IN MICHIGAN IN MAY, 1930**
 
-DEWEY A. SEELEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+DEWEY A. SEELEY · *Monthly Weather Review · vol. 58 · no. 5 · p. 207* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C207%3Atimim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C207%3Atimim%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C207%3Atimim%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-05-0207.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C207%3Atimim%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25918,7 +26339,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 W. S. BELDEN · *Monthly Weather Review · vol. 58 · no. 5 · p. 208* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C208a%3Atim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C208a%3Atim%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281930%2958%3C208a%3Atim%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/058/mwr-058-05-0208a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281930%2958%3C208a%3Atim%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25927,9 +26348,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-d696e0466313"></a>
 **1929 · A WATERSPOUT IN MOBILE BAY, JULY 27, 1929**
 
-ALBERT ASHENBERGER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALBERT ASHENBERGER · *Monthly Weather Review · vol. 57 · no. 7 · pp. 296–297* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-07-0296b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C296b%3Aawimbj%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -25938,9 +26359,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-8e91f9aa75cb"></a>
 **1929 · PENSACOLA WATERSPOUT OF JUNE 14, 1929**
 
-P. G. HALE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+P. G. HALE · *Monthly Weather Review · vol. 57 · no. 8 · pp. 338–339* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-08-0338.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C338%3Apwoj%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -25949,9 +26370,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-149e48d5037f"></a>
 **1929 · THE SEPTEMBER 28, 1929. TORNADO IN FORT LAUDERDALE, FLA.**
 
-GEORGE B. HILLS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+GEORGE B. HILLS · *Monthly Weather Review · vol. 57 · no. 10 · pp. 420–421* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C420%3Atstifl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C420%3Atstifl%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C420%3Atstifl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-10-0420.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C420%3Atstifl%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25960,9 +26381,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-0109e88f52ec"></a>
 **1929 · THE TORNADOES OF MAY 2 IN VIRGINIA**
 
-H. A. FRISE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. A. FRISE · *Monthly Weather Review · vol. 57 · no. 6 · pp. 252–253* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C252%3Attomiv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C252%3Attomiv%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C252%3Attomiv%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-06-0252.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C252%3Attomiv%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25971,9 +26392,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-822509a314d2"></a>
 **1929 · TORNADOES IN ARKANSAS, APRIL, 1929**
 
-H. S. COLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. S. COLE · *Monthly Weather Review · vol. 57 · no. 4 · pp. 155–156* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C155%3Atiaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C155%3Atiaa%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C155%3Atiaa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-04-0155.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C155%3Atiaa%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -25984,7 +26405,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 S. D. FLORA · *Monthly Weather Review · vol. 57 · no. 3 · pp. 97–98* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C97%3Atik%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C97%3Atik%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-03-0097.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -25993,9 +26414,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-67f269f2fdce"></a>
 **1929 · TORNADOES IN WISCONSIN, APRIL, 1929**
 
-W. P. STEWART · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. P. STEWART · *Monthly Weather Review · vol. 57 · no. 4 · p. 157* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C157a%3Atiwa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C157a%3Atiwa%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C157a%3Atiwa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-04-0157a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C157a%3Atiwa%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26004,9 +26425,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-624c575b5038"></a>
 **1929 · WATERSPOUT ON HILLSBOROUGH BAY, TAMPA, FLA., APRIL 2, 1929**
 
-WILLIS E. HURD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIS E. HURD · *Monthly Weather Review · vol. 57 · no. 6 · pp. 249–250* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-06-0249b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281929%2957%3C249b%3Awohbtf%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -26028,7 +26449,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 57 · no. 6 · p. 249* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C249a%3Awitsom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4245332850)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C249a%3Awitsom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-06-0249a.pdf) · [Evidence](https://openalex.org/W4245332850)
 
 No reliable author byline in the available metadata.
 
@@ -26039,7 +26460,7 @@ No reliable author byline in the available metadata.
 
 S. D. FLORA · *Monthly Weather Review · vol. 57 · no. 8 · pp. 337–338* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C337%3Awatll%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281929%2957%3C337%3Awatll%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/057/mwr-057-08-0337.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -26059,9 +26480,9 @@ No reliable author byline in the available metadata.
 <a id="ref-5d35b3b5c554"></a>
 **1928 · KANSAS TORNADOES, 1914–1928**
 
-S. D. FLORA · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+S. D. FLORA · *Monthly Weather Review · vol. 56 · no. 10 · pp. 412–415* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C412%3Akt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C412%3Akt%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C412%3Akt%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-10-0412.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C412%3Akt%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26070,9 +26491,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-57cc94d87788"></a>
 **1928 · THE MIDDLE MISSOURI VALLEY TORNADOES, SEPTEMBER 13, 1928**
 
-G. K. GREENING Jr. · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+G. K. GREENING Jr. · *Monthly Weather Review · vol. 56 · no. 9 · pp. 353–354* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C353%3Atmmvts%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C353%3Atmmvts%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C353%3Atmmvts%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-09-0353.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C353%3Atmmvts%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26081,9 +26502,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-17884a1909da"></a>
 **1928 · THE ROCKFORD, ILL., TORNADO, SEPTEMBER 14, 1928**
 
-FRED H. WECK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRED H. WECK · *Monthly Weather Review · vol. 56 · no. 9 · pp. 354–355* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C354%3Atrits%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C354%3Atrits%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C354%3Atrits%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-09-0354.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C354%3Atrits%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26092,9 +26513,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-87b982847fbf"></a>
 **1928 · TORNADO AT CINCINNATI OHIO, JANUARY 19, 1928**
 
-W. B. SCHLOMER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. B. SCHLOMER · *Monthly Weather Review · vol. 56 · no. 1 · p. 15* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C15a%3Atacoj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C15a%3Atacoj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C15a%3Atacoj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-01-0015a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C15a%3Atacoj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26103,9 +26524,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-effb84e12f08"></a>
 **1928 · TORNADOES AT LOUISVILLE, KY., JANUARY 19, 1928**
 
-J. L. KENDALL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. L. KENDALL · *Monthly Weather Review · vol. 56 · no. 1 · p. 15* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C15b%3Atalkj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C15b%3Atalkj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C15b%3Atalkj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-01-0015b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281928%2956%3C15b%3Atalkj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26116,7 +26537,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 WILLIS EDWIN HURD · *Monthly Weather Review · vol. 56 · no. 6 · pp. 207–211* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C207%3Aw%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281928%2956%3C207%3Aw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/056/mwr-056-06-0207.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -26136,9 +26557,9 @@ No reliable author byline in the available metadata.
 <a id="ref-93d9cf74f2c8"></a>
 **1927 · OBSERVING A TORNADO'S LIFE**
 
-T. G. SHIPMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+T. G. SHIPMAN · *Monthly Weather Review · vol. 55 · no. 4 · pp. 183–184* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C183%3Aoatl%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2042756690)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C183%3Aoatl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-04-0183.pdf) · [Evidence](https://openalex.org/W2042756690)
 
 OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26171,7 +26592,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Clarence J. Root · *Monthly Weather Review · vol. 55 · no. 4 · pp. 175–176* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C175%3Atitoa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2061109979)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C175%3Atitoa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-04-0175.pdf) · [Evidence](https://openalex.org/W2061109979)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26180,9 +26601,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-ff7c4b583219"></a>
 **1927 · THE ROCKSPRINGS, TEXAS, TORNADO, APRIL 12, 1927**
 
-J. H. JARBOE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. H. JARBOE · *Monthly Weather Review · vol. 55 · no. 4 · pp. 182–183* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C182%3Atrtta%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C182%3Atrtta%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C182%3Atrtta%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-04-0182.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C182%3Atrtta%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26204,7 +26625,7 @@ No reliable author byline in the available metadata.
 
 Montrose W. Hayes · *Monthly Weather Review · vol. 55 · no. 9 · pp. 405–407* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C405%3Atsltos%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2034762652)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C405%3Atsltos%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-09-0405.pdf) · [Evidence](https://openalex.org/W2034762652)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26213,20 +26634,20 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-ad71d597505b"></a>
 **1927 · THE VIRGINIA-DISTRICT OF COLUMBIA-MARYLAND TORNADO OF NOVEMBER 17, 1927**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 55 · no. 11 · p. 499* · `journal` · `direct` · `bibliographic`
+Willis E. Hurd · *Monthly Weather Review · vol. 55 · no. 11 · p. 499* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C499a%3Atvocto%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4247601840)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C499a%3Atvocto%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-11-0499a.pdf) · [Evidence](https://openalex.org/W4247601840)
 
-The available metadata does not establish a byline.
+Credit follows the named author of the report abstracted in the journal.
 
 ---
 
 <a id="ref-6d9b53634c35"></a>
 **1927 · TORNADO AT AUBURN, KANS., JUNE 3, 1927**
 
-EDWARD C. CORKILL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+EDWARD C. CORKILL · *Monthly Weather Review · vol. 55 · no. 6 · p. 270* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C270b%3Ataakj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C270b%3Ataakj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C270b%3Ataakj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-06-0270b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C270b%3Ataakj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26237,7 +26658,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 55 · no. 8 · p. 364* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C364b%3Atacf%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4256236637)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C364b%3Atacf%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-08-0364b.pdf) · [Evidence](https://openalex.org/W4256236637)
 
 No reliable author byline in the available metadata.
 
@@ -26248,7 +26669,7 @@ No reliable author byline in the available metadata.
 
 S. D. Flora · *Monthly Weather Review · vol. 55 · no. 6 · p. 270* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C270a%3Atojntk%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2033707050)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C270a%3Atojntk%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-06-0270a.pdf) · [Evidence](https://openalex.org/W2033707050)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26259,7 +26680,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 W. S. Belden · *Monthly Weather Review · vol. 55 · no. 5 · p. 228* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C228a%3Atomasj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2615141207)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C228a%3Atomasj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-05-0228a.pdf) · [Evidence](https://openalex.org/W2615141207)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26268,9 +26689,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-7afa6efff3ff"></a>
 **1927 · TORNADOES IN ARKANSAS IN MARCH, 1927**
 
-W. C. HICKMON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. C. HICKMON · *Monthly Weather Review · vol. 55 · no. 3 · p. 133* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C133a%3Atiaim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C133a%3Atiaim%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C133a%3Atiaim%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-03-0133a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C133a%3Atiaim%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26279,9 +26700,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-d3bb9ab1bc89"></a>
 **1927 · TORNADOES IN ARKANSAS, 1879–1926**
 
-HARVEY S. COLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HARVEY S. COLE · *Monthly Weather Review · vol. 55 · no. 4 · pp. 176–182* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C176%3Atia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C176%3Atia%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C176%3Atia%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-04-0176.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C176%3Atia%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26290,20 +26711,20 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-6ba2d3f5c688"></a>
 **1927 · TORNADOES IN KANSAS, JULY 16, 1927**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 55 · no. 7 · pp. 326–327* · `journal` · `direct` · `bibliographic`
+P. Connor; B. R. Laskowski · *Monthly Weather Review · vol. 55 · no. 7 · pp. 326–327* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C326b%3Atikj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4237166848)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C326b%3Atikj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-07-0326b.pdf) · [Evidence](https://openalex.org/W4237166848)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
 <a id="ref-678e7b4a2f15"></a>
 **1927 · TORNADOES IN VIRGINIA, 1814–1925**
 
-ALBERT W. GILES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALBERT W. GILES · *Monthly Weather Review · vol. 55 · no. 4 · pp. 169–175* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C169%3Ativ%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C169%3Ativ%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C169%3Ativ%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-04-0169.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C169%3Ativ%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26312,11 +26733,11 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-e4c4151facfe"></a>
 **1927 · TORNADOES STARTED BY AN OIL FIRE**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 55 · no. 1 · pp. 24–25* · `journal` · `direct` · `bibliographic`
+D. Brunt · *Monthly Weather Review · vol. 55 · no. 1 · pp. 24–25* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C24c%3Atsbaof%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4248019813)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C24c%3Atsbaof%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-01-0024c.pdf) · [Evidence](https://openalex.org/W4248019813)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -26325,7 +26746,7 @@ No reliable author byline in the available metadata.
 
 L. T. Samuels · *Monthly Weather Review · vol. 55 · no. 5 · p. 227* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C227%3Awdctom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2010655583)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C227%3Awdctom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-05-0227.pdf) · [Evidence](https://openalex.org/W2010655583)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26345,9 +26766,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-94daf363c71c"></a>
 **1927 · WATERSPOUT IN THE POTOMAC RIVER, WASHINGTON, D, C., NOVEMBER 17, 1927**
 
-WILLIS E. HURD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIS E. HURD · *Monthly Weather Review · vol. 55 · no. 11 · p. 499* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/055/mwr-055-11-0499b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281927%2955%3C499b%3Awitprw%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -26369,7 +26790,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 W. P. Stuart · *Monthly Weather Review · vol. 54 · no. 7 · p. 298* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C298b%3Aawt%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1663133925)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C298b%3Aawt%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-07-0298b.pdf) · [Evidence](https://openalex.org/W1663133925)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26378,22 +26799,22 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-470655f093e4"></a>
 **1926 · AEROLOGICAl. EVIDENCE AS TO THE CAUSES OF TORNADOES**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 54 · no. 4 · pp. 163–165* · `journal` · `direct` · `bibliographic`
+B. M. Varney · *Monthly Weather Review · vol. 54 · no. 4 · pp. 163–165* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C163%3Aaeattc%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4243168301)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C163%3Aaeattc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-04-0163.pdf) · [Evidence](https://openalex.org/W4243168301)
 
-No reliable author byline in the available metadata.
+The credit follows the signature of the note discussing work by van Everdingen.
 
 ---
 
 <a id="ref-574e6f403f65"></a>
 **1926 · AN EARLY MORNING TORNADO AT BERMUDA**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 54 · no. 10 · p. 428* · `journal` · `direct` · `bibliographic`
+B. M. V. · *Monthly Weather Review · vol. 54 · no. 10 · p. 428* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C428b%3Aaemtab%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4252025552)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C428b%3Aaemtab%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-10-0428b.pdf) · [Evidence](https://openalex.org/W4252025552)
 
-No reliable author byline in the available metadata.
+The printed signature gives initials only.
 
 ---
 
@@ -26402,7 +26823,7 @@ No reliable author byline in the available metadata.
 
 G. SHIPMAN · *Monthly Weather Review · vol. 54 · no. 4 · p. 168* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C168a%3Aaut%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C168a%3Aaut%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-04-0168a.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -26411,9 +26832,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-926ec50a5da2"></a>
 **1926 · SOME OUTSTANDING TORNADOES**
 
-CLARENCE J. ROOT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+CLARENCE J. ROOT · *Monthly Weather Review · vol. 54 · no. 2 · pp. 58–60* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-02-0058.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26435,7 +26856,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 W. J. HUMPHREYS · *Monthly Weather Review · vol. 54 · p. 501* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C501%3Att%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C501%3Att%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-12-0501.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -26444,9 +26865,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-2b77f28fc055"></a>
 **1926 · THE TORNADO IN SOUTHERN MARYLAND, NOVEMBER 3, 1926**
 
-THOMAS R. BROOKS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+THOMAS R. BROOKS · *Monthly Weather Review · vol. 54 · no. 11 · p. 462* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C462%3Attismn%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C462%3Attismn%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C462%3Attismn%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-11-0462.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C462%3Attismn%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26455,9 +26876,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-f1909a0cae70"></a>
 **1926 · TORNADO CLOUDS AT TOPEKA, KANSAS, JUNE 16, 1926**
 
-S. D. FLORA · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+S. D. FLORA · *Monthly Weather Review · vol. 54 · no. 6 · p. 262* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C262a%3Atcatkj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C262a%3Atcatkj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C262a%3Atcatkj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-06-0262a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C262a%3Atcatkj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26468,7 +26889,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 54 · no. 3 · p. 110* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C110b%3Atrfno%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4243060195)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C110b%3Atrfno%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-03-0110b.pdf) · [Evidence](https://openalex.org/W4243060195)
 
 No reliable author byline in the available metadata.
 
@@ -26479,7 +26900,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 54 · no. 11 · p. 466* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C466c%3Aton%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4241565891)
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C466c%3Aton%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-11-0466c.pdf) · [Evidence](https://openalex.org/W4241565891)
 
 No reliable author byline in the available metadata.
 
@@ -26496,12 +26917,32 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 ---
 
+<a id="ref-25d10f891ccb"></a>
+### 1926 · WHIRLWINDS AT OIL-TANK FIRE, SAN LUIS OBISPO, CALIF.
+
+J. E. Hissong · *Monthly Weather Review · vol. 54 · no. 4 · pp. 161–163* · **journal** · `context` · `annotated`
+
+A comparison of oil-tank fire vortices and tornadoes in San Luis Obispo, California. The fire is the source of heating.
+
+加利福尼亚州圣路易斯奥比斯波油罐火灾引发的火旋风，文中将其与龙卷作比较。
+
+- **Method / input:** Historical observation or report / Contemporary accounts in the printed journal.
+- **Target & horizon:** Reported storm features and location.
+- **Reading caution:** Historical background. This entry does not establish that a tornado occurred.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C161%3Awaofsl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/054/mwr-054-04-0161.pdf) · [Evidence](https://openalex.org/W2124819841)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-83298406f688"></a>
 **1925 · A WATERSPOUT IN LATITUDE 53° N**
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 53 · p. 399* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C399a%3Aawiln%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4239836731)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C399a%3Aawiln%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-09-0399a.pdf) · [Evidence](https://openalex.org/W4239836731)
 
 No reliable author byline in the available metadata.
 
@@ -26521,9 +26962,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-703e27927d6b"></a>
 **1925 · INCIPIENT TORNADO IN IDAHO**
 
-F. P. HOLT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+F. P. HOLT · *Monthly Weather Review · vol. 53 · no. 7 · pp. 314–315* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C314c%3Aitii%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C314c%3Aitii%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C314c%3Aitii%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-07-0314c.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C314c%3Aitii%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26545,7 +26986,7 @@ No reliable author byline in the available metadata.
 
 Richard W. Gray · *Monthly Weather Review · vol. 53 · no. 4 · pp. 145–146* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C145%3Attoanm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2021033543)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C145%3Attoanm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-04-0145.pdf) · [Evidence](https://openalex.org/W2021033543)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26556,7 +26997,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ALFRED J. HENRY · *Monthly Weather Review · vol. 53 · no. 4 · pp. 141–145* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C141%3Attom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C141%3Attom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C141%3Attom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-04-0141.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C141%3Attom%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26578,7 +27019,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 53 · no. 10 · p. 450* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C450a%3Atisa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4241854316)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C450a%3Atisa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-10-0450a.pdf) · [Evidence](https://openalex.org/W4241854316)
 
 No reliable author byline in the available metadata.
 
@@ -26589,7 +27030,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 53 · no. 11 · p. 498* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C498b%3Atnsitw%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4249756748)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C498b%3Atnsitw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-11-0498b.pdf) · [Evidence](https://openalex.org/W4249756748)
 
 No reliable author byline in the available metadata.
 
@@ -26600,7 +27041,7 @@ No reliable author byline in the available metadata.
 
 WELBY R. STEVENS · *Monthly Weather Review · vol. 53 · no. 10 · pp. 437–443* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C437%3Atia%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C437%3Atia%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-10-0437.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -26609,9 +27050,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-dee4a9be9c82"></a>
 **1925 · TWO WATERSPOUTS IN MOBILE BAY, JUNE 12, 1925**
 
-ALBERT ASHENBERGER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALBERT ASHENBERGER · *Monthly Weather Review · vol. 53 · no. 7 · p. 309* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C309%3Atwimbj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C309%3Atwimbj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C309%3Atwimbj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-07-0309.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281925%2953%3C309%3Atwimbj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26622,7 +27063,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 53 · p. 505* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C505a%3Awotspo%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4255238052)
+[DOI](https://doi.org/10.1175/1520-0493%281925%2953%3C505a%3Awotspo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/053/mwr-053-11-0505a.pdf) · [Evidence](https://openalex.org/W4255238052)
 
 No reliable author byline in the available metadata.
 
@@ -26633,7 +27074,7 @@ No reliable author byline in the available metadata.
 
 B. M. Varney · *Monthly Weather Review · vol. 52 · no. 8 · pp. 396–397* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C396%3Aafnotl%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2037593096)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C396%3Aafnotl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-08-0396.pdf) · [Evidence](https://openalex.org/W2037593096)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26642,9 +27083,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-887beed1d6bc"></a>
 **1924 · THE LORAIN, OHIO, TORNADO, JUNE 28, 1924**
 
-HERBERT C. HUNTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HERBERT C. HUNTER · *Monthly Weather Review · vol. 52 · no. 6 · pp. 309–310* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C309%3Atlotj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C309%3Atlotj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C309%3Atlotj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-06-0309.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C309%3Atlotj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26653,9 +27094,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-b7bfb91ab4bb"></a>
 **1924 · TORNADO AT NORTHFIELD, MINN., MAY 3, 1922**
 
-U. G. PURSSELL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+U. G. PURSSELL · *Monthly Weather Review · vol. 52 · no. 5 · p. 261* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C261b%3Atanmm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C261b%3Atanmm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C261b%3Atanmm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-05-0261b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C261b%3Atanmm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26666,7 +27107,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 CLARENCE J. ROOT · *Monthly Weather Review · vol. 52 · no. 11 · p. 542* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-11-0542b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C542b%3Atc%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -26677,7 +27118,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 52 · no. 3 · p. 164* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C164a%3Atintoa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4235749674)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C164a%3Atintoa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-03-0164a.pdf) · [Evidence](https://openalex.org/W4235749674)
 
 No reliable author byline in the available metadata.
 
@@ -26686,9 +27127,9 @@ No reliable author byline in the available metadata.
 <a id="ref-7212def6483d"></a>
 **1924 · TORNADO NEAR FITCHBURG, MASS., JULY 17, 1924**
 
-CHARLES F. BROOKS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+CHARLES F. BROOKS · *Monthly Weather Review · vol. 52 · no. 8 · pp. 393–394* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C393%3Atnfmj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C393%3Atnfmj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C393%3Atnfmj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-08-0393.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C393%3Atnfmj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26699,7 +27140,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 A. McG. Beede · *Monthly Weather Review · vol. 52 · no. 5 · p. 261* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C261a%3Atojafy%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2616351658)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C261a%3Atojafy%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-05-0261a.pdf) · [Evidence](https://openalex.org/W2616351658)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26708,9 +27149,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-ea474ed60782"></a>
 **1924 · TORNADOES FROM ARKANSAS TO VIRGINIA, APRIL 29–30, 1924**
 
-HERBERT C. HUNTER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HERBERT C. HUNTER · *Monthly Weather Review · vol. 52 · no. 4 · pp. 206–207* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C206b%3Atfatva%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C206b%3Atfatva%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C206b%3Atfatva%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-04-0206b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C206b%3Atfatva%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26719,9 +27160,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-4aee871a5acb"></a>
 **1924 · TORNADOES IN WISCONSlN,1SEPTEMBER 21, 1924**
 
-W. P. STEWART · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. P. STEWART · *Monthly Weather Review · vol. 52 · no. 9 · p. 448* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C448%3Atiws%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C448%3Atiws%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C448%3Atiws%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-09-0448.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C448%3Atiws%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26730,9 +27171,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-5af95c3cc91a"></a>
 **1924 · WATERSPOUT AND TORNADO WITHIN A TYPHOON**
 
-GEORGE B. BARBOUR · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+GEORGE B. BARBOUR · *Monthly Weather Review · vol. 52 · no. 2 · pp. 106–108* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/052/mwr-052-02-0106b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281924%2952%3C106b%3Awatwat%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -26743,7 +27184,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 51 · no. 4 · p. 209* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C209b%3Adw%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4234484746)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C209b%3Adw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-04-0209b.pdf) · [Evidence](https://openalex.org/W4234484746)
 
 No reliable author byline in the available metadata.
 
@@ -26752,9 +27193,9 @@ No reliable author byline in the available metadata.
 <a id="ref-dd3335ceabc2"></a>
 **1923 · SMALL TORNADO AT THRALL, TEXAS, MAY 14, 1923**
 
-W. D. FULLER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. D. FULLER · *Monthly Weather Review · vol. 51 · no. 5 · p. 263* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C263b%3Astattm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C263b%3Astattm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C263b%3Astattm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-05-0263b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C263b%3Astattm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26763,9 +27204,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-1174579dad95"></a>
 **1923 · SMALL TORNADOES NEAR CHEYENNE, WYO**
 
-GEO. W. PITMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+GEO. W. PITMAN · *Monthly Weather Review · vol. 51 · no. 6 · p. 314* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C314a%3Astncw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C314a%3Astncw%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C314a%3Astncw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-06-0314a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C314a%3Astncw%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26776,7 +27217,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 James W. Arnold · *Monthly Weather Review · vol. 51 · no. 5 · p. 264* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C264a%3Atctom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2616760671)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C264a%3Atctom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-05-0264a.pdf) · [Evidence](https://openalex.org/W2616760671)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26785,9 +27226,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-b95233b8c378"></a>
 **1923 · TORNADO AT COUNCIL BLUFFS, IOWA, SEPTEMBER 28, 1923**
 
-M. V. ROBINS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+M. V. ROBINS · *Monthly Weather Review · vol. 51 · no. 9 · p. 466* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C466%3Atacbis%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C466%3Atacbis%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C466%3Atacbis%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-09-0466.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C466%3Atacbis%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26796,9 +27237,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-580e9e4c935b"></a>
 **1923 · TORNADO AT LITTLE ROCK, ARKANSAS, MAY 14, 1923**
 
-H. S. COLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. S. COLE · *Monthly Weather Review · vol. 51 · no. 5 · p. 263* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C263a%3Atalram%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C263a%3Atalram%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C263a%3Atalram%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-05-0263a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C263a%3Atalram%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26807,9 +27248,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-1ad0600b9d62"></a>
 **1923 · TORNADO AT ROSWELL, N. MEX**
 
-CLEVE HALLENBECK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+CLEVE HALLENBECK · *Monthly Weather Review · vol. 51 · no. 6 · p. 315* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C315a%3Atarnm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C315a%3Atarnm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C315a%3Atarnm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-06-0315a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C315a%3Atarnm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26818,9 +27259,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-df649d373464"></a>
 **1923 · TORNADO IN DAVIDSON COUNTY, TENNESSEE, MAY 12, 1923**
 
-R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. M. WILLIAMSON · *Monthly Weather Review · vol. 51 · no. 5 · p. 262* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C262%3Atidctm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C262%3Atidctm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C262%3Atidctm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-05-0262.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C262%3Atidctm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26829,9 +27270,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-fe7b8bdc2a27"></a>
 **1923 · TORNADO IN TENNESSEE ON MARCH 11, 1923**
 
-R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. M. WILLIAMSON · *Monthly Weather Review · vol. 51 · no. 3 · p. 132* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C132%3Atitom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C132%3Atitom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C132%3Atitom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-03-0132.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C132%3Atitom%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26842,7 +27283,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 51 · no. 4 · p. 208* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C208%3Atnwdc%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4243965687)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C208%3Atnwdc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-04-0208.pdf) · [Evidence](https://openalex.org/W4243965687)
 
 No reliable author byline in the available metadata.
 
@@ -26851,20 +27292,20 @@ No reliable author byline in the available metadata.
 <a id="ref-9ca547e5d228"></a>
 **1923 · TORNADO OF MARCH 3, 1923, NEAR ELWOOD, KANS**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 51 · no. 4 · p. 209* · `journal` · `direct` · `bibliographic`
+W. S. Belden · *Monthly Weather Review · vol. 51 · no. 4 · p. 209* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C209a%3Atomnek%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4243779485)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C209a%3Atomnek%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-04-0209a.pdf) · [Evidence](https://openalex.org/W4243779485)
 
-The available metadata does not establish a byline.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
 <a id="ref-a93a7e6a1e31"></a>
 **1923 · TORNADOES IN NEW MEXICO, JUNE, 1923**
 
-CHARLES E. LINNEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+CHARLES E. LINNEY · *Monthly Weather Review · vol. 51 · no. 6 · p. 314* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C314b%3Atinmj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C314b%3Atinmj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C314b%3Atinmj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-06-0314b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C314b%3Atinmj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26895,9 +27336,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-2a000daeacea"></a>
 **1923 · WATERSPOUTS NEAR CORPUS CHRISTI, TEX**
 
-J. O. S. E. P. HP. McAULIFFE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. O. S. E. P. HP. McAULIFFE · *Monthly Weather Review · vol. 51 · no. 8 · p. 401* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C401%3Awncct%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C401%3Awncct%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281923%2951%3C401%3Awncct%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/051/mwr-051-08-0401.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281923%2951%3C401%3Awncct%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26906,9 +27347,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-16a4a3d23744"></a>
 **1922 · RECORDS OF TORNADOES IN TENNESSEE, 1808–1921**
 
-ROSCOE NUNN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ROSCOE NUNN · *Monthly Weather Review · vol. 50 · no. 9 · pp. 485–486* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C485%3Arotit%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C485%3Arotit%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C485%3Arotit%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/050/mwr-050-09-0485.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C485%3Arotit%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26917,9 +27358,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-a709c3b3f12d"></a>
 **1922 · SOME OBSERVATIONS MADE ON THE ORIGIN, GROWTH, AND DISAPPEARANCE OF THE TORNADO WHICH PASSED WEST OF AUSTIN MAY 4, 1922**
 
-PAUL T. SEASHORE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+PAUL T. SEASHORE · *Monthly Weather Review · vol. 50 · no. 5 · p. 253* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C253a%3Asomoto%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C253a%3Asomoto%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C253a%3Asomoto%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/050/mwr-050-05-0253a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C253a%3Asomoto%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26930,7 +27371,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Fred Morris · *Monthly Weather Review · vol. 50 · no. 5 · pp. 251–253* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C251%3Atatom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1977838921)
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C251%3Atatom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/050/mwr-050-05-0251.pdf) · [Evidence](https://openalex.org/W1977838921)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26941,7 +27382,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Albert W. Giles · *Monthly Weather Review · vol. 50 · no. 8 · pp. 426–427* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C426%3Atcvtoa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2021995857)
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C426%3Atcvtoa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/050/mwr-050-08-0426.pdf) · [Evidence](https://openalex.org/W2021995857)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -26950,9 +27391,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-8b2661afafac"></a>
 **1922 · TORNADOES IN SOUTH DAKOTA, JULY 8, 1922**
 
-M. E. BLYSTONE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+M. E. BLYSTONE · *Monthly Weather Review · vol. 50 · no. 7 · p. 362* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C362%3Atisdj%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C362%3Atisdj%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C362%3Atisdj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/050/mwr-050-07-0362.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C362%3Atisdj%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -26961,9 +27402,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-e277e19b379e"></a>
 **1922 · TORNADOES IN WISCONSIN**
 
-W. P. STEWART · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. P. STEWART · *Monthly Weather Review · vol. 50 · no. 6 · pp. 310–311* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C310b%3Atiw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C310b%3Atiw%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281922%2950%3C310b%3Atiw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/050/mwr-050-06-0310b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281922%2950%3C310b%3Atiw%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27005,9 +27446,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-f8a2c7ab45ed"></a>
 **1921 · ANOTHER OBSERVATION OF WATERSPOUTS**
 
-HOMER B. BENEDICT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+HOMER B. BENEDICT · *Monthly Weather Review · vol. 49 · no. 7 · p. 409* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C409b%3Aaoow%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C409b%3Aaoow%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C409b%3Aaoow%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-07-0409b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C409b%3Aaoow%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27018,7 +27459,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 49 · no. 4 · p. 198* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C198a%3Agsotft%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4240021675)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C198a%3Agsotft%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-04-0198a.pdf) · [Evidence](https://openalex.org/W4240021675)
 
 No reliable author byline in the available metadata.
 
@@ -27029,7 +27470,7 @@ No reliable author byline in the available metadata.
 
 J. H. Scott · *Monthly Weather Review · vol. 49 · no. 12 · pp. 664–665* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C664%3Atcatod%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2089673960)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C664%3Atcatod%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-12-0664.pdf) · [Evidence](https://openalex.org/W2089673960)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27040,7 +27481,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Ray A. Dyke · *Monthly Weather Review · vol. 49 · no. 12 · p. 665* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C665%3Atodinl%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2050693177)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C665%3Atodinl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-12-0665.pdf) · [Evidence](https://openalex.org/W2050693177)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27049,9 +27490,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-88fa6e93d3c9"></a>
 **1921 · TORNADOES IN TENNESSEE ON APRIL 16, 1921**
 
-R. M. WILLIAMSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. M. WILLIAMSON · *Monthly Weather Review · vol. 49 · no. 4 · p. 198* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C198b%3Atitoa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C198b%3Atitoa%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C198b%3Atitoa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-04-0198b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C198b%3Atitoa%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27060,9 +27501,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-8862b84dbadc"></a>
 **1921 · TORNADOES OF APRIL 15, 1921, IN ARKANSAS AND TEXAS**
 
-W. C. HICKMON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. C. HICKMON · *Monthly Weather Review · vol. 49 · no. 4 · pp. 194–197* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C194%3Atoaiaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C194%3Atoaiaa%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C194%3Atoaiaa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-04-0194.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C194%3Atoaiaa%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27071,9 +27512,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-c58fd19687ba"></a>
 **1921 · TORNADOES OF NOVEMBER 17, 1921, IN ARKANSAS**
 
-W. C. HICKMON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. C. HICKMON · *Monthly Weather Review · vol. 49 · no. 11 · pp. 611–612* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C611%3Atonia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C611%3Atonia%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C611%3Atonia%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-11-0611.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C611%3Atonia%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27082,9 +27523,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-941b02348ce2"></a>
 **1921 · WATERSPOUT AT SAN JUAN, P. R.**
 
-W. C. HAINES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. C. HAINES · *Monthly Weather Review · vol. 49 · no. 2 · p. 88* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-02-0088b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C88b%3Awasjpr%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -27093,9 +27534,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-812cee473b7e"></a>
 **1921 · WATERSPOUTS ON LAKE ONTARIO.**
 
-ELLIS GAY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ELLIS GAY · *Monthly Weather Review · vol. 49 · no. 7 · p. 409* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C409a%3Awolo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C409a%3Awolo%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281921%2949%3C409a%3Awolo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/049/mwr-049-07-0409a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281921%2949%3C409a%3Awolo%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27106,7 +27547,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 48 · p. 351* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C351a%3Aawita%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4244829495)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C351a%3Aawita%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-06-0351a.pdf) · [Evidence](https://openalex.org/W4244829495)
 
 No reliable author byline in the available metadata.
 
@@ -27117,7 +27558,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 4 · pp. 196–198* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C196%3Adotc%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4253626080)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C196%3Adotc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0196.pdf) · [Evidence](https://openalex.org/W4253626080)
 
 The available metadata does not establish a byline.
 
@@ -27128,7 +27569,7 @@ The available metadata does not establish a byline.
 
 W. J. HUMPHREYS · *Monthly Weather Review · vol. 48 · no. 4 · p. 212* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C212a%3Attaic%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C212a%3Attaic%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0212a.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -27137,9 +27578,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-936f4b7a258e"></a>
 **1920 · THE TORNADOES OF APRIL 20, 1920, IN ALABAMA**
 
-P. H. SMYTH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+P. H. SMYTH · *Monthly Weather Review · vol. 48 · no. 4 · pp. 205–210* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C205%3Attoaia%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C205%3Attoaia%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C205%3Attoaia%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0205.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C205%3Attoaia%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27148,11 +27589,11 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-985aaf19138a"></a>
 **1920 · THE TORNADOES OF MARCH 28, 1920, IN EAST-CENTRAL ALABAMA**
 
-P. H. SMYTH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+P. H. SMYTH · *Monthly Weather Review · vol. 48 · no. 4 · pp. 200–202* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C200%3Attomie%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C200%3Attomie%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C200%3Attomie%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0200.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C200%3Attomie%3E2.0.co%3B2)
 
-Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
@@ -27161,7 +27602,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 6 · p. 352* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C352a%3Atiswj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4254388006)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C352a%3Atiswj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-06-0352a.pdf) · [Evidence](https://openalex.org/W4254388006)
 
 No reliable author byline in the available metadata.
 
@@ -27170,20 +27611,20 @@ No reliable author byline in the available metadata.
 <a id="ref-10efef2d0523"></a>
 **1920 · TORNADO IN SOUTHWESTERN MISSOURI, MARCH 11, 1920**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 3 · p. 158* · `journal` · `direct` · `bibliographic`
+The Associated Press · *Monthly Weather Review · vol. 48 · no. 3 · p. 158* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C158b%3Atismm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4247667375)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C158b%3Atismm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-03-0158b.pdf) · [Evidence](https://openalex.org/W4247667375)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
 <a id="ref-94dc176fe827"></a>
 **1920 · TORNADO IN UNION COUNTY, N. C., APRIL 12, 1920**
 
-G. S. LINDGREN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+G. S. LINDGREN · *Monthly Weather Review · vol. 48 · no. 4 · pp. 210–211* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C210%3Atiucnc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C210%3Atiucnc%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C210%3Atiucnc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0210.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C210%3Atiucnc%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27194,7 +27635,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 6 · pp. 351–352* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C351b%3Atiucnc%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4245842031)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C351b%3Atiucnc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-06-0351b.pdf) · [Evidence](https://openalex.org/W4245842031)
 
 No reliable author byline in the available metadata.
 
@@ -27214,9 +27655,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-2678c95a4f80"></a>
 **1920 · TORNADOES IN EASTERN MISSISSIPPI, APRIL 20, 1920**
 
-J. H. JAQUA · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. H. JAQUA · *Monthly Weather Review · vol. 48 · no. 4 · pp. 203–205* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C203b%3Atiema%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C203b%3Atiema%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C203b%3Atiema%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0203b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C203b%3Atiema%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27227,7 +27668,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 48 · no. 4 · p. 211* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C211%3Atinom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4245378854)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C211%3Atinom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0211.pdf) · [Evidence](https://openalex.org/W4245378854)
 
 No reliable author byline in the available metadata.
 
@@ -27236,9 +27677,9 @@ No reliable author byline in the available metadata.
 <a id="ref-733192bd9c49"></a>
 **1920 · TORNADOES OF MARCH 28, IN NORTHEASTERN ILLINOIS**
 
-CHARLES L. MITCHELL · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+CHARLES L. MITCHELL · *Monthly Weather Review · vol. 48 · no. 4 · pp. 191–196* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C191b%3Atomini%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C191b%3Atomini%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281920%2948%3C191b%3Atomini%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/048/mwr-048-04-0191b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281920%2948%3C191b%3Atomini%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27258,9 +27699,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-98e779a31d8f"></a>
 **1919 · A TORNADO WITHIN A HURRICANE AREA**
 
-RICHARD W. GRAY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+RICHARD W. GRAY · *Monthly Weather Review · vol. 47 · no. 9 · p. 639* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C639a%3Aatwaha%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C639a%3Aatwaha%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C639a%3Aatwaha%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-09-0639a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C639a%3Aatwaha%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27271,7 +27712,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 S. D. FLORA · *Monthly Weather Review · vol. 47 · no. 7 · pp. 447–448* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C447%3Akt%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C447%3Akt%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-07-0447.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -27282,7 +27723,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 47 · no. 7 · p. 448* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C448a%3Anot%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4233592728)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C448a%3Anot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-07-0448a.pdf) · [Evidence](https://openalex.org/W4233592728)
 
 No reliable author byline in the available metadata.
 
@@ -27302,9 +27743,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-f908f6ebd519"></a>
 **1919 · SOME CHARACTERISTICS OF TORNADOES**
 
-ALFRED WEGENER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALFRED WEGENER · *Monthly Weather Review · vol. 47 · no. 10 · p. 728* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C728a%3Ascot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C728a%3Ascot%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C728a%3Ascot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-10-0728a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C728a%3Ascot%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27313,9 +27754,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-bed3b0214205"></a>
 **1919 · THE TRAVEL OF CIRCULAR DEPRESSIONS AND TORNADOES AND THE RELATION OF PRESSURE TO WIND FOR CIRCULAR ISOBARS**
 
-NAPIER SHAW · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+NAPIER SHAW · *Monthly Weather Review · vol. 47 · no. 9 · p. 643* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C643a%3Attocda%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C643a%3Attocda%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C643a%3Attocda%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-09-0643a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C643a%3Attocda%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27324,20 +27765,20 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-401686549459"></a>
 **1919 · TORNADO AT FERGUS FALLS, MINN., JUNE 22, 1919.**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 47 · no. 6 · pp. 392–393* · `journal` · `direct` · `bibliographic`
+H. Lyman · *Monthly Weather Review · vol. 47 · no. 6 · pp. 392–393* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C392%3Ataffmj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4243199454)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C392%3Ataffmj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-06-0392.pdf) · [Evidence](https://openalex.org/W4243199454)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
 <a id="ref-994026c39243"></a>
 **1919 · TORNADO AT PORTER, OKLAHOMA, MARCH 15, 1919**
 
-J. A. REIHLE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. A. REIHLE · *Monthly Weather Review · vol. 47 · no. 3 · pp. 167–168* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C167%3Atapom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C167%3Atapom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C167%3Atapom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-03-0167.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C167%3Atapom%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27346,9 +27787,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-d56bc87f72e5"></a>
 **1919 · TORNADO IN SOUTHERN ALABAMA, MARCH 5, 1919**
 
-P. H. SMYTH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+P. H. SMYTH · *Monthly Weather Review · vol. 47 · no. 4 · p. 237* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C237%3Atisam%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C237%3Atisam%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C237%3Atisam%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-04-0237.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C237%3Atisam%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27357,9 +27798,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-e5232d669aed"></a>
 **1919 · TORNADO NEAR HOBBS, N. MEX., SEPTEMBER 19, 1919**
 
-E. H. BYERS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+E. H. BYERS · *Monthly Weather Review · vol. 47 · no. 9 · pp. 639–641* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C639b%3Atnhnms%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C639b%3Atnhnms%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C639b%3Atnhnms%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-09-0639b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C639b%3Atnhnms%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27368,9 +27809,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-9ef8a6c5716b"></a>
 **1919 · TORNADOES IN EASTERN NEBRASKA, APRIL 6, 1919**
 
-G. A. LOVELAND · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+G. A. LOVELAND · *Monthly Weather Review · vol. 47 · no. 4 · pp. 234–236* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C234b%3Atiena%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C234b%3Atiena%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C234b%3Atiena%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-04-0234b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C234b%3Atiena%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27381,7 +27822,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 47 · no. 10 · p. 728* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C728b%3Atoo%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4240375256)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C728b%3Atoo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-10-0728b.pdf) · [Evidence](https://openalex.org/W4240375256)
 
 No reliable author byline in the available metadata.
 
@@ -27390,9 +27831,9 @@ No reliable author byline in the available metadata.
 <a id="ref-a03f0fa48d83"></a>
 **1919 · TWO WATERSPOUTS OBSERVED AT RABAT, MOROCCO, ON DECEMBER 18, 1917**
 
-J. PEYRIGUEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. PEYRIGUEY · *Monthly Weather Review · vol. 47 · no. 10 · p. 727* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C727b%3Atwoarm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C727b%3Atwoarm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C727b%3Atwoarm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-10-0727b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C727b%3Atwoarm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27401,9 +27842,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-51a26b8aa46f"></a>
 **1919 · WATERSPOUT OBSERVED AT SAN JUAN, PORTO RICO, SEPTEMBER 10, 1919**
 
-WILLIAM C. HAINES · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIAM C. HAINES · *Monthly Weather Review · vol. 47 · no. 10 · p. 727* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/047/mwr-047-10-0727a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281919%2947%3C727a%3Awoasjp%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -27425,7 +27866,7 @@ No reliable author byline in the available metadata.
 
 ALBERT W. GILES · *Monthly Weather Review · vol. 46 · no. 10 · p. 460* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C460b%3Aavt%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C460b%3Aavt%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/046/mwr-046-10-0460b.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -27434,9 +27875,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-9599bfa7d347"></a>
 **1918 · CYCLONES, TORNADOES, THUNDERSTORMS, SQUALLS**
 
-ALFRED J. HENRY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALFRED J. HENRY · *Monthly Weather Review · vol. 46 · no. 1 · pp. 23–25* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C23b%3Actts%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281918%2946%3C23b%3Actts%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C23b%3Actts%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/046/mwr-046-01-0023b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281918%2946%3C23b%3Actts%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27458,7 +27899,7 @@ No reliable author byline in the available metadata.
 
 Hal P. Hardin · *Monthly Weather Review · vol. 46 · no. 5 · pp. 230–232* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C230%3Atomprt%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2054933274)
+[DOI](https://doi.org/10.1175/1520-0493%281918%2946%3C230%3Atomprt%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/046/mwr-046-05-0230.pdf) · [Evidence](https://openalex.org/W2054933274)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27500,9 +27941,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-5d4359aa8b35"></a>
 **1917 · THE TORNADOES AND WINDSTORMS OF MAY 25–JUNE 6, 1917**
 
-H. C. FRANKENFIELD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. C. FRANKENFIELD · *Monthly Weather Review · vol. 45 · no. 6 · pp. 291–298* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C291%3Attawom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C291%3Attawom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C291%3Attawom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/045/mwr-045-06-0291.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C291%3Attawom%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27511,9 +27952,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-34aa5b05d229"></a>
 **1917 · TORNADO AT CINCINNATI, OHIO, MARCH 11, 1917**
 
-WILLIAM CHARLES DEVEREAUX · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIAM CHARLES DEVEREAUX · *Monthly Weather Review · vol. 45 · no. 3 · pp. 115–117* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C115%3Atacom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C115%3Atacom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C115%3Atacom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/045/mwr-045-03-0115.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C115%3Atacom%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27524,7 +27965,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Walter J. Bennett · *Monthly Weather Review · vol. 45 · no. 4 · pp. 167–169* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C167%3Atoaatf%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2010363124)
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C167%3Atoaatf%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/045/mwr-045-04-0167.pdf) · [Evidence](https://openalex.org/W2010363124)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27535,7 +27976,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Ferdinand J. Walz · *Monthly Weather Review · vol. 45 · no. 4 · pp. 169–171* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C169%3Atomana%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2004455037)
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C169%3Atomana%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/045/mwr-045-04-0169.pdf) · [Evidence](https://openalex.org/W2004455037)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27544,9 +27985,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-a6af848760a9"></a>
 **1917 · TORNADOES OF MARCH 11, 1917, IN MONTGOMERY COUNTY OHIO**
 
-R. FRANK YOUNG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. FRANK YOUNG · *Monthly Weather Review · vol. 45 · no. 3 · pp. 117–118* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C117%3Atomimc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C117%3Atomimc%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C117%3Atomimc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/045/mwr-045-03-0117.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C117%3Atomimc%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27555,9 +27996,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-3971baaca060"></a>
 **1917 · WATERSPOUTS VISIT TATOOSH ISLAND, WASH.**
 
-R. C. MIZE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. C. MIZE · *Monthly Weather Review · vol. 45 · no. 12 · p. 601* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C601a%3Awvtiw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C601a%3Awvtiw%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C601a%3Awvtiw%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/045/mwr-045-12-0601a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281917%2945%3C601a%3Awvtiw%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27568,7 +28009,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 ARTHUR W. STEVENS · *Monthly Weather Review · vol. 44 · no. 8 · p. 459* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281916%2944%3C459a%3Aatiu%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281916%2944%3C459a%3Aatiu%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/044/mwr-044-08-0459a.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -27579,7 +28020,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Don McNeal · *Monthly Weather Review · vol. 43 · no. 12 · p. 640* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C640%3Attodie%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2028981965)
+[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C640%3Attodie%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/043/mwr-043-12-0640.pdf) · [Evidence](https://openalex.org/W2028981965)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27590,7 +28031,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 43 · no. 11 · p. 578* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C578a%3Atapfn%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4236623213)
+[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C578a%3Atapfn%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/043/mwr-043-11-0578a.pdf) · [Evidence](https://openalex.org/W4236623213)
 
 No reliable author byline in the available metadata.
 
@@ -27601,7 +28042,7 @@ No reliable author byline in the available metadata.
 
 S. D. FLORA · *Monthly Weather Review · vol. 43 · no. 12 · pp. 615–617* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C615%3Atik%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C615%3Atik%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/043/mwr-043-12-0615.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -27610,9 +28051,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-ef1a154ea53c"></a>
 **1915 · WATERSPOUTS OBSERVED OFF CAPE SAN LUCAS**
 
-WILLARD J. FISHER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLARD J. FISHER · *Monthly Weather Review · vol. 43 · no. 11 · pp. 550–551* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C550%3Awoocsl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281915%2943%3C550%3Awoocsl%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281915%2943%3C550%3Awoocsl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/043/mwr-043-11-0550.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281915%2943%3C550%3Awoocsl%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27643,11 +28084,11 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-692d8d9836ca"></a>
 **1913 · IOWA-NEBRASKA TORNADOES OF MARCH 23, 1913**
 
-G. A. LOVELAND · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+G. A. LOVELAND · *Monthly Weather Review · vol. 41 · no. 4 · p. 566* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-04-0566.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2)
 
-Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
@@ -27667,7 +28108,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 41 · no. 3 · pp. 481–483* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C481%3Atotm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4238672630)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C481%3Atotm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-03-0481.pdf) · [Evidence](https://openalex.org/W4238672630)
 
 No reliable author byline in the available metadata.
 
@@ -27676,11 +28117,11 @@ No reliable author byline in the available metadata.
 <a id="ref-e298ba189649"></a>
 **1913 · THE TORNADO OF OCTOBER 9, 1913, AT LEBANON, KANS**
 
-Earl V. Bower · *Monthly Weather Review · vol. 41 · no. 10 · pp. 1528–1544* · `journal` · `direct` · `bibliographic`
+Earl V. Bower · *Monthly Weather Review · vol. 41 · no. 10 · p. 1528* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C1528c%3Attooal%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2616047280)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C1528c%3Attooal%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-10-1528c.pdf) · [Evidence](https://openalex.org/W2616047280)
 
-Bibliographic metadata only. Methods and results have not been independently evaluated.
+Bibliographic metadata only. Methods and results have not been independently evaluated. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
@@ -27689,7 +28130,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 G. A. Loveland · *Monthly Weather Review · vol. 41 · no. 10 · p. 1528* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C1528b%3Attooin%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1982629783)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C1528b%3Attooin%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-10-1528b.pdf) · [Evidence](https://openalex.org/W1982629783)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27698,20 +28139,20 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-33dfff8eb78f"></a>
 **1913 · TORNADO AT TERRE HAUTE, IND., MARCH 23, 1913**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 41 · no. 3 · pp. 483–485* · `journal` · `direct` · `bibliographic`
+Author not identified in available metadata · *Monthly Weather Review · vol. 41 · no. 3 · pp. 483–484* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C483%3Atathim%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4234081202)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C483%3Atathim%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-03-0483.pdf) · [Evidence](https://openalex.org/W4234081202)
 
-No reliable author byline in the available metadata.
+No reliable author byline in the available metadata. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
 <a id="ref-57ef71f24479"></a>
 **1913 · TORNADO IN SOUTHERN ILLINOIS**
 
-F. H. COLYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+F. H. COLYER · *Monthly Weather Review · vol. 41 · no. 3 · p. 383* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C383a%3Atisi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C383a%3Atisi%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C383a%3Atisi%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-03-0383a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C383a%3Atisi%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27720,9 +28161,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-f4e4e1cc1228"></a>
 **1913 · TORNADO IN WESTERN MONTANA**
 
-R. F. YOUNG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+R. F. YOUNG · *Monthly Weather Review · vol. 41 · no. 6 · p. 941* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C941%3Atiwm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C941%3Atiwm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C941%3Atiwm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-06-0941.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C941%3Atiwm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27733,7 +28174,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 L. A. Welsh · *Monthly Weather Review · vol. 41 · no. 3 · pp. 396–397* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C396%3Atomaon%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1989530155)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C396%3Atomaon%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-03-0396.pdf) · [Evidence](https://openalex.org/W1989530155)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27742,9 +28183,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-5cee1dd3a9ea"></a>
 **1913 · TORNADOES IN ARKANSAS, MARCH, 1913**
 
-H. F. ALCIATORE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. F. ALCIATORE · *Monthly Weather Review · vol. 41 · no. 3 · p. 415* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C415b%3Atiam%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C415b%3Atiam%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C415b%3Atiam%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-03-0415b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C415b%3Atiam%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27753,9 +28194,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-1e78ba08815b"></a>
 **1913 · TORNADOES IN WISCONSIN ON OCTOBER 10, 1913**
 
-W. R. BORMANN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. R. BORMANN · *Monthly Weather Review · vol. 41 · no. 10 · pp. 1514–1515* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C1514%3Atiwoo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C1514%3Atiwoo%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C1514%3Atiwoo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/041/mwr-041-10-1514.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C1514%3Atiwoo%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27764,9 +28205,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-ddad5b603b6d"></a>
 **1912 · DISTRICT No. 4, THE LAKE REGION: TORNADO AT GRAND RAPIDS, MICH.**
 
-C. F. SCHNEIDER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+C. F. SCHNEIDER · *Monthly Weather Review · vol. 40 · no. 7 · pp. 1019–1020* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1019%3Adntlr%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1606816860)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1019%3Adntlr%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-07-1019.pdf) · [Evidence](https://openalex.org/W1606816860)
 
 OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27777,7 +28218,7 @@ OpenAlex metadata. Historical record. Journals of the period also carried short 
 
 James H. Kimball · *Monthly Weather Review · vol. 40 · no. 8 · p. 1145* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1145%3Atatoa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2087827940)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1145%3Atatoa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-08-1145.pdf) · [Evidence](https://openalex.org/W2087827940)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27788,7 +28229,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 James H. Kimball · *Monthly Weather Review · vol. 40 · no. 3 · p. 336* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C336a%3Atbbtof%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2616847094)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C336a%3Atbbtof%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-03-0336a.pdf) · [Evidence](https://openalex.org/W2616847094)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27799,7 +28240,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 James H. Kimball · *Monthly Weather Review · vol. 40 · no. 7 · pp. 991–992* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C991%3Atrtom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2066576582)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C991%3Atrtom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-07-0991.pdf) · [Evidence](https://openalex.org/W2066576582)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -27808,9 +28249,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-8af267f607f1"></a>
 **1912 · TORNADIC STORMS IN ILLINOIS**
 
-CLARENCE J. ROOT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+CLARENCE J. ROOT · *Monthly Weather Review · vol. 40 · no. 4 · p. 540* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-04-0540a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C540a%3Atsii%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -27819,9 +28260,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-2a69f60321a4"></a>
 **1912 · TORNADO AT BOONEVILLE, ARK**
 
-H. F. ALCIATORE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. F. ALCIATORE · *Monthly Weather Review · vol. 40 · no. 8 · p. 1220* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1220b%3Ataba%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C1220b%3Ataba%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1220b%3Ataba%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-08-1220b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C1220b%3Ataba%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27830,9 +28271,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-1fb32dce6267"></a>
 **1912 · TORNADO AT MURPHYSBORO AND BUSH, ILL., APRIL 21, 1912**
 
-F. H. COLYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+F. H. COLYER · *Monthly Weather Review · vol. 40 · no. 4 · pp. 540–541* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C540b%3Atamabi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C540b%3Atamabi%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C540b%3Atamabi%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-04-0540b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C540b%3Atamabi%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27841,9 +28282,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-29e3473f2492"></a>
 **1912 · TORNADO IN SOUTHWEST MISSOURI, JUNE 15, 1912**
 
-GEORGE REEDER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+GEORGE REEDER · *Monthly Weather Review · vol. 40 · no. 6 · pp. 875–893* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493-40.6.875b) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-40.6.875b)
+[DOI](https://doi.org/10.1175/1520-0493-40.6.875b) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-06-0875b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-40.6.875b)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27852,20 +28293,20 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-1e1dc334e9c7"></a>
 **1912 · TORNADO NEAR CARBONDALE, ILL**
 
-F. H. COLYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+F. H. COLYER · *Monthly Weather Review · vol. 40 · no. 4 · pp. 541–542* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C541%3Atnci%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C541%3Atnci%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C541%3Atnci%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-04-0541.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C541%3Atnci%3E2.0.co%3B2)
 
-Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
 <a id="ref-8cd934ba5e79"></a>
 **1912 · TORNADO NEAR SYRACUSE, N. Y**
 
-MORGAN R. SANFORD · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+MORGAN R. SANFORD · *Monthly Weather Review · vol. 40 · no. 9 · p. 1333* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1333%3Atnsny%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C1333%3Atnsny%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281912%2940%3C1333%3Atnsny%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/040/mwr-040-09-1333.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281912%2940%3C1333%3Atnsny%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27874,20 +28315,20 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-0fa2e2536ac4"></a>
 **1911 · TORNADO NEAR CANTON, N. Y**
 
-W. J. BENNETT · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. J. BENNETT · *Monthly Weather Review · vol. 39 · no. 8 · pp. 1176–1177* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1176%3Atncny%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1176%3Atncny%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1176%3Atncny%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/039/mwr-039-08-1176.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1176%3Atncny%3E2.0.co%3B2)
 
-Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
 <a id="ref-e30168ef7a08"></a>
 **1911 · TORNADO NEAR DAVENPORT, IOWA, ON NOVEMBER**
 
-J. M. SHERIER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. M. SHERIER · *Monthly Weather Review · vol. 39 · no. 11 · pp. 1683–1684* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://doi.org/10.1175/1520-0493-39.11.1683) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1988784949)
+[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/039/mwr-039-11-1683b.pdf) · [Evidence](https://doi.org/10.1175/1520-0493-39.11.1683) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1988784949)
 
 Crossref + OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27896,11 +28337,11 @@ Crossref + OpenAlex metadata. Historical record. Journals of the period also car
 <a id="ref-8b1ff425515c"></a>
 **1911 · TORNADO NEAR HOWARD CITY, MICH.**
 
-C. F. SCHNEIDER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+C. F. SCHNEIDER · *Monthly Weather Review · vol. 39 · no. 5 · p. 688* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C688%3Atnhcm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C688%3Atnhcm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C688%3Atnhcm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/039/mwr-039-05-0688.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C688%3Atnhcm%3E2.0.co%3B2)
 
-Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
@@ -27920,18 +28361,18 @@ No reliable author byline in the available metadata.
 
 C. F. VON HERRMANN · *Monthly Weather Review · vol. 37 · no. 3 · pp. 110–111* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B110b%3Atcgt%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B110b%3Atcgt%5D2.0.co%3B2) · [Research materials](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0110b.pdf) · [Evidence](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0111a.pdf)
 
-Metadata and topic checked. Results and code execution remain unverified.
+The NOAA scan is split. Read the materials link for p. 110 and the second scan in Sources for the continuation on p. 111.
 
 ---
 
 <a id="ref-55c122c8c9d8"></a>
 **1909 · TORNADO AT ANNISTON, ALA.**
 
-W. F. CLARK · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. F. CLARK · *Monthly Weather Review · vol. 37 · no. 5 · pp. 207–208* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B207d%3Ataaa%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B207d%3Ataaa%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B207d%3Ataaa%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-05-0207d.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B207d%3Ataaa%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27940,9 +28381,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-617838b6ab84"></a>
 **1909 · TORNADO AT SAVANNAH, GA**
 
-H. B. BOYER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. B. BOYER · *Monthly Weather Review · vol. 37 · no. 5 · p. 177* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B177a%3Atasg%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B177a%3Atasg%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B177a%3Atasg%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-05-0177a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B177a%3Atasg%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27953,7 +28394,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 E. C. HORTON · *Monthly Weather Review · vol. 37 · no. 4 · p. 154* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B154a%3Atia%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B154a%3Atia%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-04-0154a.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -27964,7 +28405,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 4 · p. 151* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B151b%3Atii%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4236546912)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B151b%3Atii%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-04-0151b.pdf) · [Evidence](https://openalex.org/W4236546912)
 
 No reliable author byline in the available metadata.
 
@@ -27975,7 +28416,7 @@ No reliable author byline in the available metadata.
 
 F. P. CHAFFEE · *Monthly Weather Review · vol. 37 · no. 3 · p. 111* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B111a%3Atia%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B111a%3Atia%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0111a.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -27984,9 +28425,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-4d186545d052"></a>
 **1909 · TORNADOES IN ARKANSAS**
 
-A. WIESNER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+A. WIESNER · *Monthly Weather Review · vol. 37 · no. 4 · pp. 154–156* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B154b%3Atia%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B154b%3Atia%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B154b%3Atia%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-04-0154b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B154b%3Atia%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -27997,7 +28438,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 4 · pp. 151–152* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B151c%3Atik%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4249907170)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B151c%3Atik%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-04-0151c.pdf) · [Evidence](https://openalex.org/W4249907170)
 
 No reliable author byline in the available metadata.
 
@@ -28006,11 +28447,11 @@ No reliable author byline in the available metadata.
 <a id="ref-40a1b976c4d7"></a>
 **1909 · TORNADOES IN KANSAS**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 6 · p. 225* · `journal` · `direct` · `bibliographic`
+T. B. Jennings · *Monthly Weather Review · vol. 37 · no. 6 · p. 225* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B225b%3Atik%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4246592716)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B225b%3Atik%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-06-0225b.pdf) · [Evidence](https://openalex.org/W4246592716)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -28019,7 +28460,7 @@ No reliable author byline in the available metadata.
 
 W. S. BELDEN · *Monthly Weather Review · vol. 37 · no. 4 · p. 153* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B153a%3Atim%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B153a%3Atim%5D2.0.co%3B2) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/37/4/mwre.37.issue-4.xml)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B153a%3Atim%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-04-0153a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281909%2937%5B153a%3Atim%5D2.0.co%3B2) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/37/4/mwre.37.issue-4.xml)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28028,11 +28469,11 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-a26b2520870b"></a>
 **1909 · TORNADOES IN MISSISSIPPI**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 3 · p. 112* · `journal` · `direct` · `bibliographic`
+W. S. Belden · *Monthly Weather Review · vol. 37 · no. 3 · p. 112* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B112b%3Atim%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4232679665) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/37/3/mwre.37.issue-3.xml)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B112b%3Atim%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0112b.pdf) · [Evidence](https://openalex.org/W4232679665) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/37/3/mwre.37.issue-3.xml)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -28041,7 +28482,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 5 · p. 207* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B207c%3Atim%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4247994054)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B207c%3Atim%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-05-0207c.pdf) · [Evidence](https://openalex.org/W4247994054)
 
 No reliable author byline in the available metadata.
 
@@ -28050,44 +28491,44 @@ No reliable author byline in the available metadata.
 <a id="ref-ea3bf8e5c049"></a>
 **1909 · TORNADOES IN MISSOURI**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 6 · p. 225* · `journal` · `direct` · `bibliographic`
+George Reeder · *Monthly Weather Review · vol. 37 · no. 6 · p. 225* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B225c%3Atim%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4253217070)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B225c%3Atim%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-06-0225c.pdf) · [Evidence](https://openalex.org/W4253217070)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
 <a id="ref-e621092099cc"></a>
 **1909 · TORNADOES IN OKLAHOMA**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 5 · pp. 199–200* · `journal` · `direct` · `bibliographic`
+C. A., Jr. · *Monthly Weather Review · vol. 37 · no. 5 · p. 199* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B199c%3Atio%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4233793690)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B199c%3Atio%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-05-0199c.pdf) · [Evidence](https://openalex.org/W4233793690)
 
-No reliable author byline in the available metadata.
+The printed signature gives initials only. Pagination follows the printed note. The registered page range extends beyond it.
 
 ---
 
 <a id="ref-602f91f293d1"></a>
 **1909 · TORNADOES IN TENNESSEE**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 4 · pp. 152–153* · `journal` · `direct` · `bibliographic`
+H. C. Bate · *Monthly Weather Review · vol. 37 · no. 4 · pp. 152–153* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B152%3Atit%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4242332889)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B152%3Atit%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-04-0152.pdf) · [Evidence](https://openalex.org/W4242332889)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
 <a id="ref-70b3ba7d2f72"></a>
 **1909 · TORNADOES IN TEXAS**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 3 · p. 111* · `journal` · `direct` · `bibliographic`
+B. Bunnemeyer · *Monthly Weather Review · vol. 37 · no. 3 · p. 111* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B111c%3Atit%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4230790363)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B111c%3Atit%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0111c.pdf) · [Evidence](https://openalex.org/W4230790363)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -28096,7 +28537,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 37 · no. 3 · p. 112* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B112c%3Awotac%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4231551346)
+[DOI](https://doi.org/10.1175/1520-0493%281909%2937%5B112c%3Awotac%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/037/mwr-037-03-0112c.pdf) · [Evidence](https://openalex.org/W4231551346)
 
 No reliable author byline in the available metadata.
 
@@ -28105,20 +28546,40 @@ No reliable author byline in the available metadata.
 <a id="ref-00dc96d6f6f7"></a>
 **1908 · OBSERVATIONS OF A TORNADO NEAR FORT WORTH, TEX**
 
-D. S. LANDIS · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+D. S. LANDIS · *Monthly Weather Review · vol. 36 · no. 5 · p. 135* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C135a%3Aooatnf%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C135a%3Aooatnf%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C135a%3Aooatnf%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-05-0135a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C135a%3Aooatnf%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-c9c8080f99d4"></a>
+### 1908 · STUDIES ON THE VORTICES OF THE ATMOSPHERE OF THE EARTH
+
+Frank H. Bigelow · *Monthly Weather Review · vol. 36 · no. 8 · pp. 245–250* · **journal** · `direct` · `annotated`
+
+Bigelow illustrates vortex geometry using the St. Louis tornado of 27 May 1896.
+
+比格洛以 1896 年 5 月 27 日圣路易斯龙卷为例讨论涡旋的几何结构。
+
+- **Method / input:** Historical analysis of storm dynamics / Contemporary accounts in the printed journal.
+- **Target & horizon:** Proposed physical mechanisms.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C245%3Asotvot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-08-0245.pdf) · [Evidence](https://openalex.org/W4248185337)
+
+Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-7b3f15aed576"></a>
 **1908 · TORNADO AT DORA AND BERGENS, ALA., APRIL 24, 1908**
 
-W. F. LEHMAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. F. LEHMAN · *Monthly Weather Review · vol. 36 · no. 5 · pp. 134–135* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C134%3Atadaba%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C134%3Atadaba%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C134%3Atadaba%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-05-0134.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C134%3Atadaba%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28127,9 +28588,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-54c98e5a69f2"></a>
 **1908 · TORNADO AT PEKIN, ILL., MARCH 27, 1908**
 
-DEWEY A. SEELEY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+DEWEY A. SEELEY · *Monthly Weather Review · vol. 36 · no. 5 · p. 137* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C137a%3Atapim%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C137a%3Atapim%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C137a%3Atapim%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-05-0137a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C137a%3Atapim%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28140,7 +28601,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 W. S. Belden · *Monthly Weather Review · vol. 36 · no. 3 · p. 74* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C74a%3Atoj%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2025585284)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C74a%3Atoj%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-03-0074a.pdf) · [Evidence](https://openalex.org/W2025585284)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28149,9 +28610,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-1c4ad0a7cd2c"></a>
 **1908 · TORNADOES IN ALABAMA, APRIL 24 AND 30, 1908**
 
-FRANK P. CHAFFEE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANK P. CHAFFEE · *Monthly Weather Review · vol. 36 · no. 5 · pp. 133–134* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C133%3Atiaaa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C133%3Atiaaa%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C133%3Atiaaa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-05-0133.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C133%3Atiaaa%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28162,7 +28623,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 36 · no. 12 · pp. 422–423* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C422%3Atiadn%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4233610920)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C422%3Atiadn%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-12-0422.pdf) · [Evidence](https://openalex.org/W4233610920)
 
 No reliable author byline in the available metadata.
 
@@ -28171,9 +28632,9 @@ No reliable author byline in the available metadata.
 <a id="ref-43f1952102b7"></a>
 **1908 · TORNADOES IN LOUISIANA, APRIL 24, 1908**
 
-I. M. CLINE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+I. M. CLINE · *Monthly Weather Review · vol. 36 · no. 5 · pp. 131–132* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C131b%3Atila%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C131b%3Atila%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C131b%3Atila%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-05-0131b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C131b%3Atila%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28184,7 +28645,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 36 · no. 5 · p. 135* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C135b%3Atimom%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4237014600)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C135b%3Atimom%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-05-0135b.pdf) · [Evidence](https://openalex.org/W4237014600)
 
 No reliable author byline in the available metadata.
 
@@ -28193,9 +28654,9 @@ No reliable author byline in the available metadata.
 <a id="ref-54a19e79e32b"></a>
 **1908 · TORNADOES IN MISSISSIPPI, APRIL 24, 1908**
 
-W. S. BELDEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. S. BELDEN · *Monthly Weather Review · vol. 36 · no. 5 · pp. 132–133* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C132%3Atima%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C132%3Atima%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C132%3Atima%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-05-0132.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C132%3Atima%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28206,7 +28667,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 36 · no. 12 · p. 409* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C409a%3Atiwn%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4249322196)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C409a%3Atiwn%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-12-0409a.pdf) · [Evidence](https://openalex.org/W4249322196)
 
 No reliable author byline in the available metadata.
 
@@ -28215,9 +28676,9 @@ No reliable author byline in the available metadata.
 <a id="ref-bbc41871bbc6"></a>
 **1908 · WATERSPOUT AT BEAUFORT, N. C.**
 
-BARTGIS MCGLONE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+BARTGIS MCGLONE · *Monthly Weather Review · vol. 36 · no. 7 · pp. 214–215* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/036/mwr-036-07-0214.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281908%2936%3C214%3Awabnc%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -28226,11 +28687,31 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-10ee0e1ab3e5"></a>
 **1907 · A WINTER WATERSPOUT**
 
-DAVID CUTHBERTSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+DAVID CUTHBERTSON · *Monthly Weather Review · vol. 35 · no. 2 · pp. 73–74* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-02-0073b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281907%2935%3C73b%3Aaww%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-f7484ffa53b2"></a>
+### 1907 · ACTION OF A HORIZONTAL AIR CURRENT UPON A VERTICAL WHIRLWIND
+
+Bernard Brunhes · *Monthly Weather Review · vol. 35 · no. 4 · p. 168* · **journal** · `context` · `annotated`
+
+A rotating column in a laboratory is exposed to crossflow to examine lateral displacement and pressure.
+
+实验让水平气流穿过竖直旋转气柱，观察气柱偏移和气压变化。
+
+- **Method / input:** Laboratory experiment / A rotating column, imposed crossflow and pressure measurements.
+- **Target & horizon:** Motion of a vertical vortex.
+- **Reading caution:** Historical background. This entry does not establish that a tornado occurred. The printed author credit corrects a transcription error in the DOI metadata.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C168a%3Aaoahac%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-04-0168a.pdf) · [Evidence](https://openalex.org/W2014997398)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -28239,7 +28720,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 35 · no. 10 · pp. 474–480* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C474%3Asotvit%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4247876058)
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C474%3Asotvit%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-10-0474.pdf) · [Evidence](https://openalex.org/W4247876058)
 
 No reliable author byline in the available metadata.
 
@@ -28250,7 +28731,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 35 · no. 8 · p. 358* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C358a%3Atampm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4235826010)
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C358a%3Atampm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-08-0358a.pdf) · [Evidence](https://openalex.org/W4235826010)
 
 No reliable author byline in the available metadata.
 
@@ -28261,7 +28742,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 35 · no. 7 · p. 316* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C316a%3Atapwv%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4255490950)
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C316a%3Atapwv%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-07-0316a.pdf) · [Evidence](https://openalex.org/W4255490950)
 
 No reliable author byline in the available metadata.
 
@@ -28272,7 +28753,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 35 · no. 6 · pp. 257–258* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C257%3Atawptm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4240932545)
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C257%3Atawptm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-06-0257.pdf) · [Evidence](https://openalex.org/W4240932545)
 
 No reliable author byline in the available metadata.
 
@@ -28283,7 +28764,7 @@ No reliable author byline in the available metadata.
 
 WM. F. Reed jr · *Monthly Weather Review · vol. 35 · no. 4 · pp. 160–161* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C160%3Atoaiec%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2066183345)
+[DOI](https://doi.org/10.1175/1520-0493%281907%2935%3C160%3Atoaiec%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-04-0160.pdf) · [Evidence](https://openalex.org/W2066183345)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28292,31 +28773,71 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-3a515691585f"></a>
 **1907 · WATERSPOUTS IN MARYLAND**
 
-WILLIAM L. MAYO · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+WILLIAM L. MAYO · *Monthly Weather Review · vol. 35 · no. 1 · pp. 14–15* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493-35.1.14) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-35.1.14)
+[DOI](https://doi.org/10.1175/1520-0493-35.1.14) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/035/mwr-035-01-0014.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-35.1.14)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-975c48d8d59e"></a>
+### 1906 · STUDIES ON THE THERMODYNAMICS OF THE ATMOSPHERE
+
+Frank H. Bigelow · *Monthly Weather Review · vol. 34 · no. 11 · pp. 511–517* · **journal** · `direct` · `annotated`
+
+Bigelow continues his analysis of the Cottage City waterspout in a broader study of atmospheric thermodynamics.
+
+比格洛在大气热力学研究中继续分析科蒂奇城水龙卷。
+
+- **Method / input:** Historical analysis of storm dynamics / Contemporary accounts in the printed journal.
+- **Target & horizon:** Proposed physical mechanisms.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C511%3Asottot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-11-0511.pdf) · [Evidence](https://openalex.org/W4300453809)
+
+Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-80899c878135"></a>
 **1906 · STUDIES ON THE THERMODYNAMICS OF THE ATMOSPHERE: VI.—THE WATERSPOUT SEEN OFF COTTAGE CITY. MASS., IN VINEYARD SOUND, ON AUGUST 19, 1896.1**
 
-FRANK H. BIGELOW · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANK H. BIGELOW · *Monthly Weather Review · vol. 34 · no. 7 · pp. 307–315* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C307%3Asottot%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2314036209)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C307%3Asottot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-07-0307b.pdf) · [Evidence](https://openalex.org/W2314036209)
 
 OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-e813837b4177"></a>
+### 1906 · THE CONVECTION THEORY OF WHIRLWINDS
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 34 · no. 4 · pp. 164–165* · **journal** · `direct` · `annotated`
+
+A historical discussion of how convection might generate rotating columns and tornadoes.
+
+早期文献讨论对流在旋转气柱和龙卷形成中的作用。
+
+- **Method / input:** Historical analysis of storm dynamics / Contemporary accounts in the printed journal.
+- **Target & horizon:** Proposed physical mechanisms.
+- **Reading caution:** Historical terminology and reporting practices vary. A funnel description alone cannot confirm a surface tornado or its intensity. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C164%3Atctow%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-04-0164.pdf) · [Evidence](https://openalex.org/W4248111717)
+
+Code availability: not verified in this snapshot.
 
 ---
 
 <a id="ref-d7d3c648cca0"></a>
 **1906 · THE TORNADO AT MERIDIAN, MISS., MARCH 2, 1906**
 
-LEE A. DENSON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+LEE A. DENSON · *Monthly Weather Review · vol. 34 · no. 3 · pp. 118–119* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C118c%3Attammm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281906%2934%3C118c%3Attammm%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C118c%3Attammm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-03-0118c.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281906%2934%3C118c%3Attammm%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28327,7 +28848,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 W. E. Seright · *Monthly Weather Review · vol. 34 · no. 6 · p. 276* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C276%3Attoaas%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2004173693)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C276%3Attoaas%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-06-0276.pdf) · [Evidence](https://openalex.org/W2004173693)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28338,7 +28859,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 G. A. Oberholzer · *Monthly Weather Review · vol. 34 · no. 6 · p. 274* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C274a%3Attojnl%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1998666340)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C274a%3Attojnl%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-06-0274a.pdf) · [Evidence](https://openalex.org/W1998666340)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28347,9 +28868,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-01bb87799ccd"></a>
 **1906 · THE WATERSPOUT NEAR TARRYTOWN, N. Y., JULY 16, 1904.**
 
-MARSHAL L. BACON · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+MARSHAL L. BACON · *Monthly Weather Review · vol. 34 · no. 6 · pp. 272–273* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C272%3Atwntny%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281906%2934%3C272%3Atwntny%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C272%3Atwntny%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-06-0272.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281906%2934%3C272%3Atwntny%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28360,7 +28881,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 34 · p. 227* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C227b%3Atia%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4236585052)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C227b%3Atia%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-05-0227b.pdf) · [Evidence](https://openalex.org/W4236585052)
 
 No reliable author byline in the available metadata.
 
@@ -28371,7 +28892,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 34 · no. 12 · p. 561* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C561a%3Atojima%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4250690314)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C561a%3Atojima%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-12-0561a.pdf) · [Evidence](https://openalex.org/W4250690314)
 
 No reliable author byline in the available metadata.
 
@@ -28382,7 +28903,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 34 · no. 1 · pp. 30–31* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C30%3At%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4238876813)
+[DOI](https://doi.org/10.1175/1520-0493%281906%2934%3C30%3At%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/034/mwr-034-01-0030.pdf) · [Evidence](https://openalex.org/W4238876813)
 
 No reliable author byline in the available metadata.
 
@@ -28404,7 +28925,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 C. M. Strong · *Monthly Weather Review · vol. 33 · no. 8 · pp. 355–356* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C355%3Attomas%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2070334069)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C355%3Attomas%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-08-0355.pdf) · [Evidence](https://openalex.org/W2070334069)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28415,7 +28936,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 33 · no. 9 · pp. 400–401* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C400b%3Atacpa%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4246270438) · [Evidence](https://doi.org/10.1175/1520-0493-33.9.400b)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C400b%3Atacpa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-09-0400.pdf) · [Evidence](https://openalex.org/W4246270438) · [Evidence](https://doi.org/10.1175/1520-0493-33.9.400b)
 
 No reliable author byline in the available metadata.
 
@@ -28424,9 +28945,9 @@ No reliable author byline in the available metadata.
 <a id="ref-d5abf05de61a"></a>
 **1905 · TORNADO IN EASTERN ALABAMA, MARCH 20, 1905**
 
-FRANK P. CHAFFEE · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+FRANK P. CHAFFEE · *Monthly Weather Review · vol. 33 · no. 3 · pp. 92–93* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C92%3Atieam%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281905%2933%3C92%3Atieam%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C92%3Atieam%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-03-0092.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281905%2933%3C92%3Atieam%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28437,7 +28958,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 33 · no. 3 · pp. 103–104* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C103b%3Atnbsfm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4234419712)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C103b%3Atnbsfm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-03-0103b.pdf) · [Evidence](https://openalex.org/W4234419712)
 
 No reliable author byline in the available metadata.
 
@@ -28448,7 +28969,7 @@ No reliable author byline in the available metadata.
 
 WM. F. Reed jr. · *Monthly Weather Review · vol. 33 · no. 4 · p. 156* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C156a%3Atoanpf%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2091496481)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C156a%3Atoanpf%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-04-0156a.pdf) · [Evidence](https://openalex.org/W2091496481)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28459,7 +28980,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 W. E. Donaldson · *Monthly Weather Review · vol. 33 · no. 6 · pp. 239–240* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C239%3Atojabn%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2040821474)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C239%3Atojabn%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-06-0239.pdf) · [Evidence](https://openalex.org/W2040821474)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28468,9 +28989,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-8f7b574e6900"></a>
 **1905 · TORNADOES OF MARCH 17, 1905, IN WESTERN OKLAHOMA**
 
-C. M. STRONG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+C. M. STRONG · *Monthly Weather Review · vol. 33 · no. 4 · pp. 153–154* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C153b%3Atomiwo%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281905%2933%3C153b%3Atomiwo%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281905%2933%3C153b%3Atomiwo%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/033/mwr-033-04-0153b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281905%2933%3C153b%3Atomiwo%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28481,7 +29002,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 32 · no. 5 · p. 228* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C228b%3Atagrm%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4241126035)
+[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C228b%3Atagrm%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/032/mwr-032-05-0228b.pdf) · [Evidence](https://openalex.org/W4241126035)
 
 No reliable author byline in the available metadata.
 
@@ -28492,7 +29013,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 32 · no. 3 · p. 114* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C114a%3Atami%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4243559894)
+[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C114a%3Atami%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/032/mwr-032-03-0114a.pdf) · [Evidence](https://openalex.org/W4243559894)
 
 No reliable author byline in the available metadata.
 
@@ -28503,7 +29024,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 32 · no. 5 · p. 228* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C228a%3Atiit%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4230704304)
+[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C228a%3Atiit%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/032/mwr-032-05-0228a.pdf) · [Evidence](https://openalex.org/W4230704304)
 
 No reliable author byline in the available metadata.
 
@@ -28512,11 +29033,11 @@ No reliable author byline in the available metadata.
 <a id="ref-3801341873da"></a>
 **1904 · TORNADO IN MOBILE COUNTY, ALA**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 32 · p. 319* · `journal` · `direct` · `bibliographic`
+Albert Ashenberger · *Monthly Weather Review · vol. 32 · p. 319* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C319a%3Atimca%3E2.0.co%3B2) · [Evidence](https://openalex.org/W4246701054)
+[DOI](https://doi.org/10.1175/1520-0493%281904%2932%3C319a%3Atimca%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/032/mwr-032-07-0319a.pdf) · [Evidence](https://openalex.org/W4246701054)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -28536,7 +29057,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 31 · p. 534* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B534b%3Aaw%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4229909048)
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B534b%3Aaw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/031/mwr-031-11-0534b.pdf) · [Evidence](https://openalex.org/W4229909048)
 
 No reliable author byline in the available metadata.
 
@@ -28545,9 +29066,9 @@ No reliable author byline in the available metadata.
 <a id="ref-0f277a89815c"></a>
 **1903 · A WATERSPOUT OFF HATTERAS**
 
-THOMAS B. HARPER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+THOMAS B. HARPER · *Monthly Weather Review · vol. 31 · no. 5 · p. 225* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/031/mwr-031-05-0225a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B225a%3Aawoh%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -28558,7 +29079,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 31 · no. 6 · pp. 282–283* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B282%3Aaitii%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4229590736)
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B282%3Aaitii%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/031/mwr-031-06-0282.pdf) · [Evidence](https://openalex.org/W4229590736)
 
 No reliable author byline in the available metadata.
 
@@ -28567,9 +29088,9 @@ No reliable author byline in the available metadata.
 <a id="ref-292f898d8da6"></a>
 **1903 · TORNADO AT GAINESVILLE, GA., JUNE 1, 1903**
 
-J. B. MARBURY · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. B. MARBURY · *Monthly Weather Review · vol. 31 · no. 6 · pp. 268–269* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B268b%3Ataggj%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B268b%3Ataggj%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B268b%3Ataggj%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/031/mwr-031-06-0268b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B268b%3Ataggj%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28578,9 +29099,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-36f4914f72ce"></a>
 **1903 · WATERSPOUTS AT CAPE MAY, N. J., AUGUST 24, 1902**
 
-C. Fontaine Maury Leidy · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+C. Fontaine Maury Leidy · *Monthly Weather Review · vol. 31 · no. 11 · p. 529* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B529%3Awacmnj%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B529%3Awacmnj%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B529%3Awacmnj%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/031/mwr-031-11-0529.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281903%2931%5B529%3Awacmnj%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28591,7 +29112,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 S. C. EMERY · *Monthly Weather Review · vol. 30 · no. 5 · p. 265* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B265a%3Aamt%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B265a%3Aamt%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/030/mwr-030-05-0265a.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -28600,9 +29121,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-eb6e1af8d653"></a>
 **1902 · A WATERSPOUT AT CLOSE RANGE.1**
 
-O. L. FASSIG · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+O. L. FASSIG · *Monthly Weather Review · vol. 30 · no. 6 · p. 302* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/030/mwr-030-06-0302b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281902%2930%5B302b%3Aawacr%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -28613,7 +29134,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 30 · p. 487* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B487d%3Awacmnj%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4237705250)
+[DOI](https://doi.org/10.1175/1520-0493%281902%2930%5B487d%3Awacmnj%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/030/mwr-030-10-0487d.pdf) · [Evidence](https://openalex.org/W4237705250)
 
 No reliable author byline in the available metadata.
 
@@ -28622,9 +29143,9 @@ No reliable author byline in the available metadata.
 <a id="ref-4cc056936fcf"></a>
 **1901 · THE TORNADO IN HUDSON COUNTY, N. J., ON AUGUST 24, 1901**
 
-John H. Eadie · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+John H. Eadie · *Monthly Weather Review · vol. 29 · no. 8 · pp. 355–356* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B355b%3Attihcn%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281901%2929%5B355b%3Attihcn%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B355b%3Attihcn%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/029/mwr-029-08-0355b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281901%2929%5B355b%3Attihcn%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28633,9 +29154,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-023fe396d130"></a>
 **1901 · TORNADO AND WATERSPOUT AT NORFOLK, VA., ON AUGUST 6, 1901**
 
-James J. Gray · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+James J. Gray · *Monthly Weather Review · vol. 29 · no. 8 · p. 372* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B372b%3Atawanv%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281901%2929%5B372b%3Atawanv%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281901%2929%5B372b%3Atawanv%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/029/mwr-029-08-0372b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281901%2929%5B372b%3Atawanv%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28644,9 +29165,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-8864e277775d"></a>
 **1900 · TORNADOES IN TENNESSEE, MISSISSIPPI, AND ARKANSAS**
 
-S. C. Emery · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+S. C. Emery · *Monthly Weather Review · vol. 28 · no. 11 · pp. 499–501* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281900%2928%5B499%3Atitmaa%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281900%2928%5B499%3Atitmaa%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281900%2928%5B499%3Atitmaa%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/028/mwr-028-11-0499.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281900%2928%5B499%3Atitmaa%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28657,7 +29178,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 28 · p. 115* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281900%2928%5B115a%3Aw%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4230644751)
+[DOI](https://doi.org/10.1175/1520-0493%281900%2928%5B115a%3Aw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/028/mwr-028-03-0115a.pdf) · [Evidence](https://openalex.org/W4230644751)
 
 No reliable author byline in the available metadata.
 
@@ -28668,7 +29189,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 8 · p. 366* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B366b%3Aatt%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4238081110)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B366b%3Aatt%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-08-0366b.pdf) · [Evidence](https://openalex.org/W4238081110)
 
 No reliable author byline in the available metadata.
 
@@ -28679,7 +29200,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 4 · pp. 157–158* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B157%3Acot%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4255156537)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B157%3Acot%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-04-0157.pdf) · [Evidence](https://openalex.org/W4255156537)
 
 No reliable author byline in the available metadata.
 
@@ -28688,9 +29209,9 @@ No reliable author byline in the available metadata.
 <a id="ref-de151b621ab1"></a>
 **1899 · DERECHO, NOT TORNADO, OF MAY 16 IN OHIO**
 
-J. Warren Smith · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+J. Warren Smith · *Monthly Weather Review · vol. 27 · no. 5 · pp. 196–197* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B196b%3Adntomi%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B196b%3Adntomi%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B196b%3Adntomi%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-05-0196b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B196b%3Adntomi%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28701,7 +29222,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 B. F. Groat · *Monthly Weather Review · vol. 27 · no. 7 · p. 305* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B305a%3Atfoat%5D2.0.co%3B2) · [Evidence](https://openalex.org/W1984604708)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B305a%3Atfoat%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-07-0305a.pdf) · [Evidence](https://openalex.org/W1984604708)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28732,9 +29253,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-d16bdbb85f15"></a>
 **1899 · THE TORNADO AT NEW RICHMOND, WIS.**
 
-O. G. Libby · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+O. G. Libby · *Monthly Weather Review · vol. 27 · no. 7 · pp. 299–300* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B299b%3Attanrw%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B299b%3Attanrw%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B299b%3Attanrw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-07-0299b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B299b%3Attanrw%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28743,9 +29264,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-b20bae7c8026"></a>
 **1899 · TORNADO OBSERVATIONS**
 
-A. H. Gale · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+A. H. Gale · *Monthly Weather Review · vol. 27 · no. 7 · pp. 303–305* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-07-0303.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B303%3Ato%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -28756,7 +29277,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 7 · pp. 311–312* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B311c%3Atp%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4250742895)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B311c%3Atp%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-07-0311c.pdf) · [Evidence](https://openalex.org/W4250742895)
 
 No reliable author byline in the available metadata.
 
@@ -28765,9 +29286,9 @@ No reliable author byline in the available metadata.
 <a id="ref-aac4b26151c1"></a>
 **1899 · TORNADO, HURRICANE, AND CYCLONE**
 
-Harvey M. Watts · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+Harvey M. Watts · *Monthly Weather Review · vol. 27 · no. 7 · pp. 307–308* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-07-0307.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B307%3Athac%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -28776,9 +29297,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-9ed29a84e1ae"></a>
 **1899 · WATERSPOUTS AT KEY WEST, FLA.**
 
-H. R. Boynton · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+H. R. Boynton · *Monthly Weather Review · vol. 27 · no. 8 · pp. 351–352* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B351%3Awakwf%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B351%3Awakwf%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B351%3Awakwf%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-08-0351.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281899%2927%5B351%3Awakwf%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28800,7 +29321,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 26 · no. 12 · pp. 552–553* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B552d%3Aoot%5D2.0.co%3B2) · [Evidence](https://staging-journals.ametsoc.org/view/journals/mwre/26/12/1520-0493_1898_26_552d_oot_2_0_co_2.xml) · [Evidence](https://openalex.org/W4240326318)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B552d%3Aoot%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-12-0552d.pdf) · [Evidence](https://staging-journals.ametsoc.org/view/journals/mwre/26/12/1520-0493_1898_26_552d_oot_2_0_co_2.xml) · [Evidence](https://openalex.org/W4240326318)
 
 No reliable author byline in the available metadata.
 
@@ -28809,9 +29330,9 @@ No reliable author byline in the available metadata.
 <a id="ref-0db4b43a027e"></a>
 **1898 · THE SAN DIEGO WATERSPOUT**
 
-Ford A. Carpenter · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+Ford A. Carpenter · *Monthly Weather Review · vol. 26 · no. 12 · pp. 545–546* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-12-0545.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281898%2926%5B545%3Atsdw%5D2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -28822,7 +29343,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 J. J. O'Donnell · *Monthly Weather Review · vol. 26 · no. 1 · pp. 18–19* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B18%3Attojaf%5D2.0.co%3B2) · [Evidence](https://openalex.org/W2043164408)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B18%3Attojaf%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-01-0018.pdf) · [Evidence](https://openalex.org/W2043164408)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -28833,7 +29354,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 26 · p. 567* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B567c%3Atwos%5D2.0.co%3B2) · [Evidence](https://staging-journals.ametsoc.org/view/journals/mwre/26/12/1520-0493_1898_26_567c_twos_2_0_co_2.xml) · [Evidence](https://openalex.org/W4234315577)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B567c%3Atwos%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-12-0567c.pdf) · [Evidence](https://staging-journals.ametsoc.org/view/journals/mwre/26/12/1520-0493_1898_26_567c_twos_2_0_co_2.xml) · [Evidence](https://openalex.org/W4234315577)
 
 No reliable author byline in the available metadata.
 
@@ -28842,9 +29363,9 @@ No reliable author byline in the available metadata.
 <a id="ref-6c99a3960ff1"></a>
 **1898 · TORNADO AT HAMPTON BEACH, N. H., JULY 4, 1898**
 
-Arthur E. Sweetland · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+Arthur E. Sweetland · *Monthly Weather Review · vol. 26 · no. 7 · pp. 308–309* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B308b%3Atahbnh%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281898%2926%5B308b%3Atahbnh%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B308b%3Atahbnh%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-07-0308b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281898%2926%5B308b%3Atahbnh%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -28855,7 +29376,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 26 · p. 67* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B67b%3Aw%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4248982007)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B67b%3Aw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-02-0067b.pdf) · [Evidence](https://openalex.org/W4248982007)
 
 No reliable author byline in the available metadata.
 
@@ -28866,7 +29387,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 26 · no. 6 · p. 261* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B261b%3Aw%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4231232500)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B261b%3Aw%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-06-0261b.pdf) · [Evidence](https://openalex.org/W4231232500)
 
 No reliable author byline in the available metadata.
 
@@ -28877,7 +29398,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 26 · no. 8 · p. 364* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B364b%3Ahrdhap%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4240248646)
+[DOI](https://doi.org/10.1175/1520-0493%281898%2926%5B364b%3Ahrdhap%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/026/mwr-026-08-0364b.pdf) · [Evidence](https://openalex.org/W4240248646)
 
 No reliable author byline in the available metadata.
 
@@ -28899,7 +29420,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 25 · no. 7 · p. 308* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281897%2925%5B308a%3Atootsl%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4247084874)
+[DOI](https://doi.org/10.1175/1520-0493%281897%2925%5B308a%3Atootsl%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/025/mwr-025-07-0308a.pdf) · [Evidence](https://openalex.org/W4247084874)
 
 No reliable author byline in the available metadata.
 
@@ -28943,7 +29464,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 25 · p. 207* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281897%2925%5B207b%3Awcot%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4237276834)
+[DOI](https://doi.org/10.1175/1520-0493%281897%2925%5B207b%3Awcot%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/025/mwr-025-05-0207b.pdf) · [Evidence](https://openalex.org/W4237276834)
 
 No reliable author byline in the available metadata.
 
@@ -28954,7 +29475,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 25 · no. 5 · p. 207* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281897%2925%5B207a%3Awoli%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4251590590)
+[DOI](https://doi.org/10.1175/1520-0493%281897%2925%5B207a%3Awoli%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/025/mwr-025-05-0207a.pdf) · [Evidence](https://openalex.org/W4251590590)
 
 No reliable author byline in the available metadata.
 
@@ -28996,9 +29517,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-2d11a762755e"></a>
 **1896 · LOW PRESSURE IN ST. LOUIS TORNADO**
 
-Julius Baier · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+Julius Baier · *Monthly Weather Review · vol. 24 · no. 9 · p. 332* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B332%3Alpislt%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281896%2924%5B332%3Alpislt%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B332%3Alpislt%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/024/mwr-024-09-0332.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281896%2924%5B332%3Alpislt%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -29007,9 +29528,9 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-a77b5a1c7105"></a>
 **1896 · REPORT ON THE TORNADOES OF MAY 25 IN THE STATE OF MICHIGAN**
 
-Norman B. Conger · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+Norman B. Conger · *Monthly Weather Review · vol. 24 · no. 5 · p. 156* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B156a%3Arottom%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281896%2924%5B156a%3Arottom%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B156a%3Arottom%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/024/mwr-024-05-0156a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281896%2924%5B156a%3Arottom%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -29031,7 +29552,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 24 · no. 5 · p. 168* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B168%3Attomic%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4232020906)
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B168%3Attomic%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/024/mwr-024-05-0168.pdf) · [Evidence](https://openalex.org/W4232020906)
 
 The available metadata does not establish a byline.
 
@@ -29042,7 +29563,7 @@ The available metadata does not establish a byline.
 
 H. C. Frankenfield · *Monthly Weather Review · vol. 24 · no. 3 · pp. 77–81* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B77%3Attomas%5D2.0.co%3B2) · [Evidence](https://openalex.org/W2093592782)
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B77%3Attomas%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/024/mwr-024-03-0077.pdf) · [Evidence](https://openalex.org/W2093592782)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -29051,11 +29572,11 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-0cf58e34ac83"></a>
 **1896 · TORNADOES OF APRIL AND MAY, 1896**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 24 · no. 3 · pp. 82–83* · `journal` · `direct` · `bibliographic`
+A. J. Henry · *Monthly Weather Review · vol. 24 · no. 3 · pp. 82–83* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B82%3Atoaam%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4250814069)
+[DOI](https://doi.org/10.1175/1520-0493%281896%2924%5B82%3Atoaam%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/024/mwr-024-03-0082.pdf) · [Evidence](https://openalex.org/W4250814069)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -29073,9 +29594,9 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-0866a92e20ab"></a>
 **1895 · Chart VIII. Path of tornado, Augusta, GA, March 20, 1895**
 
-D. Fisher · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+D. Fisher · *Monthly Weather Review · vol. 23 · no. 3 · p. c8* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281895%29233%5Bc8%3Acvpota%5D2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281895%29233%5Bc8%3Acvpota%5D2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281895%29233%5Bc8%3Acvpota%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/023/mwr-023-03-c8.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281895%29233%5Bc8%3Acvpota%5D2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -29084,11 +29605,11 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-333670d25dd3"></a>
 **1895 · TORNADOES AT CHERRY HILL, N. J., AND WOOD-HAVEN, LONG ISLAND, N.Y.**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 23 · no. 7 · pp. 252–253* · `journal` · `direct` · `bibliographic`
+E. H. Emery · *Monthly Weather Review · vol. 23 · no. 7 · pp. 252–253* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281895%2923%5B252%3Atachnj%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4251574290)
+[DOI](https://doi.org/10.1175/1520-0493%281895%2923%5B252%3Atachnj%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/023/mwr-023-07-0252.pdf) · [Evidence](https://openalex.org/W4251574290)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -29557,11 +30078,11 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 <a id="ref-194a116c453b"></a>
 **1886 · TORNADO STUDIES FOR SEPTEMBER, 1886**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 14 · no. 9 · pp. 257–259* · `journal` · `direct` · `bibliographic`
+Jno. P. Finley · *Monthly Weather Review · vol. 14 · no. 9 · pp. 257–259* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281886%2914%5B257%3Atsfs%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4242369984)
+[DOI](https://doi.org/10.1175/1520-0493%281886%2914%5B257%3Atsfs%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/014/mwr-014-09-0257.pdf) · [Evidence](https://openalex.org/W4242369984)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 

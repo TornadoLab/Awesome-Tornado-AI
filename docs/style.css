@@ -319,10 +319,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
 }
 .route-grid {
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:15px
 }
 .route-card {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
   position:relative;
   text-align:left;
   border:1px solid var(--line);

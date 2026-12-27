@@ -1,6 +1,6 @@
 # Datasets and software / 数据与工具
 
-[Search 130 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
+[Search 139 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
 
 Entries describe releases, including distinct versions. They are separate from publication totals. Follow the provider for access, licensing and changes. A GitHub link can point to data, a demo or a dependency.
 
@@ -41,6 +41,7 @@ Entries describe releases, including distinct versions. They are separate from p
 | Software | [U-Net updraft retrieval from radar](https://github.com/ai2es/hradar2updraft) | 从雷达资料反演上升气流，含模型评估脚本。训练数据另行获取。 | [Paper](ml.md#ref-5f43a0924b34) |
 | Software | [SVRIMG · severe storm radar composites](https://github.com/ahaberlie/SVRIMG) | 获取强天气报告附近的雷达组合反射率资料，含龙卷个例分析。 | [Paper](radar.md#ref-8b3f99b854f1) |
 | Software | [Southern England storm notebooks · 23 October 2022](https://github.com/kenpryor67/RMETS_WXCONF_MCS) | 英格兰南部强风和龙卷个例的卫星、探空和降水分析笔记本。 | [Paper](foundations.md#ref-72831afb0ef2) |
+| Software | [Supercell Explorer · Goshen hodograph example](https://github.com/murkatopiya/supercell) | 独立开发者依据戈申县研究第一篇的图 2b 制作了风矢端迹图示例。代码来自第三方。 | [Paper](foundations.md#ref-d40990e82d4c) |
 
 ## Modeling & prediction / 模拟与预测
 
@@ -81,6 +82,11 @@ Entries describe releases, including distinct versions. They are separate from p
 | Dataset | [QLCS experiment initialization and observations](https://doi.org/10.5281/zenodo.7126769) | 模拟实验初始场与准备好的观测数据。对应脚本另有独立的存档版本。 | [Paper](foundations.md#ref-17e247051553) |
 | Software | [WoFS forecast skill models](https://github.com/coreypotvin/wofs_fcst_skill) | 训练与解释雷达反射率预报技巧模型，含因子筛选和验证脚本。 | [Paper](ml.md#ref-7217084a3049) |
 | Software | [Appalachian supercell simulation and processing](https://github.com/riotrogerriot/CSTAR_Supercell_Appalachians_Modeling) | 模拟超级单体穿越阿巴拉契亚山脉，跟踪中气旋随地形的变化。 | [Paper](foundations.md#ref-f49339efe4f9) |
+| Software | [NCAR Cloud Model 1](https://github.com/NCAR/CM1) | 用于大气对流理想化数值试验的云模式。研究清单可追溯使用 CM1 的论文，实际版本和配置请查阅各原文。 | — |
+| Software | [4D HAILCAST in CM1](https://github.com/adams-selin/cm1_4dhailcast) | 金菲舍尔超级单体研究使用的四维冰雹轨迹模型。作者发布了嵌入 CM1 的实现。 | [Paper](forecast.md#ref-cee7ebe12de0) |
+| Software | [AMS short course · Machine learning in Python](https://github.com/djgagne/ams-ml-python-course) | 美国气象学会短课材料，含风暴数据预处理、机器学习、深度学习、解释性分析和检验图表。 | — |
+| Software | [Tornadogenesis research and nowcasting pipeline](https://github.com/noble3212/Machine-Learning-with-tornadogenesis-research-and-future-predictions) | 独立项目，包含 NEXRAD 雷达和 HRRR 环境资料读取、U-Net 分割、风暴追踪与临近预报脚本。 | — |
+| Software | [UMBC Team 8 · Tornado prediction from RUC soundings](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8) | 团队公开的随机森林与卷积神经网络脚本。包含探空插值、归一化和重采样。使用前请检查数据路径。 | [Paper](ml.md#ref-e5858abe368e) |
 
 ## Climatology & environments / 气候与环境
 
@@ -121,6 +127,7 @@ Entries describe releases, including distinct versions. They are separate from p
 | Dataset | [Northern Tornadoes Project · Canada](https://www.uwo.ca/ntp/blog/2022/How_to_download_ntp_datasets_Updated.html) | 加拿大北方龙卷项目数据的获取说明。 | — |
 | Dataset | [China tornado reports, 1961–2013](https://doi.org/10.5281/zenodo.5644416) | 中国龙卷历史个例与空间分布资料。 | — |
 | Software | [Practically perfect hindcasts](https://github.com/ahaberlie/PPer_Climo) | 按阈值统计美国强对流事件频率、空间分布和累积日数的资料与分析笔记本。 | [Paper](evaluation.md#ref-03a08333e381) |
+| Supporting material | [Monthly Weather Review · Author and subject index, 1873–1935](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/MWRAuthorSubjectIndex1873_1935.pdf) | 美国国家海洋和大气管理局（NOAA）保存的原刊索引。PDF 第 351–357 页列出龙卷，第 367–368 页列出水龙卷。 | — |
 
 ## Damage & recovery / 灾损与恢复
 
@@ -145,6 +152,8 @@ Entries describe releases, including distinct versions. They are separate from p
 | Supporting material | [DisasterWorld · simulation environments](https://disasterworld.github.io/) | 包含龙卷场景的多灾种搜救模拟基准项目页。 | [Paper](data.md#ref-ea3bec7bd372) |
 | Dataset | [Incidents1M · disaster imagery](https://github.com/ethanweber/IncidentsDataset) | 多标签灾害图像和场景基准的项目仓库。 | [Paper](data.md#ref-30125d1a71eb) |
 | Software | [ICS-209-PLUS · incident data pipeline](https://github.com/lisestdenis/ics209plus) | 整理美国多灾种应急事件的脚本。研究使用覆盖 1999–2020 年的第 2 版。 | [Paper](data.md#ref-b6f85e5b86da) |
+| Software | [IN-CORE · Tornado impacts on electric networks](https://github.com/IN-CORE/pyincore/blob/37ede3cc4056b04f1dedf72586e03b6d4e0311de/pyincore/analyses/tornadoepndamage/tornadoepndamage.py#L27) | 电力网络受龙卷影响的分析模块。项目手册引用了相关研究，代码由 IN-CORE 团队维护。 | [Paper](engineering.md#ref-d48240943b3a) |
+| Software | [Distribution poles · Tornado fragility curve](https://github.com/vaduraes/TemoaHurricane_V2/blob/cfe014564e53c18675f510bb6d7e926f2fd359dc/CreateDB_NC/InputData/FragilityCurvesData/fragility_curves_2023.py#L499) | 第三方项目采用 Braik 等人研究的电杆易损性曲线。链接定位到引用原文的计算分支。 | [Paper](engineering.md#ref-0740b5f0b0aa) |
 
 ## Warnings & society / 预警与社会影响
 

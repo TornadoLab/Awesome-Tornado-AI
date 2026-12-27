@@ -10346,7 +10346,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 6 · p. 255* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B255c%3Auta%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4252999845)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B255c%3Auta%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-06-0255c.pdf) · [Evidence](https://openalex.org/W4252999845)
 
 No reliable author byline in the available metadata.
 

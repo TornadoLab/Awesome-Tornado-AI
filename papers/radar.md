@@ -1,6 +1,6 @@
 # Radar signatures & tracking
 
-雷达特征、识别与追踪 · 778 records · snapshot 2026-12-27
+雷达特征、识别与追踪 · 803 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -1927,6 +1927,17 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-b106374b28c3"></a>
+**2020 · Multiple-Platform and Multiple-Doppler Radar Observations of a Supercell Thunderstorm in South America during RELAMPAGO**
+
+Robert J. Trapp; Karen A. Kosiba; James N. Marquis; Matthew R. Kumjian; Stephen W. Nesbitt; Joshua Wurman; Paola Salio; Maxwell A. Grover; Paul Robinson; Deanna A. Hence · *Monthly Weather Review · vol. 148 · no. 8 · pp. 3225–3241* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0125.1) · [Evidence](https://openalex.org/W3043286385)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-39d6403ce760"></a>
 **2020 · Observational analysis of two waterspouts in northwestern Italy using an OPERA Doppler radar**
 
@@ -1988,6 +1999,17 @@ Summarizes findings on radar coverage gaps and their implications for warning se
 [DOI](https://doi.org/10.25923/kmy7-7q82) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25628/noaa_25628_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25911) · [Evidence](https://repository.library.noaa.gov/view/noaa/25628)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-37190fd9db0a"></a>
+**2020 · Simultaneous Dual-Doppler and Mobile Mesonet Observations of Streamwise Vorticity Currents in Three Supercells**
+
+Shawn S. Murdzek; Paul M. Markowski; Yvette P. Richardson · *Monthly Weather Review · vol. 148 · no. 12 · pp. 4859–4874* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-20-0239.1) · [Evidence](https://openalex.org/W3092246083)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4363,6 +4385,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-b8fcb9d08ca8"></a>
+**2013 · An Analysis of Cold Season Supercell Storms Using the Synthetic Dual-Doppler Technique**
+
+Todd A. Murphy; Kevin R. Knupp · *Monthly Weather Review · vol. 141 · no. 2 · pp. 602–624* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00035.1) · [Evidence](https://openalex.org/W1995744853)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-1c6fae9410e8"></a>
 **2013 · An Automated Method for Depicting Mesocyclone Paths and Intensities**
 
@@ -4393,6 +4426,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 [Meeting record](https://cir.nii.ac.jp/crid/2050588892002106240) · [Evidence](https://openalex.org/W19643787)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-310da1bc95da"></a>
+**2013 · Comparison between Dual-Doppler and EnKF Storm-Scale Wind Analyses: The 29–30 May 2004 Geary, Oklahoma, Supercell Thunderstorm**
+
+Corey K. Potvin; Louis J. Wicker; Michael I. Biggerstaff; Daniel Betten; Alan Shapiro · *Monthly Weather Review · vol. 141 · no. 5 · pp. 1612–1628* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00308.1) · [Evidence](https://openalex.org/W2088712315)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4459,6 +4503,17 @@ Chris Westbrook; Matt Clark · *Weather* · `journal` · `direct` · `bibliograp
 [DOI](https://doi.org/10.1002/wea.1997) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.1997)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0b62bd05b592"></a>
+**2013 · Observations of Polarimetric Signatures in Supercells by an X-Band Mobile Doppler Radar**
+
+Jeffrey C. Snyder; Howard B. Bluestein; Vijay Venkatesh; Stephen J. Frasier · *Monthly Weather Review · vol. 141 · no. 1 · pp. 3–29* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00068.1) · [Evidence](https://openalex.org/W2041547753)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -4627,6 +4682,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-0bdb8c6e1b7e"></a>
+**2012 · 3DVAR versus Traditional Dual-Doppler Wind Retrievals of a Simulated Supercell Thunderstorm**
+
+Corey K. Potvin; Daniel Betten; Louis J. Wicker; Kimberly L. Elmore; Michael I. Biggerstaff · *Monthly Weather Review · vol. 140 · no. 11 · pp. 3487–3494* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00063.1) · [Evidence](https://openalex.org/W1998000262)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-8c077d2e58d3"></a>
 **2012 · A C-Band, Dual-Polarimetric Radar Analysis of a Tornadic Mesoscale Convective System: The 25 May 2011 Northern Illinois and Indiana Tornado Event**
 
@@ -4701,6 +4767,37 @@ P.W. Chan; J. Wurman; C.M. Shun; P. Robinson; K. Kosiba · *Atmospheric Research
 [DOI](https://doi.org/10.1016/j.atmosres.2011.10.010) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2011.10.010)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9b7d789efb1b"></a>
+**2012 · Comparison between Dual-Doppler and EnKF Storm-Scale Wind Analyses: Observing System Simulation Experiments with a Supercell Thunderstorm**
+
+Corey K. Potvin; Louis J. Wicker · *Monthly Weather Review · vol. 140 · no. 12 · pp. 3972–3991* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-12-00044.1) · [Evidence](https://openalex.org/W1967609888)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
+<a id="ref-4936126b5903"></a>
+### 2012 · Comparison of Objective Supercell Identification Techniques Using an Idealized Cloud Model
+
+Jason Naylor; Matthew S. Gilmore; Richard L. Thompson; Roger Edwards; Robert B. Wilhelmson · *Monthly Weather Review · vol. 140 · no. 7 · pp. 2090–2102* · **journal** · `context` · `annotated`
+
+The relative performance of identification methods changed with grid spacing. Requiring criteria to persist for at least 20 minutes reduced false alarms for supercells.
+
+不同识别方法的相对表现随网格间距变化。要求识别条件持续至少 20 分钟可减少超级单体的误报。评估目标是超级单体。
+
+- **Method / input:** Comparison of objective storm identification methods / 113 idealized simulations at 1 km horizontal grid spacing, with tests at other resolutions.
+- **Target & horizon:** Supercell classification.
+- **Reading caution:** The target is a parent storm. Thresholds and scores here apply to supercell identification.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-11-00209.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://openalex.org/W2043709492) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L902)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -5007,6 +5104,17 @@ Also indexed as *一次山区龙卷的双部雷达回波监测分析*
 [Primary source](https://www.gyqx.ac.cn/EN/abstract/abstract3067.shtml) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201106031.htm) · [Evidence](https://openalex.org/W2907450797)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e19ab0b22450"></a>
+**2011 · Observations of the Surface Boundary Structure within the 23 May 2007 Perryton, Texas, Supercell**
+
+Patrick S. Skinner; Christopher C. Weiss; John L. Schroeder; Louis J. Wicker; Michael I. Biggerstaff · *Monthly Weather Review · vol. 139 · no. 12 · pp. 3730–3749* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-10-05078.1) · [Evidence](https://openalex.org/W1968578610)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -5414,6 +5522,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-722914fba87c"></a>
+**2010 · Rapid-Scan Super-Resolution Observations of a Cyclic Supercell with a Dual-Polarization WSR-88D**
+
+Matthew R. Kumjian; Alexander V. Ryzhkov; Valery M. Melnikov; Terry J. Schuur · *Monthly Weather Review · vol. 138 · no. 10 · pp. 3762–3786* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2010mwr3322.1) · [Evidence](https://openalex.org/W2152490079)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-30dcf28df4c5"></a>
 **2010 · Retrieving tornado's like wind structure (20.07.2007, Czestochowa, Poland case) using singular radar Doppler velocity**
 
@@ -5598,6 +5717,17 @@ Howard B. Bluestein; M. M. French; I. PopStefanija; R. Bluth; J. Knorr · *34th 
 [Primary source](https://ams.confex.com/ams/34Radar/webprogram/Paper155327.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/155327.pdf) · [Evidence](https://openalex.org/W2795245786)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6a6358e8102e"></a>
+**2009 · Polarimetric and Dual-Doppler Radar Observations of the Lipscomb County, Texas, Supercell Thunderstorm on 23 May 2002**
+
+Jeffrey Frame; Paul Markowski; Yvette Richardson; Jerry Straka; Joshua Wurman · *Monthly Weather Review · vol. 137 · no. 2 · pp. 544–561* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2008mwr2425.1) · [Evidence](https://openalex.org/W2085112222)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -5840,6 +5970,17 @@ Corey K. Potvin; A. Shapiro; T. Y. Yu; J. Gao; M. Xue · *24th Conference on Sev
 [Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper142030.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/142030.pdf) · [Evidence](https://openalex.org/W2883290184)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-16f422ca6605"></a>
+**2008 · High-Resolution, Mobile Doppler Radar Observations of Cyclic Mesocyclogenesis in a Supercell**
+
+Michael M. French; Howard B. Bluestein; David C. Dowell; Louis J. Wicker; Matthew R. Kramar; Andrew L. Pazmany · *Monthly Weather Review · vol. 136 · no. 12 · pp. 4997–5016* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2008mwr2407.1) · [Evidence](https://openalex.org/W2143536445)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6446,6 +6587,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-9b977dbdc4d5"></a>
+**2006 · High-Resolution Dual-Doppler Analyses of the 29 May 2001 Kress, Texas, Cyclic Supercell**
+
+Jeffrey R. Beck; John L. Schroeder; Joshua M. Wurman · *Monthly Weather Review · vol. 134 · no. 11 · pp. 3125–3148* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr3246.1) · [Evidence](https://openalex.org/W2052847522)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-fc170f133bb6"></a>
 **2006 · High-Resolution Dual-Doppler Radar Observations of a Non-Tornadic Supercell**
 
@@ -6793,6 +6945,17 @@ Robin L. Tanamachi; H. B. Bluestein; M. Bell; W. C. Lee; A. L. Pazmany; C. C. We
 [Primary source](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper95749.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/95749.pdf) · [Evidence](https://openalex.org/W2793641255)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-530542d5946d"></a>
+**2005 · The “Owl Horn” Radar Signature in Developing Southern Plains Supercells**
+
+Matthew R. Kramar; Howard B. Bluestein; Andrew L. Pazmany; John D. Tuttle · *Monthly Weather Review · vol. 133 · no. 9 · pp. 2608–2634* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr2992.1) · [Evidence](https://openalex.org/W1980444541)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
 ---
 
@@ -7148,6 +7311,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-bdaa6df2ab90"></a>
+**2002 · Influences of the Local Environment on Supercell Cloud-to-Ground Lightning, Radar Characteristics, and Severe Weather on 2 June 1995**
+
+Matthew S. Gilmore; Louis J. Wicker · *Monthly Weather Review · vol. 130 · no. 10 · pp. 2349–2372* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C2349%3Aiotleo%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2157928608)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-69ec97b57528"></a>
 **2002 · Radar Observations of the 3 May 1999 Oklahoma City Tornado**
 
@@ -7189,6 +7363,17 @@ Donald Burgess; M. Magsig; J. Wurman; D. Dowell; Y. Richardson · *30th Internat
 [Meeting record](https://ams.confex.com/ams/30radar/webprogram/Paper22030.html) · [Evidence](https://openalex.org/W2892109745)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1ac2348982db"></a>
+**2001 · Airborne Pseudo-Dual-Doppler Analysis of a Rear-Inflow Jet and Deep Convergence Zone within a Supercell**
+
+Howard B. Bluestein; Stephen G. Gaddy · *Monthly Weather Review · vol. 129 · no. 9 · pp. 2270–2289* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282001%29129%3C2270%3Aapddao%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2180440813)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -7236,6 +7421,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-abeb40fdde2c"></a>
+**2001 · Retrieved Pressure Field and Its Influence on the Propagation of a Supercell Thunderstorm**
+
+Huaqing Cai; Roger M. Wakimoto · *Monthly Weather Review · vol. 129 · no. 11 · pp. 2695–2713* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282001%29129%3C2695%3Arpfaii%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2140716297)
+
+Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
 <a id="ref-725b654248cf"></a>
 **2001 · Technique for Improving Detection of WSR-88D Mesocyclone Signatures by Increasing Angular Sampling**
 
@@ -7244,6 +7440,17 @@ Vincent T. Wood; Rodger A. Brown; Dale Sirmans · *Weather and Forecasting* · `
 [DOI](https://doi.org/10.1175/1520-0434%282001%29016%3C0177%3Atfidow%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282001%29016%3C0177%3Atfidow%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-aa4201d7fe48"></a>
+**2001 · The Evolution of Low-Level Rotation in the 29 May 1994 Newcastle–Graham, Texas, Storm Complex during VORTEX**
+
+Conrad L. Ziegler; Erik N. Rasmussen; Tom R. Shepherd; Andrew I. Watson; Jerry M. Straka · *Monthly Weather Review · vol. 129 · no. 6 · pp. 1339–1368* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282001%29129%3C1339%3Ateollr%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2177508378)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -7266,6 +7473,17 @@ Lawrence B. Dunn; Steven V. Vasiloff · *Weather and Forecasting* · `journal` �
 [DOI](https://doi.org/10.1175/1520-0434%282001%29016%3C0377%3Ataocot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282001%29016%3C0377%3Ataocot%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c857496e4f7f"></a>
+**2001 · Wind Structure in a Supercell Thunderstorm as Measured by a UHF Wind Profiler**
+
+Gregor S. Lehmiller; Howard B. Bluestein; Paul J. Neiman; F. Martin Ralph; Wayne F. Feltz · *Monthly Weather Review · vol. 129 · no. 8 · pp. 1968–1986* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%282001%29129%3C1968%3Awsiast%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2152591800)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -7310,6 +7528,26 @@ Dan Joseph Grams · *ThinkTech (Texas Tech University)* · `thesis` · `direct` 
 [Primary source](https://hdl.handle.net/2346/19293) · [Evidence](https://openalex.org/W2264318342)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-78b9bfa37cf1"></a>
+### 2000 · Analysis of a Nontornadic Storm during VORTEX 95
+
+Roger M. Wakimoto; Huaqing Cai · *Monthly Weather Review · vol. 128 · no. 3 · pp. 565–592* · **journal** · `direct` · `annotated`
+
+The storm sustained a midlevel mesocyclone and developed multiple shallow circulations along the rear-flank gust front without producing a tornado.
+
+这场未产生龙卷的风暴在大部分生命期维持中层中气旋，后侧阵风锋沿线还出现了多个浅薄环流。
+
+- **Method / input:** Non-tornadic case analysis / VORTEX 95 observations near Hays, Kansas.
+- **Target & horizon:** Midlevel rotation and shallow gust-front circulations.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C0565%3Aaoansd%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2180588689)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -7643,6 +7881,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-bb2e63ec97f4"></a>
+**1998 · The Garden City, Kansas, Storm during VORTEX 95. Part I: Overview of the Storm’s Life Cycle and Mesocyclogenesis**
+
+Roger M. Wakimoto; Chinghwang Liu; Huaqing Cai · *Monthly Weather Review · vol. 126 · no. 2 · pp. 372–392* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281998%29126%3C0372%3Atgcksd%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2178372578)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="stumpf1998"></a>
 ### 1998 · The National Severe Storms Laboratory Mesocyclone Detection Algorithm for the WSR-88D
 
@@ -7736,6 +7985,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-f16a0f82b575"></a>
+**1997 · Airborne Doppler Radar Analysis of Supercells during COPS-91**
+
+David C. Dowell; Howard B. Bluestein; David P. Jorgensen · *Monthly Weather Review · vol. 125 · no. 3 · pp. 365–383* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281997%29125%3C0365%3Aadraos%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2172963504)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-22a5c5621a96"></a>
 **1997 · Doppler Radar Analysis of the Northfield, Texas, Tornado of 25 May 1994**
 
@@ -7744,6 +8004,26 @@ Howard B. Bluestein; Wesley P. Unruh; David C. Dowell; Todd A. Hutchinson; Todd 
 [DOI](https://doi.org/10.1175/1520-0493%281997%29125%3C0212%3Adraotn%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281997%29125%3C0212%3Adraotn%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-debb1fa0c7b5"></a>
+### 1997 · Doppler Radar Observations of Substorm-Scale Vortices in a Supercell
+
+Howard B. Bluestein; Stephen G. Gaddy; David C. Dowell; Andrew L. Pazmany; John C. Galloway; Robert E. McIntosh; Herbert Stein · *Monthly Weather Review · vol. 125 · no. 6 · pp. 1046–1059* · **journal** · `direct` · `annotated`
+
+Two vortices roughly 500 m across rotated in opposite directions. Neither became a tornado. The authors discuss a possible role for the tilting of horizontal vorticity.
+
+作者在边界层观测到一对旋向相反、尺度约为 500 米的涡旋。两者均未发展为龙卷，文中讨论了水平涡度倾斜的作用。
+
+- **Method / input:** Doppler analysis of a splitting supercell / VORTEX observations, northeastern Oklahoma, 17 May 1995.
+- **Target & horizon:** Boundary-layer vortex evolution.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281997%29125%3C1046%3Adrooss%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2172631925)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -8518,6 +8798,26 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-901b610af35f"></a>
+### 1978 · Oklahoma Thunderstorms on 29–30 April 1970. Part II: Radar-Observed Merger of Twin Hook Echoes
+
+Stanley L. Barnes · *Monthly Weather Review · vol. 106 · no. 5 · pp. 685–696* · **journal** · `direct` · `annotated`
+
+Two hooks merged in the radar sequence. Surface winds showed only one mesocyclone, illustrating why hook counts cannot be used as tornado counts.
+
+雷达影像中有两个钩状回波合并，地面风场只显示一个中气旋。这个个例提醒读者，不能用钩状回波数推算龙卷数。
+
+- **Method / input:** Radar film and surface wind analysis / Oklahoma City, 30 April 1970.
+- **Target & horizon:** How two hook echoes relate to storm rotation.
+- **Reading caution:** Reading note based on the published abstract. No independent replication.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C0685%3Aotoapi%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2173753086)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-63d40075c7bd"></a>
 **1978 · Real Time Tornado Warning Utilizing Doppler Velocities from a Color Display,**
 
@@ -8781,9 +9081,9 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-8a5176cc475c"></a>
 **1972 · WEATHER NOTE: Powerline Breaks—Potential Aid in Tornado Identification and Tracking**
 
-W. A. SCHULZ; D. L. SMITH · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+W. A. SCHULZ; D. L. SMITH · *Monthly Weather Review · vol. 100 · no. 4 · pp. 307–308* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281972%29100%3C0307%3Apbaiti%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281972%29100%3C0307%3Apbaiti%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281972%29100%3C0307%3Apbaiti%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/100/mwr-100-04-0307.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281972%29100%3C0307%3Apbaiti%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -8847,7 +9147,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Keith A. Browning · *Monthly Weather Review · vol. 93 · no. 10 · p. 639* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0639%3Acofasm%3E2.3.co%3B2) · [Evidence](https://openalex.org/W1998714041)
+[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0639%3Acofasm%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/093/mwr-093-10-0639.pdf) · [Evidence](https://openalex.org/W1998714041)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -8856,9 +9156,9 @@ Bibliographic metadata only. Methods and results have not been independently eva
 <a id="ref-223dfc8c0d0f"></a>
 **1965 · FORMATION AND STEERING MECHANISMS OF TORNADO CYCLONES AND ASSOCIATED HOOK ECHOES**
 
-TETSUYA FUJITA · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+TETSUYA FUJITA · *Monthly Weather Review · vol. 93 · no. 2 · pp. 67–78* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0067%3Afasmot%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281965%29093%3C0067%3Afasmot%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281965%29093%3C0067%3Afasmot%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/093/mwr-093-02-0067.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281965%29093%3C0067%3Afasmot%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -8908,12 +9208,32 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-bc66c4f3c14e"></a>
+### 1963 · WEATHER NOTE: COMMENTS ON A RADAR HOOK ECHO OF THE “REVERSE 6” TYPE
+
+L. Edwin Williamson · *Monthly Weather Review · vol. 91 · no. 6 · pp. 303–305* · **journal** · `context` · `annotated`
+
+This weather note examines a radar hook echo shaped like a reversed numeral 6.
+
+这篇气象短讯讨论雷达上的反“6”字形钩状回波。
+
+- **Method / input:** Radar interpretation / Hook echo case.
+- **Target & horizon:** Radar echo morphology.
+- **Reading caution:** Historical background. This entry does not establish that a tornado occurred.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281963%29091%3C0303%3Acoarhe%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/091/mwr-091-06-0303.pdf) · [Evidence](https://openalex.org/W1968587519)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-829281f509ea"></a>
 **1962 · WEATHER NOTE: A RADAR ECHO CONFIGURATION ASSOCIATED WITH A SERIES OF WATERSPOUTS**
 
-GRADEN HARGER; JOHN D. WARDEN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+GRADEN HARGER; JOHN D. WARDEN · *Monthly Weather Review · vol. 90 · no. 5 · pp. 197–200* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0197%3Awnarec%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0197%3Awnarec%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0197%3Awnarec%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/090/mwr-090-05-0197.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281962%29090%3C0197%3Awnarec%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -8922,9 +9242,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-8a7a22db933f"></a>
 **1960 · A NON-TORNADIC SPIRAL-SHAPED RADAR ECHO**
 
-LIMON E. FORTNER JR.; C. L. JORDAN · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+LIMON E. FORTNER JR.; C. L. JORDAN · *Monthly Weather Review · vol. 88 · no. 9 · pp. 343–348* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0343%3Aansre%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0343%3Aansre%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281960%29088%3C0343%3Aansre%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/088/mwr-088-09-0343.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281960%29088%3C0343%3Aansre%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -8955,9 +9275,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-fcd05694cd54"></a>
 **1958 · WEATHER NOTE: RADAR OBSERVATIONS OF THE EL DORADO, KANS. TORNADO, JUNE 10, 1958**
 
-ALEXANDER SADOWSKI · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+ALEXANDER SADOWSKI · *Monthly Weather Review · vol. 86 · no. 10 · pp. 405–407* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281958%29086%3C0405%3Awnroot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281958%29086%3C0405%3Awnroot%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281958%29086%3C0405%3Awnroot%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/086/mwr-086-10-0405.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281958%29086%3C0405%3Awnroot%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -9030,11 +9350,11 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-f960ece19e78"></a>
 **1956 · WEATHER NOTES: RADAR ECHO AND ASSOCIATED TORNADO DAMAGE NEAR TOPEKA, KANS., APRIL 2, 1956**
 
-Author not identified in available metadata · *Monthly Weather Review · vol. 84 · no. 4 · p. 165* · `journal` · `direct` · `bibliographic`
+G. E. Brokaw · *Monthly Weather Review · vol. 84 · no. 4 · p. 165* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281956%29084%3C0165%3Awnreaa%3E2.0.co%3B2) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/84/4/1520-0493_1956_084_0165_wnreaa_2_0_co_2.xml) · [Evidence](https://openalex.org/W4251879733)
+[DOI](https://doi.org/10.1175/1520-0493%281956%29084%3C0165%3Awnreaa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/084/mwr-084-04-0165.pdf) · [Evidence](https://journals.ametsoc.org/view/journals/mwre/84/4/1520-0493_1956_084_0165_wnreaa_2_0_co_2.xml) · [Evidence](https://openalex.org/W4251879733)
 
-No reliable author byline in the available metadata.
+Credit from the printed journal. See the linked scan for the original wording.
 
 ---
 
@@ -9127,9 +9447,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-068d2c592e29"></a>
 **1950 · RADAR AND SYNOPTIC ANALYSIS OF A TORNADO SITUATION**
 
-MORRIS TEPPER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
+MORRIS TEPPER · *Monthly Weather Review · vol. 78 · no. 9 · pp. 170–176* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0170%3Arasaoa%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0170%3Arasaoa%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0170%3Arasaoa%3E2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/078/mwr-078-09-0170.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281950%29078%3C0170%3Arasaoa%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 

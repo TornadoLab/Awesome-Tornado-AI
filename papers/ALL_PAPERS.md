@@ -1,6 +1,6 @@
 # All papers by year / 分年目录
 
-8633 records · 2026-12-27 · [Search the atlas](https://tornadolab.github.io/Awesome-Tornado-AI/) · [Latest additions](NEW_PAPERS.csv) · [Topics](README.md) · [Code](CODE_INDEX.md) · [CSV](catalog.csv) · [BibTeX](references.bib)
+8826 records · 2026-12-27 · [Search the atlas](https://tornadolab.github.io/Awesome-Tornado-AI/) · [Latest additions](NEW_PAPERS.csv) · [Topics](README.md) · [Code](CODE_INDEX.md) · [CSV](catalog.csv) · [BibTeX](references.bib)
 
 Open a title for its citation, paper link, evidence and code where available. 点击题名查看出处、原文和相关代码。
 
@@ -89,6 +89,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [CFD Modeling of Near-Field Tornado Flow Using RANS Turbulence Models](foundations.md#ref-9887d486b3d8)
 - [Changing storms, changing fields: Future supercell risk across US cropland](impacts.md#ref-2048afb0df03)
 - [Characteristics of Discrete Updrafts in Quasi-Linear Convective Systems, Environmental Influences, and Implications for Tornadogenesis Prediction](forecast.md#ref-8d419c87b48a)
+- [Characteristics of Streamwise Vorticity Currents in Simulated Supercell Thunderstorms Using Free-Slip and Semislip Lower Boundary Conditions](foundations.md#ref-9740ff9174bc)
 - [Characteristics of tornadoes in eastern China while a Northeast China cold vortex occurring and its influence](foundations.md#ref-91aa47854e38)
 - [Climatology and convective environments of severe hail and tornadoes in the United Kingdom](climatology.md#ref-264cc4f05589)
 - [Clustering of Right‐Moving Tornadic Supercell Proximity Sounding Profiles Using an Explainable Framework](climatology.md#ref-53bc5f6eb5b0) · [Code](https://doi.org/10.5281/zenodo.22733029)
@@ -145,6 +146,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Estimating Tornado Risk for Child-Serving Institutions in a Future Climate Scenario](impacts.md#ref-e4a52794fa2f)
 - [Estimation on Tornadoes Occurred in Shizuoka Prefecture, Japan, on September 5, 2025, based on Power-cut Information and Bayesian Updating using Damage Survey Data](sensing.md#ref-54ed62b879ff)
 - [Evaluating Impact-Based Warning Guidelines for Tornado Emergency Issuance](evaluation.md#ref-6652faad4025)
+- [Evaluating Parameterized Vertical Transport in Varying Deep Convective Modes: A Comparative Analysis of Supercell vs MCS](forecast.md#ref-d468c599e35f)
 - [Evaluating the Skill of Medium-Range Machine Learning–Based Convective Hazard Forecasts Derived from Convection-Allowing Ensembles](ml.md#ref-5971077c42e0)
 - [Evaluating tornado “memory” in thunderstorms to improve short-term tornado predictability](forecast.md#ref-754ee0467618)
 - [Evaluation of Machine-Learning Weather Models in Reproducing Mesoscale Tornado-Favorable Convective Environments](evaluation.md#luo2026env) · [Code](https://github.com/Mixtures-0218/Examine-ML-based-Models-Tornadic-Environment-Prediction-Performance)
@@ -188,6 +190,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Hydrometeorological Analysis of the July 2025 Texas Hill Country Flash Flood Disaster](radar.md#ref-e8d7a748948d)
 - [Hypothesis on the Structure and Energetics of Tornadoes Based on the Observed Distribution of Flows and Condensation Zones](foundations.md#ref-4a61b01b0bce)
 - [I SOUTH AMERICAN SYMPOSIUM ON SEVERE STORMS SSTS The Relationship Between Tornadoes and Mesoscale Convective Systems Over the South-Center of Brazil](climatology.md#ref-328d79c2467d)
+- [Idealized Simulations of the Sensitivity of Supercell Thunderstorm Behavior near Complex Terrain to Storm Maturity and Approach Angle](climatology.md#ref-9e9d028edb7b)
 - [IDENTIFICATION AND CHARACTERIZATION OF TORNADO SEISMIC SIGNALS IN THE CENTRAL U.S.](sensing.md#ref-84cf6e9a3030)
 - [Identifying Barriers and Resources for Equitable Tornado Warning Systems Among Latinx Communities in the Southeast](social.md#ref-6cb3e547bb19)
 - [Impacto de Tornados nos Atendimentos de Crianças nos Serviços de Atenção Primária à Saúde: Uma Revisão de Escopo](impacts.md#ref-dda74faaba33)
@@ -321,6 +324,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [TDA-DARKNet: A Deep Learning Model Based on Dual-Polarization Radar Data for Tornado Detection](dl.md#darknet2026)
 - [The 2025 U.S. Tornado Season: A Busy Start Leads to Quiet End](climatology.md#ref-8a9ed543e051)
 - [The Climatological Relationship between U.S. Tornadoes and Extratropical Cyclones](climatology.md#ref-7235d52e6700) · [Code](https://doi.org/10.5281/zenodo.18109118)
+- [The Combined Impacts of Midlevel Humidity and Low-Level Shear on Supercell Evolution on 22 May 2019](forecast.md#ref-59eea6c0ed11)
 - [The connection between the long-lived initial vortex aloft and the tornado near the surface.](foundations.md#ref-70ff0ce28ed6)
 - [The Effectiveness of Augmented Reality Paper Dioramas on Tornado Mitigation Concept Understanding](social.md#ref-c9b0fd697f46)
 - [The Effectiveness of Tornado Disaster Mitigation Education in Improving the Knowledge of Junior High School Students](social.md#ref-43074d0f45e4)
@@ -329,6 +333,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Evolution of a Cyclonic Tornado in the Selden, Kansas, Supercell of 24 May 2021: Rapid-Scan, Polarimetric, Mobile, X-Band, Doppler Radar Observations](evaluation.md#ref-cbff6cb85d41)
 - [The Greenfield, Iowa, Tornado (2024): Wind–Damage Relationships, Novel LDR Dual-Polarization Analysis, and Integrated DOW/Video Analysis of Turbine Destruction](rating.md#wurman2026greenfield)
 - [The Impact of Target Dataset Choice on Machine Learning Prediction of Severe Hail, Wind, and Tornadoes](ml.md#martz2026wofs) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi)
+- [The Influence of Relative Humidity on Cold Pools in Simulated Supercells with Modified Model Analysis Soundings](foundations.md#ref-47078fdffba3)
 - [The May 24, 2016 Jagodina landspout: Insights from Serbia’s most documented tornadic event](foundations.md#ref-5832bf22ea95)
 - [The Observed and Simulated Analysis of Supercellular Demise from 15 June 2019](foundations.md#ref-4a80d82c957e)
 - [The Relationship between Instantaneous and 3-Second Wind Gust Periods as a Function of a Modified Rankine Vortex](rating.md#ref-0d8f536fa4d5)
@@ -511,6 +516,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Evolution of Southern Plains Supercells and Tornadoes through the Early Evening Transition](foundations.md#ref-f2d61fa76402)
 - [Examining Intraethnic Disparities in Tornado Hazard Understanding, Reception, and Response in Latinx/e Communities in the Southeast United States](social.md#ref-b3ee0dc1d3b6)
 - [Examining Meteorological Benefits of Rapid-Scan, Fully Digital Phased Array Radar Observations for Detecting Tornado Formation and Intensification](radar.md#ref-861d0bf246ba)
+- [Examining the Impact of Assimilating Surface, PBL, and Free Atmosphere Observations from TORUS on Analyses and Forecasts of Two Supercells on 8 June 2019](forecast.md#ref-57ef1368c1af)
 - [Examining the Sensitivity of Tornadic Supercell Behavior on 27 April 2011 to the Background Environment Using Observation-Driven Simulations and MYRORSS Azimuthal Shear Analyses](forecast.md#ref-17720a9c4cc2)
 - [Examining tornado exposure, post-tornado distress, and gender following the March 2020 tornado in Nashville, Tennessee](social.md#ref-c72de440bda9)
 - [Experiencing More Tornadoes Increases Risk of Severe Weather Phobia Symptoms](social.md#ref-a967e1e28f11)
@@ -540,6 +546,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Indonesia tornado database: tornado climatology of Indonesia](climatology.md#ref-664899e773e5)
 - [Influence of swirl ratio on the structure and dynamics of tornado-like vortices](foundations.md#ref-f6c93b45aa02)
 - [Ingredient-Based Analysis and Simulation of Violent European F4/F5 Tornadoes between 1965 and 197](forecast.md#ref-bebba1420e00)
+- [Interactions between Supercells in Multistorm Simulations](foundations.md#ref-903b41ecdc34)
 - [Interpretable Dual-Stream Learning for Local Wind Hazard Prediction in Vulnerable Communities](impacts.md#windhazard2025)
 - [Interpretation and prediction of the three-dimensional coherent structure and its dynamics of tornado-like vortex via delayed proper orthogonal decomposition](engineering.md#ref-484af7db0c34)
 - [Investigating How NWS Meteorologists, Emergency Managers, and the Public Interpret Conditional Intensity Forecasts for Severe Weather](social.md#ref-e0f459dba18e)
@@ -729,6 +736,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [An LSTM deep learning framework for history-based tornado prediction using meteorological data and damage assessment using NDVI anomalies](dl.md#ref-cfd5ab87f798)
 - [An unusually prolonged Pacific-North American pattern promoted the 2021 winter Quad-State Tornado Outbreaks](climatology.md#ref-3889d232fa83)
 - [An Update for Predicting Left-Moving Supercell Motion](forecast.md#ref-9e10aff71954)
+- [Analysis of Hail Production via Simulated Hailstone Trajectories in the 29 May 2012 Kingfisher, Oklahoma, Supercell](forecast.md#ref-cee7ebe12de0) · [Code](https://github.com/adams-selin/cm1_4dhailcast)
 - [Analysis of infrasound array data from tornadic storms in the southeastern United States](sensing.md#ref-332108f15baa)
 - [Analysis of October 2013 Tornado in Mugla (Sarigerme), Türkiye and its Destructive Impacts on the Coastline](impacts.md#ref-cf13b6b6f1b4)
 - [Application of ANFIS in Decision-Making on the Smart Control Early Warning System for Tornadoes](forecast.md#ref-3c645d69379a)
@@ -790,6 +798,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Generalizing Markov chain monte Carlo for posterior sampling with applications to great plains tornado occurrence](climatology.md#ref-524087b7ac08)
 - [Generative Ensemble Deep Learning Severe Weather Prediction from a Deterministic Convection-Allowing Model](dl.md#sha2024ensemble) · [Code](https://github.com/yingkaisha/AIES_23_0094)
 - [Harpies and Boreads, tornadoes and aerial whirlwinds: The Strophades Islands and the myth of Phineus in the Greek tradition](social.md#ref-59370c60c881)
+- [How Does Vertical Wind Shear Influence Updraft Characteristics and Hydrometeor Distributions in Supercell Thunderstorms?](foundations.md#ref-ea4d56ec40aa)
 - [Ice Crystal Alignment: A Concept for High-Temporal-Resolution Monitoring Using Polarimetric Phased Array Radar](radar.md#ref-11f24f7a1cf6)
 - [Impact of Synoptic Weather Patterns Along the Pacific Coastline of Japan on Tornado Wind Hazard Curves](engineering.md#ref-9749930ff0bb)
 - [Impacts of Sampling and Storm-Motion Estimates on RUC/RAP-Based Discriminations of Nontornadic and Tornadic Supercell Environments](climatology.md#ref-c3ff282d0e8d)
@@ -879,6 +888,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Study on coherent structures in the flow field of single-cell and vortex breakdown tornado-like vortices](engineering.md#ref-e96673ac88b9)
 - [Study on wind load characteristics of gable roof under tornado](engineering.md#ref-a94ec2b0ba21)
 - [Supercell precipitation contribution to the United States hydroclimate](climatology.md#ref-77ab5365bb42)
+- [Supercell Thunderstorms in Complex Topography—How Mountain Valleys with Lakes Can Increase Occurrence Frequency](climatology.md#ref-7d12d1b7677b)
 - [Supercell Tornadogenesis: Recent Progress in Our State of Understanding](foundations.md#ref-1c0459055dd8)
 - [Supercells and Tornado‐Like Vortices in an Idealized Global Atmosphere Model](engineering.md#ref-bbb58a1b3dce)
 - [Synoptic and Meso Scale Mechanisms of Reported Tornado-like Gust Wind Event in Korea Using High-resolution Numerical Simulation](foundations.md#ref-2216089dab61)
@@ -898,6 +908,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Potential Roles of Preexisting Airmass Boundaries on a Tornadic Supercell Observed by TORUS on 28 May 2019](foundations.md#ref-62eb3fd403b6)
 - [The Propagation, Evolution, and Rotation in Linear Storms (PERiLS) Project](sensing.md#perils2024)
 - [The regionality and seasonality of tornado trends in the United States](climatology.md#ref-98abe7b1a54e) · [Code](https://github.com/Matt0604/TornadoTrends)
+- [The Sensitivity of Supercell Cold Pools to the Lifting Condensation Level and the Predicted Particle Properties Microphysics Scheme](foundations.md#ref-9feaa354afe4)
 - [The Tornado Archive: Compiling and Visualizing a Worldwide, Digitized Tornado Database](data.md#maas2024)
 - [The USE OF DIGITAL COMICS IN TORNADO MITIGATION FOR ELEMENTARY SCHOOL STUDENTS](social.md#ref-8e7dfeb4a8d3)
 - [The Violent Tornado on 24 June 2021 in Czechia: Damage Survey, Societal Impacts, and Lessons Learned](impacts.md#ref-4bff667ad0ba)
@@ -1068,6 +1079,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Integrative data-driven approaches to tornado wind field reconstruction](impacts.md#ref-5a2f4f36fc40)
 - [Intended Response to Tornado Watches among Tennessee Residents](forecast.md#ref-57cf158c1cd6)
 - [Interpreting Warn-on-Forecast System Guidance, Part I: Review of Probabilistic Guidance Concepts, Product Design, and Best Practices](forecast.md#ref-9d390a8cc524)
+- [Investigating the Development and Characteristics of Streamwise Vorticity Currents Produced by Outflow Surges in Simulated Supercell Thunderstorms](foundations.md#ref-7ff70997924b)
 - [Investigating the Relationship between Polarimetric Radar Signatures of Hydrometeor Size Sorting and Tornadic Potential in Simulated Supercells](evaluation.md#ref-a1568a0be0b2)
 - [Investigation of Damaged Structures Exposed to the Tornadoes in National Capital Region of Canada](engineering.md#ref-1cbc5d80678d)
 - [Investigation of the fluctuating velocity in a single-cell tornado-like vortex based on coherent structure extraction](engineering.md#ref-e0c7be7c1780)
@@ -1384,6 +1396,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Storm-Scale Polarimetric Radar Signatures Associated with Tornado Dissipation in Supercells](evaluation.md#ref-375cef7a901b)
 - [Storm-Scale Predictability and Analysis of the 13 April 2020 Central Savannah River Area Tornado Outbreak](forecast.md#ref-420046b67076)
 - [Students’ Resiliency towards Experiencing Tornado](social.md#ref-3318c7a05271)
+- [Supercell Thunderstorm Charge Structure Variability and Influences on Spatial Lightning Flash Relationships with the Updraft](sensing.md#ref-55c8f788c017)
 - [Terrain Effects on the 13 April 2018 Mountainburg, Arkansas EF2 Tornado](foundations.md#ref-51991a2ad159)
 - [Testing Tornado Aerodynamics](engineering.md#ref-7f42008ecec6)
 - [The 2021 Tornado Season: December Devastation](climatology.md#ref-eeabca946475)
@@ -1400,6 +1413,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Relationship of Community Knowledge and Attitudes with the Handling of Tornado Natural Disasters in Sumbul District, Dairi Regency](social.md#ref-ce04dfadd83f)
 - [The Statistical History of US Tornadoes](climatology.md#ref-0c551da9d610)
 - [Theory of Parcel Vorticity Evolution in Supercell-Like Flows](foundations.md#ref-f955a8429a40)
+- [Three-Dimensional Thermodynamic Observations in Supercell Thunderstorms from Swarms of Balloon-Borne Sondes](sensing.md#ref-7b8dc39c7765)
 - [To Warn or Not to Warn: Factors Influencing National Weather Service Warning Meteorologists’ Tornado Warning Decisions](forecast.md#ref-f630188737d9)
 - [Tornado climatology and potentially severe convective environments in Mexico](climatology.md#ref-81e667093d28)
 - [Tornado Fatalities in Context: 1995–2018](social.md#ref-f50f2c5292af) · [Code](https://github.com/tfricker/Tornado-Casualty-Rates)
@@ -1465,6 +1479,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A characterisation of Alpine mesocyclone occurrence](climatology.md#ref-94b4fff1f3a5)
 - [A Derivation of the power Dissipation Index Using Peak Virtual Power](rating.md#ref-37ee57c0f668)
 - [A dynamic and thermodynamic analysis of the 11 December 2017 tornadic supercell in the Highveld of South Africa](foundations.md#ref-61f8f414d998)
+- [A Fast Linear Semi-Lagrangian Advection Scheme Coupled with Spectral (bin) Microphysics to Simulate an Idealized Super Cell Storm in WRF](forecast.md#ref-d0f1abca72c8)
 - [A Longitudinal Examination of Interpersonal Violence Exposure, Concern for Loved Ones During a Disaster, and Web-Based Intervention Effects on Posttraumatic Stress Disorder Among Adolescent Victims of the Spring 2011 Tornadoes](social.md#ref-a1a8a16fd1bf)
 - [A Multi-Platform Reanalysis of the Kankakee Valley Tornado Cluster on 30 June 2014](foundations.md#ref-3180379f2ce3)
 - [A Seasonal Probabilistic Outlook for Tornadoes (SPOTter) in the Contiguous United States Based on the Leading Patterns of Large-Scale Atmospheric Anomalies](climatology.md#ref-6068423ea5b1)
@@ -1520,6 +1535,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Colorful Language: Investigating Public Interpretation of the Storm Prediction Center Convective Outlook](social.md#ref-0da990e2a5c2)
 - [Community resilience assessment of an EF-5 tornado using the IN-CORE modeling environment](climatology.md#ref-94c40194a3b6)
 - [Compared to What? Establishing Environmental Baselines for Tornado Warning Skill](evaluation.md#ref-27db54f6de40)
+- [Comparing Observations and Simulations of the Streamwise Vorticity Current and the Forward Flank Convergence Boundary in a Supercell Storm](foundations.md#ref-b4d8b98e2f51)
 - [Comparisons of Hybrid En3DVar with 3DVar and EnKF for Radar Data Assimilation: Tests with the 10 May 2010 Oklahoma Tornado Outbreak](forecast.md#ref-22d913269eb0)
 - [Composite Analysis of Cool-Season Florida Tornado Outbreaks](climatology.md#ref-35e5731e6802)
 - [Contextualising the Increasing Risk of Floods and Tornadoes](social.md#ref-c5ce80f11b53)
@@ -1596,7 +1612,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Lightning and Secondary Convection in the Anvil of the May 29, 2012 Oklahoma Supercell Storm Observed by DC3](sensing.md#ref-f069e895dca2)
 - [Long-Lived Tornadic Supercell over Colorado and Wyoming, 22 May 2008](foundations.md#ref-4d3a50ac1c25)
 - [Machine learning classification of significant tornadoes and hail in the U.S. using ERA5 proximity soundings](ml.md#gensini2021)
-- [Machine Learning with Feature Importance Analysis for Tornado Prediction from Environmental Sounding Data](ml.md#ref-42ef1c4a9f4b)
+- [Machine Learning with Feature Importance Analysis for Tornado Prediction from Environmental Sounding Data](ml.md#ref-42ef1c4a9f4b) · [Code](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8)
 - [Mathematical Model of a Powerful Tornado in the Atmosphere](foundations.md#ref-5fd8e5a191fa)
 - [Mean storms: Composites of radar reflectivity images during two decades of severe thunderstorm events](radar.md#ref-8b3f99b854f1) · [Code](https://github.com/ahaberlie/SVRIMG)
 - [Meteorological Analyses of the Tri-State Tornado Event of March 1925](foundations.md#ref-d80b6475362a)
@@ -1845,6 +1861,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Environmental Controls on the Climatological Scaling of Tornado Frequency with Intensity](climatology.md#ref-7eada5add0f9)
 - [Establishing a Cyclone Generator to Study the Rotation and Advance Characteristics of Tornadoes](foundations.md#ref-249628a46016)
 - [Estimating Wind Damage in Forested Areas Due to Tornadoes](impacts.md#ref-bffee6b34254)
+- [Evaluating the Effective Inflow Layer of Simulated Supercell Updrafts](climatology.md#ref-46c1549e6598)
 - [Evaluating tornado casualty rates in the United States](social.md#ref-c656d5eda164) · [Code](https://github.com/tfricker/Tornado-Casualty-Rates)
 - [Evolution of a Tornado and Debris Ball Associated With Super Typhoon Hagibis 2019 Observed by X‐Band Phased Array Weather Radar in Japan](radar.md#ref-ff71614e15fb)
 - [Examining Environmental Conditions, Storm-scale Characteristics, and Tornado Potential in Observed and Simulated Supercell Thunderstorms](foundations.md#ref-8119b74f62a2)
@@ -1907,6 +1924,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Modeling the Impact of 5G Leakage on Weather Prediction](evaluation.md#ref-55f90f08e7ed)
 - [Modes of Storm-Scale Variability and Tornado Potential in VORTEX2 Near- and Far-Field Tornadic Environments](climatology.md#ref-9628d42ccd57)
 - [Moisture Attribution and Sensitivity Analysis of a Winter Tornado Outbreak](climatology.md#ref-1fd3aabf85d6) · [Code](https://github.com/mariajmolina/wrf-sst-sensitivity)
+- [Multiple-Platform and Multiple-Doppler Radar Observations of a Supercell Thunderstorm in South America during RELAMPAGO](radar.md#ref-b106374b28c3)
 - [Natural Hazards Twitter Dataset](data.md#ref-3577d431d5d5)
 - [Natural Hazards, Disasters, and Demographic Change: The Case of Severe Tornadoes in the United States, 1980–2010](climatology.md#ref-a566ca0f6114)
 - [Near-Ground Wind Profiles of Tornadic and Nontornadic Environments in the United States and Europe from ERA5 Reanalyses](climatology.md#ref-f21f4380a901)
@@ -1967,6 +1985,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Severe Weather Forecasts and Public Perceptions: An Analysis of the 2011 Super Outbreak in Tuscaloosa, Alabama](social.md#ref-9ce6db60a480)
 - [Simulated Evolution and Severe Wind Production by the 25–26 June 2015 Nocturnal MCS from PECAN](foundations.md#ref-64c9e12ae361)
 - [Simulated Performance of Cross-Laminated Timber Residential Structures Subject to Tornadoes](engineering.md#ref-d10c0c81f5ec)
+- [Simultaneous Dual-Doppler and Mobile Mesonet Observations of Streamwise Vorticity Currents in Three Supercells](radar.md#ref-37190fd9db0a)
 - [Southeastern U.S. Tornado Outbreak Likelihood Using Daily Climate Indices](climatology.md#ref-284332f15168)
 - [Statistical Analysis of the Northern Arizona Tornado Outbreak](climatology.md#ref-6fbd17dc3f88)
 - [Statistical and Empirical Relationships between Tornado Intensity and Both Topography and Land Cover Using Rapid-Scan Radar Observations and a GIS](radar.md#ref-033de762c0e9)
@@ -1996,6 +2015,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Interannual and Interdecadal Variability of Soil Moisture and Recent Tornado Activity (F2 or Greater) in the Central USA](climatology.md#ref-566fe277c64f)
 - [The lodging of crops by tornadoes](impacts.md#ref-6f23df3f5728)
 - [The Madden-Julian Oscillation and its relation to tornado outbreaks in the central and eastern United States](climatology.md#ref-6a46ba905284)
+- [The Mechanisms Responsible for Large Near-Surface Vertical Vorticity within Simulated Supercells and Quasi-Linear Storms](foundations.md#ref-33723093349c)
 - [The Northern Tornadoes Project - Mapping Canada's Tornadoes, Lightning Talk (7 min)](data.md#ref-e4fcb3a00509)
 - [The Northern Tornadoes Project: Uncovering Canada’s True Tornado Climatology](climatology.md#ref-34e61d3bf8e9)
 - [The Observed Relationship Between Pretornadic Mesocyclone Characteristics and Tornado Intensity with Machine Learning Applications](ml.md#ref-6b083f639454)
@@ -2044,10 +2064,11 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Understanding the Nonuniform Perception of Tornado Risk in Central Oklahoma](social.md#ref-8f2bc19f2c04)
 - [Unsupervised Severe Weather Detection Via Joint Representation Learning Over Textual and Weather Data](ml.md#ref-a03d70ecd379) · [Code](https://github.com/davidath/severe-weather-detect)
 - [Unusually Devastating Tornadoes in the United States: 1995–2016](climatology.md#ref-ad7a0d7da255) · [Code](https://github.com/tfricker/Unusually-Devastating-Tornadoes)
+- [Updraft Vertical Velocity Observations and Uncertainties in High Plains Supercells Using Radiosondes and Radars](sensing.md#ref-736df901f56e)
 - [US Tornado Outbreak Climatologies Based on Different Definitions of "Outbreak," 1975–2014](climatology.md#ref-9a454b0e18ce)
 - [Using Blue Waters to Assess Tornadic Outbreak Forecast Capability by Lead Time](forecast.md#ref-6b3f60a3a834)
 - [Using Characteristics of Tornadic Debris Signatures to Estimate Tornado Intensity](radar.md#ref-e7535788e8ea)
-- [Using Machine Learning Techniques for Supercell Tornado Prediction with Environmental Sounding Data](ml.md#ref-e5858abe368e)
+- [Using Machine Learning Techniques for Supercell Tornado Prediction with Environmental Sounding Data](ml.md#ref-e5858abe368e) · [Code](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8)
 - [Using statistical learning approaches to understand trends and variability of tornadoes across the continental United States](ml.md#ref-53f1bfe1ac53)
 - [Uso de sensoriamento remoto via satélite na identificação de rastros de destruição por tornados em um evento de tempo severo no Rio Grande do Sul](climatology.md#ref-d36a64b9e5a7)
 - [Validation of Time-Dependent Repair Recovery of the Building Stock Following the 2011 Joplin Tornado](engineering.md#ref-f85893b4dc80)
@@ -2096,6 +2117,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [25 años de tornados en Cataluña (1992-2017)](climatology.md#ref-c3cd0134f68d)
 - [\[DC\] Learning Tornado Formation via Collaborative Mixed Reality](foundations.md#ref-3f3f1ff5e096)
 - [A Bayesian Hierarchical Modeling Framework for Correcting Reporting Bias in the U.S. Tornado Database](data.md#ref-d59e8aa524d5)
+- [A Case Study of Terrain Influences on Upscale Convective Growth of a Supercell](climatology.md#ref-368c40a2f0f5)
 - [A Century of Progress in Severe Convective Storm Research and Forecasting](evaluation.md#brooks2019history)
 - [A Comparison of Tornadic and False Alarm Convective Cells in the Outer Rainbands of Hurricane Harvey](evaluation.md#ref-3663ebdcf192)
 - [A Comprehensive Analysis of Tornadic Debris Signatures Associated with Significant Tornadoes from 2010-2017](radar.md#ref-c263bbb45e11)
@@ -2259,6 +2281,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Object-Based Verification of Short-Term, Storm-Scale Probabilistic Mesocyclone Guidance from an Experimental Warn-on-Forecast System](evaluation.md#ref-6a4481fd2b73)
 - [Observation and Real-Time Simulation of a Tornado Event in Hong Kong on 29 August 2018](foundations.md#ref-caa74e4fcf81)
 - [Observation of Parent Clouds of Tornadoes by Compact Polarimetric Radar Network](radar.md#ref-d9b2a0bc5a46)
+- [Observations of Near-Surface Vertical Wind Profiles and Vertical Momentum Fluxes from VORTEX-SE 2017: Comparisons to Monin–Obukhov Similarity Theory](sensing.md#ref-9f1ffbd5ef60)
 - [Occurrence of Anticyclonic Tornadoes in a Topographically Complex Region of Mexico](climatology.md#ref-036786644231)
 - [ON A NEW APPROACH TO FORECASTING TORNADO-DANGEROUS SITUATIONS AND OTHER DANGEROUS CONVECTIVE PHENOMENA](forecast.md#ref-357af534f810)
 - [On characteristic reanalysis-based values of convective instability indices for Northern Eurasia tornadoes](foundations.md#ref-5b43617e000d)
@@ -2326,6 +2349,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Probability of an EF-5 Tornado Being an EF-5 Torando: A Quantified Comparison of Damage Indicator Availability](rating.md#ref-9172b63b2a5c)
 - [The Relationship between Overshooting Tops in a Tornadic Supercell and Its Radar-Observed Evolution](radar.md#ref-7c5b92d1609e)
 - [The relationship between policy and disaster economic recovery: a case study of the 2011 Joplin, Missouri tornado](social.md#ref-cdcf52596ec0)
+- [The Relative Impact of Ice Fall Speeds and Microphysics Parameterization Complexity on Supercell Evolution](forecast.md#ref-8f63f184144e)
 - [The role of complex terrain in the generation of tornadoes in the west of Mexico](climatology.md#ref-ae059ab173ac)
 - [The Temporal Evolution of Tornadic and Non-Tornadic VORTEX2 Near-Storm Environments](forecast.md#ref-c3ee24a2f8c6)
 - [Theories on Tornado and Waterspout Formation in Ancient Greece and Rome](foundations.md#ref-9f7746a65e51)
@@ -2508,6 +2532,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Electrohydrodynamic Model of Forming Tornado and Downburst from the Thundercloud](foundations.md#ref-f2f161d369cf)
 - [Els fiblons a Espanya : climatologia i catàleg de tornados i trombes](climatology.md#ref-17e33faaeeea)
 - [Engineering Analysis of a Full-Scale High-Resolution Tornado Wind Speed Record](engineering.md#ref-f1840d9268aa)
+- [Ensemble Sensitivity Analysis for Targeted Observations of Supercell Thunderstorms](forecast.md#ref-2ac07fb57ab9)
 - [Environment and Evolution of the 3 April 2018 Tornadic QLCS across North Alabama during VORTEX-SE](foundations.md#ref-753a10f6061d)
 - [Estudio de evento de tornado en San Cristóbal de Las Casas, Chiapas, México](foundations.md#ref-c9f825543e98)
 - [Evaluation and Repair of Tornado Damage to a Large Manufacturing Plant](impacts.md#ref-5cfad829bd53)
@@ -2790,6 +2815,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A qualitative study of mobile home resident perspectives on tornadoes and tornado protective actions in South Carolina, USA](social.md#ref-20de3e085523)
 - [A RESSIGNIFICAÇÃO DOS SENTIMENTOS VIVENCIADOS POR MORADORES DE XANXERÊ – SC APÓS SEREM ATINGIDOS POR UM TORNADO](social.md#ref-c0e732100c8c)
 - [A Severe Weather Quick Observing System Simulation Experiment (QuickOSSE) of Global Navigation Satellite System (GNSS) Radio Occultation (RO) Superconstellations](forecast.md#ref-4a40cb32b1e5)
+- [A Stochastic Perturbed Parameterization Tendency Scheme for Diffusion (SPPTD) and Its Application to an Idealized Supercell Simulation](forecast.md#ref-f7afe5d56de1)
 - [A Study of Supercell Tornadogenesis Using Data Assimilation and High-resolution Ensemble Forecasts](forecast.md#ref-1132aff6d48e)
 - [A Study of Tornadic Severe Convection Systems in Taiwan](foundations.md#ref-48b908bc740d)
 - [A study on the structure of tornado-spawning typhoons](foundations.md#ref-4cfcab082bae)
@@ -2848,6 +2874,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Condiciones que favorecen el desarrollo de tornados en las provincias occidentales de Cuba en los períodos lluvioso y poco lluvioso](forecast.md#ref-b16b017db588)
 - [Controls of updraft size, cold pool characteristics, and potential tornado intensity in supercell thunderstorms](foundations.md#ref-b94d4e374504)
 - [Convective Mode Climatology of Tennessee Tornado Events and Effect on National Weather Service Warning Processes](climatology.md#ref-aa378dbd7c2b)
+- [Convectively Induced Stabilizations and Subsequent Recovery with Supercell Thunderstorms during the Mesoscale Predictability Experiment (MPEX)](climatology.md#ref-0c027a971dab)
 - [Correlations between Topography and Land Cover with Tornado Intensity using Rapid-Scan Mobile Radar Observations and Geographic Information System Data](rating.md#ref-967bcd0874c5)
 - [Cost vs. safety: A novel design for tornado proof homes](engineering.md#ref-186ec3217631)
 - [Critical wind speeds for tornado-induced vehicle movements](engineering.md#ref-d9442919e89d)
@@ -2915,6 +2942,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [High-Spatiotemporal Dual-Polarization Radar Observations for a Tornado Case in Korea](radar.md#ref-03c8e0d6d8b1)
 - [How damages caused by tornado can influence the carbon balance of an 80-year old temperate pine forest?](impacts.md#ref-a760d6422d22)
 - [How Much Does “Backing Aloft” Actually Impact a Supercell?](foundations.md#ref-bd6548628a9f)
+- [Impact of Variations in Upper-Level Shear on Simulated Supercells](climatology.md#ref-78b4d74083a5)
 - [Impacts of ENSO on Tornado Frequency, Intensity, and Geography Across the Eastern United States](climatology.md#ref-565778563435)
 - [Impacts of Microphysics and PBL Physics Schemes on Tornado Outbreak Prediction](forecast.md#ref-2532383046b1)
 - [Improved characterization of damage patterns from idealized tornado models](impacts.md#ref-2dc2dcc62c3a)
@@ -2993,6 +3021,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Radar Observations of a Small Tornado on 5 April 2017 during VORTEX-SE](radar.md#ref-f7cf07d572cf)
 - [Radar Observations of Tornado-Warned Convection Associated with Tropical Cyclones over Florida](evaluation.md#ref-8fcfcde276fb)
 - [Reality Capture for Tornado Damage to Structures](engineering.md#ref-a6ef4e44ead2)
+- [Rear-Flank Outflow Dynamics and Thermodynamics in the 10 June 2010 Last Chance, Colorado, Supercell](foundations.md#ref-03c4934e6b91)
 - [Recent Results Using RaXPol to Document Tornadogenesis and Recent Upgrades to the Radar](radar.md#ref-e3b270e14d95)
 - [Regional Variations in the Meteorological and Societal Implications of Storms Producing Significant Tornadoes](social.md#ref-69d220e30693)
 - [Relationship of Latitudinal Extent of Tornado Outbreaks to Atmospheric Parameters](climatology.md#ref-8ac4682f93c5)
@@ -3031,9 +3060,11 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The 24 February, 2016 Tornado in Northeast Pennsylvania: A Case Study of Cold-Season Tornado Occurrence within a Quasi-Linear Convective System](climatology.md#ref-f01984f6f619)
 - [The 29-30 November 2016 Northern Alabama Tornado Outbreak, Part 1: Radar and Vertical Profiling Observations of a Complex Supercell Mesocyclone](radar.md#ref-f04b6eca115a)
 - [The 29-30 November 2016 Northern Alabama Tornado Outbreak, Part 2: Radar, Profiler, and In-Situ Observations of the Role of Topography in Supercell and Tornado Environmental Evolution](radar.md#ref-49c10a49c222)
+- [The 6 May 2010 Elevated Supercell during VORTEX2](foundations.md#ref-c8b02792990e)
 - [THE DESCRIPTION OF ATMOSPHERIC PARAMETERS DUE TO WATERSPOUT IN TARAKAN AUGUST 26th 2015 (NORTH KALIMANTAN-INDONESIA)](foundations.md#ref-45a7caadad54)
 - [The Effect of Social Influence on Perception of Tornado Warnings](social.md#ref-bfcc891efd57)
 - [The Effects of Hurricane and Tornado Disasters on Pregnancy Outcomes](impacts.md#ref-f7d251c3ce64)
+- [The Impact of a Stochastically Perturbing Microphysics Scheme on an Idealized Supercell Storm](forecast.md#ref-e408f18ef909)
 - [The Impact of a Violent Tornado in Norman, Oklahoma](foundations.md#ref-9560e045ec0b)
 - [The Impact of El Niño–Southern Oscillation (ENSO) on Winter and Early Spring U.S. Tornado Outbreaks](climatology.md#ref-a0f5e9e89dad)
 - [The modern climatology of Northern Eurasia tornadoes and waterspouts](climatology.md#ref-4e27da1a141a)
@@ -3204,6 +3235,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Community emergency department utilization following a natural disaster (the Goderich Tornado)](social.md#ref-404634d7a474)
 - [Comparing Effectiveness of Four Graphical Designs for Probabilistic Hazard Information for Tornado Threat](social.md#ref-6a17b84db189)
 - [Comparison of analytical vortex models to experimentally modeled tornado-like vortices](foundations.md#ref-ce198ee7d43d)
+- [Comparison of Simulated Polarimetric Signatures in Idealized Supercell Storms Using Two-Moment Bulk Microphysics Schemes in WRF](forecast.md#ref-2afcae87cfb1)
 - [Comparison of the Tornadic and Nontornadic Supercells Intercepted by VORTEX2 on 10 June 2010](foundations.md#ref-4b05114fb76d)
 - [Comparison on Wind Effects of Tornadic and Straight-line Wind Fields on Spherical Dome Structures](engineering.md#ref-89d18ef0ec43)
 - [Composite Environments of Severe and Nonsevere High-Shear, Low-CAPE Convective Events](climatology.md#ref-58dd30baabc7)
@@ -3299,6 +3331,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Lidar-Based Methodology to Evaluate Fragility Models for Tornado-Induced Roof Damage](engineering.md#ref-fa0b913c6f59)
 - [Lightning Strike, Tornado (Cyclone), Hurricane (Typhoon), Flood, Earthquake, Tidal Wave (Tsunami), Landslide (Mudslide), Volcano, and Snow Avalanche](impacts.md#ref-2534110a4135)
 - [Literature review of tornado action and related issues of nuclear power plants under extreme wind load](engineering.md#ref-ec874ba70749)
+- [Long-Term Morphological Changes in Simulated Supercells Following Mergers with Nascent Supercells in Directionally Varying Shear](foundations.md#ref-e132cadd3fa9)
 - [Low-Level Vorticity Budget Analysis of a Simulated Long-Lived Violent Tornado](foundations.md#ref-b5a4083ded07)
 - [Mesocyclones in Central Europe as seen by radar](radar.md#ref-ff5cc2c431e0)
 - [Mobile Doppler Radar Observations of a Cyclic Supercell that Produced a Multi-Vortex Tornado on 22 May 2016 in the Texas Panhandle](radar.md#ref-89179c0ad3cc)
@@ -3546,6 +3579,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Appendix C Tornadoes in the United Kingdom and Ireland 1054–2013](climatology.md#ref-7e37d9242138)
 - [Applications of Data Mining to Predict Mesoscale Weather Events (Tornadoes and Cloudbursts)](ml.md#ref-6699f3cc7ea5)
 - [Applications of Earth Remote Sensing for Identifying Tornado and Severe Weather Damage](impacts.md#ref-e1844c21efb1)
+- [Assimilation of Cloud-Top Temperature and Radar Observations of an Idealized Splitting Supercell Using an Observing System Simulation Experiment](forecast.md#ref-93648538177e)
 - [Assimilation of Polarimetric Radar Data to Improve the Microphysical State of Tornadic Supercells Using the Ensemble Kalman Filter](forecast.md#ref-16205a17dfb7)
 - [Assimilation of rainwater estimated by a polarimetric radar for tornado outbreaks on 6 May 2012](forecast.md#ref-49f026216324)
 - [Association between Rear Flank Gust Front Mesocyclone-relative Position and Supercell Microphysical Variability](climatology.md#ref-73f6962c3221)
@@ -3568,6 +3602,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Climatology, Storm Morphologies, and Environments of Tornadoes in the British Isles: 1980–2012](climatology.md#ref-8d455ae006ef)
 - [Climatología de tornados en España Peninsular y Baleares](climatology.md#ref-b4d0b808e47c)
 - [Climatología de tornados en México](climatology.md#ref-b84ae915f616)
+- [Comments on “Observations of Wall Cloud Formation in Supercell Thunderstorms during VORTEX2”](foundations.md#ref-8365427b6f0a)
 - [Comorbidity of PTSD, Major Depression, and Substance Use Disorder Among Adolescent Victims of the Spring 2011 Tornadoes in Alabama and Joplin, Missouri](social.md#ref-d878fcac0a82)
 - [Comparison of two methods of near-surface wind speed estimation in the 22 May, 2011 Joplin, Missouri Tornado](engineering.md#ref-4b43691371e2)
 - [Comprehensive Analysis of Tornadic Daily Cycles from 1979 to 2013](climatology.md#ref-1960361043a9)
@@ -3627,8 +3662,10 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [High-Temporal Resolution Polarimetric X-Band Doppler Radar Observations of the 20 May 2013 Moore, Oklahoma, Tornado](radar.md#ref-15c044332d38)
 - [Historical tornadoes in the British Isles](climatology.md#ref-b40bb7d01fd8)
 - [How do heat waves, cold waves, droughts, hail and tornadoes affect US agriculture?](impacts.md#ref-acf65ce21428)
+- [Impact of Environmental Heterogeneity on the Dynamics of a Dissipating Supercell Thunderstorm](climatology.md#ref-c7fdf1398559)
 - [Impact of tornadoes on hospital admissions for acute cardiovascular events](social.md#ref-af26d5bb9065)
 - [Impacts of a Storm Merger on the 24 May 2011 El Reno, Oklahoma, Tornadic Supercell](foundations.md#ref-77d73ad7a3aa)
+- [Impacts of Increasing Low-Level Shear on Supercells during the Early Evening Transition](climatology.md#ref-62a3eb7e3e40)
 - [Impacts of urban heat islands on strong tornadoes](foundations.md#ref-58abe50eee7a)
 - [Implementation of the geo-correlation methodology for predictability of catastrophic weather events: long-term US tornado season and short-term hurricanes](forecast.md#ref-ea7959d4c9cc)
 - [Influence of the El Niño/Southern Oscillation on tornado and hail frequency in the United States](climatology.md#ref-27369dca5906)
@@ -3647,9 +3684,11 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [MESOSCALE METEOROLOGY | Waterspouts](foundations.md#ref-60cdf2b2dec4)
 - [Mesovortices within the 8 May 2009 Bow Echo over the Central United States: Analyses of the Characteristics and Evolution Based on Doppler Radar Observations and a High-Resolution Model Simulation](radar.md#ref-0ba0ff817bd2)
 - [Mobile Home Resident Perspectives on Preparedness, Protective Action, and Evacuation for Tornado Hazards](social.md#ref-21eafa6d629c)
+- [Modifications to the Near-Storm Environment Induced by Simulated Supercell Thunderstorms](climatology.md#ref-ef64d795d498)
 - [Moore, Oklahoma, Tornado of 2013](impacts.md#ref-fd36562767e6)
 - [Mother Recollections of a Tornado](social.md#ref-398efea964ec)
 - [Multiscale EnKF Assimilation of Radar and Conventional Observations and Ensemble Forecasting for a Tornadic Mesoscale Convective System](forecast.md#ref-df6d4e737bc5)
+- [Near-Ground Rotation in Simulated Supercells: On the Robustness of the Baroclinic Mechanism](foundations.md#ref-dfc0d24ade37)
 - [New Methods in Tornado Climatology](climatology.md#ref-754993cd4fc0)
 - [Novel Tornado Detection Using an Adaptive Neuro-Fuzzy System with S-Band Polarimetric Weather Radar](ml.md#wang2015)
 - [Number of Warning Information Sources and Decision Making During Tornadoes](forecast.md#ref-f86daf0a2bed)
@@ -3660,6 +3699,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Observations of an Unusual Nonsupercellular Tornado](foundations.md#ref-64f22bce602c)
 - [Observations of the Influence of Hilly Terrain on Tornado Path and Intensity from the Damage Investigation of the 2014 Tornado in Mayflower, Arkansas](engineering.md#ref-97982a8623ba)
 - [On the Environment of Supercells That Produce Anticyclonic-Cyclonic Tornado Pairs](forecast.md#ref-d2ecf2e921ec)
+- [On the Mechanisms of Rain Formation in an Idealized Supercell Storm](foundations.md#ref-370f64a21e34)
 - [On the Use of Advection Correction in Trajectory Calculations](foundations.md#ref-a1abf5cee257)
 - [On Tornados: Storm Exposure, Coping Styles, and Resilience](social.md#ref-2cf806865d52)
 - [OPTIMAL OPERATION OF TORNADO WARNINGS BASED ON COST-LOSS MODEL](forecast.md#ref-9bdf644e3763)
@@ -3691,7 +3731,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Rebuilding Sustainable Communities for Children and Families After Disaster: Recommendations from Symposium Participants in Response to the April 27th, 2011 Tornadoes](social.md#ref-bda6e37dd225)
 - [Reconstruction of a near-surface tornado wind field from observed building damage](engineering.md#ref-4d307545964e)
 - [Research on Penetration Evaluation of Steel plate against Steel Missile by tornado : (Part 3) Results of Impact Tests due to missile by Square Steel Pipe](engineering.md#ref-389ac122861c)
+- [Resolution Dependence of Initiation and Upscale Growth of Deep Convection in Convection-Allowing Forecasts of the 31 May–1 June 2013 Supercell and MCS](forecast.md#ref-9377baad14f0)
 - [Safety Measures after the 2011 Joplin, Missouri, Tornado](foundations.md#ref-5167a82b5c9f)
+- [Sensitivity of Idealized Supercell Simulations to Horizontal Grid Spacing: Implications for Warn-on-Forecast](forecast.md#ref-cb11d27a0085)
 - [Sensitivity of Real-Data Simulations of the 3 May 1999 Oklahoma City Tornadic Supercell and Associated Tornadoes to Multimoment Microphysics. Part I: Storm- and Tornado-Scale Numerical Forecasts](forecast.md#ref-a12de215e4fa)
 - [Severe Thunderstorms and Tornadoes in a Changing Climate](climatology.md#ref-1db564e4ee28)
 - [Simulation of a Tornadoes as a Particular Case of an Attractor-repeller Pairs](foundations.md#ref-2625815ab56a)
@@ -3875,6 +3917,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Cloud-to-ground lightning signatures of long-lived tornadic supercells on 27–28 April 2011](sensing.md#ref-430ac0dae036)
 - [Comment on "Eliminating the major tornado threat in Tornado Alley"](foundations.md#ref-f85f15d6934a)
 - [Communitas in YouTube comments : the March 2012 Henryville tornadoes.](social.md#ref-4df805a13a97)
+- [Composite VORTEX2 Supercell Environments from Near-Storm Soundings](climatology.md#ref-f80013c94a62)
 - [Contrasting environments associated with storm prediction center tornado outbreak forecasts using synoptic-scale composite analysis](forecast.md#ref-288d1b0bd497)
 - [Crowdsourcing Hazardous Weather Reports from Citizens via Twittersphere under the Short Warning Lead Times of EF5 Intensity Tornado Conditions](climatology.md#ref-a137aa3c9829)
 - [D115 つくば竜巻をもたらした下層水蒸気の蓄積過程における黒潮の影響(日本の豪雨・豪雪と黒潮,スペシャル・セッション)](foundations.md#ref-025c96adf4ff)
@@ -4003,10 +4046,13 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Numerical Pattern of 3D Tornado Rise with Account for Mirror Asymmetry](foundations.md#ref-125bbf403bd4)
 - [Numerical Prediction of the 8 May 2003 Oklahoma City Tornadic Supercell and Embedded Tornado Using ARPS with the Assimilation of WSR-88D Data](forecast.md#ref-6ab1d150beb4)
 - [Numerical simulation of tornadoes' meteorological conditions over Greece: A case study of tornadic activity over NW Peloponnese on March 25, 2009](foundations.md#ref-046b21e51f3e)
+- [Numerical Simulations of Bow Echo Formation Following a Squall Line–Supercell Merger](foundations.md#ref-5ca745bc6798)
+- [Numerical Simulations of Lightning and Storm Charge of the 29–30 May 2004 Geary, Oklahoma, Supercell Thunderstorm Using EnKF Mobile Radar Data Assimilation](foundations.md#ref-a89b7bc6fd88)
 - [Numerical study on dynamics of a tornado-like vortex with touching down by using the LES turbulence model](engineering.md#ref-b384f7a8610a)
 - [Objective Identification of Tornado Seasons and Ideal Spatial Smoothing Radii](climatology.md#ref-afbedc874712)
 - [Observations from VORTEX2: The intensification of the Goshen County, Wyoming tornado (05 June 2009)](foundations.md#ref-aa0cf0dcdcda)
 - [Observations of the Boundary Layer near Tornadoes and in Supercells Using a Mobile, Collocated, Pulsed Doppler Lidar and Radar](radar.md#ref-ba104834fbad)
+- [Observations of Wall Cloud Formation in Supercell Thunderstorms during VORTEX2](sensing.md#ref-9ffe56deb660)
 - [On the Mesoscale Structure of Surface Wind and Pressure Fields near Tornadic and Nontornadic Cold Fronts](foundations.md#ref-5e7acf394348)
 - [On the Role of Urban and Vegetative Land Cover in the Identification of Tornado Damage Using Dual-Resolution Multispectral Satellite Imagery](foundations.md#ref-190e135e53bb)
 - [On the Significance of Multiple Consecutive Days of Tornado Activity](climatology.md#ref-597c43a4a42e)
@@ -4030,6 +4076,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Prevalence and predictors of PTSD and depression among adolescent victims of the Spring 2011 tornado outbreak](social.md#ref-7a71d5d86013)
 - [Probabilistic Tornado Warning Plumes](forecast.md#ref-8571b3ff1fed)
 - [PROJECTING RESIDENTIAL TORNADO EXPOSURE RATES THROUGH ARCMAP DIGITIZATION TECHNIQUES AND THE EMPLOYMENT OF BOTH U.S. CENSUS AND MIGRATION PATTERN DATA](social.md#ref-749d9b3d97fe)
+- [Properties of a Simulated Convective Boundary Layer in an Idealized Supercell Thunderstorm Environment](foundations.md#ref-be8d24bdf55a)
 - [Properties of the lightning activity at storm scale during HYMEX SOP1 campaign: Comparison between an isolated storm (05 Sept 2012), a multi-cellular system (24 Sept 2012) and a tornadic cell (14 Oct 2012)](sensing.md#ref-18e3ed31f93f)
 - [Proposing a tornado watch scale](forecast.md#ref-858c4f885144)
 - [Quantitative Insight into Rational Tornado Design Wind Speeds for Residential Wood-Frame Structures Using Fragility Approach](engineering.md#ref-ef634f4255b3)
@@ -4090,6 +4137,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Influence of Topography on the Barneveld Tornado Family that Occurred on June 8, 1984 in Southern Wisconsin](climatology.md#ref-bafacdc01328)
 - [The Invisible Variable behind Tornadic Events? Sensing Water Vapor from Space](foundations.md#ref-ec6d0e51bfc7)
 - [The Joplin tornado of 2011](impacts.md#ref-df6d9879778e)
+- [The Origins of Vortex Sheets in a Simulated Supercell Thunderstorm](foundations.md#ref-ec910f2b1869)
 - [The Role of Multiple-Vortex Tornado Structure in Causing Storm Researcher Fatalities](social.md#ref-1a04d7829f88)
 - [The spatial distribution of tornadoes and high wind impacts associated with inland-moving tropical cyclones in the southeastern United States](climatology.md#ref-9a196e0b9eac)
 - [The Storm Prediction Center Tornadic Storm and Environment Database: Development and Application](data.md#ref-59be340d04b5)
@@ -4187,6 +4235,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A Spatial Point Process Model for Violent Tornado Occurrence in the US Great Plains](climatology.md#ref-5b186954f6e0)
 - [A Statistical and Synoptic Climatology of Tropical Cyclone Tornado Outbreaks](climatology.md#ref-48a7f7376752)
 - [A study of emergency management policy regarding the use of tornado sirens during severe weather in the state of Missouri](social.md#ref-3e13216efbc8)
+- [A Supercell Storm Simulation Using a Nonhydrostatic Cloud-Resolving Model Based on a Hybrid Isentropic-Sigma Vertical Coordinate](foundations.md#ref-097878021b65)
 - [A synoptic climatology of tornadoes in the northeast United States](climatology.md#ref-8faf914c2271)
 - [A Tale of Two Schools: A Case Study of Two Oklahoma School Districts during Tornado Events](foundations.md#ref-112e1a6565b1)
 - [A151 2012年5月6日北関東竜巻に関する気象状況と竜巻(降水システムI,口頭発表)](foundations.md#ref-bfa22fe54a6d)
@@ -4196,7 +4245,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Accuracy of EF Ratings Following a Tornado Event: An Engineer's Perspective](engineering.md#ref-65155daf45f7)
 - [Affordable, sustainable and resilient tornado shelter design using compressed stabilized earth block construction](social.md#ref-4ce3010e4a15)
 - [After the Tornado: An Exploration of Capacity and Vulnerability on Community Engagement in Goderich](social.md#ref-95be623d670a)
+- [An Analysis of Cold Season Supercell Storms Using the Synthetic Dual-Doppler Technique](radar.md#ref-b8fcb9d08ca8)
 - [An analysis of environmental influences on morphologies and tornadogenesis within quasi-linear convective systems](foundations.md#ref-5c6e4c420294)
+- [An Assessment of Low-Level Baroclinity and Vorticity within a Simulated Supercell](foundations.md#ref-4675b48f0cb4)
 - [An assessment of waterspout occurrence in the Eastern Adriatic basin in 2010: Synoptic and mesoscale environment and forecasting method](forecast.md#ref-94ae3d8824f2)
 - [An Australian pyro-tornadogenesis event](foundations.md#ref-891381c3f06c)
 - [An Automated Method for Depicting Mesocyclone Paths and Intensities](radar.md#ref-1c6fae9410e8)
@@ -4241,6 +4292,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Comment on “Why do tornados and hailstorms rest on weekends?” by D. Rosenfeld and T. Bell](climatology.md#ref-fe3a7f48f64e)
 - [Comparative Analysis of Multiple Tornado Tracks During Severe Weather Outbreaks: 2011 Super Outbreak, Alabama](foundations.md#ref-f714c01f027b)
 - [Comparative Analysis of the Tornado Outbreaks Of April 3-4, 1974 and April 27-28, 2011: Deriving Population Exposure Fatality Rate Estimates for Tornado Outbreaks Using Geographic Information Systems (GIS)](social.md#ref-105429ab72b5)
+- [Comparison between Dual-Doppler and EnKF Storm-Scale Wind Analyses: The 29–30 May 2004 Geary, Oklahoma, Supercell Thunderstorm](radar.md#ref-310da1bc95da)
 - [Comparison of Mobile-Radar Measurements of Tornado Intensity with Corresponding WSR-88D Measurements](rating.md#ref-d975f619f7bc)
 - [Comparison of the Canadian and US tornado detection and warning systems](forecast.md#ref-eb72b9a2f417)
 - [Comparison of Two Forecasts for Tornadoes Associated with Cold Core 500-mb Lows: Surprise and Bust](forecast.md#ref-f755f92d4198)
@@ -4260,16 +4312,20 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Difference Between IR Radiation Spectra of Ethanol in Free Diffusion Combustion Regime and Regime Influenced by an Air Flow in Modeling of a Fire Tornado](foundations.md#ref-574bd1baf8a9)
 - [Discriminating Environmental Conditions for Significant Warm Sector and Boundary Tornadoes in Parts of the Great Plains](climatology.md#ref-a5ddda0be679)
 - [Do hailstorms and tornadoes really 'rest on weekends'?](foundations.md#ref-2d0144d5bf62)
+- [Drop-Size Distributions in Thunderstorms Measured by Optical Disdrometers during VORTEX2](sensing.md#ref-ffb969b79db8)
 - [Dry-line, nor’westers and tornadic storms over east India and Bangladesh: An operational perspective through synergie, the new IMD forecaster’s workstation](evaluation.md#ref-cdef7dacb1b3)
 - [Dual-Objective-Based Tornado Design Philosophy](foundations.md#ref-55c9ee740d22)
 - [Dynamical Aspects of the Japan Tsukuba Tornado](foundations.md#ref-4d545e736e05)
+- [Dynamical Influences of Anvil Shading on Simulated Supercell Thunderstorms](foundations.md#ref-616aa2731b81)
 - [Effects of Above Average Temperatures on Tornado Intensity and Frequency](climatology.md#ref-59160b4dc318)
 - [Effects of Tornado Damage, Prescribed Fire, and Salvage Logging on Natural Oak (Quercusspp.) Regeneration in a Xeric Southern USA Coastal Plain Oak and Pine Forest](impacts.md#ref-f524cf7d175d)
 - [EFスケールに基づく構造物安全性検討用竜巻の風速評価(竜巻・ダウンバースト,構造I,2013年度日本建築学会大会(北海道)学術講演会・建築デザイン発表会)](rating.md#ref-f507105d70ac)
+- [EnKF Assimilation of High-Resolution, Mobile Doppler Radar Data of the 4 May 2007 Greensburg, Kansas, Supercell into a Numerical Cloud Model](forecast.md#ref-f6239c9106b8)
 - [Entropic Balance Theory and Radar Observation for Prospective Tornado Data Assimilation](forecast.md#ref-6b6894d3ecb4)
 - [Estimation of wind speed from road damage by a tornado](rating.md#ref-9c669f5f08a4)
 - [Estudos de caso de tornados, uso e ocupação do solo, topografia e análise meteorológica destes eventos atmosféricos no sul e sudeste do Brasil](foundations.md#ref-27a6771fab18)
 - [Evaluation of the Effectiveness of the Central Region Impact-Based Warning Demonstration Conducted by Weather for Emergency Management Decision Support](social.md#ref-ad1a926ea7d1)
+- [Evolution of Lightning Activity and Storm Charge Relative to Dual-Doppler Analysis of a High-Precipitation Supercell Storm](sensing.md#ref-a3768e503994)
 - [Examining the Theorized Role of Lightning and Tornadogenesis](sensing.md#ref-ec000a7db35d)
 - [Experimental study on pressure distribution of gable roof to tornado](engineering.md#ref-22017bd9fb1c)
 - [Exploring the Experiences of Special Educators Following the Joplin Tornado](social.md#ref-13aa2a12300b)
@@ -4299,6 +4355,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Human Casualty and Behavior of Victims of the Tornado Disaster](social.md#ref-12280c8e8e0d)
 - [Impact of a Diagnostic Pressure Equation Constraint on Tornadic Supercell Thunderstorm Forecasts Initialized Using 3DVAR Radar Data Assimilation](forecast.md#ref-ce345e978d57)
 - [Impact of Dual-Polarization Radar Technology and Twitter on the Hattiesburg, Mississippi Tornado](radar.md#ref-e32174b902b4)
+- [Impacts of Assimilating Measurements of Different State Variables with a Simulated Supercell Storm and Three-Dimensional Variational Method](forecast.md#ref-ee635e8f5da3)
 - [In Situ, Doppler Radar, and Video Observations of the Interior Structure of a Tornado and the Wind–Damage Relationship](rating.md#ref-453c7ecfbdef)
 - [Individual and Household Response to Tornadoes](social.md#ref-cf728a41b190)
 - [Injuries and Post-Traumatic Stress following Historic Tornados: Alabama, April 2011](social.md#ref-5b8c2b3da628)
@@ -4342,6 +4399,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Objective identification and tracking of merging and splitting storms in the 24 May 2011 Oklahoma tornadic supercell outbreak](foundations.md#ref-eb43374b0772)
 - [Observations of a Thermal Boundary and its interaction with the 27 April 2011 EF-5 Hackleburg Tornado](foundations.md#ref-af1a2d42c15b)
 - [Observations of a tornadic supercell over Oxfordshire using a pair of Doppler radars](radar.md#ref-c13595c2ecf9)
+- [Observations of Polarimetric Signatures in Supercells by an X-Band Mobile Doppler Radar](radar.md#ref-0b62bd05b592)
 - [OBSERVATIONS OF SUPERCELL TORNADO EVOLUTION USING A MOBILE, RAPID-SCAN, X-BAND RADAR](radar.md#ref-58a0ddbdb1aa)
 - [Observations of tornado-scale processes using a novel rapid-scan, polarimetric, mobile, Doppler radar](radar.md#ref-06e2646b3aa1)
 - [Oklahoma City Metropolitan-Area Tornadoes 2013](social.md#ref-cd72369b07ba)
@@ -4469,6 +4527,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [2012年5月6日北関東で発生した竜巻 : その1 : 当日の気象状況と被害特性, その2 : 落雷の特性](impacts.md#ref-0351fe5b0ed5)
 - [2012日本龍捲風災害報導](impacts.md#ref-532ecfd495ab)
 - [3DVAR analysis and forecast experiments for the 27 April 2011 tornado outbreak](forecast.md#ref-c19f709bd43d)
+- [3DVAR versus Traditional Dual-Doppler Wind Retrievals of a Simulated Supercell Thunderstorm](radar.md#ref-0bdb8c6e1b7e)
 - [A Brief Critique of a Theory Used to Interpret the Infrasound of Tornadic Thunderstorms](sensing.md#ref-6f1a10233da0)
 - [A C-Band, Dual-Polarimetric Radar Analysis of a Tornadic Mesoscale Convective System: The 25 May 2011 Northern Illinois and Indiana Tornado Event](radar.md#ref-8c077d2e58d3)
 - [A Climatology and Comparison of Parameters for Significant Tornado Events in the United States](climatology.md#ref-4242f45f93cf)
@@ -4530,6 +4589,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Comments on “Tornado Risk Analysis: Is Dixie Alley an Extension of Tornado Alley?”](engineering.md#ref-37a9b45c554e)
 - [Community capitals and disaster recovery: Northwood ND recovers from an EF 4 tornado](social.md#ref-7fe542f61f90)
 - [Comparing Aerosol and Low-Level Moisture Influences on Supercell Tornadogenesis: Three-Dimensional Idealized Simulations](foundations.md#ref-f6dca65763a8)
+- [Comparison between Dual-Doppler and EnKF Storm-Scale Wind Analyses: Observing System Simulation Experiments with a Supercell Thunderstorm](radar.md#ref-9b7d789efb1b)
+- [Comparison of Objective Supercell Identification Techniques Using an Idealized Cloud Model](radar.md#ref-4936126b5903)
 - [Computer Modeling of the Influence of Structure Plan Areas on Tornado Forces](engineering.md#ref-dd339eead275)
 - [Convective Modes for Significant Severe Thunderstorms in the Contiguous United States. Part I: Storm Classification and Climatology](climatology.md#smith2012)
 - [Convective Modes for Significant Severe Thunderstorms in the Contiguous United States. Part II: Supercell and QLCS Tornado Environments](climatology.md#thompson2012)
@@ -4590,6 +4651,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Improving tornado intensity estimates using operational Doppler weather radar](rating.md#ref-778814cba785)
 - [In search of discernible infrasound emitted by numerically simulated tornadoes](sensing.md#ref-0238fc03f7fb)
 - [Incorporation of Recovery Planning into a Student Design Course Following a Tornado](impacts.md#ref-da9633318d20)
+- [Influence of Low-Level Thermodynamic Structure on the Downdraft Properties of Simulated Supercells](foundations.md#ref-28307c1f841c)
 - [Influence of Three-Dimensional Wind Direction and Velocity of Tornados on Failure Mode of Pipe-Framed Greenhouses](engineering.md#ref-adc1c11803ac)
 - [Intensity and Structure Changes of Low-Level Tornadic Vortices during Landfall over the Japan Sea Area](foundations.md#ref-c1445079ea67)
 - [Investigation Plan, NIST, Technical Investigation of the Joplin, Missouri, Tornado of May 22, 2011 National Institute of Standards and Technology (NIST), Technical Investigation of the Joplin, Missouri, Tornado of May 22, 2011](impacts.md#ref-257673f49592)
@@ -4597,6 +4659,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Large eddy simulations of translation and surface roughness effects on tornado-like vortices](foundations.md#ref-173d6d217fa0)
 - [Leading Stratiform, Trailing Mesocyclone - Implications for QLCS Tornadoes](foundations.md#ref-0b965d2701ff)
 - [Lessons learned from the Joplin tornado. What should an EMS system take from such a disaster?](social.md#ref-6f050f50922a)
+- [Lightning in the Anvils of Supercell Thunderstorms](sensing.md#ref-ee4a61d35b96)
 - [Lightning Signatures of Long-lived Tornadic Supercells in the Southeastern U.S. on 27-28 April 2011](sensing.md#ref-1e29bdf54bfd)
 - [Living on the Edge:The Cost/Benefit Perceptions of TornadoSafe Rooms on the Periphery of Tornado Alley](social.md#ref-e0023b342ae9)
 - [Making the Case for Improved Structural Design: Tornado Outbreaks of 2011](engineering.md#ref-b88672ec4bcc)
@@ -4674,6 +4737,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Joplin, Missouri, Tornado: Director's Cut; How a Foundation Has Been Helping](social.md#ref-001b9e9fde5c)
 - [The LaGrange Tornado during VORTEX2. Part II: Photogrammetric Analysis of the Tornado Combined with Dual-Doppler Radar Data](sensing.md#atkins2012)
 - [The Pretornadic and Tornadogenesis Phases of the 12 May 2010 Supercell of Clinton, Oklahoma, Intercepted by Vortex2](foundations.md#ref-9824e6ab3bc2)
+- [The Pretornadic Phase of the Goshen County, Wyoming, Supercell of 5 June 2009 Intercepted by VORTEX2. Part I: Evolution of Kinematic and Surface Thermodynamic Fields](foundations.md#ref-d40990e82d4c)
+- [The Pretornadic Phase of the Goshen County, Wyoming, Supercell of 5 June 2009 Intercepted by VORTEX2. Part II: Intensification of Low-Level Rotation](foundations.md#ref-a82255a150ff)
 - [The Raymore Tornado of 2 July 2010 - and the Potential Interaction of an Enhanced Horizontal Convective Roll](foundations.md#ref-d5069e4d457f)
 - [The Roehampton tornado – another mid‐October storm](foundations.md#ref-b6ce85f4b4e2)
 - [The Second Verification of the Origins of Rotation in Tornadoes Experiment: VORTEX2](data.md#vortex2012)
@@ -4794,6 +4859,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Characterization of the wind loads and flow fields around a gable-roof building model in tornado-like winds](engineering.md#ref-f94dc15194aa)
 - [Climatology of Tornadoes Associated With Gulf Coast‐landfalling Hurricanes](climatology.md#ref-34884d3f0c43)
 - [Closure to “Tornado-Induced Wind Loads on a Low-Rise Building” by F. L. Haan Jr., Vasanth Kumar Balaramudu, and P. P. Sarkar](engineering.md#ref-0a05ae453756)
+- [Comparison of Two-Moment Bulk Microphysics Schemes in Idealized Supercell Thunderstorm Simulations](forecast.md#ref-0e7a7f0cc863)
 - [Composite Soundings Associated with Severe and Tornadic Thunderstorms in Central Alberta](climatology.md#ref-280f286eee26)
 - [Condensational theory of stationary tornadoes](foundations.md#ref-9100d4f73733)
 - [Conditional Probability Estimation for Significant Tornadoes Based on Rapid Update Cycle (RUC) Profiles](forecast.md#ref-ccb1deca5ad3)
@@ -4814,6 +4880,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Effect of building geometry on wind loads on low-rise buildings in a laboratory-simulated tornado with a high swirl ratio](engineering.md#ref-8f997bafb9b3)
 - [Effects of Tornado Damage, Prescribed Fire, and Salvage Logging on Oak (Quercus Spp.) Saplings in Upland Oak Forests in Northern Mississippi](impacts.md#ref-5f3775c0bc55)
 - [Enhancing tornado intensity estimates with Doppler radar](rating.md#ref-941548fcbf8d)
+- [Ensemble Kalman Filter Assimilation of Radar Observations of the 8 May 2003 Oklahoma City Supercell: Influences of Reflectivity Observations on Storm-Scale Analyses](forecast.md#ref-be3b90d6eade)
 - [Epidemiology of tornado destruction in rural northern Bangladesh: risk factors for death and injury](social.md#ref-6276a0da2845)
 - [Estimation of Near Surface Tornadic Wind Speeds](rating.md#ref-79141ee115c7)
 - [Evaluation of Weather Radar with Pulse Compression: Performance of a Fuzzy Logic Tornado Detection Algorithm](radar.md#alberts2011)
@@ -4849,6 +4916,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Observations from VORTEX2: The dissipation phase of the Goshen County, Wyoming tornado (05 June 2009)](foundations.md#ref-e4488995548f)
 - [Observations from VORTEX2: The genesis and intensification of the Goshen County, Wyoming tornado (05 June 2009)](foundations.md#ref-cadd46d2456e)
 - [Observations of the 10 May 2010 Tornado Outbreak Using OU-PRIME: Potential for New Science with High-Resolution Polarimetric Radar](evaluation.md#ref-18ec3a316f43)
+- [Observations of the Surface Boundary Structure within the 23 May 2007 Perryton, Texas, Supercell](radar.md#ref-e19ab0b22450)
 - [On the further studies of suitable storm-scale 3DVAR data assimilation for the prediction of tornadic thunderstorms](forecast.md#ref-f49931594d59)
 - [Opportunities and challenges in rebuilding tornado-impacted Greensburg, Kansas as “stronger, better, and greener”](evaluation.md#ref-711c7955b729)
 - [OVERVIEW OF THE 24 MAY 2011 TORNADO OUTBREAK](foundations.md#ref-a37aa6ccb71b)
@@ -4887,12 +4955,14 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Analyses and Prediction of a Tornadic Supercell Storm using a Combined 3DVAR-EnKF Data Assimilation Approach](forecast.md#ref-361b245ba31f)
 - [The Analysis and Prediction of the 8–9 May 2007 Oklahoma Tornadic Mesoscale Convective System by Assimilating WSR-88D and CASA Radar Data Using 3DVAR](forecast.md#ref-4b7e141eee99)
 - [The boreal spring variability of the Intra-Americas low-level jet and its relation with precipitation and tornadoes in the eastern United States](climatology.md#ref-ed2e8271780d)
+- [The Characteristics of Numerically Simulated Supercell Storms Situated over Statically Stable Boundary Layers](foundations.md#ref-c6defdd291c6)
 - [The danger of Tornadoes in the United States](climatology.md#ref-295c338c422a)
 - [The development of tornadic storms on the cold side of a front favoured by local enhancement of moisture and CAPE](foundations.md#ref-f6de0a1f266e)
 - [The Effects of Nearby Tornadoes on Self-Protection Investments](social.md#ref-f6f18173c017)
 - [The F4 tornado of August 3, 2008, in Northern France: Case study of a tornadic storm in a low CAPE environment](foundations.md#ref-f29298f8a42a)
 - [The historic tornadoes of April 2011](evaluation.md#ref-9b607d69b3cc)
 - [The History (and Future) of Tornado Warning Dissemination in the United States](social.md#ref-f7e85e075acf)
+- [The Impact of Size Distribution Assumptions in a Bulk One-Moment Microphysics Scheme on Simulated Surface Precipitation and Storm Dynamics during a Low-Topped Supercell Case in Belgium](forecast.md#ref-65831526cb2b)
 - [The LaGrange Tornado during VORTEX2. Part I: Photogrammetric Analysis of the Tornado Combined with Single-Doppler Radar Data](evaluation.md#ref-ad4d220e777c)
 - [The LaGrange Tornado during VORTEX2: Single- and Dual-Doppler Analysis of the Tornado](radar.md#ref-57e0cd88b188)
 - [The Relation of El Nino Southern Oscillation (ENSO) to Winter Tornado Environments](climatology.md#ref-11ed7547b1d6)
@@ -5009,6 +5079,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Exploring Doppler radar estimates of tornado intensity](radar.md#ref-b9762bee7b70)
 - [Finescale Single- and Dual-Doppler Analysis of Tornado Intensification, Maintenance, and Dissipation in the Orleans, Nebraska, Supercell](radar.md#ref-24f0dcc6b296)
 - [Finite element modelling of transmission line structures under tornado wind loading](engineering.md#ref-40522f52e962)
+- [Formation of Charge Structures in a Supercell](sensing.md#ref-a58adf9de4d9)
 - [High Resolution Observation of a Small Tornado, Ardmore, New Zealand](sensing.md#ref-9857d921fb22)
 - [High-resolution OU-PRIME radar observations of a prolific tornado-producing supercell on 10 May 2010](radar.md#ref-69e83fb20683)
 - [High-resolution radar analysis during tornadogenesis from OU-PRIME on 10 May 2010](radar.md#ref-984d53cc87be)
@@ -5042,6 +5113,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Non-mesocyclone Tornadoes](foundations.md#ref-aaab9f92bf35)
 - [Nonlinear vortex dynamics in open nonequilibrium systems with bulk mass loss and a generation mechanism for tornadoes and typhoons](foundations.md#ref-2ce46cf7764b)
 - [Numerical simulation of a tornado over Ludhiana (India) using WRF‐NMM model](foundations.md#ref-7511ad15b9a0)
+- [Numerical Simulations of Radiative Cooling beneath the Anvils of Supercell Thunderstorms](foundations.md#ref-43127fa3013e)
 - [Objective environmental analyses and convective modes for U. S. tropical cyclone tornadoes from 2003–2008](foundations.md#ref-8beefaf7c0df)
 - [Objective Satellite-Based Detection of Overshooting Tops Using Infrared Window Channel Brightness Temperature Gradients](sensing.md#bedka2010)
 - [Observation of an EF2 tornado winds using networked radar test-bed](radar.md#ref-8a43e9ae7c60)
@@ -5052,11 +5124,13 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [P321 竜巻発生時における前兆現象とLFD変動パターンの特徴について : 2009年7月館林市で発生した竜巻を例として(ポスター・セッション)](sensing.md#ref-891517fc68ae)
 - [P322 台風に伴う竜巻の統計解析(ポスター・セッション)](climatology.md#ref-a50f33a29482)
 - [Pass of Flying Objects Destroyed by a Tornado](engineering.md#ref-2157cb578d0d)
+- [Polarimetric and Electrical Characteristics of a Lightning Ring in a Supercell Storm](sensing.md#ref-0d7c13a9d198)
 - [Potential energy of atmospheric water vapor and the air motions induced by water vapor condensation on different spatial scales](foundations.md#ref-0067342fba41)
 - [Precipitation properties of a cool-season tornadic storm inferred from C-band dual-polarimetric radar and 2D-video disdrometer observations](radar.md#ref-d10dc3328f55)
 - [Preliminary analysis of a winter tornadic storm observed with radar and in situ instrumentation](radar.md#ref-288a4ad2be31)
 - [Preliminary evaluation of tornado loads effects](engineering.md#ref-13a954bc0567)
 - [Rapid-scan analyses of supercells during tornadogenesis using a mobile, phased-array, X-band, Doppler radar](radar.md#ref-c21b5bd4d3f6)
+- [Rapid-Scan Super-Resolution Observations of a Cyclic Supercell with a Dual-Polarization WSR-88D](radar.md#ref-722914fba87c)
 - [Rear-flank downdraft dynamics in tornadic and non-tornadic supercell thunderstorms](foundations.md#ref-2ecca3c853ab)
 - [Reconstruction of Near-Surface Tornado Wind Fields from Forest Damage](impacts.md#ref-cda022f6bca6)
 - [Regeneration response to tornado and salvage harvesting in a bottomland forest](impacts.md#ref-8ab3d4a8619d)
@@ -5083,6 +5157,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The electromagnetic-hydrodynamic analogy: an approach to vortex dynamics and preservation in tornadic simulations](foundations.md#ref-b046e1f84234)
 - [The Goshen County, Wyoming, supercell of 5 June 2009 intercepted by VORTEX2: Tornado intensification phase](foundations.md#ref-7b857193c50d)
 - [The Goshen County, Wyoming, supercell of 5 June 2009 intercepted by VORTEX2: Tornadogenesis phase](foundations.md#ref-4ee8586d0025)
+- [The Impact of Spatial Variations of Low-Level Stability on the Life Cycle of a Simulated Supercell Storm](climatology.md#ref-7233a2839458)
 - [The impact of WSR-88D Super-Resolution data in low-level mesocyclone evaluation](radar.md#ref-fee126fdf0ac)
 - [The mystery of the Saragosa, Texas tornadoes: Was Saragosa hit by tornadoes multiple times prior to the 1987 tornado?](foundations.md#ref-a486b4ab61b9)
 - [The possibilities of visualization in the case of simulation of air tornados](foundations.md#ref-7803d40696eb)
@@ -5173,6 +5248,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Bow Echo Mesovortices. Part II: Their Genesis](foundations.md#ref-fac951bc34b8)
 - [Characteristics of the Meso-scale Environments of Storms Associated with Typhoon-spawned Tornadoes in Miyazaki, Japan](climatology.md#ref-8f75920fd83a)
 - [Cloud-to-Ground Lightning Characteristics of the Tornadic Storm over Hokkaido on November 7, 2006](sensing.md#ref-02b16cb2d3dc)
+- [Comments on “Structure and Formation Mechanism on the 24 May 2000 Supercell-Like Storm Developing in a Moist Environment over the Kanto Plain, Japan”](climatology.md#ref-79bcad39ce24)
 - [Comments on “The North Dakota Tornadic Supercells of 18 July 2004: Issues Concerning High LCL Heights and Evapotranspiration”](foundations.md#ref-17fc8653bcd8)
 - [Comparisons of fine-scale radar observations and in situ tornado pod observations of low level tornadic winds](radar.md#ref-64c234410dd5)
 - [Composite Analysis of the Mesoscale Environments Associated with Significant Nocturnal Tornadoes in the Plains](climatology.md#ref-f8f1fded96ca)
@@ -5206,6 +5282,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [LS-DYNA Impact Analyses of Nuclear Power Plant Structures for Tornado Missile Risk Analysis](engineering.md#ref-13d1581fcbf2)
 - [Mesoscale Ensemble Experiments on Potential Parameters for Tornado Outbreak](climatology.md#ref-1618f8712fe2)
 - [Meteorological environment of a tornado outbreak in Southern Romania](climatology.md#ref-52df40c57666)
+- [Miniature Supercells in an Offshore Outer Rainband of Hurricane Ivan (2004)](foundations.md#ref-7061188ad2b2)
 - [Mother's Day weekend tornado in Oklahoma and Missouri, May 10, 2008](evaluation.md#ref-9f762a97169f)
 - [Numerical simulation of a cyclic tornadic thunderstorm augmented by EnKF assimilation of mobile Doppler radar data](forecast.md#ref-97eaab8b1ebb)
 - [Numerical simulation of a mesoscale convective system and a tornadic supercell storm in Marmara Region, Turkey](foundations.md#ref-cad25975390f)
@@ -5226,6 +5303,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [P242 現実場を用いた竜巻発生の数値シミュレーション : Part II:大気摩擦層環境の重要性](foundations.md#ref-e1122b110dbb)
 - [P307 2009年7月27日竜巻発生時における館林市街地の気温・湿度変化](foundations.md#ref-ca12f85cfb11)
 - [Persistent cyclonic structures in self-similar turbulent flows](foundations.md#ref-70edc86dcfd9)
+- [Polarimetric and Dual-Doppler Radar Observations of the Lipscomb County, Texas, Supercell Thunderstorm on 23 May 2002](radar.md#ref-6a6358e8102e)
 - [Possible stretching mechanisms producing the tornado vortex in the mid-level](foundations.md#ref-0403c3aab3cf)
 - [Precursors to Southwest Florida Warm Season Tornado Development](forecast.md#ref-fbc97f2df487)
 - [Preliminary results from the VORTEX2 coordinated mobile radar, surface, and other mobile platform study of tornadogenesis and low level tornado winds](radar.md#ref-7226b566e4ea)
@@ -5286,6 +5364,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Waterspout near Indjija: The analysis of the case from 6th June 2008](foundations.md#ref-2269dc7a58fe)
 - [Waterspout-Tornado Events in the Canary Islands Area](climatology.md#ref-6dbb7cf7c29a)
 - [Whirlwind Woman: Native American tornado mythology and global parallels](social.md#ref-3e6f61b3003f)
+- [Wintertime Supercell Thunderstorms in a Subtropical Environment: A Diagnostic Study](climatology.md#ref-96298272bba9)
+- [Wintertime Supercell Thunderstorms in a Subtropical Environment: Numerical Simulation](climatology.md#ref-15244e45fbf0)
 - [Шквалы и смерчи на территории Архангельской области и Ненецкого автономного округа](climatology.md#ref-14974af34294)
 - [一次苏皖龙卷的多普勒雷达分析及其成因探讨](radar.md#ref-c1b09ec98440)
 - [一次超级单体风暴中龙卷的天气过程分析及龙卷强度判定](rating.md#ref-9635952d7100)
@@ -5335,6 +5415,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A detailed analysis of vortex characteristics within a tornadic quasi-linear convective system](foundations.md#ref-f4858d16cbab)
 - [A detailed radar and damage analysis of the nocturnal QLCS tornadoes that moved through Omaha, Nebraska on 8 June, 2008](impacts.md#ref-5b4d80410630)
 - [A Dual-Polarization-Radar-Based Assessment of the 8 May 2003 Oklahoma City Area Tornadic Supercell](radar.md#ref-3dc45f44930e)
+- [A Funnel Cloud in a Convective Cloud Line to the Rear of a Surface Cold Front](sensing.md#ref-678bcb3779e8)
 - [A LABORATORY INVESTIGATION OF THE STRUCTURE OF TORNADO-LIKE VORTICES THROUGH MEASUREMENT OF SURFACE PRESSURE](foundations.md#ref-e55124b12063)
 - [A Sounding-Derived Climatology of Significant Tornado Events in the Greenville-Spartanburg, South Carolina County Warning Area (1948-2006)](forecast.md#ref-f95fd12bcaa1)
 - [Active Learning with Kernel Machines for Tornado Detection](ml.md#ref-189b9ff514e1)
@@ -5403,11 +5484,13 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Gusty Winds in Korea and Possibility of Tornado Occurrence](forecast.md#ref-0581013239af)
 - [Hazardous weather climatology for Arizona](climatology.md#ref-0b68973631eb)
 - [High-resolution observations of cyclic tornadogenesis on 12 May 2004 near Attica, KS](foundations.md#ref-5996f4a15d49)
+- [High-Resolution, Mobile Doppler Radar Observations of Cyclic Mesocyclogenesis in a Supercell](radar.md#ref-16f422ca6605)
 - [Hillside Refuge: Tornado Shelters in Northeast Mississippi](social.md#ref-aa8bd41149be)
 - [Hurricanes that do and do not spawn tornado outbreaks: Offshore traits and their evolution at landfall](foundations.md#ref-703cd8311a28)
 - [Idealized simulations of aerosol influences on tornadogenesis](foundations.md#ref-f102fb3822b0)
 - [Impact of a Tornado's Low–Reflectivity Eye on Distorting the Associated Peak Doppler Velocity Measurements: A Simulation Study](radar.md#ref-ebe68517dd87)
 - [Infrasound Emitted by Tornado-Like Vortices: Basic Theory and a Numerical Comparison to the Acoustic Radiation of a Single-Cell Thunderstorm](engineering.md#ref-7725a86685c8)
+- [Interactions between a Supercell and a Quasi-Stationary Frontal Boundary](climatology.md#ref-e17cd72cb986)
 - [Iowa Power Plant Blasted by Tornado: How Does Urethane Coating System Weather 22 Years Later?](impacts.md#ref-28a845b8b9dc)
 - [La protezione civile cubana e i tornado](social.md#ref-e9c114ff7fec)
 - [Lessons Learned from Structural Damage Investigations — A Case Study of 2003 Missouri-Kansas Tornadoes](engineering.md#ref-35edbcb7b58f)
@@ -5431,6 +5514,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Numerical simulations of supercell tornadogenesis associated with Typhoon Shanshan (2006)](foundations.md#ref-cd3592c7de7e)
 - [Numerical study of a tornado-like vortex in a supercell storm](engineering.md#ref-62132b7aeb0c)
 - [On calculation of wind speed in tornado](foundations.md#ref-257d7db21601)
+- [On the Decay of Supercells through a “Downscale Transition”: Visual Documentation](sensing.md#ref-a6aa465797d8)
 - [On the relationship between preliminary and final tornado counts in the SPC database](data.md#ref-bac07f20b75e)
 - [On the role of descending rain curtains in tornadogenesis](foundations.md#ref-7621e8eeb2da)
 - [Operational Considerations for the First Operational Period Following a Tornado for the North Kansas City Fire Department](social.md#ref-9217d678e80a)
@@ -5459,6 +5543,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Spectral analysis of dual-polarization radar signals in a tornadic supercell storm](radar.md#ref-86b5d94dbfaf)
 - [Stress analysis of wood-framed low-rise buildings under wind loads due to tornados](engineering.md#ref-41dac96f5d13)
 - [Structure and evolution of the 29 May 2004 Geary, OK tornadic supercell thunderstorm](foundations.md#ref-7ab8071d3b61)
+- [Structure and Formation Mechanism on the 24 May 2000 Supercell-Like Storm Developing in a Moist Environment over the Kanto Plain, Japan](climatology.md#ref-2eaa81a3a8f5)
 - [Structure of a Waterspout Occurred over Tokyo Bay on May 31, 2007](foundations.md#ref-316e5583f3b4)
 - [Supercells and mesocyclones in outer rainbands of Hurricane Katrina (2005)](foundations.md#ref-befcda5e1263)
 - [Surface Analysis of the Rear-Flank Downdraft Outflow in Two Tornadic Supercells](foundations.md#ref-fd8882cf4f8e)
@@ -5667,6 +5752,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The political ecology of disaster: An analysis of factors influencing U.S. tornado fatalities and injuries, 1998–2000](social.md#ref-0d11713b5785)
 - [The Structure of Tornadoes near Attica, Kansas, on 12 May 2004: High-Resolution, Mobile, Doppler Radar Observations](radar.md#ref-ad6c7d27604f)
 - [The verification of tornado disaster in the Saroma Town](impacts.md#ref-69ed0e937e3b)
+- [Thermodynamic Analysis of Supercell Rear-Flank Downdrafts from Project ANSWERS](sensing.md#ref-6cd368c8ca5d)
 - [Tornadic Time-Series Detection Using Eigen Analysis and a Machine Intelligence-Based Approach](ml.md#ref-0fdde4110a2d)
 - [Tornado Damage Assessment for Structural Engineers](engineering.md#ref-1b6e4cb78abd)
 - [Tornado del 30 de abril de 2007 en Arnedo (La Rioja) : informe de daños en superficie](foundations.md#ref-e4b8a3e67dba)
@@ -5682,6 +5768,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornadoes and Tornadogenesis](foundations.md#ref-28299d4ba18c) · Paul Markowski · Springer eBooks · pp. 45–55
 - [Tornadoes from elevated convection](foundations.md#ref-144e5e68d196)
 - [Tornadoes in Germany 1950–2003 and their relation to particular weather conditions](foundations.md#ref-67c9575200fb)
+- [Total Lightning Signatures of Thunderstorm Intensity over North Texas. Part I: Supercells](sensing.md#ref-ef98a9e8380a)
 - [Using Wavelet Analysis to Detect Tornadoes from Doppler Radar Radial-Velocity Observations](radar.md#ref-2e89885c71ce)
 - [Variational Analysis of Oversampled Dual-Doppler Radial Velocity Data and Application to the Analysis of Tornado Circulations](radar.md#ref-899e15255d4f)
 - [Warning reception, response, and risk behavior in the 3 May 1999 Oklahoma City long -track violent tornado](social.md#ref-bee7e15976ef)
@@ -5741,6 +5828,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Doppler radar observations of the 7 September 2005 tornadic thunderstorm near Barcelona, Spain](radar.md#ref-cfa814748edd)
 - [Dynamic Measurements of the Lowest 10 meters of Tornadoes](foundations.md#ref-115498c90d8d)
 - [Effects of fine-scale debris on different tornado corner flows](foundations.md#ref-15b054677e12)
+- [Electrification and Lightning in an Idealized Boundary-Crossing Supercell Simulation of 2 June 1995](foundations.md#ref-7072419e7dc9)
 - [Environment characteristics associated with tornado events near closed cold core 500 mb lows](climatology.md#ref-ac3640ed0508)
 - [Environmental and Synoptic Conditions Associated with Cool Season Strong and Violent Tornadoes in the North Central United States](foundations.md#ref-9511e4af6cec)
 - [Evolution of the mesoscale environment prior to the 12 March 2006 Missouri Ozarks tornado outbreak](foundations.md#ref-eedb9d76a3c7)
@@ -5753,6 +5841,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Genesis mechanism and structure of a supercell tornado in a fine-resolution numerical simulation](foundations.md#ref-56ec2c9c7017)
 - [Global properties of a simple axisymmetric simulation of tornadogenesis](foundations.md#ref-731489006530)
 - [High Winds Generated by Bow Echoes. Part II: The Relationship between the Mesovortices and Damaging Straight-Line Winds](foundations.md#ref-92c45b4dacc9)
+- [High-Resolution Dual-Doppler Analyses of the 29 May 2001 Kress, Texas, Cyclic Supercell](radar.md#ref-9b977dbdc4d5)
 - [High-Resolution Dual-Doppler Radar Observations of a Non-Tornadic Supercell](radar.md#ref-fc170f133bb6)
 - [High-resolution structure of tornadoes in south-central Kansas on 12 May 2004: Analysis of mobile Doppler radar data](radar.md#ref-2de90c861d1b)
 - [Hurricane and tropical cyclone tornado environments from RUC proximity soundings (Formerly P8.1)](sensing.md#ref-84ea76d76cb0)
@@ -5781,10 +5870,12 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Numerical simulation and diagnostic analysis of a severe convective storm process with tornado](foundations.md#ref-6b4ee7219a5d)
 - [Numerical Simulation of Tornado Vortices](foundations.md#ref-30590882af52)
 - [Numerical simulation of tornadogenesis in a supercell storm](foundations.md#ref-29b7c89fe1c0)
+- [Numerically Simulated Electrification and Lightning of the 29 June 2000 STEPS Supercell Storm](foundations.md#ref-d70dbb4ece6d)
 - [Observations and assessment of outer rainband tornadoes spawned by hurricane Katrina](foundations.md#ref-a391ff15fabe)
 - [Observations of a non-supercell tornadic thunderstorm from a Terminal Doppler Weather Radar](radar.md#ref-925bf63516d3)
 - [Observations of Low Level Thermodynamic and Wind Shear Profiles on Significant Tornado Days](climatology.md#ref-d86e0815e11b)
 - [Observations of tornadogenesis from high-resolution reflectivity data using a W-band mobile radar: The Cordell storm of 5 May 2001](radar.md#ref-6a2c20cdbe80)
+- [Photographic Documentation and Environmental Analysis of an Intense, Anticyclonic Supercell on the Colorado Plains](sensing.md#ref-1844ff0a4f3c)
 - [Physically based modeling and animation of tornado](foundations.md#ref-77cf07970f56)
 - [Preliminary evaluation of a parameter to forecast environments conducive to non-mesocyclone tornadogenesis](evaluation.md#ref-db4cd4b40199)
 - [Progress toward improved Ground-Based Velocity Track Display (GBVTD) analysis of high-resolution radar data collected in tornadoes](radar.md#ref-bde7599a3c7d)
@@ -5799,6 +5890,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Storm mode evolution from a quasi-linear convective system to a discrete tornadic supercell during the historic Wisconsin tornado outbreak of 18 August 2005: a radar perspective](radar.md#ref-994cf8cdf101)
 - [Structure and prevalence of PTSD symptomology in children who have experienced a severe tornado](social.md#ref-5deab8ad8975)
 - [Supercell Tornadogenesis over Complex Terrain: The Great Barrington, Massachusetts, Tornado on 29 May 1995](foundations.md#ref-e842be6ca717)
+- [Surface In Situ Observations within the Outflow of Forward-Flank Downdrafts of Supercell Thunderstorms](sensing.md#ref-91915f9b1f43)
 - [SVRGIS: Geographic Information System (GIS) Graphical Database of Tornado, Large Hail, and Damaging Wind Reports in the United States (1950-2005)](data.md#ref-45c62805bb2b)
 - [Synoptic evolution of significant tornado days over Nebraska and Iowa from the spring through mid-summer](climatology.md#ref-31254717d1b8)
 - [The 19 April 1996 Illinois Tornado Outbreak. Part I: Cell Evolution and Supercell Isolation](climatology.md#ref-6505f2e06bd4)
@@ -5894,11 +5986,13 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Hurricanes, Tornadoes, Wake Turbulence and BVI—Vortices Come in All Sizes The 24th Nikolsky Lecture](foundations.md#ref-c9955154f635)
 - [Impact of the Media on False Public Perception of Tornado Safety Precautions](social.md#ref-aa75b751ceaa)
 - [Influence of an island land mass on the frequency of waterspout and tornado formation in its vicinity](climatology.md#ref-3d79d545a702)
+- [Initialization and Numerical Forecasting of a Supercell Storm Observed during STEPS](forecast.md#ref-f9d134741aea)
 - [Interaction Of Petroleum Deposits To Atmosphere In Formation Of Tornadoes](foundations.md#ref-22ca28e8ebb6)
 - [Large eddy simulation of the tornado-structure interaction to determine structural loadings](engineering.md#ref-ef3013c92e0a)
 - [Learning networks for tornado forecasting: a Bayesian perspective](ml.md#ref-b2e87940d0c7)
 - [Lightning polarity over soil moisture boundaries during three tornadic outbreaks (1990-95)](sensing.md#ref-f88600bc5836)
 - [Low-Frequency Atmospheric Acoustic Energy Associated with Vortices Produced by Thunderstorms](sensing.md#bedard2005)
+- [More Observations of Small Funnel Clouds and Other Tubular Clouds](sensing.md#ref-da2727bac83c)
 - [Numerical simulation of waterspouts observed in the Tyrrhenian Sea](foundations.md#ref-34d8c1d6e31f)
 - [Observational evidence for exponential tornado intensity distributions over specific kinetic energy](rating.md#ref-f1514aec5e15)
 - [Observations of supercell merger and tornadogenesis from May 4, 2003](foundations.md#ref-720d70855d70)
@@ -5919,7 +6013,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The 30 May 1998 Spencer, South Dakota, Storm. Part I: The Structural Evolution and Environment of the Tornadoes](climatology.md#ref-03bbed47416f)
 - [The 30 May 1998 Spencer, South Dakota, Storm. Part II: Comparison of Observed Damage and Radar-Derived Winds in the Tornadoes](radar.md#ref-441a182dee37)
 - [The Corpus Christi, Texas tornadoes of October 24, 2002](foundations.md#ref-11f67f38f8ec)
+- [The Dependence of Numerically Simulated Cyclic Mesocyclogenesis upon Environmental Vertical Wind Shear](forecast.md#ref-05e21c99594a)
 - [The Determinants of Tornado Casualties and the Benefits of Tornado Shelters](social.md#ref-5e803b19a6ed)
+- [The Electrical Structure of Two Supercell Storms during STEPS](sensing.md#ref-24b00877b12c)
 - [The Evolution of a Tornado: Ground-Based Velocity Track Display (GBVTD) Analysis of Mobile, W-Band Doppler Radar Data on 15 May 1999 near Stockton, Kansas](radar.md#ref-f6b5552ebd41)
 - [The Impact of Land–Atmosphere Interactions on the Benson, Minnesota, Tornado of 11 June 2001](foundations.md#ref-7bd235f4b102)
 - [The massive tornado outbreak of May 2003](climatology.md#ref-e884df386e28)
@@ -5927,6 +6023,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The meteorological environment of significant tornadoes in northern and central Europe](foundations.md#ref-978503a9fdde)
 - [The role of storm dynamics on cloud electrification: The 29 May 2004 tornadic supercell observed during TELEX](foundations.md#ref-4a113495f9b8)
 - [The Tornado Outbreak across the North Florida Panhandle in association with Hurricane Ivan](foundations.md#ref-02ee9813b61a)
+- [The “Owl Horn” Radar Signature in Developing Southern Plains Supercells](radar.md#ref-530542d5946d)
 - [Tornado Damage in Saga Prefecture in June 2004](impacts.md#ref-fd831d1d11b8)
 - [Tornado detection using a neuro-fuzzy method](ml.md#ref-8bde6cc15414)
 - [Tornado Effects on Large Span Cable-Stayed Bridges](engineering.md#ref-c83f7328f4e5)
@@ -6077,6 +6174,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Visualization of tornado track prediction with a GIS-based computer software](forecast.md#ref-13c33478cb11)
 - [Warm Sector Tornadoes with Discernible Surface Boundaries and Minimal Deep Layer Shea](foundations.md#ref-269029867b28)
 - [Waterspout as a special type of atmospheric aerosol dusty plasma](foundations.md#ref-5c897b63b8d9)
+- [Wind and Temperature Retrievals in the 17 May 1981 Arcadia, Oklahoma, Supercell: Ensemble Kalman Filter Experiments](forecast.md#ref-5affad6513a4)
 - [WSR-88D radar characteristics of quasi-linear convective system tornadoes using the NSSL Severe Storm Analysis Program](radar.md#ref-a8bc0dd5c960)
 - [スーパーセル型積乱雲に伴う竜巻の発生過程とその構造 (総特集 流体力学から見た大気と海洋--木村龍治教授退官記念論文集) -- (4章 メソ気象)](foundations.md#ref-3d480fc6f3cc)
 - [一次典型超级单体风暴的多普勒天气雷达观测分析](radar.md#ref-f491096f8d57)
@@ -6092,6 +6190,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A comparison of employment growth and stability before and after the Fort Worth tornado](impacts.md#ref-6ce66e7cbed1)
 - [A Guide to F-Scale Damage Assessment](rating.md#ref-b892d76a54b3)
 - [A Markov Chain Model of Tornadic Activity](ml.md#ref-7946f5d84fe7)
+- [A Numerical Study of a Nontornadic Supercell over France](foundations.md#ref-964e949f9157)
 - [A strong, long-track, Romanian tornado](foundations.md#ref-e151bfa6b9b9)
 - [A tornado climatology for Ireland](climatology.md#ref-98b9b078e2ec)
 - [Agriculture and Tornadoes on the Canadian Prairies: potential impact of increasing atmospheric CO2 on Summer Severe Weather](impacts.md#ref-fe7e70d92141)
@@ -6195,6 +6294,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Hydrodynamic vortex instability in open system with a bulk sink and unlimited matter inflow as a possible mechanism of tornado origination](foundations.md#ref-dd22d00d9674)
 - [Impact of a tornado on a community hospital](social.md#ref-f10dffca3d5c)
 - [Improved Tornado Detection Using Simulated and Actual WSR-88D Data with Enhanced Resolution](radar.md#ref-6d2ada27ec20)
+- [Influences of the Local Environment on Supercell Cloud-to-Ground Lightning, Radar Characteristics, and Severe Weather on 2 June 1995](radar.md#ref-bdaa6df2ab90)
 - [Informe meteorológico: vientos en Puerto de la Torre (Málaga) originados por un tornado el día 7 de abril de 2002](foundations.md#ref-3e9f91540023)
 - [Investigating El Nino Southern Oscillation and Tornado Activity in Texas](climatology.md#ref-a51ad00345af)
 - [Investigation of Heavy Thunderstorm With Tornadoes In Fukuoka, Japan, On June 29, 1999](foundations.md#ref-0b4d3ce9c7ca)
@@ -6212,6 +6312,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Rapid development of tornado like vortices by simulated supercells](foundations.md#ref-9e6c6106b3b8)
 - [Reconnaissance report on damage to engineered structures during the May 1999 Oklahoma City tornado](engineering.md#ref-1326d8f9ab70)
 - [Response to Warnings during the 3 May 1999 Oklahoma City Tornado: Reasons and Relative Injury Rates](social.md#ref-e4eb0a943193)
+- [Retrieval of Model Initial Fields from Single-Doppler Observations of a Supercell Thunderstorm. Part I: Single-Doppler Velocity Retrieval](forecast.md#ref-d6b9d42d9ec6)
+- [Retrieval of Model Initial Fields from Single-Doppler Observations of a Supercell Thunderstorm. Part II: Thermodynamic Retrieval and Numerical Prediction](forecast.md#ref-f8084353ebe7)
 - [Some Meteorological Characteristics of Significant Tornado Events Occurring in Proximity to Flash Flooding](climatology.md#ref-0f41521f3cc3)
 - [Storm Prediction Center Forecasting Issues Related to the 3 May 1999 Tornado Outbreak](forecast.md#ref-c3aef539dd55)
 - [Synoptic Regulation of the 3 May 1999 Tornado Outbreak](foundations.md#ref-cac57c45a8b8)
@@ -6226,6 +6328,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The Market for Tornado Safety: Analysis of Applications to the Oklahoma Saferoom Initiative](social.md#ref-ccf5d277727e)
 - [The Multiple-Vortex Structure of a Tornado](foundations.md#ref-53c2e671dbe1)
 - [The Role of Ground-Truth Reports in the Warning Decision-Making Process during the 3 May 1999 Oklahoma Tornado Outbreak](evaluation.md#ref-51b82ea7e5ae)
+- [The Sensitivity of Numerically Simulated Cyclic Mesocyclogenesis to Variations in Model Physical and Computational Parameters](forecast.md#ref-aa6fdbd7ea13)
 - [The Spatial, Temporal, and Thermodynamic Characteristics of Southern-Atlantic United States Tornado Events](foundations.md#ref-e818a75f7340)
 - [The Tornadoes of 3 May 1999: Event Verification in Central Oklahoma and Related Issues](evaluation.md#ref-f12a7c52aef8)
 - [The Washington DC Tornado of 24 September 2001: Pre-Storm Environment and Radar Perspectives](radar.md#ref-a2c8369adb3c)
@@ -6261,6 +6364,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A synoptic and mesoscale diagnosis of a tornado outbreak in the Balearic Islands](climatology.md#ref-69a3da5c6f23)
 - [Accountability, Choice, and Commitment Effects on Responsibility for Tornado Preparedness](social.md#ref-c38cc8a9c8dd)
 - [Advances in tornado and storm research in the United Kingdom and Europe: the role of the Tornado and Storm Research Organisation](foundations.md#ref-1823985bbee1)
+- [Airborne Pseudo-Dual-Doppler Analysis of a Rear-Inflow Jet and Deep Convergence Zone within a Supercell](radar.md#ref-1ac2348982db)
 - [An analysis of pre-tornadic low-level moisture-flux convergence and the utility of GOES and GIFTS sounder data](sensing.md#ref-7f43187b0254)
 - [An Analysis of the Influence of El Nino and La Nina on Tornado Occurrence in the United States](climatology.md#ref-542913975fa7)
 - [Analysis of a non-tornadic storm and test of the supercell propagation theory using data from VORTEX 95](foundations.md#ref-b7572846052b)
@@ -6284,15 +6388,18 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Outbreak of waterspouts around the Isle of Man on 6 October 1999](climatology.md#ref-814928815b65)
 - [Personal Responsibility for Tornado Preparedness: Commitment or Choice?](social.md#ref-f2eb1c35228a)
 - [Pine Lake Tornado: the rural response](social.md#ref-97a0ecc8f887)
+- [Retrieved Pressure Field and Its Influence on the Propagation of a Supercell Thunderstorm](radar.md#ref-abeb40fdde2c)
 - [Some aspects of the international climatology of tornadoes by damage classification](climatology.md#ref-8e0e8d604ebe)
 - [T. Theodore Fujita: His Contribution to Tornado Knowledge through Damage Documentation and the Fujita Scale](rating.md#ref-b1b1279a547d)
 - [Technique for Improving Detection of WSR-88D Mesocyclone Signatures by Increasing Angular Sampling](radar.md#ref-725b654248cf)
 - [The Correlation between U.S. Tornadoes and Pacific Sea Surface Temperatures](climatology.md#ref-c990d7b27636)
 - [The Easter weekend tornadoes of April 3, 1999](foundations.md#ref-04298744099d)
+- [The Evolution of Low-Level Rotation in the 29 May 1994 Newcastle–Graham, Texas, Storm Complex during VORTEX](radar.md#ref-aa4201d7fe48)
 - [The June 4th 1999 severe weather episode in San Quirino, Italy: a tornado event?](foundations.md#ref-b2526124ba99)
 - [The Kailua-Kona tornado of 28 January 1971](foundations.md#ref-3e2cc074623c)
 - [The Killer Tornado Outbreak of 3 May 1999: Applications of Ok-First in Rural Communities](social.md#ref-cdac43d0a146)
 - [The Role of Dual Cold Fronts Aloft in a Major Tornado and Flash Flooding Event](foundations.md#ref-f336f6714266)
+- [The Sensitivity of Simulated Supercell Structure and Intensity to Variations in the Shapes of Environmental Buoyancy and Shear Profiles](forecast.md#ref-57c8dfddf13d)
 - [The Short-and Long-Term Variability of Selected Midwestern Tornadoes](climatology.md#ref-16f19c89b004)
 - [The Transfer of Energy from a Tornado into the Ground](sensing.md#ref-01606e49b265)
 - [The Truth About Tornadoes](foundations.md#ref-7c29a82d2e0d)
@@ -6319,6 +6426,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tree regeneration responses to microsite characteristics following a severe tornado in the Georgia Piedmont, USA](impacts.md#ref-1fb568790d3a)
 - [Two Oklahoma City Disasters: The Oklahoma City Bombing and the Tornadoes—A Blood Bank Perspective](social.md#ref-a08d99d1f0b3)
 - [Using Tornado Tubes to Generate Interest in Science Research Integrating the Study of Science and Language Arts](foundations.md#ref-5bcccaa31dce)
+- [Wind Structure in a Supercell Thunderstorm as Measured by a UHF Wind Profiler](radar.md#ref-c857496e4f7f)
 - [Window glass damage in the Fort Worth tornado](engineering.md#ref-b4a6294b52f2)
 - [登陆热带气旋引发的龙卷过程之个例分析](foundations.md#ref-d832eefef37d)
 - [竜巻型旋回流の流動構造](foundations.md#ref-97728b67236d)
@@ -6354,6 +6462,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [An Examination of a Tornadic Mesocyclone Associated with Tropical Storm Mitch in the Upper Keys of Florida](foundations.md#ref-110b4752c289)
 - [An investigation of the relationship between ENSO and U.S. tornado climatology](climatology.md#ref-d0f4700e3821)
 - [An Overview of Environmental Conditions and Forecast Implications of the 3 May 1999 Tornado Outbreak](forecast.md#ref-f52b4f5cac81)
+- [Analysis of a Nontornadic Storm during VORTEX 95](radar.md#ref-78b9bfa37cf1)
 - [Analysis of tornado damage on May 3rd, 1999 using remote sensing and GIS methods on high-resolution satellite imagery](impacts.md#ref-0745c4f53abe)
 - [Animación de Tornados en Tiempo Real Mediante Motores Físicos](foundations.md#ref-3a0ef6cde971)
 - [Axisymmetric Modelling of Tornado-Like Vortices with Adaptive Mesh Refinement](foundations.md#ref-b19ff9826673)
@@ -6431,6 +6540,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The April 8, 1998 Tornado: Assessment of the Trauma System Response and the Resulting Injuries](social.md#ref-f057b75a02cc)
 - [The Association of Significant Tornadoes with a Baroclinic Boundary on 2 June 1995](climatology.md#ref-adfd22f1b0a4)
 - [The Influence of a Local Swirl Ratio on Tornado Intensification near the Surface](foundations.md#ref-214075efdb75)
+- [The Interaction of Numerically Simulated Supercells Initiated along Lines](foundations.md#ref-39edcb3751d2)
 - [The Numerical Simulation of Nonsupercell Tornadogenesis. Part III: Parameter Tests Investigating the Role of CAPE, Vortex Sheet Strength, and Boundary Layer Vertical Shear](foundations.md#ref-77b4b99cd0cc)
 - [The Origin of Severe Winds in a Tornadic Bow-Echo Storm over Northern Switzerland](foundations.md#ref-ceff3b5c29c2)
 - [The quantitative estimation of influence of some dynamic tornado effects on ecologic dangerous objects such as Chornobyl NPP](engineering.md#ref-3059736a6d24)
@@ -6509,6 +6619,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The First Operational Tornado Forecast Twenty Million to One](forecast.md#ref-fc57c7ae1c5b)
 - [The Fujita Tornado Intensity Scale: A Reassessment From Structural Engineering Perspective](rating.md#ref-c52a221814ef)
 - [The Golden Anniversary Celebration of the First Tornado Forecast](forecast.md#ref-d2dfab5a072f)
+- [The Influence of Preexisting Boundaries on Supercell Evolution](climatology.md#ref-c5aba5c1ad8c)
 - [The May 3, 1999, Tornado in Oklahoma City](foundations.md#ref-54c196ce6c5d)
 - [The medical impact of tornadoes in north america](social.md#ref-c8f228fbc440)
 - [The Notion of “Best Predictors”: An Application to Tornado Prediction](forecast.md#ref-808b57dc9187)
@@ -6571,7 +6682,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The central Texas tornadoes of May 27, 1997](evaluation.md#ref-9682fdc1220b)
 - [The El Nino winter of '97-'98](evaluation.md#ref-2c053a59781a)
 - [The Fujita Tornado Intensity scale: a critique based on observations of the Jarrell tornado of May 27, 1997](rating.md#ref-96012652b53b)
+- [The Garden City, Kansas, Storm during VORTEX 95. Part I: Overview of the Storm’s Life Cycle and Mesocyclogenesis](radar.md#ref-bb2e63ec97f4)
 - [The Garden City, Kansas, Storm during VORTEX 95. Part II: The Wall Cloud and Tornado](foundations.md#ref-a2f997c1f0ad)
+- [The Influence of Midtropospheric Dryness on Supercell Morphology and Evolution](climatology.md#ref-d4dde561330e)
 - [The National Severe Storms Laboratory Mesocyclone Detection Algorithm for the WSR-88D](radar.md#stumpf1998)
 - [The National Severe Storms Laboratory Tornado Detection Algorithm](radar.md#mitchell1998)
 - [The Numerical Simulation of an Unbalanced Jetlet and Its Role in the Palm Sunday 1994 Tornado Outbreak in Alabama and Georgia](climatology.md#ref-7a9253b3b73b)
@@ -6579,12 +6692,14 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The overnight tornadoes of 7/8 January 1998 and a coastal front](foundations.md#ref-b6a1d5cecce5)
 - [The sensitivity of the PSU-NCAR model (MM5) to cumulus parameterization in simulating the mesoscale environment associated with 2 June 1995 West Texas tornado outbreak](foundations.md#ref-91ab7ca94817)
 - [The Storm Cell Identification and Tracking Algorithm: An Enhanced WSR-88D Algorithm](radar.md#johnson1998)
+- [The Structure and Evolution of a Numerically Simulated High-Precipitation Supercell Thunderstorm](foundations.md#ref-ad933f0aae36)
 - [Tornado Aftermath: Questioning the Tools (Available Structural Engineering Special Issue Only)](engineering.md#ref-1e2c0702295a)
 - [Tornado produced in the vicinity of cold front. Analysis of environment](foundations.md#ref-38f73ed67647)
 - [Tornado, Maximum Wind Gust, and Extreme Rainfall Event Recurrence Frequencies at the Savannah River Site](climatology.md#ref-f136cdb508d2)
 - [Tornado-Induced Extreme Waves in an Offshore Basin Revisited](engineering.md#ref-ef7f19665956)
 - [Tornadoes](climatology.md#ref-827f191c3ef8) · Daniel McCarthy · Weatherwise · vol. 51 · no. 2 · pp. 32–39
 - [Tornadoes in Germany, Austria and Switzerland](climatology.md#ref-0cd28ea28c60)
+- [Variations in Supercell Morphology. Part I: Observations of the Role of Upper-Level Storm-Relative Flow](climatology.md#ref-1dc8afb0b51e)
 - [Vegetation change in response to a tornado and prescribed fire in the Hickory Creek unit of the Big Thicket National Preserve, Texas](impacts.md#ref-472761f91cf0)
 - [Virtual Vortex: Landspout in a Box](foundations.md#ref-9720fd3a0ad6)
 - [VISUALIZATION OF TORNADO](sensing.md#ref-173e5e42f5b6)
@@ -6608,6 +6723,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A WSR-88D Assessment of Tropical Cyclone Outer Rainband Tornadoes](radar.md#ref-7337ca45e4b9)
 - [Affine scaling neural network training algorithm for prediction of tornados](ml.md#ref-900a9bd74a53)
 - [Airborne Doppler Radar Analysis of a TOGA COARE Waterspout Storm](radar.md#ref-3d770203cc81)
+- [Airborne Doppler Radar Analysis of Supercells during COPS-91](radar.md#ref-f16a0f82b575)
 - [An investigation of shear instabilities in the mesocyclone](foundations.md#ref-bacbeb5049b9)
 - [Analysis of coastal front tornadoes associated with tropical storm Josephine over eastern North Carolina on 8 October 1996](foundations.md#ref-7a2f4ad0fe4c)
 - [Back to basics: The tornado, Nature's most violent wind: Part 1 — World‐wide occurrence and categorisation](climatology.md#ref-f2a8c571fb02)
@@ -6617,6 +6733,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Disaster planning: meeting the challenge of 'killer' tornadoes](social.md#ref-d436c346e963)
 - [Discriminating between Tornadic and Nontornadic Thunderstorms Using Mesoscale Model Output](foundations.md#ref-79c2f13008f2)
 - [Doppler Radar Analysis of the Northfield, Texas, Tornado of 25 May 1994](radar.md#ref-22a5c5621a96)
+- [Doppler Radar Observations of Substorm-Scale Vortices in a Supercell](radar.md#ref-debb1fa0c7b5)
 - [Effects of Radar Sampling on Single-Doppler Velocity Signatures of Mesocyclones and Tornadoes](radar.md#ref-367f3298c19b)
 - [Electromagnetohydrodynamic nature of tropical cyclones, hurricanes, and tornadoes](foundations.md#ref-88706ac7e0bd)
 - [High Reynolds Number Simulations of Axisymmetric Tornado-like Vortices with Adaptive Mesh Refinement](foundations.md#ref-a4673efe2eb0)
@@ -6697,6 +6814,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Relationships between Tornado Intensity and Various Wind and Thermodynamic Variables](rating.md#ref-dd2f36926287)
 - [Severe local storm warning verification for 1995](evaluation.md#ref-dcb4e1ff7352)
 - [Severe weather climatology (1950-1994) for the new NWSFO Jackson, Mississippi, county/parish warning and forecast area](climatology.md#ref-62b0a7f0745d)
+- [Simulations of Shallow Supercell Storms in Landfalling Hurricane Environments](foundations.md#ref-a592cc092421)
 - [Storm-Relative Winds and Helicity in the Tornadic Thunderstorm Environment](climatology.md#ref-fe8aee2d79e0)
 - [The 6 July and 9 July 1995 severe weather events in the northwestern United States: recent examples of SSWEs](foundations.md#ref-9359b7f8f64e)
 - [The Finley Affair: A Signal Event in the History of Forecast Verification](evaluation.md#murphy1996)
@@ -6771,10 +6889,12 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Dealing with disasters: how hospitals responded to sulfuric acid leak, tornado, floods](social.md#ref-f28a2fc6666e)
 - [Despite Appearances, There Could be a System: Mass Casualties and the Edmonton Tornado](social.md#ref-3d11279144ff)
 - [Effect of tornado loads on transmission lines](engineering.md#ref-db9317d41a46)
+- [High-Based Funnel Clouds in the Southern Plains](sensing.md#ref-3e26140be9e3)
 - [Impact of a major tornado on the radiology department of a large teaching hospital](social.md#ref-13cd53f78af8)
 - [Landspout!](foundations.md#ref-c161c7f1779e)
 - [Level 1 Tornado PRA for the High Flux Beam Reactor](engineering.md#ref-23b74fe8a161)
 - [Numerical Simulation of the Genesis of Tornado - Vortices](foundations.md#ref-9d0dc915d067)
+- [Observations of Lightning in Convective Supercells within Tropical Storms and Hurricanes](sensing.md#ref-e26de5037f3b)
 - [Observed Lightning Morphology Relative to Modeled Space Charge and Electric Field Distributions in a Tornadic Storm](sensing.md#ref-ab2c24a4eacd)
 - [On the Environments of Tornadic and Nontornadic Mesocyclones](climatology.md#ref-dfdc4c789e56)
 - [On the Incidence of Tornadoes in California](climatology.md#ref-b9d61fd42ae4)
@@ -7006,6 +7126,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [The South Lawrence Tornado](foundations.md#ref-7b2b11349b78)
 - [The Terminal Doppler Weather Radar Tornadic Vortex Signature Detection Algorithm](radar.md#ref-4df7b4db1389)
 - [The West Memphis, Arkansas Tornado of December 14, 1987](engineering.md#ref-72281a5f8f7a)
+- [Thermodynamic Measurements under a Wall Cloud](sensing.md#ref-391350982d78)
 - [TORNADO OVER CHAPRA AND NEIGHBOURHOOD IN BIHAR ON 19 OCTOBER 1987](foundations.md#ref-0561e510628c)
 - [Tornado trauma down on the farm](social.md#ref-f64ba1e4b6d7)
 - [Tornadoes of fire at Williamsonville, Wisconsin, October 8, 1871](foundations.md#ref-b9064777bcbe)
@@ -7066,6 +7187,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Are U. S. Tornadoes Changing? Yes or No! — Variation of Tornado Occurrence over Time](climatology.md#ref-21f7b37b79a1)
 - [Effects of the December 1983 tornado on forest vegetation of the big thicket, southeast Texas, U.S.A.](impacts.md#ref-8bbb73cf01e4)
 - [Emergency nursing during the Edmonton tornado](social.md#ref-a8ca31d59519)
+- [Funnel Clouds in the San Joaquin Valley, California](sensing.md#ref-b8157996aec0)
 - [Increasing Problem-solving Capacity between Organizations: The Role of Information in Managing the May 31, 1985, Tornado Disaster in Western Pennsylvania](impacts.md#ref-21be9e3a7e9c)
 - [MERGING CELLS AND THE 8,000 FT RUSTIC, COLORADO TORNADO OF JUNE 18, 1987](foundations.md#ref-a65c046a6ea2)
 - [Meteorological analysis of the Cheyenne, Wyoming, flash flood and hail storm of 1 August 1985](foundations.md#ref-92f4577ee815)
@@ -7166,11 +7288,13 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 1985
 
+- [A Funnel Cloud in the Eye of Hurricane Norbert?](sensing.md#ref-917124e30736)
 - [An analysis of changes in behavior of young children following the 1984 North Carolina tornadoes](social.md#ref-58dad4b9ccc3)
 - [An Eyewitness Account: “The tornado was Right on top of me…”](social.md#ref-c5857beb3d9b)
 - [BRITAIN'S GREATEST TORNADO OUTBREAK](climatology.md#ref-14ee2f7d3e09)
 - [Building Damage in South Carolina Caused by the Tornadoes of March 28, 1984](engineering.md#ref-435534576d48)
 - [Characteristic subsynoptic features of the tornado environment as analyzed from surface observations and model forecasts](forecast.md#ref-03c921e7f730)
+- [Climatology of Nontornadic Severe Thunderstorm Events in the United States](climatology.md#ref-2f2557744592)
 - [Detailed Analysis of the Tornado Outbreak in the Carolinas by Using Radar, Satellite and Aerial Survey Data](radar.md#ref-7d74a1e31a5b)
 - [Doppler Spectra and Estimated Windspeed of a Violent Tornado](radar.md#ref-cfaaa374eb7e)
 - [Effect of Viscosity on Inertial Instability in a Tornado Vortex](foundations.md#ref-262630c73309)
@@ -7193,6 +7317,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornado Detection, Forecasting, Warning, and Tracking](radar.md#ref-046cab55cd7f)
 - [Tornadoes](climatology.md#ref-5b07a28aff05) · Robert Benenson · CQ Press eBooks
 - [Tornadoes: Cause Record Number of Fatalities](social.md#ref-772ef6eb07c9)
+- [Wall Clouds with Eyes](sensing.md#ref-b1fa3f77d9d6)
 - [When terror fills the sky: tornadoes, hurricanes, and EMS](social.md#ref-1980365552fc)
 - [Windspeed Analyses of Tornadoes Based on Structural Damage](engineering.md#ref-f3641f794b7a)
 - [宮崎県の竜巻の研究-1-竜巻の気候学的および総観気象学的研究〔英文〕](climatology.md#ref-c43a5b89c77a)
@@ -7338,6 +7463,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Ionospheric remote sensing of medium-scale gravity waves and tornadic storms](impacts.md#ref-7b59150e26f7)
 - [Ionospsheric observation of enhanced convection-initiated gravity waves during tornadic storms](sensing.md#ref-7dafbe63e81e)
 - [Meteorological settings associated with significant convective storms in Colorado](climatology.md#ref-d6699e5dbc5e)
+- [On the Evolution of Thunderstorm Rotation](foundations.md#ref-97bd81367f68)
 - [On the Reliability of Hook Echoes as Tornado Indicators](radar.md#ref-d5eea0907238)
 - [Planning for Tornados](engineering.md#ref-1c1f0f072b89)
 - [Potential radiological impact of tornadoes on the safety of Nuclear Fuel Services' West Valley Fuel Reprocessing Plant. 2. Reentrainment and discharge of radioactive materials](engineering.md#ref-89cb4ed6a61c)
@@ -7474,6 +7600,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Are There Long-Term Effects of American Natural Disasters? Estimations of Effects of Floods, Hurricanes, and Tornadoes Occurring 1960 to 1970 on United States Counties and Census Tracts in 1970](impacts.md#ref-5c2b92d47b2e)
 - [Calculation of particulate dispersion in a design-basis tornadic storm from the Babcock and Wilcox Plant, Leechburg, Pennsylvania](engineering.md#ref-a81d919d76c0)
 - [Calculation of particulate dispersion in a design-basis tornadic storm from the Exxon Nuclear Company, Richland, Washington](engineering.md#ref-127313bb889f)
+- [Cold Air Funnel Clouds](sensing.md#ref-624a32d918d8) · Jack R. Cooley · Monthly Weather Review · vol. 106 · no. 9 · pp. 1368–1372
 - [Directional VLF sferics from the Union City, Oklahoma, tornadic storm](sensing.md#ref-4c650eac29d8)
 - [Earlier warnings may be possible with tornado Doppler](radar.md#ref-f9b592b9c080)
 - [Electric Discharges Inside Tornadoes](sensing.md#ref-c97189b78478)
@@ -7491,6 +7618,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Observation of gravity waves during the extreme tornado outbreak of 3 April 1974](climatology.md#ref-89cc0938a6c6)
 - [Observations of the Union City Tornadic Storm by Plan Shear Indicator](foundations.md#ref-74a7a93594ba)
 - [Oklahoma Thunderstorms on 29–30 April 1970. Part I: Morphology of a Tornadic Storm](foundations.md#ref-d73ed977dd47)
+- [Oklahoma Thunderstorms on 29–30 April 1970. Part II: Radar-Observed Merger of Twin Hook Echoes](radar.md#ref-901b610af35f)
 - [Oklahoma Thunderstorms on 29–30 April 1970. Part III: Tornado Characteristics Inferred from Damage Tracks](impacts.md#ref-6c36c9e2f197)
 - [ON TORNADO FUNNELS](foundations.md#ref-dc4119e67d00)
 - [Ray Tracing of Gravity Waves as a Possible Warning System for Tornadic Storms and Hurricanes](forecast.md#ref-fe64a64444bb)
@@ -7548,6 +7676,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Response of an Offshore Nuclear Reactor Building to Simulated Tornadic Forces](engineering.md#ref-6aba721c8851)
 - [SEVERE THUNDERSTORM AND TORNADO WARNING IN REAL TIME BY COLOR DISPLAY OF DOPPLER VELOCITIES](radar.md#ref-7b6a5641ea25)
 - [Some Climatological Aspects of Tornado Outbreaks](climatology.md#ref-9471a214a06b)
+- [Some Effects of the Shearing and Veering Environmental Wind on the Internal Dynamics and Structure of a Rotating Supercell Thunderstorm](foundations.md#ref-3350ddd68ef0)
 - [Study of stratospheric-ionospheric coupling during thunderstorms and tornadoes](sensing.md#ref-9f6c06974cb7)
 - [The Behavior of Reinforced Concrete Barriers Subjected to the Impact of Tornado Generated Deformable Missiles](engineering.md#ref-4781bbe18114)
 - [The Modern Climatology of Indiana Tornadoes](climatology.md#ref-4147665378dd)
@@ -7767,7 +7896,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Arizona "eddy" tornadoes](foundations.md#ref-4d435dcc3e5f)
 - [Barnwell Nuclear Fuel Plant. Effect of a tornado on absolute filters](engineering.md#ref-4881378fe52d)
 - [Characteristics of anvil-top associated with the Poplar Bluff tornado of 7 May 1973](sensing.md#ref-f47d89b14e58)
-- [Cold air funnel clouds](foundations.md#ref-255eefdde64f)
+- [Cold air funnel clouds](foundations.md#ref-255eefdde64f) · Jack R. Cooley · NOAA Technical Memorandum NWS CR 52
 - [Doppler Radar Observations of the Brookline, Massachusetts Tornado of August](radar.md#ref-a59e5c54e2c0)
 - [Experimental Classification of Tornadoes in FPP Scale](rating.md#ref-0aca136526cd)
 - [Georgia-South Carolina Tornado Outbreak](foundations.md#ref-df3745645f33)
@@ -8021,6 +8150,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornadoes: Weather Bureau Office in Kansas City Is Nerve Center for Severe Storm Warning Network](forecast.md#ref-24a2a760e657)
 - [Unique Damage Patterns Caused by a Tornado in Dense Woodlands](impacts.md#ref-33ba3c857ae3)
 - [Variations of Tornadoes and Mesotornadoes](foundations.md#ref-a9493194e300)
+- [WEATHER NOTE: ATYPICAL FUNNEL CLOUD IN HAWAII](sensing.md#ref-f7245263c414)
 
 ## 1964
 
@@ -8058,6 +8188,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [TORNADO PROBABILITIES](climatology.md#ref-f2e9ef2a07a3)
 - [Tornadoes during 1962](climatology.md#ref-37e655a4c96a)
 - [Waterspout on the Aletsch Glacier](foundations.md#ref-cdcbd62c95c3)
+- [WEATHER NOTE: COMMENTS ON A RADAR HOOK ECHO OF THE “REVERSE 6” TYPE](radar.md#ref-bc66c4f3c14e)
+- [WEATHER NOTE: FUNNEL CLOUDS IN HAWAII](sensing.md#ref-a76bd4779690)
 
 ## 1962
 
@@ -8075,6 +8207,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [TORNADOES IN NORTHEASTERN KANSAS, MAY 19, 1960](foundations.md#ref-e893e9f5932b)
 - [Tornadoes in the Central United States](climatology.md#ref-e0c690afaa4f)
 - [WEATHER NOTE: A RADAR ECHO CONFIGURATION ASSOCIATED WITH A SERIES OF WATERSPOUTS](radar.md#ref-829281f509ea)
+- [WEATHER NOTE: AN OBSERVATION OF ARCUS AND FUNNEL CLOUDS OVER CHESAPEAKE BAY](sensing.md#ref-66ff4a9c8fa6)
 - [WEATHER NOTE: THE FIRST WATERSPOUT DISCOVERED ON SATELLITE PHOTOGRAPHS](foundations.md#ref-8746637a21ed)
 - [WEATHER NOTE: TORNADOES ASSOCIATED WITH HURRICANECARLA, 1961](climatology.md#ref-d6d430f125ac)
 
@@ -8446,15 +8579,19 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A TYPICAL TORNADO](foundations.md#ref-99782e40e879)
 - [Mechanism of Bengal Tornadoes in the Nor'wester Season](climatology.md#ref-146b6057b84a)
 - [PRELIMINARY STATEMENT OF TORNADOES IN THE UNITED STATES DURING 1931](climatology.md#ref-c17ee5e37a6d)
+- [SEVERAL CLOUD SPOUTS](sensing.md#ref-532ab44397d9)
 - [SMALL TORNADO OCCURS IN PIEDMONT, VIRGINIA](foundations.md#ref-75cad15f34a9)
 - [THE GOTHENBURG, NEBR., TORNADOES JUNE 24, 1930](foundations.md#ref-9fd58e6a600f)
 - [TORNADO IN WARREN COUNTY, N. C., JANUARY 5, 1931](foundations.md#ref-d330f9f360d3)
 - [TORNADO STRIKES SWIFTLY-MOVING TRAIN](foundations.md#ref-b4c73b7b5cf3)
 - [UNUSUAL TORNADO ACTIVITY](climatology.md#ref-f77bbfe90c17)
+- [VIOLENT LOCAL STORM IN NEVADA, JULY 24, 1931](sensing.md#ref-29daaf884fb7)
 
 ## 1930
 
 - [Meteorological Conditions accompanying a Waterspout](foundations.md#ref-b7dea015a7db)
+- [NOTES, ABSTRACTS, AND REVIEWS](sensing.md#ref-6d5bcaba1412) · Monthly Weather Review · vol. 58 · no. 3 · pp. 117–119
+- [NOTES, ABSTRACTS, AND REVIEWS](sensing.md#ref-fc20c1c411ae) · Monthly Weather Review · vol. 58 · no. 6 · pp. 252–256
 - [On the mechanism of tornadoes](foundations.md#ref-6cb9e1e03b27)
 - [PRELIMINARY STATEMENT OF TORNADOES IN THE UNITED STATES DURING 1930](climatology.md#ref-0dcb253c005f)
 - [SEEING THE INSIDE OF A TORNADO](foundations.md#ref-9486be5f5b0f)
@@ -8467,11 +8604,15 @@ Open a title for its citation, paper link, evidence and code where available. �
 ## 1929
 
 - [A WATERSPOUT IN MOBILE BAY, JULY 27, 1929](foundations.md#ref-d696e0466313)
+- [NORTH ATLANTIC OCEAN](sensing.md#ref-c794c3b96e72) · F. A. Young · Monthly Weather Review · vol. 57 · no. 3 · p. 119
+- [NORTH ATLANTIC OCEAN](sensing.md#ref-b830d95e82b8) · F. A. Young · Monthly Weather Review · vol. 57 · no. 2 · pp. 76–77
+- [NOTES, ABSTRACTS, AND REVIEWS](sensing.md#ref-9d68476aad47) · Monthly Weather Review · vol. 57 · no. 5 · pp. 204–209
 - [PENSACOLA WATERSPOUT OF JUNE 14, 1929](foundations.md#ref-8e91f9aa75cb)
 - [PRELIMINARY STATEMENT OF TORNADOES IN THE UNITED STATES DURING 1929](climatology.md#ref-1a9cfa129ce8)
 - [THE SEPTEMBER 28, 1929. TORNADO IN FORT LAUDERDALE, FLA.](foundations.md#ref-149e48d5037f)
 - [THE TORNADO RECORD](climatology.md#ref-4a2a4554a36e)
 - [THE TORNADOES OF MAY 2 IN VIRGINIA](foundations.md#ref-0109e88f52ec)
+- [Tornadoes and line squalls on January 18, 1929](sensing.md#ref-eb4bb08161c9)
 - [TORNADOES IN ARKANSAS, APRIL, 1929](foundations.md#ref-822509a314d2)
 - [TORNADOES IN KANSAS](foundations.md#ref-c196a5ed5f80) · S. D. FLORA · Monthly Weather Review · vol. 57 · no. 3 · pp. 97–98
 - [TORNADOES IN WISCONSIN, APRIL, 1929](foundations.md#ref-67f269f2fdce)
@@ -8486,9 +8627,12 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Hurricanes and Tornadoes](foundations.md#ref-6667408aa358)
 - [KANSAS TORNADOES, 1914–1928](foundations.md#ref-5d35b3b5c554)
 - [Master and Servant: Workmen's Compensation Acts: Injury by Tornado](social.md#ref-e5f337809168)
+- [NORTH PACIFIC OCEAN](sensing.md#ref-856dd91704d2) · Willis E. Hurd · Monthly Weather Review · vol. 56 · no. 10 · p. 427
+- [NORTH PACIFIC OCEAN](sensing.md#ref-d718ddd6f364) · Willis E. Hurd · Monthly Weather Review · vol. 56 · no. 11 · p. 478
 - [THE MIDDLE MISSOURI VALLEY TORNADOES, SEPTEMBER 13, 1928](foundations.md#ref-57cc94d87788)
 - [THE ROCKFORD, ILL., TORNADO, SEPTEMBER 14, 1928](foundations.md#ref-17884a1909da)
 - [TORNADO AT CINCINNATI OHIO, JANUARY 19, 1928](foundations.md#ref-87b982847fbf)
+- [Tornado in Wyoming, June 29, 1928](sensing.md#ref-bb970bd8087f)
 - [TORNADOES AT LOUISVILLE, KY., JANUARY 19, 1928](foundations.md#ref-effb84e12f08)
 - [TORNADOES OF 1928 AND 1927](climatology.md#ref-5eaaae889220)
 - [WATERSPOUTS](foundations.md#ref-20344f3a9244) · WILLIS EDWIN HURD · Monthly Weather Review · vol. 56 · no. 6 · pp. 207–211
@@ -8536,6 +8680,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [TORNADOES OF NOVEMBER 25–26, 1926](foundations.md#ref-fa6d9c5b6df8)
 - [TORNADOES OF THE MIDDLE WEST](foundations.md#ref-5fe05ee63aa3)
 - [TORNADOES, WIND-STORMS, AND INSURANCE](impacts.md#ref-887a38b1742e)
+- [WHIRLWINDS AT OIL-TANK FIRE, SAN LUIS OBISPO, CALIF.](foundations.md#ref-25d10f891ccb)
 
 ## 1925
 
@@ -8588,6 +8733,14 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 1922
 
+- [DISCUSSION OF GENERAL CONDITIONS](climatology.md#ref-b08dfb926c1e)
+- [IN ALABAMA, MARCH, 1922 (DELAYED REPORTS)](climatology.md#ref-e59a9672b76e)
+- [IN ILLINOIS](climatology.md#ref-e38c9c80ad1b)
+- [IN INDIANA](climatology.md#ref-fcfebd8a830c)
+- [IN OHIO](climatology.md#ref-215cf9114f4d)
+- [IN OKLAHOMA](climatology.md#ref-4a9cd3a11dbb)
+- [IN SOUTHWESTERN MISSOURI](climatology.md#ref-02a8175ce8c7)
+- [IN TEXAS](climatology.md#ref-a71bff6bee76)
 - [Many Tornadoes in April.](climatology.md#ref-482a4640da18)
 - [RECORDS OF TORNADOES IN TENNESSEE, 1808–1921](foundations.md#ref-16a4a3d23744)
 - [SOME OBSERVATIONS MADE ON THE ORIGIN, GROWTH, AND DISAPPEARANCE OF THE TORNADO WHICH PASSED WEST OF AUSTIN MAY 4, 1922](foundations.md#ref-a709c3b3f12d)
@@ -8605,6 +8758,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 - [ANOTHER OBSERVATION OF WATERSPOUTS](foundations.md#ref-f8a2c7ab45ed)
 - [GENERAL SUMMARY OF THE FIVE TORNADOES](foundations.md#ref-94aed80eb8da)
+- [LOCAL STORMS IN MISSISSIPPI](impacts.md#ref-14934cd7729e)
 - [THE CLARKEDALE, ARK., TORNADO OF DECEMBER 23, 1921](foundations.md#ref-37ef1820b91f)
 - [TORNADO OF DECEMBER 24, 1921, IN NORTHEASTERN LOUISIANA](foundations.md#ref-79b9f5aad9dc)
 - [TORNADOES IN TENNESSEE ON APRIL 16, 1921](foundations.md#ref-88fa6e93d3c9)
@@ -8612,12 +8766,14 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [TORNADOES OF NOVEMBER 17, 1921, IN ARKANSAS](foundations.md#ref-c58fd19687ba)
 - [WATERSPOUT AT SAN JUAN, P. R.](foundations.md#ref-941b02348ce2)
 - [WATERSPOUTS ON LAKE ONTARIO.](foundations.md#ref-812cee473b7e)
+- [WEATHER CONDITIONS AT 7 A. M.](climatology.md#ref-cde393aec998)
 
 ## 1920
 
 - [A WATERSPOUT IN THE ADIRONDACKS](foundations.md#ref-db683f11cf3b)
 - [DISCUSSION OF TORNADO CONDITIONS](foundations.md#ref-a1c506e52666)
 - [European Tornadoes](climatology.md#ref-1ce3cc26e691)
+- [FUNNEL CLOUD OVER LAKE MICHIGAN, JUNE 29, 1920](sensing.md#ref-fc4fcaaacd57)
 - [PRINCIPAL PUBLICATIONS CONTAINING STATISTICS OF TORNADOES IN THE UNITED STATES](data.md#ref-baac0075ece2)
 - [THE TORNADO AND ITS CAUSE](foundations.md#ref-237e6837095a)
 - [THE TORNADOES OF APRIL 20, 1920, IN ALABAMA](foundations.md#ref-936f4b7a258e)
@@ -8630,6 +8786,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [TORNADOES IN EASTERN MISSISSIPPI, APRIL 20, 1920](foundations.md#ref-2678c95a4f80)
 - [TORNADOES IN NORTHEASTERN OKLAHOMA, MAY 2, 1920](foundations.md#ref-110d9ef206e9)
 - [TORNADOES OF MARCH 28, IN NORTHEASTERN ILLINOIS](foundations.md#ref-733192bd9c49)
+- [Waterspouts on the Southern California Coast](sensing.md#ref-0cb323d26b1a)
 
 ## 1919
 
@@ -8648,6 +8805,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [TORNADOES OF OCTOBER 8, 1919](foundations.md#ref-146e4e0495f8)
 - [TWO WATERSPOUTS OBSERVED AT RABAT, MOROCCO, ON DECEMBER 18, 1917](foundations.md#ref-a03f0fa48d83)
 - [WATERSPOUT OBSERVED AT SAN JUAN, PORTO RICO, SEPTEMBER 10, 1919](foundations.md#ref-51a26b8aa46f)
+- [Waterspouts on Lake Erie, August 19, 1919](sensing.md#ref-2900ee90b667)
 - [What Tornadoes Are](foundations.md#ref-a47d9f48e18b)
 
 ## 1918
@@ -8656,6 +8814,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [CYCLONES, TORNADOES, THUNDERSTORMS, SQUALLS](foundations.md#ref-9599bfa7d347)
 - [The Tornadoes of the United States](foundations.md#ref-897991f3a51f)
 - [TORNADO OF MAY 9, 1918, PEARL ROCK TO CALMAR, IOWA](foundations.md#ref-69e3eee6132d)
+- [WHIRLWIND OF JANUARY 26, 1918, AT PASADENA, CAL](sensing.md#ref-64a74907f062)
 
 ## 1917
 
@@ -8678,6 +8837,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 ## 1915
 
 - [THE TORNADO OF DECEMBER 17, 1915, IN EASTERN MISSISSIPPI](foundations.md#ref-f3353220a946)
+- [THE WEATHER OF THE MONTH](climatology.md#ref-35442a2cc82b) · P. C. Day · Monthly Weather Review · vol. 43 · no. 6 · pp. 299–301
 - [TORNADO AT PACE, FLA., NOVEMBER 26, 1915](foundations.md#ref-6a16dec2ce55)
 - [TORNADOES IN KANSAS](foundations.md#ref-2455da2e2133) · S. D. FLORA · Monthly Weather Review · vol. 43 · no. 12 · pp. 615–617
 - [WATERSPOUTS OBSERVED OFF CAPE SAN LUCAS](foundations.md#ref-ef1a154ea53c)
@@ -8686,11 +8846,13 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 - [39. Tornados](foundations.md#ref-eff997cb56ca)
 - [A Tornado at Watertown, South Dakota, June 23, 1914](foundations.md#ref-59a1b15e2c64)
+- [NOTES ON BALLOON OBSERVATIONS AND ON WATER-SPOUTS FROM THE VOYAGE OF LA PÉROUSE](sensing.md#ref-89d511fd653c)
 - [SQUALLS AND THE PREDICTION OF TORNADOES](forecast.md#ref-f777f3b96632)
 - [The Iowa-Nebraska Tornadoes of Easter Sunday, 1913](climatology.md#ref-6aa8c1c4dca4)
 
 ## 1913
 
+- [DISTRICT NO. 3, OHIO VALLEY](climatology.md#ref-0a7a9d8811a3)
 - [IOWA-NEBRASKA TORNADOES OF MARCH 23, 1913](foundations.md#ref-692d8d9836ca)
 - [The Omaha Tornado](foundations.md#ref-80a4829d1967)
 - [THE OMAHA TORNADO, MARCH 23, 1913](foundations.md#ref-a346c5d244c3)
@@ -8706,6 +8868,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 ## 1912
 
 - [DISTRICT No. 4, THE LAKE REGION: TORNADO AT GRAND RAPIDS, MICH.](foundations.md#ref-ddad5b603b6d)
+- [DISTRICT No. 6, MISSOURI VALLEY](climatology.md#ref-d697f4e2e50e)
+- [DISTRICT No. 7, LOWER MISSISSIPPI VALLEY](climatology.md#ref-ebcf4f3a4d07)
+- [NOTE ON LOCAL STORMS IN ILLINOIS ON NOVEMBER 12, 1912](impacts.md#ref-065aa9c02a47)
 - [THE AVALON TORNADO OF AUGUST 21, 1912](foundations.md#ref-46efc947177e)
 - [THE BREMO BLUFF TORNADO OF FEBRUARY 21, 1912](foundations.md#ref-c904efa5bec4)
 - [THE RICHMOND TORNADO OF MAY 12, 1912](foundations.md#ref-d404e8712f1a)
@@ -8718,6 +8883,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 1911
 
+- [DISTRICT No. 1, NORTH ATLANTIC STATES](climatology.md#ref-89571b8fa937)
+- [DISTRICT NO. 2, SOUTH ATLANTIC AND EAST GULF STATES](climatology.md#ref-84814df20b0b)
+- [DISTRICT No. 4, THE LAKE REGION](climatology.md#ref-9d8e3d850e44)
 - [TORNADO NEAR CANTON, N. Y](foundations.md#ref-0fa2e2536ac4)
 - [TORNADO NEAR DAVENPORT, IOWA, ON NOVEMBER](foundations.md#ref-e30168ef7a08)
 - [TORNADO NEAR HOWARD CITY, MICH.](foundations.md#ref-8b1ff425515c)
@@ -8725,19 +8893,21 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 1909
 
+- [DISTRICT No. 4, LAKE REGION](climatology.md#ref-19bfdb465c8d)
+- [DUSTSTORMS IN TEXAS](climatology.md#ref-3294dfdf39bc)
 - [THE CUTHBERT, GA., TORNADO](foundations.md#ref-26d0a24a107e)
 - [TORNADO AT ANNISTON, ALA.](foundations.md#ref-55c122c8c9d8)
 - [TORNADO AT SAVANNAH, GA](foundations.md#ref-617838b6ab84)
 - [TORNADO IN ALABAMA](foundations.md#ref-a486223f28d8)
 - [TORNADO IN ILLINOIS](foundations.md#ref-a7b51e9cc324)
 - [TORNADOES IN ALABAMA](foundations.md#ref-c00cfb6900ba) · F. P. CHAFFEE · Monthly Weather Review · vol. 37 · no. 3 · p. 111
-- [TORNADOES IN ARKANSAS](foundations.md#ref-4d186545d052) · A. WIESNER · Monthly Weather Review
+- [TORNADOES IN ARKANSAS](foundations.md#ref-4d186545d052) · A. WIESNER · Monthly Weather Review · vol. 37 · no. 4 · pp. 154–156
 - [TORNADOES IN KANSAS](foundations.md#ref-93e9d3028175) · Monthly Weather Review · vol. 37 · no. 4 · pp. 151–152
-- [TORNADOES IN KANSAS](foundations.md#ref-40a1b976c4d7) · Monthly Weather Review · vol. 37 · no. 6 · p. 225
+- [TORNADOES IN KANSAS](foundations.md#ref-40a1b976c4d7) · T. B. Jennings · Monthly Weather Review · vol. 37 · no. 6 · p. 225
 - [TORNADOES IN MISSISSIPPI](foundations.md#ref-7f8463aa48f8) · W. S. BELDEN · Monthly Weather Review · vol. 37 · no. 4 · p. 153
-- [TORNADOES IN MISSISSIPPI](foundations.md#ref-a26b2520870b) · Monthly Weather Review · vol. 37 · no. 3 · p. 112
+- [TORNADOES IN MISSISSIPPI](foundations.md#ref-a26b2520870b) · W. S. Belden · Monthly Weather Review · vol. 37 · no. 3 · p. 112
 - [TORNADOES IN MISSOURI](foundations.md#ref-bccd7dcb7811) · Monthly Weather Review · vol. 37 · no. 5 · p. 207
-- [TORNADOES IN MISSOURI](foundations.md#ref-ea3bf8e5c049) · Monthly Weather Review · vol. 37 · no. 6 · p. 225
+- [TORNADOES IN MISSOURI](foundations.md#ref-ea3bf8e5c049) · George Reeder · Monthly Weather Review · vol. 37 · no. 6 · p. 225
 - [TORNADOES IN OKLAHOMA](foundations.md#ref-e621092099cc)
 - [TORNADOES IN TENNESSEE](foundations.md#ref-602f91f293d1)
 - [TORNADOES IN TEXAS](foundations.md#ref-70b3ba7d2f72)
@@ -8747,6 +8917,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 - [CAN WE PROTECT AGAINST TORNADOES ?](engineering.md#ref-e2b48c27ff96)
 - [OBSERVATIONS OF A TORNADO NEAR FORT WORTH, TEX](foundations.md#ref-00dc96d6f6f7)
+- [STUDIES ON THE VORTICES OF THE ATMOSPHERE OF THE EARTH](foundations.md#ref-c9c8080f99d4)
 - [TORNADO AT DORA AND BERGENS, ALA., APRIL 24, 1908](foundations.md#ref-7b3f15aed576)
 - [TORNADO AT PEKIN, ILL., MARCH 27, 1908](foundations.md#ref-54c98e5a69f2)
 - [TORNADO OF JANUARY 31, 1908](foundations.md#ref-99e2355d0e81)
@@ -8761,6 +8932,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 ## 1907
 
 - [A WINTER WATERSPOUT](foundations.md#ref-10ee0e1ab3e5)
+- [ACTION OF A HORIZONTAL AIR CURRENT UPON A VERTICAL WHIRLWIND](foundations.md#ref-f7484ffa53b2)
 - [STUDIES ON THE VORTICES IN THE ATMOSPHERE OF THE EARTH: II.—THE THEORY OF VORTEX MOTION APPLICABLE TO THE DUMB-BELL-SHAPED TUBE IN THE COTTAGE CITY WATERSPOUT](foundations.md#ref-27eb00247277)
 - [TORNADO AT MAPLE PLAIN, MINN](foundations.md#ref-0ff1ae5895eb)
 - [TORNADO AT PARKERSBURG, W. VA](foundations.md#ref-f4c4425c1cb6)
@@ -8770,7 +8942,9 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 1906
 
+- [STUDIES ON THE THERMODYNAMICS OF THE ATMOSPHERE](foundations.md#ref-975c48d8d59e)
 - [STUDIES ON THE THERMODYNAMICS OF THE ATMOSPHERE: VI.—THE WATERSPOUT SEEN OFF COTTAGE CITY. MASS., IN VINEYARD SOUND, ON AUGUST 19, 1896.1](foundations.md#ref-80899c878135)
+- [THE CONVECTION THEORY OF WHIRLWINDS](foundations.md#ref-e813837b4177)
 - [THE TORNADO AT MERIDIAN, MISS., MARCH 2, 1906](foundations.md#ref-d7d3c648cca0)
 - [THE TORNADO OF APRIL 12, 1906, AT STAFFORD, KANS.](foundations.md#ref-bae0d3957c1a)
 - [THE TORNADO OF JUNE 6, 1906, NEAR LA CROSSE, WIS.](foundations.md#ref-07924ed40fa4)
@@ -8825,12 +8999,14 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 1900
 
+- [NOTES ON LOCAL WHIRLWINDS IN NEW BRUNSWICK](climatology.md#ref-5e84a47d6e7b)
 - [TORNADOES IN TENNESSEE, MISSISSIPPI, AND ARKANSAS](foundations.md#ref-8864e277775d)
 - [WATERSPOUT](foundations.md#ref-9b5e06f37519) · Monthly Weather Review · vol. 28 · p. 115
 
 ## 1899
 
 - [A NEWSPAPER TORNADO FAKE](evaluation.md#ref-043809436fd6)
+- [AN OBJECTIONABLE NEW METEOROLOGICAL TERM](evaluation.md#ref-1f89f4f0cdab)
 - [ANCIENT TORNADO TRACKS](foundations.md#ref-20a6d866cedf)
 - [CHARACTERISTICS OF TORNADOES](foundations.md#ref-349d3950993d)
 - [DERECHO, NOT TORNADO, OF MAY 16 IN OHIO](foundations.md#ref-de151b621ab1)
@@ -8858,6 +9034,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [THE SAN DIEGO WATERSPOUT](foundations.md#ref-0db4b43a027e)
 - [THE TORNADO OF JANUARY 12, AT FORT SMITH, ARK.](foundations.md#ref-05046604bb3d)
 - [THE WATERSPOUT OF SEPTEMBER 29](foundations.md#ref-39f1f5e353b6)
+- [THE WEATHER OF THE MONTH](climatology.md#ref-62ba7091f122) · A. J. Henry · Monthly Weather Review · vol. 26 · no. 8 · pp. 346–352
 - [TORNADO AT HAMPTON BEACH, N. H., JULY 4, 1898](foundations.md#ref-6c99a3960ff1)
 - [WATERSPOUT](foundations.md#ref-3a2fd50b8780) · Monthly Weather Review · vol. 26 · p. 67
 - [WATERSPOUTS](foundations.md#ref-73d60e9ffd5e) · Monthly Weather Review · vol. 26 · no. 6 · p. 261
@@ -8891,6 +9068,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [A "Tornado" in Rush County, Indiana, August 1, 1896](foundations.md#ref-a2024d3b640d)
 - [Experiment illustrating the formation of the Tornado cloud](foundations.md#ref-bd90853bfce4)
 - [Le tornado d'Asnières](foundations.md#ref-f91bfc7ae660)
+- [LOCAL STORMS](sensing.md#ref-702d91fc904e)
 - [LOW PRESSURE IN ST. LOUIS TORNADO](foundations.md#ref-2d11a762755e)
 - [REPORT ON THE TORNADOES OF MAY 25 IN THE STATE OF MICHIGAN](foundations.md#ref-a77b5a1c7105)
 - [The Tornado](foundations.md#ref-84daceec4a65) · Nature · vol. 54 · no. 1388 · pp. 104–105
@@ -8904,17 +9082,26 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Chart VIII. Path of tornado, Augusta, GA, March 20, 1895](foundations.md#ref-0866a92e20ab)
 - [Chart VIII. The Tornadoes of May 3, 1895](data.md#ref-9a81376bbd91)
 - [History of a waterspout](evaluation.md#ref-865d31d2797e)
+- [NOTES BY THE EDITOR](climatology.md#ref-ae21af05b56b) · Monthly Weather Review · vol. 23 · no. 5 · pp. 172–174
+- [SPECIAL CONTRIBUTIONS](sensing.md#ref-1163a6e5407e)
 - [TORNADOES AT CHERRY HILL, N. J., AND WOOD-HAVEN, LONG ISLAND, N.Y.](foundations.md#ref-333670d25dd3)
+
+## 1894
+
+- [NOTES BY THE EDITOR](sensing.md#ref-a6d25a4a56f2) · Monthly Weather Review · vol. 22 · no. 3 · pp. 126–128
+- [WIND](sensing.md#ref-74108fe31cf6)
 
 ## 1893
 
 - [A Dust-whirl or (?) Tornado](foundations.md#ref-c969a2bdc60e)
 - [Tornadoes](foundations.md#ref-d4e9f0d26977) · E. M. Danglade · Science · p. 263
+- [WINDS](climatology.md#ref-dc6de9083af5) · Monthly Weather Review · vol. 21 · no. 4 · pp. 105–110
 
 ## 1892
 
 - [Barographic Record in the Vicinity of a Tornado](foundations.md#ref-01c73b88674f)
 - [Chart VII. Isobars, Isotherms, and Wind Directions at 8 p.m., and Tracks of Tornadoes, March 31, 1892. 75th Meridian time](data.md#ref-2358eb3e95d5)
+- [CONTRIBUTIONS AND ORIGINAL ARTICLES](sensing.md#ref-4dbe6009eb5e)
 - [Tornado-Whirls in the Upper Clouds](foundations.md#ref-f6673fdcdd6d)
 - [Waterspouts in East Yorkshire](foundations.md#ref-1d680a74756e)
 
@@ -8943,6 +9130,10 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Tornado Losses and Insurance](impacts.md#ref-fbadd2cfdf1e)
 - [Tornadoes](foundations.md#ref-cd6efa7633fa) · H. F. B. · Nature · vol. 42 · no. 1095 · pp. 612–614
 - [Tornadoes](foundations.md#ref-a0d637c03d18) · M. A. Veeder · Science · vol. ns-15 · no. 382 · p. 333
+- [WINDS](climatology.md#ref-adef528aaf58) · Monthly Weather Review · vol. 18 · no. 3 · pp. 73–75
+- [WINDS](climatology.md#ref-33d1b37b4d22) · Monthly Weather Review · vol. 18 · no. 6 · pp. 156–159
+- [WINDS](climatology.md#ref-4407529e39a7) · Monthly Weather Review · vol. 18 · no. 7 · pp. 181–184
+- [WINDS](climatology.md#ref-7fd60165e782) · Monthly Weather Review · vol. 18 · no. 8 · pp. 208–212
 
 ## 1889
 
@@ -8976,6 +9167,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 - [Festoon Clouds of a Tornado](foundations.md#ref-0986c81ea132)
 - [TORNADO STUDIES FOR SEPTEMBER, 1886](foundations.md#ref-194a116c453b)
 - [Tornado study—Its past, present and future](foundations.md#ref-f3a562827bdb)
+- [WINDS](climatology.md#ref-54359093c2b6) · Monthly Weather Review · vol. 14 · no. 8 · pp. 223–228
 
 ## 1885
 
@@ -8988,6 +9180,8 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 - [A Tornado Photographed](sensing.md#ref-cc462a34c7bc)
 - [Evidence of Unrecorded Tornadoes](foundations.md#ref-987daac5bd1c)
+- [MISCELLANEOUS PHENOMENA](sensing.md#ref-047014bb2e50) · Monthly Weather Review · vol. 12 · no. 5 · pp. 134–136
+- [MISCELLANEOUS PHENOMENA](sensing.md#ref-0a9627d1477f) · Monthly Weather Review · vol. 12 · no. 7 · pp. 176–178
 - [Tornado in Western North Carolina](foundations.md#ref-5b18e49336a5)
 - [Tornado Predictions](forecast.md#ref-1b400f3fa29a)
 - [Tornadoes](foundations.md#ref-2ab13edad6e8) · H. A. Hazen · American Journal of Science · vol. s3-28 · no. 165 · pp. 181–189
@@ -9038,6 +9232,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 - [A Chinese Tornado](foundations.md#ref-55252465719c)
 - [A Waterspout](foundations.md#ref-4de0f41a2824) · E. WETHERED · Nature · vol. 18 · no. 451 · pp. 194–195
+- [INTERNATIONAL METEOROLOGY](sensing.md#ref-c5e6efdc6086)
 - [The Wallingford Tornado](foundations.md#ref-10dffa0fc805)
 - [Waterspouts](foundations.md#ref-7debced673a7) · Scientific American · vol. 38 · no. 21 · pp. 327–328
 
@@ -9047,6 +9242,7 @@ Open a title for its citation, paper link, evidence and code where available. �
 
 ## 1876
 
+- [MISCELLANEOUS PHENOMENA](sensing.md#ref-47a36d8a4b19) · Monthly Weather Review · vol. 4 · no. 9 · pp. 7–8
 - [The Recent Tornado](foundations.md#ref-60e206faa5d3)
 
 ## 1874

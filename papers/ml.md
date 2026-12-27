@@ -481,13 +481,22 @@ Code availability: not verified in this snapshot.
 ---
 
 <a id="ref-42ef1c4a9f4b"></a>
-**2021 · Machine Learning with Feature Importance Analysis for Tornado Prediction from Environmental Sounding Data**
+### 2021 · Machine Learning with Feature Importance Analysis for Tornado Prediction from Environmental Sounding Data
 
-Brice Coffer; Michaela Kubacki; Yixin Wen; Ting Zhang; Carlos A. Barajas; Matthias K. Gobbert · *PAMM* · `journal` · `direct` · `bibliographic`
+Brice Coffer; Michaela Kubacki; Yixin Wen; Ting Zhang; Carlos A. Barajas; Matthias K. Gobbert · *PAMM* · **journal** · `direct` · `annotated`
 
-[DOI](https://doi.org/10.1002/pamm.202000112) · [Evidence](https://api.crossref.org/works/10.1002%2Fpamm.202000112)
+The model ranks environmental variables across heights. Pressure contributed relatively little to this classification. This follow-up cites the team’s earlier comparison of classifiers.
 
-Crossref metadata. Study design, results and code execution remain unverified.
+研究按高度比较环境变量在随机森林中的重要性。气压对这项分类任务的贡献相对较低。文中引用了该团队此前的分类器对比报告。
+
+- **Method / input:** Random forest feature importance / Rapid Update Cycle (RUC) environmental profiles for 20,194 supercell cases.
+- **Target & horizon:** Pre-storm classification of right-moving supercells by tornado damage class.
+- **Reading caution:** Project code covers the random forest workflow. Exact scripts for the published figures are unconfirmed. Feature importance is specific to this model and sample.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1002/pamm.202000112) · [Code](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8) · [Open PDF](https://par.nsf.gov/servlets/purl/10308568) · [Evidence](https://api.crossref.org/works/10.1002%2Fpamm.202000112) · [Evidence](https://cybertraining.umbc.edu/2020-program/) · [Evidence](https://github.com/big-data-lab-umbc/cybertraining/blob/2179fb771dcb69d4f302f693b30e057c366f6be1/year-3-projects/team-8/README.md) · [Evidence](https://github.com/big-data-lab-umbc/cybertraining/blob/2179fb771dcb69d4f302f693b30e057c366f6be1/year-3-projects/team-8/RandomForest/RF_model.py) · [Evidence](https://github.com/big-data-lab-umbc/cybertraining/blob/2179fb771dcb69d4f302f693b30e057c366f6be1/year-3-projects/team-8/CNN/cnn1D.py)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -540,7 +549,7 @@ Code availability: not verified in this snapshot.
 
 Dylan Steinkruger; Paul Markowski; George Young · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-19-0249.1) · [Code](https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60478/noaa_60478_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60478) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0249.1) · [Evidence](https://doi.org/10.26208/my3d-x576)
+[DOI](https://doi.org/10.1175/waf-d-19-0249.1) · [Code](https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60478/noaa_60478_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/60478) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0249.1) · [Evidence](https://doi.org/10.26208/my3d-x576) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L415)
 
 Crossref metadata. Study design, results and code execution remain unverified. Penn State Data Commons deposit of CM1 simulations and Python scripts for automated warnings on simulated storms.
 
@@ -611,20 +620,20 @@ Code availability: author-linked release above.
 <a id="ref-e5858abe368e"></a>
 ### 2020 · Using Machine Learning Techniques for Supercell Tornado Prediction with Environmental Sounding Data
 
-Brice Coffer; Michaela Kubacki; Yixin Wen; Ting Zhang; Carlos A. Barajas; Matthias K. Gobbert · *University of Maryland, Baltimore County* · **report** · `direct` · `annotated`
+Brice Coffer; Michaela Kubacki; Yixin Wen; Ting Zhang; Carlos A. Barajas; Matthias K. Gobbert · *University of Maryland, Baltimore County · HPCF–2020–18* · **report** · `direct` · `annotated`
 
-Tests whether profiles sampled before storm formation can help identify environments conducive to tornadoes. The report compares two model families on the same forecasting question.
+The sample has 10,839 severe nontornadic cases, 7,743 F0–F1 cases and 1,612 F2–F5 cases. The report contrasts random forests and convolutional networks and examines resampling for class imbalance.
 
-用风暴形成前的环境探空资料比较随机森林和卷积神经网络，考察能否提前判断超级单体的龙卷潜势。
+20,194 个超级单体样本中，10,839 个为未产龙卷的强风暴，7,743 个为 F0–F1 级，1,612 个为 F2–F5 级。作者比较随机森林和卷积神经网络，并测试重采样对类别不平衡的影响。
 
-- **Method / input:** Random forests and convolutional neural networks / Environmental soundings.
-- **Target & horizon:** Pre-storm assessment of supercell tornado potential.
-- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Method / input:** Random forests and convolutional neural networks / Rapid Update Cycle (RUC) environmental profiles for 20,194 supercell cases.
+- **Target & horizon:** Pre-storm classification of right-moving supercells by tornado damage class.
+- **Reading caution:** The unit is a supercell case. Accuracy over the entire sample can obscure errors in the smallest group. UMBC lists the Team 8 source code. No runs were reproduced.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.13016/m2izgp-yw55) · [Open PDF](https://userpages.umbc.edu/~gobbert/papers/CT2020Team8.pdf) · [Evidence](https://openalex.org/W3045538543)
+[DOI](https://doi.org/10.13016/m2izgp-yw55) · [Code](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8) · [Open PDF](https://userpages.umbc.edu/~gobbert/papers/CT2020Team8.pdf) · [Evidence](https://openalex.org/W3045538543) · [Evidence](https://cybertraining.umbc.edu/2020-program/) · [Evidence](https://github.com/big-data-lab-umbc/cybertraining/blob/2179fb771dcb69d4f302f693b30e057c366f6be1/year-3-projects/team-8/README.md) · [Evidence](https://github.com/big-data-lab-umbc/cybertraining/blob/2179fb771dcb69d4f302f693b30e057c366f6be1/year-3-projects/team-8/RandomForest/RF_model.py) · [Evidence](https://github.com/big-data-lab-umbc/cybertraining/blob/2179fb771dcb69d4f302f693b30e057c366f6be1/year-3-projects/team-8/CNN/cnn1D.py) · [Evidence](https://hpcf-files.umbc.edu/research/papers/CT2020Team8.pdf)
 
-Code availability: not verified in this snapshot.
+Code availability: author-linked release above.
 
 ---
 

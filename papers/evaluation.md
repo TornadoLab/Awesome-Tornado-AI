@@ -1,6 +1,6 @@
 # Evaluation, uncertainty & reviews
 
-评估、不确定性与综述 · 280 records · snapshot 2026-12-27
+评估、不确定性与综述 · 281 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -592,7 +592,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Scott D. Loeffler; Matthew R. Kumjian; Paul M. Markowski; Brice E. Coffer; Matthew D. Parker · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-22-0228.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60494/noaa_60494_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60494) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0228.1)
+[DOI](https://doi.org/10.1175/mwr-d-22-0228.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60494/noaa_60494_DS1.pdf) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://repository.library.noaa.gov/view/noaa/60494) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-22-0228.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L78)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -3306,7 +3306,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 31 · no. 5 · p. 235* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B235c%3Anatom%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4253346548)
+[DOI](https://doi.org/10.1175/1520-0493%281903%2931%5B235c%3Anatom%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/031/mwr-031-05-0235c.pdf) · [Evidence](https://openalex.org/W4253346548)
 
 No reliable author byline in the available metadata.
 
@@ -3317,9 +3317,29 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 8 · pp. 360–361* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B360b%3Aantf%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4235786003)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B360b%3Aantf%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-08-0360b.pdf) · [Evidence](https://openalex.org/W4235786003)
 
 No reliable author byline in the available metadata.
+
+---
+
+<a id="ref-1f89f4f0cdab"></a>
+### 1899 · AN OBJECTIONABLE NEW METEOROLOGICAL TERM
+
+Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 6 · p. 256* · **journal** · `context` · `annotated`
+
+A Weather Bureau editorial explains why calling a blizzard a “snow tornado” obscures the meaning of tornado warnings.
+
+气象局编者指出，用“雪龙卷”称呼暴风雪会混淆天气预报术语。本文可用于查考术语沿革。
+
+- **Method / input:** Historical discussion / Contemporary accounts in the printed journal.
+- **Target & horizon:** Distinctions between weather phenomena.
+- **Reading caution:** Historical background. This entry does not establish that a tornado occurred. No confirmed byline for this entry.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B256a%3Aaonmt%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-06-0256a.pdf) · [Evidence](https://openalex.org/W4243669117)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -3328,7 +3348,7 @@ No reliable author byline in the available metadata.
 
 Author not identified in available metadata · *Monthly Weather Review · vol. 27 · no. 7 · pp. 312–313* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B312%3Alwtant%5D2.0.co%3B2) · [Evidence](https://openalex.org/W4233919467)
+[DOI](https://doi.org/10.1175/1520-0493%281899%2927%5B312%3Alwtant%5D2.0.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/027/mwr-027-07-0312.pdf) · [Evidence](https://openalex.org/W4233919467)
 
 No reliable author byline in the available metadata.
 
