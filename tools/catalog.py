@@ -39,6 +39,16 @@ def doi_url(doi: str) -> str:
     """Keep legacy AMS DOI punctuation from breaking Markdown/HTML links."""
     return 'https://doi.org/' + quote(doi, safe='/')
 
+def arxiv_source(url: str) -> str | None:
+    """Map record pages, versioned PDFs and DataCite DOI links to one deposit."""
+    if not isinstance(url, str):
+        return None
+    match = re.fullmatch(
+        r'https?://(?:(?:(?:www|export)\.)?arxiv\.org/(?:abs|pdf|html)/|(?:dx\.)?doi\.org/10\.48550/arxiv\.)'
+        r'(' + ARXIV_ID.pattern + r')(?:v\d+)?(?:\.pdf)?(?:[?#].*)?', unquote(url), re.I)
+    return match.group(1).casefold() if match else None
+
+
 def source_ids(p: dict) -> set[str]:
     """Stable catalogue identifiers, including metadata-only records."""
     urls = p.get('sources')
@@ -65,6 +75,19 @@ def byline_reference(p: dict) -> bool:
         return True
     return bool(keys and re.search(r'CNKI [A-Z]+\d+$', str(p.get('citation_locator',''))))
 
+def publication_ids(p: dict) -> set[str]:
+    """Accept stable archive entries as evidence for reviewed title collisions."""
+    keys = source_ids(p)
+    # File names in the SPC author archive and individual thesis pages in
+    # the OU IDEA lab index identify works. Shared index pages do not.
+    for url in p.get('sources') or []:
+        if isinstance(url, str) and re.fullmatch(
+            r'https://(?:www\.spc\.noaa\.gov/publications/[a-z0-9_-]+/[A-Za-z0-9_.-]+\.pdf'
+            r'|mcgovern-fagg\.org/idea_html/theses/[a-zA-Z0-9_-]+/?)', url
+        ):
+            keys.add(url.rstrip('/'))
+    return keys
+
 def distinct_publications(left: dict, right: dict) -> bool:
     """Same title requires an explicit review plus independent citation evidence."""
     if left['doi'] and right['doi']:
@@ -72,7 +95,7 @@ def distinct_publications(left: dict, right: dict) -> bool:
             return False
     else:
         # A second URL for one index record cannot establish a second publication.
-        a, b = source_ids(left), source_ids(right)
+        a, b = publication_ids(left), publication_ids(right)
         if not (a or left['doi']) or not (b or right['doi']) or a & b or left['url'] == right['url']:
             return False
     if not (left.get('title_disambiguation') and right.get('title_disambiguation')):
@@ -99,6 +122,7 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
     if len(cat_ids) != len(categories):
         errors.append('Duplicate category ID')
     seen: dict[str, set] = {k: set() for k in ['id','doi','arxiv']}
+    withdrawn = {key.casefold() for key in config.get('withdrawn_arxiv', [])}
     by_title: dict[str, list[dict]] = {}
     by_cnki: dict[str, str] = {}
     for index, p in enumerate(papers):
@@ -170,6 +194,12 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
             errors.append(f'{name}: require HTTPS provenance URLs')
         if p['doi'] is not None and not re.fullmatch(r'10\.\d{4,9}/\S+',p['doi'],flags=re.I):
             errors.append(f'{name}: invalid DOI')
+        if withdrawn:
+            deposits = {str(p.get('arxiv') or '').casefold()}
+            if isinstance(p['sources'],list):
+                deposits.update(arxiv_source(url) for url in p['sources'])
+            if deposits & withdrawn:
+                errors.append(f'{name}: withdrawn arXiv deposit in active links')
         if p['arxiv'] is not None and not ARXIV_ID.fullmatch(p['arxiv']):
             errors.append(f'{name}: invalid arXiv ID')
         if p['preprint_year'] is not None and (not isinstance(p['preprint_year'],int) or not 1800 <= p['preprint_year'] <= p['year']):
@@ -252,6 +282,42 @@ def bibtex(p: dict) -> str:
         fields['note']='. '.join(filter(None,(fields.get('note'),warning)))
     return '@'+kind+'{'+p['id']+',\n'+',\n'.join(f'  {k} = {{{v}}}' for k,v in fields.items())+'\n}\n'
 
+def load_ai_tasks(papers: list[dict], root: Path = ROOT) -> list[dict]:
+    """Read manually selected task groups. Membership may overlap across tasks."""
+    tasks = json.loads((root/'data'/'ai_tasks.json').read_text(encoding='utf-8'))
+    ids = {p['id'] for p in papers}
+    seen = {'all'}
+    for task in tasks:
+        key = task['id']
+        if not re.fullmatch('[a-z][a-z0-9-]*', key) or key in seen:
+            raise ValueError(f'{key}: duplicate or invalid task')
+        if not all(task[f].strip() for f in ('name','name_zh','description','description_zh')):
+            raise ValueError(f'{key}: missing task description')
+        members = task['papers']
+        if not members or len(members) != len(set(members)) or not set(members) <= ids:
+            raise ValueError(f'{key}: missing, unknown or duplicate task member')
+        seen.add(key)
+    return tasks
+
+
+def release_links(report: dict, papers: list[dict]) -> dict:
+    """Keep each release's relationship to the publication in the exported data."""
+    by_id = {p['id']:p for p in papers}
+    result = {}
+    for ledger, field in (('code_checks','code_url'), ('materials_checks','materials_url'),
+                          ('related_software_checks','related_code_url'), ('additional_repositories','additional')):
+        for row in report[ledger]:
+            pid, url = row['catalog_id'], row['url']
+            p = by_id[pid]
+            if not safe_url(url) or (field != 'additional' and p.get(field) != url):
+                raise ValueError(f'{pid}: incorrect release URL in {ledger}')
+            if row.get('evidence') and not safe_url(row['evidence']):
+                raise ValueError(f'{pid}: invalid attribution link')
+            item = {k:row[k] for k in ('url','release_scope','evidence') if row.get(k)}
+            result.setdefault(pid, []).append(dict(field=field, **item))
+    return result
+
+
 def load_resources(papers: list[dict], root: Path = ROOT) -> dict:
     """Load the separate release directory. A dataset never increments the paper count."""
     data = json.loads((root/'data'/'resources.json').read_text(encoding='utf-8'))
@@ -287,14 +353,19 @@ def resource_csv(data: dict) -> str:
         writer.writerow({k:"'"+s if s.startswith(('=','+','-','@','\t','\r')) else s for k,s in item.items()})
     return buf.getvalue()
 
-def csv_text(papers: list[dict]) -> str:
+def csv_text(papers: list[dict], memberships: dict | None = None) -> str:
     buf=io.StringIO(newline='')
     fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat','related_code_url','index_only','pdf_version','editor_byline','alternate_titles','institutional_byline','reference_only']
+    if memberships is not None:
+        fields += ['tasks','verification_level']
     out=csv.DictWriter(buf,fieldnames=fields,lineterminator='\n');out.writeheader()
     for p in papers:
         row={k:p.get(k,'') for k in fields}
         row['authors']='; '.join(p['authors'])+(' et al. [incomplete metadata]' if p['authors'] and not p['authors_complete'] else '')
         row['alternate_titles']=' | '.join(p.get('alternate_titles',[]))
+        if memberships is not None:
+            row['tasks']=' | '.join(memberships[p['id']])
+            row['verification_level']=p['verification']['level']
         row['checked_on']=p['verification']['checked_on']
         for k,v in row.items():
             if isinstance(v,str) and v.startswith(('=','+','-','@')):row[k]="'"+v

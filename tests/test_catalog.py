@@ -20,7 +20,7 @@ from build import outputs, md
 from standalone import render as standalone
 from discover_arxiv import parse_feed, known_identifiers
 from screening import journal_page_matches, review_signals
-from catalog import load_resources
+from catalog import load_resources, load_ai_tasks, release_links
 from install_into_repo import install, plan
 
 class CatalogTests(unittest.TestCase):
@@ -167,6 +167,23 @@ class CatalogTests(unittest.TestCase):
         unreviewed = [dict(first),dict(second)]
         unreviewed[1].pop('title_disambiguation',None)
         self.assertTrue(any('duplicate title' in e for e in validate(unreviewed,categories,config,[])))
+
+    def test_independent_archive_evidence_for_identical_titles(self):
+        from catalog import distinct_publications, publication_ids
+        base = 'https://www.spc.noaa.gov/publications/edwards/'
+        def entry(path, year):
+            return dict(doi=None, url=path, sources=[path], title_disambiguation='Byline reviewed',
+                        title='Overview of the Storm Prediction Center', year=year, venue='Proceedings')
+        a = entry(base+'spc-over.pdf', 2015)
+        b = entry(base+'barcaspc.pdf', 2013)
+        self.assertTrue(distinct_publications(a, b))
+        self.assertFalse(distinct_publications(a, dict(b, sources=a['sources'])))
+        self.assertFalse(distinct_publications(a, dict(b, title_disambiguation='')))
+        lab = 'https://mcgovern-fagg.org/idea_html/theses/'
+        self.assertEqual(publication_ids(entry(lab+'ntroutman/', 2010)), {lab+'ntroutman'})
+        for path in (base, lab, base+'a.pdf?download=1', lab+'../', lab+'student/file.pdf',
+                     'https://www.spc.noaa.gov.invalid/publications/a/b.pdf'):
+            self.assertFalse(publication_ids(entry(path, 2013)))
 
     def index_at_release(self, audit):
         folder = ROOT/'data'/'curation'
@@ -685,6 +702,70 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('check-publication-and-versions',review_signals('A warning',source_type='dataset'))
         self.assertIn('title:possible-homonym',review_signals('Solar tornado observations'))
 
+    def test_task_memberships_and_releases(self):
+        papers,_,config,_=self.data
+        tasks=load_ai_tasks(papers)
+        by_id={p['id']:p for p in papers}
+        audit=json.loads((ROOT/'data'/'curation'/(config['curation_prefix']+'-search.json')).read_text(encoding='utf-8'))
+        stats=json.loads((ROOT/'data'/'stats.json').read_text(encoding='utf-8'))
+        self.assertEqual(stats['ai_tasks'], {t['id']:len(t['papers']) for t in tasks})
+        ids={k for t in tasks for k in t['papers']}
+        self.assertEqual(len(ids),stats['ai_task_records'])
+        with (ROOT/'papers'/'AI_TASKS.csv').open(encoding='utf-8',newline='') as f:
+            rows=list(csv.DictReader(f))
+        self.assertCountEqual([r['id'] for r in rows],ids)
+        for row in rows:
+            pid=row['id']
+            self.assertEqual(row['tasks'].split(' | '),[t['id'] for t in tasks if pid in t['papers']])
+            for key in ('url','open_pdf_url','code_url','related_code_url','materials_url'):
+                self.assertEqual(row[key],by_id[pid].get(key) or '')
+        members={t['id']:set(t['papers']) for t in tasks}
+        self.assertIn('cui2026mrms',members['intensity'] & members['detection'])
+        self.assertIn('ref-0b1908633c98',members['damage'] - members['intensity'])
+        self.assertIn('ref-a6c00b79066a',members['detection'] - members['forecast'])
+        self.assertIn('ref-11b41e719f86',members['transfer'] - members['forecast'])
+        self.assertIn('martz2026wofs',members['forecast'])
+        links=release_links(audit,papers)
+        for pid,items in links.items():
+            for item in items:
+                self.assertIn(item['url'],by_id[pid]['sources'])
+        for pid in ('ref-868f861a97a6','ref-5b94f17f7c9a'):
+            self.assertTrue(any(item['field']=='additional' for item in links[pid]))
+        bad=copy.deepcopy(audit)
+        bad['additional_repositories'][0]['url']='javascript:alert(1)'
+        with self.assertRaises(ValueError):
+            release_links(bad,papers)
+
+    def test_reject_invalid_task_members(self):
+        tasks=load_ai_tasks(self.data[0])
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            (root/'data').mkdir()
+            for task in (dict(tasks[0],id='all'),dict(tasks[0],papers=['nonexistent']),
+                         dict(tasks[0],papers=2*tasks[0]['papers']),dict(tasks[0],name_zh='')):
+                (root/'data'/'ai_tasks.json').write_text(json.dumps([task]),encoding='utf-8')
+                with self.assertRaises(ValueError):
+                    load_ai_tasks(self.data[0],root)
+
+    def test_task_search_evidence(self):
+        folder=ROOT/'data'/'curation'
+        audit=json.loads((folder/'2026-12-27-r6-search.json').read_text(encoding='utf-8'))
+        for group,key in [(audit['discovery'],'queries'),(audit['repository_search']['file_search'],'manifest')]:
+            path=folder/group[key]
+            self.assertEqual(group['sha256_lf'],hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest())
+            with path.open(encoding='utf-8',newline='') as handle:
+                rows=list(csv.DictReader(handle))
+            if key=='queries':
+                self.assertEqual(sum(int(row['count']) for row in rows),group['retrieved'])
+            else:
+                self.assertEqual(len(rows),group['queries'])
+                self.assertEqual(Counter(row['field'] for row in rows),group['fields'])
+                self.assertEqual(sum(int(r['files'])>0 for r in rows),group['with_results'])
+        self.assertEqual(len(audit['doi_registration_checks']),audit['metadata']['added_with_doi'])
+        checked={r['repo'].lower() for r in audit['repository_access']['repositories'] if r['visibility']=='public'}
+        self.assertEqual(checked,{'/'.join(c['url'].split('/')[3:5]).lower() for c in audit['code_checks']
+                                  if c['url'].startswith('https://github.com/')})
+
     def test_pdf_evidence_and_materials(self):
         papers,_,config,_=self.data
         folder=ROOT/'data'/'curation'
@@ -694,8 +775,13 @@ class CatalogTests(unittest.TestCase):
                          audit['open_pdfs']['sha256_lf'])
         with path.open(encoding='utf-8',newline='') as f:
             checks=list(csv.DictReader(f))
-        # Confirmed repository inputs have a file listing and commit in the materials ledger.
-        repos = {r['url'] for r in audit['materials_checks'] if r.get('commit') and r['url'].startswith('https://github.com/')}
+        # Only supporting documents are PDF files. Validate dataset deposits and GitHub inputs separately.
+        deposits = {r['url'] for r in audit['materials_checks'] if r.get('kind')=='deposit'
+                    and r.get('check') and safe_url(r.get('evidence','')) and
+                    r['url'].startswith(('https://doi.org/10.5281/zenodo.', 'https://doi.org/10.5061/dryad.',
+                                         'https://doi.org/10.6084/m9.figshare.', 'https://figshare.com/projects/'))}
+        self.assertEqual(deposits,{r['url'] for r in audit['materials_checks'] if r.get('kind')=='deposit'})
+        repos = deposits | {r['url'] for r in audit['materials_checks'] if r.get('commit') and r['url'].startswith('https://github.com/')}
         expected=[(p['id'],field,p[field]) for p in papers if p.get('added_in')==audit['edition']
                   for field in ('open_pdf_url','materials_url') if p.get(field) and p[field] not in repos]
         expected.extend((d['catalog_id'],d['field'],d['new']) for d in audit['link_changes']
@@ -794,6 +880,19 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(report['added']+report['previous_count']-len(retired),report['records'])
         self.assertEqual(report['records'],len(papers))
         self.assertCountEqual([(r['catalog_id'],r['url']) for r in report['code_checks']],[(p['id'],p['code_url']) for p in papers if p['code_url']])
+    def test_withdrawn_arxiv_does_not_replace_journal(self):
+        papers,categories,config,_=self.data
+        journal=next(p for p in papers if p['doi']=='10.1029/2007jd009027')
+        self.assertIsNone(journal['arxiv'])
+        self.assertNotIn('open_pdf_url',journal)
+        for link in ('https://arxiv.org/abs/physics/0612216','https://arxiv.org/pdf/physics/0612216v1',
+                     'https://doi.org/10.48550/arXiv.physics%2F0612216','https://export.arxiv.org/pdf/physics/0612216.pdf#page=2'):
+            invalid=dict(journal,sources=journal['sources']+[link])
+            self.assertTrue(any('withdrawn arXiv' in e for e in validate([invalid],categories,config,[])))
+        feed=b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>https://arxiv.org/abs/physics/0612216v2</id><title>Early manuscript</title><summary>This paper has been withdrawn by its author.</summary></entry></feed>'
+        self.assertEqual(parse_feed(feed,set(),set())[0][0]['review_status'],'withdrawn')
+        self.assertEqual(parse_feed(feed.replace(b'This paper has been withdrawn',b'The warning was withdrawn'),set(),set())[0][0]['review_status'],'unreviewed')
+
     def test_discovery_fixture_deduplicates_known_arxiv(self):
         raw=(ROOT/'tests/fixtures/arxiv.xml').read_bytes();candidates,total=parse_feed(raw,{'2510.03349'},set())
         self.assertEqual(total,2);self.assertEqual(len(candidates),1);self.assertEqual(candidates[0]['arxiv'],'0000.00000');self.assertEqual(candidates[0]['review_status'],'unreviewed')

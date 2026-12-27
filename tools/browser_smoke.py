@@ -6,6 +6,7 @@ Counts and route expectations follow the canonical catalog.
 from __future__ import annotations
 import argparse
 import base64
+import csv
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -13,7 +14,7 @@ from pathlib import Path
 import threading
 
 from playwright.sync_api import sync_playwright
-from catalog import ROOT, load, load_resources, safe_url
+from catalog import ROOT, load, load_resources, load_ai_tasks, safe_url
 from standalone import render
 
 
@@ -240,6 +241,52 @@ def main() -> None:
             assert page.locator('#result-count').inner_text().startswith(f"{sum('added_in' not in p for p in papers)} ")
             page.locator('#clear-filters').click()
             record('Archived editions are searchable independently of New this update')
+            tasks = load_ai_tasks(papers)
+            selector = page.locator('#ai')
+            for task in tasks:
+                selector.select_option(task['id'])
+                assert page.locator('#result-count').inner_text().startswith(f"{len(task['papers'])} ")
+                assert page.locator('#task-zh').inner_text() == task['description_zh']
+            selector.select_option('detection')
+            page.locator('#github-only').check()
+            page.locator('#pdf-only').check()
+            page.reload(wait_until='networkidle')
+            assert selector.input_value()=='detection' and 'ai=detection' in page.url
+            ids = set(next(t['papers'] for t in tasks if t['id']=='detection'))
+            candidates = {p['id']:p for p in papers if p['id'] in ids and p.get('open_pdf_url')
+                          and (p.get('code_url') or '').startswith('https://github.com/')}
+            assert candidates and page.locator('#result-count').inner_text().startswith(f'{len(candidates)} ')
+            assert page.locator('#task-zh').inner_text().strip()
+            with page.expect_download() as download_csv:
+                page.locator('#export-csv').click()
+            csv_path = args.output/'selection.csv'
+            download_csv.value.save_as(str(csv_path))
+            with csv_path.open(encoding='utf-8-sig',newline='') as f:
+                selection=list(csv.DictReader(f))
+            assert len(selection)==len(candidates)==len({r['id']for r in selection})
+            for row in selection:
+                assert 'detection' in row['tasks'].split(' | ')
+                for key in ('url','code_url','open_pdf_url','summary_zh'):
+                    assert row[key]==candidates[row['id']][key]
+                assert row['release_notes']
+            page.locator('#clear-filters').click()
+            assert not selector.input_value()
+            selector.select_option('intensity')
+            page.locator('#materials-only').check()
+            page.reload(wait_until='networkidle')
+            assert 'materials=1' in page.url and page.locator('#materials-only').is_checked()
+            assert page.locator('[data-id="cui2026mrms"]').is_visible()
+            page.locator('#papers [data-open="cui2026mrms"]').first.click()
+            assert 'serialized model' in page.locator('[data-field="materials_url"]').inner_text()
+            page.keyboard.press('Escape')
+            page.locator('#clear-filters').click()
+            assert not page.locator('#materials-only').is_checked()
+            page.locator('#search').fill('ref-868f861a97a6')
+            page.locator('#papers [data-open]').first.click()
+            assert page.locator('.release-details [data-field="additional"] a').filter(has_text='Additional release').count()==2
+            page.keyboard.press('Escape')
+            page.locator('#clear-filters').click()
+            record('Eight task filters, PDF and code intersection, CSV export, supporting and additional files')
             page.locator('#github-only').check()
             github = [p for p in papers if (p['code_url'] or '').startswith('https://github.com/')]
             assert github and page.locator('#result-count').inner_text().startswith(f'{len(github)} ')
@@ -477,6 +524,8 @@ def main() -> None:
             mp.screenshot(path=str(args.output/'mobile-viewport.png'))
             mp.locator('#search').evaluate("(e)=>e.scrollIntoView({block:'start',behavior:'instant'})")
             mp.screenshot(path=str(args.output/'mobile-filters.png'))
+            mp.locator('#ai').select_option('detection')
+            assert mp.evaluate('document.documentElement.scrollWidth <= innerWidth')
             mp.locator('#search').fill('TorNet')
             assert mp.locator('.paper-card').count() >= 1
             mp.locator('#papers [data-open]').first.click()
@@ -575,6 +624,10 @@ def main() -> None:
             op.on('request', lambda r: requests.append(r.url))
             op.set_content(render(), wait_until='load')
             assert op.locator('#stat-count').inner_text() == str(total)
+            op.locator('#ai').select_option('forecast')
+            assert 'ai=forecast' in op.url or op.url == 'about:blank'
+            assert op.locator('.paper-card').count()
+            op.locator('#ai').select_option('')
             op.locator('#search').fill('Stout')
             assert op.locator('.paper-card').count() >= 1
             op.locator('#resource-search').fill('DeepTornado')

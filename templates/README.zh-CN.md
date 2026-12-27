@@ -19,7 +19,7 @@ python -m http.server 8000 --directory docs
 # 浏览器打开 http://localhost:8000
 ```
 
-网页带有中英文关键词搜索、研究方向/年份/研究范围/发表状态/代码筛选、随机追论文、{{ROUTE_COUNT}} 条阅读路线、浏览器本地阅读清单及筛选结果 BibTeX 导出。不需要 npm、服务器数据库或 API key。配色与矢量图围绕雷达、涡旋和科研观测站设计；图案是装饰性原创图，不冒充实测雷达图。
+网页带有中英文关键词搜索、研究方向/年份/研究范围/发表状态/代码筛选、随机追论文、{{ROUTE_COUNT}} 条阅读路线、浏览器本地阅读清单及筛选结果 CSV 与 BibTeX 导出。不需要 npm、服务器数据库或 API key。配色与矢量图围绕雷达、涡旋和科研观测站设计；图案是装饰性原创图，不冒充实测雷达图。
 
 网站已通过 **GitHub Pages 上线**，启用 HTTPS，并从 `main` 分支的 `docs/` 目录发布。更新和本地预览步骤见 [SETUP.zh-CN.md](SETUP.zh-CN.md)。
 
@@ -27,7 +27,13 @@ python -m http.server 8000 --directory docs
 
 [中国龙卷年度研究 2018—2025]({{WEBSITE_URL}}#collection?route=china-annual) 按龙卷发生年份排列。比较强度分布前，请先看各年的天气过程数、龙卷总数和有强度分级的样本数。
 
-**第 {{EDITION}} 版** · [核对 {{REVIEW_COUNT}} 条《Monthly Weather Review》候选](data/curation/{{CURATION_PREFIX}}-screen.csv)，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})，合并 {{VERSION_COUNT}} 条同作版本，排除 {{EXCLUDED_COUNT}} 条。另为 [400 条原有文献核对扫描件](data/curation/2026-12-27-r5-archive.csv)。[从目击记录到雷达观测]({{WEBSITE_URL}}#collection?route=archive) 串联广州龙卷短讯、路径图、地面调查和移动雷达观测。
+**第 {{EDITION}} 版** · [筛查 {{REVIEW_COUNT}} 条候选](data/curation/{{CURATION_PREFIX}}-screen.csv)，[新增 {{ADDED_COUNT}} 条]({{WEBSITE_URL}}#collection?edition={{EDITION}})。另关联 {{VERSION_COUNT}} 条同作版本和 {{COMPANION_COUNT}} 条相关记录，排除 {{EXCLUDED_COUNT}} 条，{{DEFERRED_COUNT}} 条暂缺可靠出处。补入 [{{NEW_PDFS}} 个公开 PDF](data/curation/{{CURATION_PREFIX}}-pdf-checks.csv)，其中 {{BACKFILLED_PDFS}} 个属于原有文献。新增 [{{NEW_CODE_COUNT}} 个作者代码入口](papers/NEW_CODE_LINKS.csv)。
+
+**按研究任务选读** · [图像与视频识别]({{WEBSITE_URL}}#collection?ai=recognition) · [雷达检测]({{WEBSITE_URL}}#collection?ai=detection) · [强度与分级]({{WEBSITE_URL}}#collection?ai=intensity) · [发生与路径预测]({{WEBSITE_URL}}#collection?ai=forecast) · [环境判别]({{WEBSITE_URL}}#collection?ai=environment) · [灾损评估]({{WEBSITE_URL}}#collection?ai=damage) · [传统方法]({{WEBSITE_URL}}#collection?ai=reference)
+
+[{{TASK_COUNT}} 条选读文献](papers/AI_TASKS.md) · [下载去重清单](papers/AI_TASKS.csv) · [2026 年选读]({{WEBSITE_URL}}#collection?ai=all&year=2026) · [同时有 PDF 和 GitHub]({{WEBSITE_URL}}#collection?ai=all&github=1&pdf=1) · [数据、模型与报告材料]({{WEBSITE_URL}}#collection?materials=1)。[相关气象 AI]({{WEBSITE_URL}}#collection?ai=transfer) 单列雷达回波、闪电和综合强天气研究。
+
+[检索式](data/curation/{{CURATION_PREFIX}}-queries.csv) · [论文与代码检索](data/curation/{{CURATION_PREFIX}}-github.csv) · [来源与核对记录](data/curation/{{CURATION_PREFIX}}-search.json) · [400 份旧刊扫描件](data/curation/2026-12-27-r5-archive.csv) · [从目击记录到雷达观测]({{WEBSITE_URL}}#collection?route=archive)
 
 [原 1,742 条候选及最新链接](papers/REVIEW_1742.csv) 保留每条的判断依据。1,021 条新增、63 条版本、34 条配套材料、624 条排除。`matched_` 列属于所关联的文献。[浏览这批新增文献]({{WEBSITE_URL}}#collection?edition=0.4.0) · [GitHub 逐条检索清单](data/curation/2026-12-27-r5-github.csv) · [仅看有 GitHub 配套代码的条目]({{WEBSITE_URL}}#collection?edition=0.4.0&github=1) · [仅看有公开 PDF 的条目]({{WEBSITE_URL}}#collection?edition=0.4.0&pdf=1) · [12 篇带 GitHub 代码的论文]({{WEBSITE_URL}}#collection?route=code) · [检索相关软件]({{WEBSITE_URL}}#collection?related=1)
 

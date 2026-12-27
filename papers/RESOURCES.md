@@ -1,6 +1,6 @@
 # Datasets and software / 数据与工具
 
-[Search 139 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
+[Search 156 resources](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)
 
 Entries describe releases, including distinct versions. They are separate from publication totals. Follow the provider for access, licensing and changes. A GitHub link can point to data, a demo or a dependency.
 
@@ -13,16 +13,16 @@ Entries describe releases, including distinct versions. They are separate from p
 | Dataset | [DeepTornado: A Tornado Radar Dataset over China](https://doi.org/10.57760/sciencedb.j00264.00015) | 中国 CINRAD 雷达数据，覆盖 2017 至 2024 年的 143 次确认龙卷。含 2,064 个标注样本和 5,314 个背景样本，网格间距 250 米。WRN 类没有确认龙卷报告。 | [Source](https://www.scidb.cn/detail?dataSetId=69f36cf11d964e5cb7d8551d36b4a279) |
 | Software | [DeepTornado-Benchmark · Chinese radar detection](https://github.com/Tornado-AI/DeepTornado-Benchmark) | 中国龙卷雷达数据的检测基线，含数据加载、可视化和模型选择代码。仓库说明论文在投，未确认与已发表论文的对应关系。 | — |
 | Software | [Decision trees for tornadic mesocyclones](https://github.com/JTang420/tornado) | 用决策树区分龙卷和非龙卷中气旋，查看误判样本、切变与空间分布。未确认对应论文。 | — |
-| Dataset | [TorNet · MIT Lincoln Laboratory](https://github.com/mit-ll/tornet) | 全分辨率双偏振天气雷达龙卷识别与预测基准，含参考代码。 | [Paper](data.md#tornet2025) |
+| Dataset | [TorNet · MIT Lincoln Laboratory](https://github.com/mit-ll/tornet) | 全分辨率双偏振天气雷达龙卷识别与预测基准，含参考代码。 | [Source](https://huggingface.co/tornet-ml/tornado_detector_baseline_v1) · [Paper](data.md#tornet2025) |
 | Software | [Xunxingle/PhyFormer-Tornado-Detection: PhyFormer v1.0.0](https://doi.org/10.5281/zenodo.24567792) | PhyFormer 提供基于雷达的龙卷候选验证、预训练权重与推理示例。公开包未包含完整训练流程。 | [GitHub](https://github.com/Xunxingle/PhyFormer-Tornado-Detection) |
-| Dataset | [MYRORSS Storm Cluster Dataset for Tornado Detection and Climatology (2005–2011)](https://doi.org/10.5281/zenodo.19644585) | MYRORSS 多雷达风暴簇数据。题名标注 2005 至 2011 年，数据说明为 2006 至 2011 年，使用前请核对起止年份。 | — |
+| Dataset | [MYRORSS Storm Cluster Dataset for Tornado Detection and Climatology (2005–2011)](https://doi.org/10.5281/zenodo.19644585) | 多雷达风暴簇、变量表和已训练模型。MYRORSS 数据题名标注 2005 至 2011 年，数据说明为 2006 至 2011 年，使用前需核对起止年份。 | [Paper](rating.md#cui2026mrms) |
 | Dataset | [Debris Fallout Atlas: Archive-Scale Catalog of Lofted Tornado Debris Signatures in Dual-Polarization NEXRAD Level II Radar (2011-2024)](https://doi.org/10.5281/zenodo.22754401) | 双偏振 NEXRAD 雷达高空碎屑特征图集，包含 2011 至 2024 年的强龙卷。 | — |
 | Dataset | [Radar-based mesocyclone detections in Switzerland from 2016-2020](https://doi.org/10.5281/zenodo.5122518) | 瑞士 2016 至 2020 年雷达中气旋识别结果。中气旋记录须与地面龙卷报告区分。 | [Source](https://zenodo.org/records/5122519) · [Paper](climatology.md#ref-94b4fff1f3a5) |
 | Dataset | [Radar data and wind syntheses for the 5 June 2009 tornadic supercell intercepted by VORTEX2 in Goshen County, Wyoming](https://doi.org/10.26208/0wzj-8785) | VORTEX2 对怀俄明州戈申县超级单体的雷达观测与风场合成。 | — |
 | Dataset | [VHF Source Data Exported Files for the Cypress/Klein and Katy/Splendora Tornado Cases](https://doi.org/10.18738/t8/z3ifkf) | 得克萨斯州龙卷个例的甚高频闪电辐射源观测。 | — |
 | Dataset | [Data associated with "Lightning and radar characteristics of tornadic cells in landfalling tropical cyclones"](https://doi.org/10.5281/zenodo.8206536) | 登陆热带气旋中产龙卷单体的闪电和雷达数据。 | [Paper](radar.md#ref-1308c3fd051a) |
 | Dataset | [Tornado Detection From Full-Resolution Polarimetric Weather Radar Data (SAMPLE)](https://doi.org/10.5281/zenodo.8274627) | 全分辨率双偏振雷达龙卷识别研究的早期样本，约占原始数据的 1%。 | — |
-| Supporting material | [An improved U-Net deep learning model for automatic tornado detection using weather radar data](https://doi.org/10.5281/zenodo.25182965) | 雷达龙卷自动检测研究的 CLA-U-Net 补充材料。尚未确认公开训练代码。 | — |
+| Supporting material | [An improved U-Net deep learning model for automatic tornado detection using weather radar data](https://doi.org/10.5281/zenodo.25182965) | CLA-U-Net 雷达龙卷检测研究的补充材料。下方另收录同名公开实现，作者关系尚未确认。 | — |
 | Dataset | [NOAA NEXRAD Level II radar archive](https://registry.opendata.aws/noaa-nexrad/) | 美国 NEXRAD 二级雷达资料，须另配事件标签。 | — |
 | Dataset | [RadarQA · analysis of forecast quality](https://github.com/hexmSeeU/RadarQA) | 天气雷达预报质量多模态分析，评估对象是回波预报。 | [Paper](agents.md#radarqa2025) |
 | Dataset | [MYRORSS · multi-year radar reanalysis](https://registry.opendata.aws/noaa-oar-myrorss-pds/) | 美国本土雷达再分析资料，含多种三维雷达与强风暴诊断产品。 | [Paper](data.md#ref-28e507090f20) |
@@ -42,6 +42,15 @@ Entries describe releases, including distinct versions. They are separate from p
 | Software | [SVRIMG · severe storm radar composites](https://github.com/ahaberlie/SVRIMG) | 获取强天气报告附近的雷达组合反射率资料，含龙卷个例分析。 | [Paper](radar.md#ref-8b3f99b854f1) |
 | Software | [Southern England storm notebooks · 23 October 2022](https://github.com/kenpryor67/RMETS_WXCONF_MCS) | 英格兰南部强风和龙卷个例的卫星、探空和降水分析笔记本。 | [Paper](foundations.md#ref-72831afb0ef2) |
 | Software | [Supercell Explorer · Goshen hodograph example](https://github.com/murkatopiya/supercell) | 独立开发者依据戈申县研究第一篇的图 2b 制作了风矢端迹图示例。代码来自第三方。 | [Paper](foundations.md#ref-d40990e82d4c) |
+| Software | [PI-STDNet · physics-guided radar detection](https://github.com/zhiyuanwang0525-collab/PI-STDNet) | 把多尺度方位切变和物理注意力引入 TorNet 雷达检测。作者标注论文在审。提供代码、配置和轻量测试，训练数据与预训练权重未随库发布。 | — |
+| Software | [CLA-U-Net · TorNet implementation](https://github.com/shiquexi/CLA-U-Net) | 基于 NEXRAD 和 TorNet 的 CLA-U-Net 实现，提供脚本与模型权重入口。与同名 Zenodo 补充材料的作者关系尚未确认。 | [Source](https://huggingface.co/shiquexi/CLA-U-Net) |
+| Software | [DeepNado · single-scan and temporal models](https://github.com/deepnado/deepnado) | 同一数据上比较单次体扫与连续四次体扫。作者提供 PyTorch 实验和预印本，需另取 TorNet 数据。 | [Paper](dl.md#ref-a6c00b79066a) |
+| Software | [MARTAN · tornado probability and localization](https://github.com/SamCunion/MARTAN-public-repo) | 雷达检测网络、数据准备和部分训练评估代码。项目说明明确部分源码未发布。 | [Paper](dl.md#ref-150ba1128df7) |
+| Software | [TorNet and MADIS surface observations](https://github.com/evanshabsove/tornet-with-pws) | 把雷达样本与 MADIS 地面观测配对的独立扩展，适合检查空间距离和观测到达时间。 | — |
+| Software | [TorNet · transfer learning across scans](https://github.com/jwm-dev/tornet-transfer-learning) | 冻结 TorNet 编码器，比较四种预测头。按风暴分组的实验同时报告排序指标和选定阈值下的误报。 | — |
+| Software | [TorNet · frame-level PyTorch experiments](https://github.com/aemotyka/DL-Tornado-Detection) | 用二维和时空模型识别当前扫描是否含龙卷，项目说明列出验证集和测试集的精确率、召回率相关指标。 | — |
+| Software | [TorNet · convolutional course project](https://github.com/baevv/tornado-cnn) | 使用 TorNet 雷达图像判断是否存在接地龙卷的课程项目，适合阅读数据准备和卷积网络示例。 | — |
+| Software | [TorCNN · storm classification experiments](https://github.com/jlc248/torcnn) | 以 Sandmæl 等人的数据库开展 CNN 试验，属于独立探索，未作为原论文作者代码。 | — |
 
 ## Modeling & prediction / 模拟与预测
 
@@ -87,6 +96,11 @@ Entries describe releases, including distinct versions. They are separate from p
 | Software | [AMS short course · Machine learning in Python](https://github.com/djgagne/ams-ml-python-course) | 美国气象学会短课材料，含风暴数据预处理、机器学习、深度学习、解释性分析和检验图表。 | — |
 | Software | [Tornadogenesis research and nowcasting pipeline](https://github.com/noble3212/Machine-Learning-with-tornadogenesis-research-and-future-predictions) | 独立项目，包含 NEXRAD 雷达和 HRRR 环境资料读取、U-Net 分割、风暴追踪与临近预报脚本。 | — |
 | Software | [UMBC Team 8 · Tornado prediction from RUC soundings](https://github.com/big-data-lab-umbc/cybertraining/tree/master/year-3-projects/team-8) | 团队公开的随机森林与卷积神经网络脚本。包含探空插值、归一化和重采样。使用前请检查数据路径。 | [Paper](ml.md#ref-e5858abe368e) |
+| Software | [Tornado onset · pre-onset tests](https://github.com/jakeryderv/tornado-onset) | 用早期雷达扫描预测 5 至 10 分钟内的龙卷发生。模型页提供 PyTorch 检测器，研究报告说明抽样限制。 | [Source](https://huggingface.co/jakeryderv/tornet-detector-torch) · [Paper](dl.md#ref-e539da7b8ac0) |
+| Software | [TorCast · regional research system](https://github.com/ReggieDotson/TorCast) | 结合雷达、数值模式和地形的美国东南部短临预报研究。附项目技术报告，业务预警能力有待独立验证。 | [Paper](ml.md#ref-77d66cc26618) |
+| Software | [Short-term tornado prediction with HRRR](https://github.com/evanshabsove/short_term_tornado_predictor) | 用 HRRR 预报场与美国风暴预报中心的报告构造 0 至 8 小时龙卷预报试验。 | — |
+| Software | [Generative storm evolution · radar ensembles](https://github.com/evanshabsove/generative_storm_evolution) | 生成未来 0 至 120 分钟的多种可能雷达演变，再检验集合特征能否提高龙卷预测能力。 | — |
+| Software | [Predicting tornadoes in Oklahoma City](https://github.com/Erdos-Projects/fall-2025-predicting-tornadoes) | 针对俄克拉荷马城的预测实验，包含数据整理脚本、方法说明和分析笔记。需留意项目所用的地点和事件定义。 | — |
 
 ## Climatology & environments / 气候与环境
 
@@ -128,6 +142,7 @@ Entries describe releases, including distinct versions. They are separate from p
 | Dataset | [China tornado reports, 1961–2013](https://doi.org/10.5281/zenodo.5644416) | 中国龙卷历史个例与空间分布资料。 | — |
 | Software | [Practically perfect hindcasts](https://github.com/ahaberlie/PPer_Climo) | 按阈值统计美国强对流事件频率、空间分布和累积日数的资料与分析笔记本。 | [Paper](evaluation.md#ref-03a08333e381) |
 | Supporting material | [Monthly Weather Review · Author and subject index, 1873–1935](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/MWRAuthorSubjectIndex1873_1935.pdf) | 美国国家海洋和大气管理局（NOAA）保存的原刊索引。PDF 第 351–357 页列出龙卷，第 367–368 页列出水龙卷。 | — |
+| Software | [Significant tornado environments · soundings](https://github.com/rossbaker0/Significant-Tornado-Classifier) | 使用探空类比资料比较逻辑回归和随机森林，区分伴随显著龙卷的强风暴环境。 | — |
 
 ## Damage & recovery / 灾损与恢复
 
@@ -154,6 +169,8 @@ Entries describe releases, including distinct versions. They are separate from p
 | Software | [ICS-209-PLUS · incident data pipeline](https://github.com/lisestdenis/ics209plus) | 整理美国多灾种应急事件的脚本。研究使用覆盖 1999–2020 年的第 2 版。 | [Paper](data.md#ref-b6f85e5b86da) |
 | Software | [IN-CORE · Tornado impacts on electric networks](https://github.com/IN-CORE/pyincore/blob/37ede3cc4056b04f1dedf72586e03b6d4e0311de/pyincore/analyses/tornadoepndamage/tornadoepndamage.py#L27) | 电力网络受龙卷影响的分析模块。项目手册引用了相关研究，代码由 IN-CORE 团队维护。 | [Paper](engineering.md#ref-d48240943b3a) |
 | Software | [Distribution poles · Tornado fragility curve](https://github.com/vaduraes/TemoaHurricane_V2/blob/cfe014564e53c18675f510bb6d7e926f2fd359dc/CreateDB_NC/InputData/FragilityCurvesData/fragility_curves_2023.py#L499) | 第三方项目采用 Braik 等人研究的电杆易损性曲线。链接定位到引用原文的计算分支。 | [Paper](engineering.md#ref-0740b5f0b0aa) |
+| Software | [TDAM · damage indicator classification](https://github.com/madiej6/TDAM) | 从地理数据识别建筑物对应的灾调损伤指标。项目尚在开发，完整损失预测功能未完成。 | — |
+| Software | [Tornado text to trajectory · spatial inference](https://github.com/semantic-systems/tornado-text-to-trajectory) | 把文字描述与灾损几何范围对应，供地理人工智能研究从事件叙述推断影响范围。该项目仍在整理数据。 | — |
 
 ## Warnings & society / 预警与社会影响
 

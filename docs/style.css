@@ -524,6 +524,64 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
 .dot.transfer {
   background:#aea5df
 }
+.task-selection {
+  display:grid;
+  grid-template-columns:minmax(310px, 36%) 1fr;
+  align-items:center;
+  gap:clamp(16px,3vw,42px);
+  margin:0 0 26px;
+  padding:0 0 22px;
+  border-bottom:1px solid var(--line)
+}
+.task-selection label {
+  color:var(--ink);
+  font-size:var(--text-base);
+  font-weight:600
+}
+.task-selection label span {
+  color:var(--mint);
+  margin-left:6px
+}
+.task-selection select {
+  display:block;
+  margin-top:5px;
+  width:100%;
+  max-width:100%;
+  min-height:48px;
+  border-radius:5px;
+  background:var(--panel);
+  color:var(--ink);
+  border:1px solid #497269;
+  padding:9px 10px;
+  font:400 var(--text-base) var(--sans)
+}
+.task-selection p {
+  margin:3px 0;
+  font-size:var(--text-base);
+  color:var(--muted);
+  line-height:1.55
+}
+.task-selection p[lang] {color:var(--ink)}
+.task-tags {
+  color:var(--mint);
+  font-size:var(--text-sm);
+  margin-top:8px
+}
+.release-details {
+  margin:20px 0;
+  padding:15px 18px;
+  border-left:3px solid var(--mint);
+  background:var(--bg);
+  overflow-wrap:anywhere
+}
+.release-details h3 {font-size:var(--text-md);margin:0 0 12px}
+.release-details p {font-size:var(--text-base);color:var(--muted);margin:10px 0}
+.release-details strong {color:var(--ink);margin-right:7px}
+.release-details a {color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:800px) {
+  .task-selection {grid-template-columns:minmax(0,1fr);gap:9px;padding-bottom:14px}
+  .task-selection label {min-width:0}
+}
 .filters {
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));

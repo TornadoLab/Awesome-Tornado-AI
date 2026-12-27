@@ -3,10 +3,13 @@
   "organization": "TornadoLab",
   "repository_url": "https://github.com/TornadoLab/Awesome-Tornado-AI",
   "snapshot_date": "2026-12-27",
-  "edition": "0.9.0",
-  "previous_count": 8633,
+  "edition": "0.10.0",
+  "previous_count": 8826,
   "tagline": "From the first echo to the next frontier.",
   "scope_note": "A broad, growing tornado research atlas. Source metadata checked; not an exhaustive review or an independent reproduction.",
   "website_url": "https://tornadolab.github.io/Awesome-Tornado-AI/",
-  "curation_prefix": "2026-12-27-r5"
+  "curation_prefix": "2026-12-27-r6",
+  "withdrawn_arxiv": [
+    "physics/0612216"
+  ]
 }

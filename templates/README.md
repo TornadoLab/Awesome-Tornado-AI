@@ -12,7 +12,7 @@
 
 **Browse the scholarship:** [Full catalog](papers/ALL_PAPERS.md) · [Paper + GitHub/code index](papers/CODE_INDEX.md) · [BibTeX](papers/references.bib) · [CSV](papers/catalog.csv).
 
-**Explore the interactive atlas:** [open the website]({{WEBSITE_URL}}), open `docs/index.html` locally, or serve it with the command below. It includes search in English and Chinese, year/task-family/scope/publication/annotation filters, direct paper and code links, random paper discovery, {{ROUTE_COUNT}} reading routes, a local reading list and filtered BibTeX export. It has no frontend dependencies, analytics, external fonts or live data calls.
+**Explore the interactive atlas:** [open the website]({{WEBSITE_URL}}), open `docs/index.html` locally, or serve it with the command below. It includes search in English and Chinese, year/task-family/scope/publication/annotation filters, direct paper and code links, random paper discovery, {{ROUTE_COUNT}} reading routes, a local reading list and filtered CSV and BibTeX export. It has no frontend dependencies, analytics, external fonts or live data calls.
 
 ```bash
 python -m http.server 8000 --directory docs
@@ -25,7 +25,13 @@ The vortex rotates, sways and carries drifting particles. The site has a pause/p
 
 [China’s 2018–2025 annual tornado studies]({{WEBSITE_URL}}#collection?route=china-annual) follow the event year. Compare storm counts and rating coverage before comparing intensity distributions.
 
-**Edition {{EDITION}}** · We [screened {{REVIEW_COUNT}} Monthly Weather Review candidates](data/curation/{{CURATION_PREFIX}}-screen.csv), [added {{ADDED_COUNT}} entries]({{WEBSITE_URL}}#collection?edition={{EDITION}}), linked {{VERSION_COUNT}} alternate versions and excluded {{EXCLUDED_COUNT}} records. We also [checked scans for 400 earlier entries](data/curation/2026-12-27-r5-archive.csv). [From eyewitness to radar]({{WEBSITE_URL}}#collection?route=archive) follows a Canton report, tornado tracks and mobile Doppler observations.
+**Edition {{EDITION}}** · [{{REVIEW_COUNT}} candidates](data/curation/{{CURATION_PREFIX}}-screen.csv) yielded [{{ADDED_COUNT}} additions]({{WEBSITE_URL}}#collection?edition={{EDITION}}), {{VERSION_COUNT}} versions, {{COMPANION_COUNT}} companion records, {{EXCLUDED_COUNT}} exclusions and {{DEFERRED_COUNT}} records awaiting stronger sources. We linked [{{NEW_PDFS}} open PDFs](data/curation/{{CURATION_PREFIX}}-pdf-checks.csv), including {{BACKFILLED_PDFS}} for earlier entries, and [{{NEW_CODE_COUNT}} author code releases](papers/NEW_CODE_LINKS.csv).
+
+**Read by task** · [Visual recognition]({{WEBSITE_URL}}#collection?ai=recognition) · [Radar detection]({{WEBSITE_URL}}#collection?ai=detection) · [Intensity and rating]({{WEBSITE_URL}}#collection?ai=intensity) · [Tornado forecasting]({{WEBSITE_URL}}#collection?ai=forecast) · [Environments]({{WEBSITE_URL}}#collection?ai=environment) · [Damage assessment]({{WEBSITE_URL}}#collection?ai=damage) · [Traditional methods]({{WEBSITE_URL}}#collection?ai=reference)
+
+[{{TASK_COUNT}} selected readings](papers/AI_TASKS.md) · [Download unique entries](papers/AI_TASKS.csv) · [2026 selection]({{WEBSITE_URL}}#collection?ai=all&year=2026) · [PDF and GitHub together]({{WEBSITE_URL}}#collection?ai=all&github=1&pdf=1) · [Supporting materials]({{WEBSITE_URL}}#collection?materials=1). [Related weather AI]({{WEBSITE_URL}}#collection?ai=transfer) covers reflectivity, lightning and combined hazards separately.
+
+[Queries](data/curation/{{CURATION_PREFIX}}-queries.csv) · [GitHub file searches](data/curation/{{CURATION_PREFIX}}-github.csv) · [Evidence](data/curation/{{CURATION_PREFIX}}-search.json) · [400 earlier scan checks](data/curation/2026-12-27-r5-archive.csv) · [From eyewitness to radar]({{WEBSITE_URL}}#collection?route=archive)
 
 The [table of 1,742 decisions with current links](papers/REVIEW_1742.csv) preserves each original reason. The review yielded 1,021 additions, 63 versions, 34 companions and 624 exclusions. Columns beginning with `matched_` describe the linked publication. [Browse those additions]({{WEBSITE_URL}}#collection?edition=0.4.0) · [GitHub search checks](data/curation/2026-12-27-r5-github.csv) · [Original cohort with GitHub code]({{WEBSITE_URL}}#collection?edition=0.4.0&github=1) · [Open PDFs in that group]({{WEBSITE_URL}}#collection?edition=0.4.0&pdf=1) · [12 papers with GitHub code]({{WEBSITE_URL}}#collection?route=code) · [Related software]({{WEBSITE_URL}}#collection?related=1)
 

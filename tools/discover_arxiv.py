@@ -11,7 +11,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from pathlib import Path
-from catalog import ARXIV_ID, ROOT, load, normalized_title
+from catalog import ARXIV_ID, ROOT, load, normalized_title, arxiv_source
 from screening import review_signals
 
 ATOM={'a':'http://www.w3.org/2005/Atom','o':'http://a9.com/-/spec/opensearch/1.1/'}
@@ -25,8 +25,8 @@ def known_identifiers(papers: list[dict]) -> tuple[set[str],set[str]]:
     titles = set()
     for paper in papers:
         for url in paper.get('sources', []):
-            if match := ENTRY_ID.fullmatch(url):
-                ids.add(match.group(1))
+            if key := arxiv_source(url):
+                ids.add(key)
         titles.update(normalized_title(t) for t in [paper['title'], *paper.get('alternate_titles', [])])
     return ids, titles
 
@@ -46,13 +46,19 @@ def parse_feed(raw: bytes, known_ids: set[str], known_titles: set[str]) -> tuple
         title=' '.join(entry.findtext('a:title','',ATOM).split())
         normalized=normalized_title(title)
         if arxiv in seen:continue
+        # Archive withdrawal notices in the review queue without proposing the paper as active.
+        abstract=' '.join(entry.findtext('a:summary','',ATOM).split())
+        comment=entry.findtext('{http://arxiv.org/schemas/atom}comment','')
+        withdrawn=bool(re.search(r'\b(?:this|the) (?:paper|article|preprint|submission|manuscript|work) '
+                                 r'(?:has been|was|is) (?:now )?withdrawn\b|^\s*(?:\[withdrawn\]|withdrawn\b)',
+                                 abstract+'\n'+comment, re.I | re.M))
         title_match=normalized in titles
         seen.add(arxiv);titles.add(normalized)
         candidates.append({'arxiv':arxiv,'title':title,
           'authors':[' '.join(x.findtext('a:name','',ATOM).split()) for x in entry.findall('a:author',ATOM)],
           'first_submitted':entry.findtext('a:published','',ATOM),
           'updated':entry.findtext('a:updated','',ATOM),
-          'url':'https://arxiv.org/abs/'+arxiv,'review_status':'unreviewed',
+          'url':'https://arxiv.org/abs/'+arxiv,'review_status':'withdrawn' if withdrawn else 'unreviewed',
           'possible_title_match':title_match,
           'review_hints':review_signals(title,entry.findtext('a:summary','',ATOM),'arxiv'),
           'required_review':['Confirm tornado relevance and scope','Check publication and corrections','Verify title, complete authors and original sources','Read task, inputs and horizon','Write original annotations; do not copy abstracts']})

@@ -1,6 +1,6 @@
 # Novel sensing & observation
 
-新型观测与传感 · 483 records · snapshot 2026-12-27
+新型观测与传感 · 511 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -107,6 +107,17 @@ David M. L. Sills; Connell S. Miller · *Atmosphere-Ocean* · `journal` · `dire
 [DOI](https://doi.org/10.1080/07055900.2025.2554837) · [Evidence](https://api.crossref.org/works/10.1080%2F07055900.2025.2554837)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-360903a77bdd"></a>
+**2026 · Nowcasting of cloud-to-ground lightning location and frequency based on a deep learning technique**
+
+Fengquan Li; Jian Li; Shanqiang Gu; Yu Wang; Zhe Li; Lei Zhang; Ze Liu; Bingjie Bai; Zhibo Jiang · *Atmospheric and Oceanic Science Letters · vol. 19 · no. 3 · p. 100607* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.aosl.2025.100607) · [Evidence](https://openalex.org/W4407777833)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -443,6 +454,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-dc2aec7f520f"></a>
+**2024 · Operational use of the Lightning Mapping Array for tracking, nowcasting and warning about severe weather**
+
+Nicolau Pineda; Oriol Rodríguez; Ferran Fabró; Helen San Segundo; Joan Montanyà; David Romero; Oscar A. van der Velde; Jesús Alberto López · *EMS Annual Meeting 2024* · `abstract` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ems2024-233) · [Evidence](https://openalex.org/W4400365298)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-ebfd7ff9e607"></a>
 **2024 · Pressure Measurements and Video Observations Near and Inside Three EF2 Tornadoes**
 
@@ -535,6 +557,17 @@ Tianshu Zhang; Steven A.E. Miller · *Applied Acoustics · vol. 205 · p. 109256
 [DOI](https://doi.org/10.1016/j.apacoust.2023.109256) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/67828/noaa_67828_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67828)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-3b06ebeac730"></a>
+**2023 · Analisis Citra Satelit Himawari-8 Terkait Kejadian Puting Beliung Di Kabupaten Bogor (Studi Kasus 02 November 2021)**
+
+Ade Febrian; Syaiful Amri · *JFT: Jurnal Fisika dan Terapannya · vol. 10 · no. 1 · pp. 34–39* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.24252/jft.v10i1.26225) · [Open PDF](https://journal.uin-alauddin.ac.id/index.php/jft/article/download/26225/18126) · [Evidence](https://openalex.org/W4389151105)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -845,7 +878,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Elissa A. Bartos; Paul M. Markowski; Yvette P. Richardson · *Monthly Weather Review · vol. 150 · no. 7 · pp. 1689–1723* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-21-0122.1) · [Evidence](https://openalex.org/W4220745552)
+[DOI](https://doi.org/10.1175/mwr-d-21-0122.1) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10353437) · [Evidence](https://openalex.org/W4220745552) · [Evidence](https://par.nsf.gov/biblio/10353437)
 
 Bibliographic record. Consult the paper for methods and results.
 
@@ -939,6 +972,17 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-b61bac17e2a2"></a>
+**2021 · Multiple Strokes Along the Same Channel to Ground in Positive Lightning Produced by a Supercell**
+
+Yanan Zhu; Phillip Bitzer; Vladimir Rakov; Michael Stock; Jeff Lapierre; Elizabeth DiGangi; Ziqin Ding; Bruno Medina; Lawrence Carey; Timothy Lang · *Geophysical Research Letters · vol. 48 · no. 23 · e2021GL096714* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2021gl096714) · [Open PDF](https://par.nsf.gov/servlets/purl/10326983) · [Evidence](https://par.nsf.gov/biblio/10326983)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-276e8af39343"></a>
 **2021 · On the Origin of Rotation Derived from Super Rapid Scan Satellite Imagery at the Cloud-Tops of Severe Deep Convection**
 
@@ -1025,12 +1069,23 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-9aa7cbe0d608"></a>
+**2020 · Distinctive Signals in 1‐min Observations of Overshooting Tops and Lightning Activity in a Severe Supercell Thunderstorm**
+
+Paloma Borque; Luciano Vidal; Martín Rugna; Timothy J. Lang; María Gabriela Nicora; Stephen W. Nesbitt · *Journal of Geophysical Research: Atmospheres · vol. 125 · no. 20 · e2020JD032856* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2020jd032856) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10276238) · [Related software](https://github.com/CSU-Radarmet/CSU_RadarTools) · [Evidence](https://par.nsf.gov/biblio/10276238) · [Evidence](https://par.nsf.gov/servlets/purl/10276238#page=6)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-126467bf1f68"></a>
 **2020 · Field observation of tornadic supercells by multiple autonomous fixed‐wing unmanned aircraft**
 
 Eric W. Frew; Brian Argrow; Steve Borenstein; Sara Swenson; C. Alexander Hirst; Henno Havenga; Adam Houston · *Journal of Field Robotics · vol. 37 · no. 6 · pp. 1077–1093* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/rob.21947) · [Evidence](https://openalex.org/W3008437647)
+[DOI](https://doi.org/10.1002/rob.21947) · [Open PDF](https://par.nsf.gov/servlets/purl/10190364) · [Evidence](https://openalex.org/W3008437647) · [Evidence](https://par.nsf.gov/biblio/10190364)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
 
@@ -1135,6 +1190,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b8f68456992c"></a>
+**2020 · Supervised Image Classification of Chaos Phenomenon in Cumulonimbus Cloud Using Spectral Angle Mapper**
+
+Wanayumini; Opim Salim Sitompul; Saib Suwilo; Muhammad Zarlis · *International Journal on Advanced Science, Engineering and Information Technology · vol. 10 · no. 3 · pp. 987–992* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.18517/ijaseit.10.3.11493) · [Evidence](https://openalex.org/W3039224963)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-bc3ba1bcb558"></a>
 **2020 · System Identification Approaches to Modeling of Tornado Acoustic Mechanisms**
 
@@ -1162,7 +1228,7 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 Peter J. Marinescu; Patrick C. Kennedy; Michael M. Bell; Aryeh J. Drager; Leah D. Grant; Sean W. Freeman; Susan C. van den Heever · *Monthly Weather Review · vol. 148 · no. 11 · pp. 4435–4452* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0071.1) · [Evidence](https://openalex.org/W3082220926)
+[DOI](https://doi.org/10.1175/mwr-d-20-0071.1) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10302961) · [Evidence](https://openalex.org/W3082220926) · [Evidence](https://par.nsf.gov/biblio/10302961)
 
 Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
@@ -1479,6 +1545,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-fc46c7c6ee4e"></a>
+**2018 · A Noteworthy Year for Supercells and Tornadoes in the Western United States in 2018**
+
+J. L. Guyer · *29th Conference on Severe Local Storms, Stowe, VT · 6 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/guyer/west2018.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-ed9c1465e713"></a>
+**2018 · Aboveground Thermodynamic Observations in Convective Storms from Balloonborne Probes Acting as Pseudo-Lagrangian Drifters**
+
+Paul M. Markowski; Yvette P. Richardson; Scott J. Richardson; Anders Petersson · *Bulletin of the American Meteorological Society · vol. 99 · no. 4 · pp. 711–724* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-17-0204.1) · [Evidence](https://par.nsf.gov/biblio/10353439)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-d9b9e49d3472"></a>
 **2018 · An Analysis of Tornado-Emitted Infrasound during the VORTEX-SE Field Campaign**
 
@@ -1737,6 +1825,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-fa02de4b896b"></a>
+**2017 · Lightning characteristics relative to radar, altitude and temperature for a multicell, MCS and supercell over northern Alabama**
+
+Retha M. Mecikalski; Lawrence D. Carey · *Atmospheric Research · vol. 191 · pp. 128–140* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2017.03.001) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10295436) · [Evidence](https://par.nsf.gov/biblio/10295436)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-95eeb04a43ab"></a>
 **2017 · Modeling the Excitation of Seismic Waves by the Joplin Tornado**
 
@@ -1867,6 +1966,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-98cc76f098a8"></a>
+**2016 · Acceleration for wind velocity vector estimation by neural network for single Doppler LIDAR**
+
+Taro Matsuo; Guanghao Sun; Shouhei Kidera; Tetsuo Kirimoto; Hiroshi Sakamaki; Teruyuki Hara · *International Symposium on Antennas and Propagation* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7821421) · [Open PDF](https://www.ems.cei.uec.ac.jp/parts/article/2016/Acceleration_for_wind_velocity_vector_estimation_by_neural_network_for_single_Doppler_LIDAR.pdf) · [Evidence](https://openalex.org/W2578389661)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-33e8e1563826"></a>
 **2016 · An overview of the 29 May 2012 Kingfisher supercell during DC3**
 
@@ -1886,6 +1996,17 @@ Austin D. Vacek; S. M. Stough; L. D. Carey; B. L. Medina · *28th Conference on 
 [Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300949.html) · [Evidence](https://openalex.org/W2794966617)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3e1befc45b53"></a>
+**2016 · Cloud Flash Lightning Characteristics for Tornadoes without Cloud-to-Ground Lightning**
+
+C. J. Melick; A. R. Dean; J. L. Guyer; I. L. Jirak · *41st National Weather Association Annual Meeting, Norfolk, VA, 11B · 8 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/melick/tornoltg.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -1941,6 +2062,28 @@ Anton Seimon; S. Talbot; J. T. Allen; T. Seimon · *28th Conference on Severe Lo
 [Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301451.html) · [Evidence](https://openalex.org/W2792411087)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-5c8dad400a0e"></a>
+**2016 · Tornado Observation: An application of UAV flight path planning**
+
+Ryan Packer; Trent J. Okeson · *Brigham Young University* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.6084/m9.figshare.3172606) · [Open PDF](https://ndownloader.figshare.com/files/4941166) · [Evidence](https://figshare.com/articles/journal_contribution/tornado_observation_application_pdf/3172606)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-ce6eff1d54cb"></a>
+**2016 · Use of Geostationary Super Rapid Scan Satellite Imagery by the Storm Prediction Center***
+
+William E. Line; Timothy J. Schmit; Daniel T. Lindsey; Steven J. Goodman · *Weather and Forecasting · vol. 31 · no. 2 · pp. 483–494* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-15-0135.1) · [Open PDF](https://www.spc.noaa.gov/publications/line/srso1min.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -2004,7 +2147,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 António M. Lopes; J.A. Tenreiro Machado · *PLOS ONE* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1371/journal.pone.0120260) · [Evidence](https://doi.org/10.1371/journal.pone.0133106) · [Evidence](https://api.crossref.org/works/10.1371%2Fjournal.pone.0120260) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366018/)
+[DOI](https://doi.org/10.1371/journal.pone.0120260) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC4366018.1/PMC4366018.1.pdf) · [Evidence](https://doi.org/10.1371/journal.pone.0133106) · [Evidence](https://api.crossref.org/works/10.1371%2Fjournal.pone.0120260) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366018/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2063,6 +2206,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-562808ad9bdc"></a>
+**2015 · Natural disaster detection using wavelet and artificial neural network**
+
+Albertus Joko Santoso; Findra Kartika Sari Dewi; Thomas Adi Purnomo Sidhi · *2015 Science and Information Conference (SAI) · pp. 761–764* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/sai.2015.7237228) · [Evidence](https://openalex.org/W1489039938)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-481abbf9e459"></a>
 **2015 · Observation of tornado using a high dense ground observation network in Midori city, Gunma, Japan on 16 September 2013**
 
@@ -2071,6 +2225,17 @@ Hyosun Kimura; Fumiaki Kobayashi; Keiko Norose; Hirotaka Kure; Takuya Yada; Kae 
 [Meeting record](https://confit.atlas.jp/guide/event/jpgu2015/subject/00423/detail) · [Evidence](https://openalex.org/W2725937737)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-35fab33cce2c"></a>
+**2015 · Tornadoes Associated with an Absence of Cloud-to-Ground Lightning**
+
+J. L. Guyer; A. R. Dean · *40th National Weather Association Annual Meeting, Oklahoma City, OK, AP26 · 6 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/guyer/nocgtors.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -2148,6 +2313,17 @@ Stephen M. Strader; Walker S. Ashley · *Physical Geography* · `journal` · `di
 [DOI](https://doi.org/10.1080/02723646.2014.918527) · [Evidence](https://api.crossref.org/works/10.1080%2F02723646.2014.918527)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b8d1b21639cd"></a>
+**2014 · Compression of Satellite Imagery Sequences Using Wavelet for Detection of Natural Disaster**
+
+Albertus Joko Santoso; Findra Kartika Sari Dewi; Thomas Adi Purnomo Sidhi · *International Journal of Advanced Science and Technology · vol. 62 · pp. 55–64* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.14257/ijast.2014.62.05) · [Evidence](https://openalex.org/W2147907975)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -2288,7 +2464,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Amy McGovern; Derek H. Rosendahl; Rodger A. Brown · *Data Mining for Geoinformatics* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/978-1-4614-7669-6_2) · [Evidence](https://api.crossref.org/works/10.1007%2F978-1-4614-7669-6_2)
+[DOI](https://doi.org/10.1007/978-1-4614-7669-6_2) · [Open PDF](https://mcgovern-fagg.org/idea_html/pubs/McGovernRosendahlBrown2014.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2F978-1-4614-7669-6_2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2453,9 +2629,9 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Brian Carcione; Geoffrey T. Stano et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/20120014477) · [Evidence](https://openalex.org/W832356968)
+[Primary source](https://hdl.handle.net/2060/20120014477) · [Research materials](https://ntrs.nasa.gov/api/citations/20120014477/downloads/20120014477.pdf) · [Evidence](https://openalex.org/W832356968)
 
-Repository or technical item. Publication format and peer review may be unspecified.
+Repository or technical item. Publication format and peer review may be unspecified. One-page meeting summary.
 
 ---
 
@@ -2500,6 +2676,17 @@ B. H. Barnum; Surjit Badesha; A. Shishineh; N. H. Adams et al. (author metadata 
 [Meeting record](https://ui.adsabs.harvard.edu/abs/2012AGUFMAE23B0321B/abstract) · [Evidence](https://openalex.org/W3095344555)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-34c45b192581"></a>
+**2012 · Design and Operation of Infrasound Stations for Hazardous Weather Detection**
+
+D.L. Pepyne · *EGU General Assembly Conference Abstracts · EGU2012-12617 · poster XY156* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://openalex.org/W2182794877) · [Evidence](https://www.egu2012.eu/EGU2012-programmegroup_programme_AS.pdf#page=49)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -2988,6 +3175,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-7804cafa7c9b"></a>
+**2009 · Preliminary Development and Evaluation of Lightning Jump Algorithms for the Real-Time Detection of Severe Weather**
+
+Christopher J. Schultz; Walter A. Petersen; Lawrence D. Carey · *Journal of Applied Meteorology and Climatology · vol. 48 · no. 12 · pp. 2543–2563* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2009jamc2237.1) · [Evidence](https://openalex.org/W2062921563)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-13910520423a"></a>
 **2009 · The Infrasound Network (ISNet) as an 88D Adjunct Tornado Detection Tool: The Status of Infrasonic Tornado Detection**
 
@@ -3048,7 +3246,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Pavel Fiala; Tomas Jirku; Tomas Kriz et al. (author metadata incomplete) · *DSpace VŠB-TUO (VŠB-TUO) · vol. 7 · no. 1 · pp. 265–268* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/10084/84170) · [Evidence](https://openalex.org/W1599005110)
+[Primary source](https://hdl.handle.net/10084/84170) · [Open PDF](https://dspace.vsb.cz/bitstreams/280678a6-50be-4402-96a3-8cb7c89b0908/download) · [Evidence](https://openalex.org/W1599005110)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -3062,6 +3260,17 @@ Howard B. Bluestein · *Monthly Weather Review · vol. 136 · no. 10 · pp. 4013
 [DOI](https://doi.org/10.1175/2008mwr2358.1) · [Evidence](https://openalex.org/W1999988739)
 
 Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
+<a id="ref-1f9139906951"></a>
+**2008 · Satellite detection of severe convective storms by their retrieved vertical profiles of cloud particle effective radius and thermodynamic phase**
+
+Daniel Rosenfeld; William L. Woodley; Amit Lerner; Guy Kelman; Daniel T. Lindsey · *Journal of Geophysical Research: Atmospheres · vol. 113 · no. D4 · 2007JD008600* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2007jd008600) · [Evidence](https://openalex.org/W2044749733)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -3173,12 +3382,34 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-fb2742bad680"></a>
+**2007 · Thunderstorm lightning and radar characteristics: insights on electrification and severe weather forecasting**
+
+Scott M. Steiger · *OakTrust (Texas A&M University Libraries)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1969.1/4684) · [Evidence](https://openalex.org/W2336032719)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-ef98a9e8380a"></a>
 **2007 · Total Lightning Signatures of Thunderstorm Intensity over North Texas. Part I: Supercells**
 
 Scott M. Steiger; Richard E. Orville; Lawrence D. Carey · *Monthly Weather Review · vol. 135 · no. 10 · pp. 3281–3302* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.1175/mwr3472.1) · [Evidence](https://openalex.org/W1980899703)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-2851f1f506ba"></a>
+**2006 · Acoustic Energy Measured in Severe Storms during a Field Study in June 2003**
+
+Jeffrey E. Passner; John M. Noble · *Defense Technical Information Center (DTIC)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://oai.dtic.mil/oai/oai?&verb=getRecord&metadataPrefix=html&identifier=ADA443821) · [Evidence](https://openalex.org/W1617121416)
 
 Bibliographic record. Consult the paper for methods and results.
 
@@ -3255,7 +3486,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Roger Edwards; Stephen J. Hodanish · *Monthly Weather Review · vol. 134 · no. 12 · pp. 3753–3763* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr3296.1) · [Evidence](https://openalex.org/W2050900927)
+[DOI](https://doi.org/10.1175/mwr3296.1) · [Open PDF](https://www.spc.noaa.gov/publications/edwards/acycmwr.pdf) · [Evidence](https://openalex.org/W2050900927)
 
 Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
@@ -3468,6 +3699,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5d1830c43b92"></a>
+**2004 · The Severe Weather Outbreak of 10 November 2002: Lightning and Radar Analysis of Storms in the Deep South**
+
+Dennis E. Buechler; Eugene W. McCaul; Steven J. Goodman; Richard J. Blakeslee; Jeff Bailey; Patrick Gatlin · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81863.html) · [Evidence](https://openalex.org/W107736229)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-75d3eb6ae0e2"></a>
+**2004 · Tornado Trends over the Past 30 Years**
+
+D. W. McCarthy; J. T. Schaefer · *14th Conf. Applied Climatology, Seattle WA · 5 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/mccarthy/tor30yrs.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-201f933a5c55"></a>
 **2003 · Evolution of Cloud-to-Ground Lightning and Storm Structure in the Spencer, South Dakota, Tornadic Supercell of 30 May 1998**
 
@@ -3498,6 +3751,17 @@ T. M. Lillesand; Nancy E. Podger; Jonathan Chipman; Robert Goldmann; Kelley Lewe
 [Primary source](https://www.wisconsinview.org/documents/SirenPaper2002.pdf) · [Evidence](https://openalex.org/W2187400651)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d1070b3cd09d"></a>
+**2002 · Extreme Lightning Flash Rates as an Early Indicator of Severe Storms**
+
+Steven J. Goodman; James E. Arnold · *NASA Technical Reports Server (NASA)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/search.jsp?R=20020052216) · [Evidence](https://openalex.org/W74387842)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -3707,6 +3971,17 @@ Howard B. Bluestein; Donald R. MacGorman · *Monthly Weather Review* · `journal
 [DOI](https://doi.org/10.1175/1520-0493%281998%29126%3C1451%3Aeoctgl%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281998%29126%3C1451%3Aeoctgl%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ed9fef6ac692"></a>
+**1998 · Total Lightning as a Severe Weather Diagnostic in Strongly Baroclinic Systems in Central Florida**
+
+Elizabeth D. Williams; B. Boldi; A. Matlin; Mark Weber; Stephen J. Hodanish; David Sharp; Steven J. Goodman; R. Raghavan; Dennis E. Buechler · *NASA Technical Reports Server (NASA)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/search.jsp?R=19990099266) · [Evidence](https://openalex.org/W184345452)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -4069,6 +4344,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-386ddb0963c5"></a>
+**1983 · The Enhanced-V: A Satellite Observable Severe Storm Signature**
+
+Donald W. McCann · *Monthly Weather Review · vol. 111 · no. 4 · pp. 887–894* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281983%29111%3C0887%3Atevaso%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/mccann/enh-v.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-05e3da183a3d"></a>
 **1983 · The life cycle of a tornadic cloud as seen from a geosynchronous satellite**
 
@@ -4096,7 +4382,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 J. Simpson et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19830019267) · [Evidence](https://openalex.org/W813671656)
+[Primary source](https://hdl.handle.net/2060/19830019267) · [Open PDF](https://ntrs.nasa.gov/api/citations/19830019267/downloads/19830019267.pdf) · [Evidence](https://openalex.org/W813671656)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4151,7 +4437,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 R. J. Hung et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19810015225) · [Evidence](https://openalex.org/W229296863)
+[Primary source](https://hdl.handle.net/2060/19810015225) · [Open PDF](https://ntrs.nasa.gov/api/citations/19810015225/downloads/19810015225.pdf) · [Evidence](https://openalex.org/W229296863)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4187,6 +4473,17 @@ Toshio Harimaya; Syunzo Adachi · *Journal of the Meteorological Society of Japa
 [DOI](https://doi.org/10.2151/jmsj1965.59.3_431) · [Open PDF](https://www.jstage.jst.go.jp/article/jmsj1965/59/3/59_3_431/_pdf) · [Evidence](https://api.crossref.org/works/10.2151%2Fjmsj1965.59.3_431)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f4d0c12e3a4c"></a>
+**1981 · Tornadoes West of the Divide: A Climatology**
+
+R. P. McNulty · *National Weather Digest* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://www.spc.noaa.gov/publications/mcnulty/divide.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4294,7 +4591,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 G. F. Carrier; P. Dergarabedian; F. E. Fendell et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19790014536) · [Evidence](https://openalex.org/W1523076166)
+[Primary source](https://hdl.handle.net/2060/19790014536) · [Open PDF](https://ntrs.nasa.gov/api/citations/19790014536/downloads/19790014536.pdf) · [Evidence](https://openalex.org/W1523076166)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4424,7 +4721,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 H. H. Jenkins; C. S. Wilson et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration) · vol. 77 · p. 21397* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19770014453) · [Evidence](https://openalex.org/W1525588478)
+[Primary source](https://hdl.handle.net/2060/19770014453) · [Open PDF](https://ntrs.nasa.gov/api/citations/19770014453/downloads/19770014453.pdf) · [Evidence](https://openalex.org/W1525588478)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4457,7 +4754,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 L. D. Davisson et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19770026798) · [Evidence](https://openalex.org/W793128100)
+[Primary source](https://hdl.handle.net/2060/19770026798) · [Open PDF](https://ntrs.nasa.gov/api/citations/19770026798/downloads/19770026798.pdf) · [Evidence](https://openalex.org/W793128100)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4534,7 +4831,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Vaughan, O. H., Jr.; B. Vonnegut et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19760020697) · [Evidence](https://openalex.org/W811649085)
+[Primary source](https://hdl.handle.net/2060/19760020697) · [Open PDF](https://ntrs.nasa.gov/api/citations/19760020697/downloads/19760020697.pdf) · [Evidence](https://openalex.org/W811649085)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4611,7 +4908,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 L. D. Davisson; J. Bradbury et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19760007620) · [Evidence](https://openalex.org/W1487841608)
+[Primary source](https://hdl.handle.net/2060/19760007620) · [Open PDF](https://ntrs.nasa.gov/api/citations/19760007620/downloads/19760007620.pdf) · [Evidence](https://openalex.org/W1487841608)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4734,7 +5031,7 @@ Institutional publication. Consult the archived report for methods and results.
 
 F. C. Grant et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19740002471) · [Evidence](https://openalex.org/W921274415) · [Evidence](https://openalex.org/W3026416014)
+[Primary source](https://hdl.handle.net/2060/19740002471) · [Open PDF](https://ntrs.nasa.gov/api/citations/19740002471/downloads/19740002471.pdf) · [Evidence](https://openalex.org/W921274415) · [Evidence](https://openalex.org/W3026416014)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4745,7 +5042,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 E. W. Pearl et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19750022659) · [Evidence](https://hdl.handle.net/10605/261916) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2789837694) · [Evidence](https://openalex.org/W799030344)
+[Primary source](https://hdl.handle.net/2060/19750022659) · [Open PDF](https://ntrs.nasa.gov/api/citations/19750022659/downloads/19750022659.pdf) · [Evidence](https://hdl.handle.net/10605/261916) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2789837694) · [Evidence](https://openalex.org/W799030344)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4756,7 +5053,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 A. R. Moss et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19720000106) · [Evidence](https://openalex.org/W779557446)
+[Primary source](https://hdl.handle.net/2060/19720000106) · [Open PDF](https://ntrs.nasa.gov/api/citations/19720000106/downloads/19720000106.pdf) · [Evidence](https://openalex.org/W779557446)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4767,7 +5064,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 T. T. Fujita et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19730013840) · [Evidence](https://openalex.org/W2247115485)
+[Primary source](https://hdl.handle.net/2060/19730013840) · [Open PDF](https://ntrs.nasa.gov/api/citations/19730013840/downloads/19730013840.pdf) · [Evidence](https://openalex.org/W2247115485)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4778,7 +5075,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 Robert C. Costen; C. L. Fricke et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19710027273) · [Evidence](https://openalex.org/W807872829)
+[Primary source](https://hdl.handle.net/2060/19710027273) · [Open PDF](https://ntrs.nasa.gov/api/citations/19710027273/downloads/19710027273.pdf) · [Evidence](https://openalex.org/W807872829)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4800,7 +5097,7 @@ Technical or historical communication. Consult primary studies for performance c
 
 Frederick C. Grant et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19720002697) · [Evidence](https://openalex.org/W117004566)
+[Primary source](https://hdl.handle.net/2060/19720002697) · [Open PDF](https://ntrs.nasa.gov/api/citations/19720002697/downloads/19720002697.pdf) · [Evidence](https://openalex.org/W117004566)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -4844,7 +5141,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 V. J. Rossow et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/19700020540) · [Evidence](https://openalex.org/W830322576)
+[Primary source](https://hdl.handle.net/2060/19700020540) · [Open PDF](https://ntrs.nasa.gov/api/citations/19700020540/downloads/19700020540.pdf) · [Evidence](https://openalex.org/W830322576)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -5279,6 +5576,17 @@ Morris Tepper; William E. Eggert · *Bulletin of the American Meteorological Soc
 [DOI](https://doi.org/10.1175/1520-0477-37.4.152)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-1118ffea3901"></a>
+**1953 · Atmospheric oscillations at Oklahoma City during the 1953 tornado season**
+
+William L Donn; Richard Rommer; Frank Press · *Columbia University* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7916/d8-b7k3-g206) · [Open PDF](https://academiccommons.columbia.edu/doi/10.7916/d8-hbtp-ab50/download) · [Evidence](https://academiccommons.columbia.edu/doi/10.7916/d8-b7k3-g206)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 

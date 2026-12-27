@@ -1,6 +1,14 @@
 # Curation and search protocol
 
-**Edition 0.9.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.10.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+
+## Task selection and release evidence
+
+The [task list](../data/ai_tasks.json) groups selected works by the target evaluated. One entry can have several tasks. A stack of past radar scans can predict the present. Its duration alone gives no warning lead time. Record whether a forecast refers to a storm, a future time window, a grid cell or a regional outlook. Keep building type, damage severity, conditional intensity and tornado EF rating separate. The [task export](../papers/AI_TASKS.csv) has one row per catalog ID.
+
+The [candidate ledger](../data/curation/2026-12-27-r6-screen.csv) records version and companion decisions separately from new publications. For a withdrawn arXiv deposit, document the notice in the ledger, record the unversioned identifier in `withdrawn_arxiv` and remove all active copies of that deposit. Keep published records and their own identifiers. A correction or a partial manuscript requires separate review.
+
+For new PDF links, verify file type, page count and title or provenance. A supplementary file belongs in materials. For a data or weight deposit, record the provider and paper relationship. Document the scope of additional repositories or third-party software separately from the primary author release. [Search hits](../data/curation/2026-12-27-r6-github.csv) can indicate citations only.
 
 ## Sources and retrieval
 

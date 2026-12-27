@@ -61,7 +61,8 @@
       "title": "TorNet · MIT Lincoln Laboratory",
       "zh": "全分辨率双偏振天气雷达龙卷识别与预测基准，含参考代码。",
       "url": "https://github.com/mit-ll/tornet",
-      "paper_id": "tornet2025"
+      "paper_id": "tornet2025",
+      "portal": "https://huggingface.co/tornet-ml/tornado_detector_baseline_v1"
     },
     {
       "id": "source-4292",
@@ -78,9 +79,10 @@
       "topic": "radar",
       "kind": "dataset",
       "title": "MYRORSS Storm Cluster Dataset for Tornado Detection and Climatology (2005–2011)",
-      "zh": "MYRORSS 多雷达风暴簇数据。题名标注 2005 至 2011 年，数据说明为 2006 至 2011 年，使用前请核对起止年份。",
+      "zh": "多雷达风暴簇、变量表和已训练模型。MYRORSS 数据题名标注 2005 至 2011 年，数据说明为 2006 至 2011 年，使用前需核对起止年份。",
       "url": "https://doi.org/10.5281/zenodo.19644585",
-      "source_key": "10.5281/zenodo.19644585"
+      "source_key": "10.5281/zenodo.19644585",
+      "paper_id": "cui2026mrms"
     },
     {
       "id": "source-4288",
@@ -699,7 +701,7 @@
       "topic": "radar",
       "kind": "supplement",
       "title": "An improved U-Net deep learning model for automatic tornado detection using weather radar data",
-      "zh": "雷达龙卷自动检测研究的 CLA-U-Net 补充材料。尚未确认公开训练代码。",
+      "zh": "CLA-U-Net 雷达龙卷检测研究的补充材料。下方另收录同名公开实现，作者关系尚未确认。",
       "url": "https://doi.org/10.5281/zenodo.25182965",
       "source_key": "10.5281/zenodo.25182965"
     },
@@ -1316,6 +1318,148 @@
       "zh": "第三方项目采用 Braik 等人研究的电杆易损性曲线。链接定位到引用原文的计算分支。",
       "url": "https://github.com/vaduraes/TemoaHurricane_V2/blob/cfe014564e53c18675f510bb6d7e926f2fd359dc/CreateDB_NC/InputData/FragilityCurvesData/fragility_curves_2023.py#L499",
       "paper_id": "ref-0740b5f0b0aa"
+    },
+    {
+      "id": "pi-stdnet",
+      "topic": "radar",
+      "kind": "software",
+      "title": "PI-STDNet · physics-guided radar detection",
+      "zh": "把多尺度方位切变和物理注意力引入 TorNet 雷达检测。作者标注论文在审。提供代码、配置和轻量测试，训练数据与预训练权重未随库发布。",
+      "url": "https://github.com/zhiyuanwang0525-collab/PI-STDNet"
+    },
+    {
+      "id": "cla-unet",
+      "topic": "radar",
+      "kind": "software",
+      "title": "CLA-U-Net · TorNet implementation",
+      "zh": "基于 NEXRAD 和 TorNet 的 CLA-U-Net 实现，提供脚本与模型权重入口。与同名 Zenodo 补充材料的作者关系尚未确认。",
+      "url": "https://github.com/shiquexi/CLA-U-Net",
+      "portal": "https://huggingface.co/shiquexi/CLA-U-Net"
+    },
+    {
+      "id": "deepnado",
+      "topic": "radar",
+      "kind": "software",
+      "title": "DeepNado · single-scan and temporal models",
+      "zh": "同一数据上比较单次体扫与连续四次体扫。作者提供 PyTorch 实验和预印本，需另取 TorNet 数据。",
+      "url": "https://github.com/deepnado/deepnado",
+      "paper_id": "ref-a6c00b79066a"
+    },
+    {
+      "id": "martan",
+      "topic": "radar",
+      "kind": "software",
+      "title": "MARTAN · tornado probability and localization",
+      "zh": "雷达检测网络、数据准备和部分训练评估代码。项目说明明确部分源码未发布。",
+      "url": "https://github.com/SamCunion/MARTAN-public-repo",
+      "paper_id": "ref-150ba1128df7"
+    },
+    {
+      "id": "tornet-pws",
+      "topic": "radar",
+      "kind": "software",
+      "title": "TorNet and MADIS surface observations",
+      "zh": "把雷达样本与 MADIS 地面观测配对的独立扩展，适合检查空间距离和观测到达时间。",
+      "url": "https://github.com/evanshabsove/tornet-with-pws"
+    },
+    {
+      "id": "tornet-transfer",
+      "topic": "radar",
+      "kind": "software",
+      "title": "TorNet · transfer learning across scans",
+      "zh": "冻结 TorNet 编码器，比较四种预测头。按风暴分组的实验同时报告排序指标和选定阈值下的误报。",
+      "url": "https://github.com/jwm-dev/tornet-transfer-learning"
+    },
+    {
+      "id": "tornet-frame",
+      "topic": "radar",
+      "kind": "software",
+      "title": "TorNet · frame-level PyTorch experiments",
+      "zh": "用二维和时空模型识别当前扫描是否含龙卷，项目说明列出验证集和测试集的精确率、召回率相关指标。",
+      "url": "https://github.com/aemotyka/DL-Tornado-Detection"
+    },
+    {
+      "id": "tornet-course",
+      "topic": "radar",
+      "kind": "software",
+      "title": "TorNet · convolutional course project",
+      "zh": "使用 TorNet 雷达图像判断是否存在接地龙卷的课程项目，适合阅读数据准备和卷积网络示例。",
+      "url": "https://github.com/baevv/tornado-cnn"
+    },
+    {
+      "id": "torcnn",
+      "topic": "radar",
+      "kind": "software",
+      "title": "TorCNN · storm classification experiments",
+      "zh": "以 Sandmæl 等人的数据库开展 CNN 试验，属于独立探索，未作为原论文作者代码。",
+      "url": "https://github.com/jlc248/torcnn"
+    },
+    {
+      "id": "tornado-onset",
+      "topic": "models",
+      "kind": "software",
+      "title": "Tornado onset · pre-onset tests",
+      "zh": "用早期雷达扫描预测 5 至 10 分钟内的龙卷发生。模型页提供 PyTorch 检测器，研究报告说明抽样限制。",
+      "url": "https://github.com/jakeryderv/tornado-onset",
+      "paper_id": "ref-e539da7b8ac0",
+      "portal": "https://huggingface.co/jakeryderv/tornet-detector-torch"
+    },
+    {
+      "id": "torcast",
+      "topic": "models",
+      "kind": "software",
+      "title": "TorCast · regional research system",
+      "zh": "结合雷达、数值模式和地形的美国东南部短临预报研究。附项目技术报告，业务预警能力有待独立验证。",
+      "url": "https://github.com/ReggieDotson/TorCast",
+      "paper_id": "ref-77d66cc26618"
+    },
+    {
+      "id": "hrrr-short",
+      "topic": "models",
+      "kind": "software",
+      "title": "Short-term tornado prediction with HRRR",
+      "zh": "用 HRRR 预报场与美国风暴预报中心的报告构造 0 至 8 小时龙卷预报试验。",
+      "url": "https://github.com/evanshabsove/short_term_tornado_predictor"
+    },
+    {
+      "id": "storm-evolution",
+      "topic": "models",
+      "kind": "software",
+      "title": "Generative storm evolution · radar ensembles",
+      "zh": "生成未来 0 至 120 分钟的多种可能雷达演变，再检验集合特征能否提高龙卷预测能力。",
+      "url": "https://github.com/evanshabsove/generative_storm_evolution"
+    },
+    {
+      "id": "okc-prediction",
+      "topic": "models",
+      "kind": "software",
+      "title": "Predicting tornadoes in Oklahoma City",
+      "zh": "针对俄克拉荷马城的预测实验，包含数据整理脚本、方法说明和分析笔记。需留意项目所用的地点和事件定义。",
+      "url": "https://github.com/Erdos-Projects/fall-2025-predicting-tornadoes"
+    },
+    {
+      "id": "significant-classifier",
+      "topic": "climate",
+      "kind": "software",
+      "title": "Significant tornado environments · soundings",
+      "zh": "使用探空类比资料比较逻辑回归和随机森林，区分伴随显著龙卷的强风暴环境。",
+      "url": "https://github.com/rossbaker0/Significant-Tornado-Classifier"
+    },
+    {
+      "id": "tdam",
+      "topic": "damage",
+      "kind": "software",
+      "title": "TDAM · damage indicator classification",
+      "zh": "从地理数据识别建筑物对应的灾调损伤指标。项目尚在开发，完整损失预测功能未完成。",
+      "url": "https://github.com/madiej6/TDAM"
+    },
+    {
+      "id": "text-to-trajectory",
+      "topic": "damage",
+      "kind": "software",
+      "title": "Tornado text to trajectory · spatial inference",
+      "zh": "把文字描述与灾损几何范围对应，供地理人工智能研究从事件叙述推断影响范围。该项目仍在整理数据。",
+      "url": "https://github.com/semantic-systems/tornado-text-to-trajectory"
     }
   ]
 }

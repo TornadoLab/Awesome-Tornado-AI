@@ -1,6 +1,6 @@
 # Warnings, health & social response
 
-预警传播、健康与社会响应 · 931 records · snapshot 2026-12-27
+预警传播、健康与社会响应 · 965 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -12,6 +12,17 @@ Sloane M Hawes; Celeste Morales; Diana R Beltran; Lizett J Gutierrez; Valli-Laur
 [DOI](https://doi.org/10.7290/johs.1011) · [Evidence](https://api.crossref.org/works/10.7290%2Fjohs.1011)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c68cd6dc2362"></a>
+**2026 · A bottom-up and data-driven approach for understanding risk communication and stakeholder engagement to inform evacuation and protective decisions in hazard-prone communities**
+
+Samiha Karim Subah · *University of Oklahoma* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://shareok.org/items/c83b6fdc-0a2a-42cc-af6b-8b5193a50caf) · [Evidence](https://openalex.org/W7164873941)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -34,6 +45,17 @@ Wu Chen; Haibo Zhang · *Risk Analysis* · `journal` · `direct` · `bibliograph
 [DOI](https://doi.org/10.1111/risa.70168) · [Evidence](https://api.crossref.org/works/10.1111%2Frisa.70168)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-1e2ea013605c"></a>
+**2026 · Ambiguity in the storm: How language influences tornado risk comprehension**
+
+Alison Guthrie et al. (author metadata incomplete) · *National Weather Association Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://nwas.org/2026-detailed-agenda/#:~:text=Ambiguity%20in%20the%20storm%3A%20How%20language%20influences%20tornado%20risk%20comprehension)
+
+Meeting summary. The program identifies the presenter and does not supply a full author byline.
 
 ---
 
@@ -89,6 +111,39 @@ Katherine R. VanValin; Leslie H. Anderson · *Frontiers in Animal Science* · `j
 [DOI](https://doi.org/10.3389/fanim.2026.1989110) · [Open PDF](https://www.frontiersin.org/journals/animal-science/articles/10.3389/fanim.2026.1989110/pdf) · [Evidence](https://api.crossref.org/works/10.3389%2Ffanim.2026.1989110)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b9ff83cbc5f6"></a>
+**2026 · Climate-related weather events and social media-derived anxiety and depression signals in Florida: A spatiotemporal analysis**
+
+Md Roungu Ahmmad; Melanie Stearns; Md Tareq Ferdous Khan; Xiaoli Zhang; Fazlay Faruque; Ukamaka Oruche · *The Journal of Climate Change and Health · vol. 32 · p. 100775* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.joclim.2026.100775) · [Evidence](https://openalex.org/W7233859470) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/43105779/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-b0573cde4626"></a>
+**2026 · Disaster Cross‐Sector Collaboration Networks: Evidence from Four Historical Disasters**
+
+Xiaochen Angela Zhang; Jonathan Borden · *Risk, Hazards & Crisis in Public Policy · vol. 17 · no. 1 · e70055* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/rhc3.70055) · [Evidence](https://openalex.org/W7139077241)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-200f1c3ed315"></a>
+**2026 · Evaluating clustering methods for semantic representation of disaster news using BERT embeddings and HBDSCAN**
+
+Ariska Fitriyana Ningrum; Dannu Purwanto; Abdel Nasser Sharkawy · *JITK (Jurnal Ilmu Pengetahuan dan Teknologi Komputer) · vol. 11 · no. 3 · pp. 784–794* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.33480/jitk.v11i3.7204) · [Evidence](https://openalex.org/W7133499802)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -213,6 +268,17 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-28c5657ef3af"></a>
+**2026 · Mitigasi Bencana Angin Puting Beliung Desa Jogoprayan, Kecamatan Gantiwarno, Klaten, Jawa Tengah**
+
+Siti Nur’aini; Gischa Natasya · *21st ReTII, Institut Teknologi Nasional Yogyakarta · pp. 6–11* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://journal.itny.ac.id/index.php/ReTII/article/view/6717) · [Open PDF](https://journal.itny.ac.id/index.php/ReTII/article/download/6717/2297) · [Evidence](https://openalex.org/W7244390770)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-d3968cc9df50"></a>
 **2026 · Modified Rapid Needs Assessments in Nebraska (USA) Following the 2024 Arbor Day Tornado**
 
@@ -246,12 +312,34 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-057073b89669"></a>
+**2026 · Natural disasters and human migration in the United States: Insights from automated machine learning and explainable AI**
+
+Xiang Li; Yi Qiang; Xiao Huang; Lei Zou; Heng Cai · *Journal of Environmental Management · vol. 406 · p. 129796* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.jenvman.2026.129796) · [Evidence](https://openalex.org/W4417287800) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/42054925/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-621f983ed3fa"></a>
+**2026 · New Approach for Simulating Population Outmigration: Combining Linear and Agent-Based Models**
+
+Blythe Johnston; John W. van de Lindt · *Natural Hazards Review · vol. 27 · no. 4 · 04026037* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1061/nhrefo.nheng-2686) · [Evidence](https://openalex.org/W7204180282)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-19dd9e095190"></a>
 **2026 · Os tornados na região Sul do Brasil e a construção do Saber Ambiental**
 
 Rafael Almeida de Freitas · *Revista Diálogo Educacional · vol. 26 · no. 91 · pp. 2305–2320* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.7213/1981-416x.26.091.ds08) · [Evidence](https://periodicos.pucpr.br/dialogoeducacional/article/view/35063)
+[DOI](https://doi.org/10.7213/1981-416x.26.091.ds08) · [Open PDF](https://periodicos.pucpr.br/dialogoeducacional/article/download/35063/28431) · [Evidence](https://periodicos.pucpr.br/dialogoeducacional/article/view/35063)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -265,6 +353,17 @@ Nasywa Aurellia; Rizky Asta Pramestirini; Lilis Maghfuroh · *Borneo Nursing Jou
 [DOI](https://doi.org/10.61878/bnj.v8i2.1034) · [Evidence](https://api.crossref.org/works/10.61878%2Fbnj.v8i2.1034)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-64e8cb5ca2cc"></a>
+**2026 · Protective Action in a Multi-Hazard Landscape: Risk Perception, Experience, and Warning Compliance in Texas Industrial and Weather-Exposed Communities**
+
+TyKeara Alyse Mims · *OakTrust (Texas A&M University Libraries)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://oaktrust.library.tamu.edu/items/524a3f7a-7183-4843-a050-33a7ba441adb) · [Evidence](https://openalex.org/W7236537121)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -502,6 +601,17 @@ Repository manuscript. No peer-reviewed edition verified. The dataset release in
 
 ---
 
+<a id="ref-9529295b81d6"></a>
+**2026 · Trust in the Chat: How Viewers Use Weather Livestreams During Tornado Outbreaks**
+
+Julie Vera et al. (author metadata incomplete) · *National Weather Association Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://nwas.org/2026-detailed-agenda/#:~:text=Trust%20in%20the%20Chat%3A%20How%20Viewers%20Use%20Weather%20Livestreams%20During%20Tornado%20Outbreaks)
+
+Meeting summary. The program identifies the presenter and does not supply a full author byline.
+
+---
+
 <a id="ref-85110ff83b90"></a>
 **2026 · Understanding factors influencing FEMA aid eligibility via GLMs: A case study from the 2024 Ohio tornado response**
 
@@ -513,12 +623,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-38e71a8194e5"></a>
+**2026 · Using Behavioral Economics to Examine Community Shelter Use Intention in a Kansas Sample**
+
+Madison E. Graham; Brett W. Gelino; Elaina J. Sutley; Derek D. Reed · *Weather, Climate, and Society · vol. 18 · no. 4 · pp. 1243–1254* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-26-0031.1) · [Evidence](https://openalex.org/W7164202142) · [Evidence](https://doi.org/10.17605/osf.io/xbzsp) · [Evidence](https://osf.io/xbzsp/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-9f484d5f3f23"></a>
 **2026 · Voting in Ruins: Examining the Effect of a Tornado on Voting Behavior Toward Coalition Government Parties**
 
 Jakub Jusko; Peter Spáč · *Economics & Politics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1111/ecpo.70032) · [Evidence](https://api.crossref.org/works/10.1111%2Fecpo.70032)
+[DOI](https://doi.org/10.1111/ecpo.70032) · [Evidence](https://api.crossref.org/works/10.1111%2Fecpo.70032) · [Evidence](https://doi.org/10.17605/osf.io/m62cn) · [Evidence](https://osf.io/m62cn/)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -579,6 +700,17 @@ Regional cultural commentary on public attention to a tornado.
 
 ---
 
+<a id="ref-ca8b9afc9809"></a>
+**2025 · After the Winds Settle: Examining the Effects of Tornado Events on Educational Outcomes**
+
+Muhammad Dhafer · *Stanford University* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.25740/jz493dc1325) · [Open PDF](https://stacks.stanford.edu/file/druid:jz493dc1325/FinalThesis.pdf) · [Evidence](https://purl.stanford.edu/jz493dc1325)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-cfd65aaa04c0"></a>
 **2025 · Analyzing Susceptibility to Tornado-Induced Injuries Using Hybrid Tree-Based Classifiers and Advanced Resampling Techniques**
 
@@ -587,6 +719,28 @@ Ramazan Özgenç; Ömer Ekmekcıoğlu; Ali Denız · *Journal of Meteorological 
 [DOI](https://doi.org/10.1007/s13351-025-5055-8) · [Evidence](https://api.crossref.org/works/10.1007%2Fs13351-025-5055-8)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-c96eb5ab491d"></a>
+**2025 · Cognitive Load and Memory for Wireless Emergency Alerts**
+
+Hagar Baruch; Mary Still · *AHFE International · vol. 189* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.54941/ahfe1006589) · [Evidence](https://openalex.org/W4411754293)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-051a01b0b433"></a>
+**2025 · Edukasi Tension and Trauma Releasing Exercises terhadap Masyarakat Rawan Bencana Angin Puting Beliung di Desa Tanjung Beringin Kecamatan Sumbul Kab Dairi**
+
+Perak Maruli Asi Roha Hutagalung; Jojor Silaban · *Jurnal Kreativitas Pengabdian Kepada Masyarakat (PKM) · vol. 8 · no. 2 · pp. 1203–1214* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.33024/jkpm.v8i2.18711) · [Open PDF](https://ejurnalmalahayati.ac.id/index.php/kreativitas/article/download/18711/Download%20Artikel) · [Evidence](https://openalex.org/W4406409309)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -645,6 +799,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-3a47c8972af3"></a>
+**2025 · Extreme Weather Warnings: Perspectives on the Role of Broadcast Meteorologists**
+
+Nirupama Agrawal; Jennifer Spinney · *Journal of Extreme Events · vol. 11 · no. 01n04 · 2540001* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1142/s2345737625400019) · [Evidence](https://openalex.org/W4416397134)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-413bf4a98e59"></a>
 **2025 · Improving Understanding and Connections for Preparedness, Mitigation, Response, and Recovery for Tornado and Straight-line Wind Events in Virginia: Summary of the Inaugural Virginia Tornado and Straight-line Wind Summit**
 
@@ -664,6 +829,17 @@ Sara R. Lippi; David A. Call; Nathan M. Hitchens et al. (author metadata incompl
 [Primary source](https://digitalcommons.kennesaw.edu/thegeographicalbulletin/vol66/iss1/5) · [Evidence](https://openalex.org/W7127257209)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f31c6f15d6b6"></a>
+**2025 · Integrating Machine Learning and Optimization With Spatiotemporal Techniques to Develop a Methodology for Assessing Rural Resilience**
+
+Eren Erman Ozguven; Ren Moses; Samuel Takyi; Richard Antwi · *ROSA P* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://rosap.ntl.bts.gov/view/dot/94139) · [Open PDF](https://rosap.ntl.bts.gov/view/dot/94139/dot_94139_DS1.pdf) · [Evidence](https://openalex.org/W7233660734)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -709,6 +885,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-3099253d6725"></a>
+**2025 · Mekanisme Angin Puting Beliung dan Dampaknya Pada Lingkungan**
+
+Radita Nur Nilam Sari; Sudarti · *Jurnal TESLINK : Teknik Sipil dan Lingkungan · vol. 7 · no. 1 · pp. 231–239* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.52005/teslink.v1i1.400) · [Evidence](https://openalex.org/W4409906086)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-a3d036bb7118"></a>
 **2025 · Message Design Matters: An Experiment on Portrayal of Protective Action Guidance in Warning Messages for Three Hazards**
 
@@ -750,6 +937,17 @@ Sumera Jiva; Arianna Hanchey; Linda Kuhlenschmidt; Mary Casey Lockyer; Tesfaye B
 [DOI](https://doi.org/10.1504/ijem.2025.154154) · [Evidence](https://www.inderscience.com/info/inarticle.php?artid=154154) · [Evidence](https://openalex.org/W4411580430) · [Evidence](https://doi.org/10.1504/ijem.2025.10072068) · [Evidence](https://api.crossref.org/works/10.1504%2Fijem.2025.10072068)
 
 Published volume 19 pages 90–99. Keep the earlier identifier as an alternative source.
+
+---
+
+<a id="ref-7ddc40d47c4d"></a>
+**2025 · Optimizing emergency responses via disaster LSTM algorithm for social media analysis**
+
+S. Baby Sudha; S. Dhanalakshmi · *Journal of Theoretical and Applied Information Technology · vol. 103 · no. 13 · pp. 5406–5419* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5281/zenodo.18091618) · [Open PDF](https://www.jatit.org/volumes/Vol103No13/1Vol103No13.pdf) · [Evidence](https://openalex.org/W7117710527) · [Evidence](https://zenodo.org/records/18091618)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -918,6 +1116,17 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 ---
 
+<a id="ref-0b67da20452b"></a>
+**2025 · The Effect of Incentives on Disaster Mitigation Behavior: An Age-Based Analysis**
+
+Wenqian He; Jeffrey Wickliffe; Zhen Cong · *Innovation in Aging · vol. 9 · no. Supplement_2 · igaf122.816* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1093/geroni/igaf122.816) · [Evidence](https://openalex.org/W7118086138)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-5df19118b6aa"></a>
 **2025 · THE VISUAL LANGUAGE OF TORNADO WARNINGS: PERCEPTION AND EMOTIONAL RESPONSE ACROSS FORMAT AND EXPOSURE**
 
@@ -1018,9 +1227,20 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Yi Zhao; Ruwen Qin; John W. van de Lindt; Justin Sharpe; Grace Yan · *Advances in Wind Engineering* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.awe.2025.100070) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2025.100070)
+[DOI](https://doi.org/10.1016/j.awe.2025.100070) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10639893) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2025.100070) · [Evidence](https://par.nsf.gov/biblio/10639893)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-00e863bfb312"></a>
+**2025 · Using Machine Learning and Explainable AI to Model Disaster Effects on Human Migration in the United States**
+
+Xiang Li; Yi Qiang · *Abstracts of the ICA · vol. 10 · pp. 1–2* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ica-abs-10-172-2025) · [Presentation materials](https://ica-abs.copernicus.org/articles/10/172/2025/ica-abs-10-172-2025.pdf) · [Evidence](https://openalex.org/W7115020782)
+
+Conference abstract or poster. Consult the author or conference for a full paper. Conference abstract or poster.
 
 ---
 
@@ -1106,7 +1326,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Yueqi Li; Alex Greer; Hao‐Che Wu · *Risk Analysis* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1111/risa.14176) · [Evidence](https://api.crossref.org/works/10.1111%2Frisa.14176)
+[DOI](https://doi.org/10.1111/risa.14176) · [Open PDF](https://par.nsf.gov/servlets/purl/10478944) · [Evidence](https://api.crossref.org/works/10.1111%2Frisa.14176) · [Evidence](https://par.nsf.gov/biblio/10478944)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1161,7 +1381,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Marcela C. Weber; Brittany N. Hampton; Stefan E. Schulenberg · *Natural Hazards Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1061/nhrefo.nheng-1934) · [Evidence](https://api.crossref.org/works/10.1061%2Fnhrefo.nheng-1934)
+[DOI](https://doi.org/10.1061/nhrefo.nheng-1934) · [Evidence](https://api.crossref.org/works/10.1061%2Fnhrefo.nheng-1934) · [Evidence](https://osf.io/hdz83) · [Evidence](https://openalex.org/W7112389739)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1244,6 +1464,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-d1806a04bc44"></a>
+**2024 · Time-series Analysis of Impact of Severe Weather Events on Traffic and Mobility Patterns**
+
+Wichita State University; Adelyn Heuer; Ehsan Salari; Wichita State University · *IISE Annual Conference & Expo 2024 · pp. 1095–1100* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.21872/2024iise_7141) · [Open PDF](https://par.nsf.gov/servlets/purl/10689779) · [Evidence](https://openalex.org/W4413419708) · [Evidence](https://par.nsf.gov/biblio/10689779)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="xu2024warning"></a>
 **2024 · To Shelter or Not To Shelter: Exploring the Influence of Different Modalities in Virtual Reality on Individuals' Tornado Mitigation Behaviors**
 
@@ -1321,6 +1552,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-9c0608d562bf"></a>
+**2023 · A Comparative Study of Deep Learning Methods for the Detection and Classification of Natural Disasters from Social Media**
+
+Spyros Fontalis; Alexandros Zamichos; Maria Tsourma; Anastasis Drosou; Dimitrios Tzovaras · *Proceedings of the 12th International Conference on Pattern Recognition Applications and Methods · pp. 320–327* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5220/0011666500003411) · [Evidence](https://openalex.org/W4323240331)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-6c60494fec36"></a>
 **2023 · After Experiencing a Tornado: Adolescents’ Longitudinal Trajectories in Posttraumatic Growth and Their Association with Posttraumatic Stress Symptoms**
 
@@ -1351,6 +1593,17 @@ Roberto Ingrosso; Piero Lionello; Mario Marcello Miglietta; Gianfausto Salvadori
 [DOI](https://doi.org/10.5194/nhess-23-2443-2023) · [Open PDF](https://nhess.copernicus.org/articles/23/2443/2023/nhess-23-2443-2023.pdf) · [Evidence](https://doi.org/10.5194/nhess-2023-19-supplement) · [Evidence](https://doi.org/10.5194/nhess-2023-19) · [Evidence](https://nhess.copernicus.org/articles/23/2443/2023/nhess-23-2443-2023-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-23-2443-2023)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a7bd725816fc"></a>
+**2023 · Categorizing Disaster Tweets Using Learning Based Models for Emergency Crisis Management**
+
+Asinthara K; Meghna Jayan; Lija Jacob · *2023 9th International Conference on Advanced Computing and Communication Systems (ICACCS) · pp. 1133–1138* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/icaccs57279.2023.10113105) · [Evidence](https://openalex.org/W4372269023)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -1403,7 +1656,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Eduardo García Sánchez; Francisco Javier Martínez Ruíz; José Manuel Cervantes Viramontes; Sahara Araceli Pereyra López; Miguel Ángel García Sánchez; Ana Lourdes Aracely Borrego Elías; Pilar Cecilia Godina González; Luis Humberto Mendoza Huizar; Osbaldo Vite Chávez; Luis Eduardo Bañuelos García · *RUMO AO FUTURO DA EDUCAÇÃO: PESQUISAS CIENTÍFICAS PARA A TRANSFORMAÇÃO EDUCACIONAL* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.56238/futuroeducpesqutrans-033) · [Evidence](https://sevenpublicacoes.com.br/index.php/editora/article/view/2606)
+[DOI](https://doi.org/10.56238/futuroeducpesqutrans-033) · [Open PDF](https://sevenpublicacoes.com.br/index.php/editora/article/download/2606/3916) · [Evidence](https://sevenpublicacoes.com.br/index.php/editora/article/view/2606)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -1469,7 +1722,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Lindon Ratliff; Kellie Fondren · *International Journal of Humanities and Social Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.30845/ijhss.v13n6p4) · [Evidence](https://api.crossref.org/works/10.30845%2Fijhss.v13n6p4)
+[DOI](https://doi.org/10.30845/ijhss.v13n6p4) · [Open PDF](https://ijhss.thebrpi.org/journals/Vol_13_No_6_December_2023/4.pdf) · [Evidence](https://api.crossref.org/works/10.30845%2Fijhss.v13n6p4)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1535,7 +1788,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Dagmar Kožinová · *Diskuze v psychologii* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5507/dvp.2022.004) · [Evidence](https://api.crossref.org/works/10.5507%2Fdvp.2022.004)
+[DOI](https://doi.org/10.5507/dvp.2022.004) · [Open PDF](https://diskuzevpsychologii.upol.cz/doi/10.5507/dvp.2022.004.pdf) · [Evidence](https://api.crossref.org/works/10.5507%2Fdvp.2022.004)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1634,7 +1887,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Fahim Sufi; Edris Alam; Musleh Alsulami · *Sustainability* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/su14106303) · [Evidence](https://doi.org/10.20944/preprints202205.0095.v1) · [Evidence](https://api.crossref.org/works/10.3390%2Fsu14106303)
+[DOI](https://doi.org/10.3390/su14106303) · [Code](https://github.com/DrSufi/BD_Tornedoes) · [Open PDF](https://mdpi-res.com/d_attachment/sustainability/sustainability-14-06303/article_deploy/sustainability-14-06303.pdf) · [Evidence](https://doi.org/10.20944/preprints202205.0095.v1) · [Evidence](https://api.crossref.org/works/10.3390%2Fsu14106303) · [Evidence](https://mdpi-res.com/d_attachment/sustainability/sustainability-14-06303/article_deploy/sustainability-14-06303.pdf#page=17)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1755,7 +2008,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Alex Greer; Hao-Che Wu; Haley Murphy · *International Journal of Disaster Risk Reduction* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.ijdrr.2022.103005) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2022.103005) · [Evidence](https://doi.org/10.2139/ssrn.3983724)
+[DOI](https://doi.org/10.1016/j.ijdrr.2022.103005) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10350209) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2022.103005) · [Evidence](https://doi.org/10.2139/ssrn.3983724) · [Evidence](https://par.nsf.gov/biblio/10350209)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1777,7 +2030,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Yueqi Li; Hao-Che Wu; Alex Greer; David O. Huntsman · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-22-0018.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0018.1)
+[DOI](https://doi.org/10.1175/wcas-d-22-0018.1) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10350210) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0018.1) · [Evidence](https://par.nsf.gov/biblio/10350210)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1810,7 +2063,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Peng Qiao; Wei Chen; Jun Zhao; Jingyi Gao; Guofang Zhai · *International Journal of Environmental Research and Public Health* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/ijerph192114237) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph192114237) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC9653783/)
+[DOI](https://doi.org/10.3390/ijerph192114237) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC9653783.1/PMC9653783.1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph192114237) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC9653783/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1821,7 +2074,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Zhen Cong; Daan Liang · *International Journal of Mass Emergencies & Disasters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1177/028072702204000202) · [Evidence](https://api.crossref.org/works/10.1177%2F028072702204000202) · [Evidence](https://doi.org/10.1093/geroni/igy023.169)
+[DOI](https://doi.org/10.1177/028072702204000202) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10386270) · [Evidence](https://api.crossref.org/works/10.1177%2F028072702204000202) · [Evidence](https://doi.org/10.1093/geroni/igy023.169) · [Evidence](https://par.nsf.gov/biblio/10386270)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1832,7 +2085,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Sangwon Lee; Jennifer M. First · *International Journal of Environmental Research and Public Health* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/ijerph192113747) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph192113747) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC9655757/)
+[DOI](https://doi.org/10.3390/ijerph192113747) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC9655757.1/PMC9655757.1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph192113747) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC9655757/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1854,7 +2107,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Arum Pratiwi; A. Muhlisin; Mardiyo Mardiyo; Wachidah Yuniartika; Arif Widodo · *Open Access Macedonian Journal of Medical Sciences · vol. 10 · no. G · pp. 347–353* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3889/oamjms.2022.7741) · [Evidence](https://oamjms.eu/index.php/mjms/article/view/7741)
+[DOI](https://doi.org/10.3889/oamjms.2022.7741) · [Open PDF](https://oamjms.eu/index.php/mjms/article/download/7741/7252) · [Evidence](https://oamjms.eu/index.php/mjms/article/view/7741)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -1942,7 +2195,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jennifer M. First; J. Brian Houston · *Clinical Social Work Journal* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s10615-021-00830-y) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10615-021-00830-y) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8754540/)
+[DOI](https://doi.org/10.1007/s10615-021-00830-y) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC8754540.1/PMC8754540.1.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10615-021-00830-y) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8754540/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2008,9 +2261,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Zhen Cong; Daan Liang; Jianjun Luo · *Disaster Medicine and Public Health Preparedness* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1017/dmp.2020.194) · [Evidence](https://api.crossref.org/works/10.1017%2Fdmp.2020.194)
+[DOI](https://doi.org/10.1017/dmp.2020.194) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10386283) · [Evidence](https://api.crossref.org/works/10.1017%2Fdmp.2020.194) · [Evidence](https://par.nsf.gov/biblio/10386283)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d889ba9cef8a"></a>
+**2022 · ¿Aviso o Alerta? Developing Effective, Inclusive, and Consistent Watch and Warning Translations for U.S. Spanish Speakers**
+
+Joseph E. Trujillo-Falcón; América R. Gaviria Pabón; Joseph T. Ripberger; Abby Bitterman; Jonathan B. Thornton; Makenzie J. Krocak; Sean R. Ernst; Estilita Cassiani Obeso; John Lipski · *Bulletin of the American Meteorological Society · vol. 103 · no. 12 · pp. E2791–E2803* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-22-0050.1) · [Open PDF](https://www.spc.noaa.gov/publications/trujillo/xlatewwa.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -2170,12 +2434,23 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-37f06d67cb44"></a>
+**2021 · Hazardous Weather Communication En Español: Challenges, Current Resources, and Future Practices**
+
+Joseph E. Trujillo-Falcón; Orlando Bermúdez; Krizia Negrón-Hernández; John Lipski; Elizabeth Leitman; Kodi Berry · *Bulletin of the American Meteorological Society · vol. 102 · no. 4 · pp. E765–E773* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/bams-d-20-0249.1) · [Open PDF](https://www.spc.noaa.gov/publications/trujillo/hazwxcom.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-c6bc214b794f"></a>
 **2021 · Identifying Risk and Resilience Factors Impacting Mental Health among Black and Latinx Adults following Nocturnal Tornadoes in the U.S. Southeast**
 
 Jennifer M. First; Kelsey Ellis; Mary Lehman Held; Florence Glass · *International Journal of Environmental Research and Public Health* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/ijerph18168609) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph18168609) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8394662/)
+[DOI](https://doi.org/10.3390/ijerph18168609) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC8394662.1/PMC8394662.1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph18168609) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8394662/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2280,6 +2555,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-f6a0349552de"></a>
+**2021 · The National Weather Service Storm Prediction Center's Convective Outlook: Conclusions from Past Research and Recommendations for Future Development**
+
+M. J. Krocak; S. Ernst; J. Ripberger; C. Williams; J. Trujillo-Falcon; B. T. Gallo; P. T. Marsh · *NOAA Storm Prediction Center · 16 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.spc.noaa.gov/publications/krocak/otlk-res.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-bfbeb1fdff19"></a>
 **2021 · Tornado Climatology and Risk Perception in Central Oklahoma**
 
@@ -2373,7 +2659,7 @@ The Northern Illinois study covers deaths through 2020. It is independent of the
 
 David Huntsman; Hao-Che Wu; Alex Greer · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-21-0008.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-21-0008.1)
+[DOI](https://doi.org/10.1175/wcas-d-21-0008.1) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10292945) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-21-0008.1) · [Evidence](https://par.nsf.gov/biblio/10292945)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2582,9 +2868,20 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Seyed M. Miran; Chen Ling; Joseph J. James · *International Journal of Disaster Risk Reduction* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.ijdrr.2019.101345) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2019.101345)
+[DOI](https://doi.org/10.1016/j.ijdrr.2019.101345) · [Open PDF](https://repository.library.noaa.gov/view/noaa/57366/noaa_57366_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2019.101345)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-091f3bb90bbb"></a>
+**2020 · People, Perceptions, and Plights: Survey Respondents' Perspectives on Tornado Sheltering during the COVID-19 Pandemic**
+
+Christopher L. Williams; Kevin Ash; Julie Demuth; Paul Kucera; Rebecca Morss; Olga Wilhelmi; David Ahijevych; Brandon Garcia · *University Corporation for Atmospheric Research* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5065/10p7-mg33) · [Evidence](https://opensky.ucar.edu/islandora/object/manuscripts:1007)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -2725,7 +3022,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Makenzie J. Krocak; Sean Ernst; Jinan N. Allan; Wesley Wehde; Joseph T. Ripberger; Carol L. Silva; Hank C. Jenkins-Smith · *Natural Hazards* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s11069-020-03970-5) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/thinking%20outside%20the%20polygon) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-020-03970-5) · [Evidence](https://github.com/ippra/wxsurveypubs)
+[DOI](https://doi.org/10.1007/s11069-020-03970-5) · [Code](https://github.com/ippra/wxsurveypubs/tree/HEAD/thinking%20outside%20the%20polygon) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-020-03970-5) · [Evidence](https://github.com/ippra/wxsurveypubs) · [Evidence](https://ams.confex.com/ams/2020Annual/webprogram/Paper365879.html) · [Evidence](https://openalex.org/W3005704286)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Paper-specific analysis scripts in the Severe Weather and Society Survey repository. The former oucrcm/wxsurvey link now redirects to ippra/wxsurveypubs.
 
@@ -2826,7 +3123,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Alyssa Cannistraci et al. (author metadata incomplete) · *University of Tennessee, Knoxville* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://trace.tennessee.edu/utk_gradthes/5872/) · [Evidence](https://openalex.org/W3172224097)
+[Primary source](https://trace.tennessee.edu/utk_gradthes/5872/) · [Open PDF](https://trace.tennessee.edu/bitstreams/68ae242d-da7e-4fe7-b1a2-a3f8079cb323/download) · [Evidence](https://openalex.org/W3172224097)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -2947,7 +3244,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Qiangyu Deng; Yipeng Lv; Fangjie Zhao; Wenya Yu; Junqiang Dong; Lulu Zhang · *BMC Public Health* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1186/s12889-019-7887-6) · [Evidence](https://api.crossref.org/works/10.1186%2Fs12889-019-7887-6) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC6878644/)
+[DOI](https://doi.org/10.1186/s12889-019-7887-6) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC6878644.1/PMC6878644.1.pdf) · [Evidence](https://api.crossref.org/works/10.1186%2Fs12889-019-7887-6) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC6878644/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3123,7 +3420,7 @@ Crossref metadata. Study design, results and code execution remain unverified. P
 
 Jason C. Senkbeil; Kelsey N. Ellis; Jacob R. Reed · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos10120732) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10120732)
+[DOI](https://doi.org/10.3390/atmos10120732) · [Open PDF](https://mdpi-res.com/d_attachment/atmosphere/atmosphere-10-00732/article_deploy/atmosphere-10-00732.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10120732)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3206,6 +3503,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-3432f645a2c5"></a>
+**2019 · “The Tornado Was Not the A-Bomb’s Child”: The Politics of Extreme Weather in the Age of Atmospheric Nuclear Weapons Testing**
+
+Justin McBrien · *Arcadia* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5282/rcc/8814) · [Evidence](https://rachelcarsoncenter.ub.uni-muenchen.de/arcadia/article/view/523)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-81185cafa94c"></a>
 **2019 · 米原市竜巻災害における救護班活動について**
 
@@ -3255,7 +3563,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Samuel J. Childs; Russ S. Schumacher · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-17-0073.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48327/noaa_48327_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/48327) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-17-0073.1)
+[DOI](https://doi.org/10.1175/wcas-d-17-0073.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48327/noaa_48327_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/48327) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-17-0073.1) · [Evidence](https://ams.confex.com/ams/45BC4WXCOMM/webprogram/Paper318177.html) · [Evidence](https://openalex.org/W2810559231)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3277,7 +3585,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Yuanyuan An; Guangzhe Yuan; Zhen Liu; Yuyang Zhou; Wei Xu · *European Journal of Psychotraumatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1080/20008198.2018.1472989) · [Evidence](https://api.crossref.org/works/10.1080%2F20008198.2018.1472989) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC5965031/)
+[DOI](https://doi.org/10.1080/20008198.2018.1472989) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC5965031.1/PMC5965031.1.pdf) · [Evidence](https://api.crossref.org/works/10.1080%2F20008198.2018.1472989) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC5965031/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3486,7 +3794,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Qiangyu Deng; Yipeng Lv; Chen Xue; Peng Kang; Junqiang Dong; Lulu Zhang · *BMJ Open* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1136/bmjopen-2018-021552) · [Evidence](https://api.crossref.org/works/10.1136%2Fbmjopen-2018-021552) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC6020979/)
+[DOI](https://doi.org/10.1136/bmjopen-2018-021552) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC6020979.1/PMC6020979.1.pdf) · [Evidence](https://api.crossref.org/works/10.1136%2Fbmjopen-2018-021552) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC6020979/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3893,7 +4201,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Kaiwen Wang; Shuang Zhong; Xiaoye Wang; Zhe Wang; Lianping Yang; Qiong Wang; Suhan Wang; Rongrong Sheng; Rui Ma; Shao Lin; Wenyu Liu; Rongqiang Zu; Cunrui Huang · *International Journal of Environmental Research and Public Health* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/ijerph14101201) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph14101201) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC5664702/)
+[DOI](https://doi.org/10.3390/ijerph14101201) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC5664702.1/PMC5664702.1.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fijerph14101201) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC5664702/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4168,7 +4476,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Zachary Johnston · *Auburn University* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://etd.auburn.edu/handle/10415/5612) · [Evidence](https://openalex.org/W2623517907)
+[Primary source](https://etd.auburn.edu/handle/10415/5612) · [Open PDF](https://etd.auburn.edu/bitstream/10415/5612/2/ZAJ%20Thesis.pdf) · [Evidence](https://openalex.org/W2623517907)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -4350,12 +4658,23 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-517c4b88281b"></a>
+**2016 · Communicating Increased Risk: An Empirical Investigation of the National Weather Service’s Impact-Based Warnings**
+
+Mark A. Casteel · *Weather, Climate, and Society · vol. 8 · no. 3 · pp. 219–232* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-15-0044.1) · [Evidence](https://journals.ametsoc.org/doi/10.1175/WCAS-D-15-0044.1)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-404634d7a474"></a>
 **2016 · Community emergency department utilization following a natural disaster (the Goderich Tornado)**
 
 Samuel Appavoo; Alexander Khemlin; Donna Appavoo; Candi Flynn · *Rural and Remote Health* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.22605/rrh3802) · [Evidence](https://api.crossref.org/works/10.22605%2Frrh3802)
+[DOI](https://doi.org/10.22605/rrh3802) · [Open PDF](https://www.rrh.org.au/journal/download/pdf/3802/) · [Evidence](https://api.crossref.org/works/10.22605%2Frrh3802)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5525,6 +5844,17 @@ Research or institutional deposit. The metadata does not confirm a peer-reviewed
 
 ---
 
+<a id="ref-90ec880c367f"></a>
+**2014 · Social Media and Severe Weather: Do Tweets Provide a Valid Indicator of Public Attention to Severe Weather Risk Communication?**
+
+Joseph T. Ripberger; Hank C. Jenkins-Smith; Carol L. Silva; Deven E. Carlson; Matthew Henderson · *Weather, Climate, and Society · vol. 6 · no. 4 · pp. 520–530* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-13-00028.1) · [Evidence](https://journals.ametsoc.org/doi/10.1175/WCAS-D-13-00028.1)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-4cb8bcca6403"></a>
 **2014 · Spatial Analyses of the 2011 Joplin Tornado Mortality: Deaths by Interpolated Damage Zones and Location of Victims**
 
@@ -5880,7 +6210,7 @@ Crossref + OpenAlex metadata. Study design, results and code execution remain un
 
 Katherine E. Laycock · *The Atrium (University of Guelph)* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/10214/6550) · [Evidence](https://openalex.org/W2610571698)
+[Primary source](https://hdl.handle.net/10214/6550) · [Open PDF](https://atrium.lib.uoguelph.ca/bitstreams/654904da-1578-423b-87c4-7b24dafb9356/download) · [Evidence](https://openalex.org/W2610571698)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -5960,6 +6290,17 @@ Philip L. Chaney; Greg S. Weaver; Susan A. Youngblood; Kristin Pitts · *Weather
 [DOI](https://doi.org/10.1175/wcas-d-12-00046.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-12-00046.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6227a1139a88"></a>
+**2013 · How Individuals Process NWS Weather Warning Messages on Their Cell Phones**
+
+Mark A. Casteel; Joe R. Downing · *Weather, Climate, and Society · vol. 5 · no. 3 · pp. 254–265* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/wcas-d-12-00031.1) · [Evidence](https://journals.ametsoc.org/doi/10.1175/WCAS-D-12-00031.1)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6212,7 +6553,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Rhonda Atkinson · *Emporia State University* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://dspacep01.emporia.edu/handle/123456789/3251) · [Evidence](https://openalex.org/W2589520941)
+[Primary source](https://dspacep01.emporia.edu/handle/123456789/3251) · [Open PDF](https://dspacep01.emporia.edu/bitstreams/4568ca2b-343d-4220-9121-e306173647ae/download) · [Evidence](https://openalex.org/W2589520941)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -6245,7 +6586,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Rebecca Lynn Hoffman · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=kent1366627060) · [Evidence](https://openalex.org/W2312085670)
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=kent1366627060) · [Open PDF](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=kent1366627060&disposition=inline) · [Evidence](https://openalex.org/W2312085670)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -6377,7 +6718,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Sally. Torpy et al. (author metadata incomplete) · *Emporia State University* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://esirc.emporia.edu/handle/123456789/903) · [Evidence](https://openalex.org/W2552858093)
+[Primary source](https://esirc.emporia.edu/handle/123456789/903) · [Open PDF](https://esirc.emporia.edu/bitstreams/53c313f0-6639-40c6-8250-7be727e6fe58/download) · [Evidence](https://openalex.org/W2552858093)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -6721,6 +7062,17 @@ Author not identified in available metadata · *Health Affairs Forefront* · `re
 [DOI](https://doi.org/10.1377/forefront.20120522.019657) · [Evidence](https://openalex.org/W4250698778)
 
 Research or institutional deposit. The metadata does not confirm a peer-reviewed publication. The available metadata does not establish a byline.
+
+---
+
+<a id="ref-4ca837b6992a"></a>
+**2012 · The Role of Storm Prediction Center Products in Decision Making Leading up to Severe Weather Events**
+
+S. Stough; E. M. Leitman; J. L. Peters; J. Correia Jr. · *NOAA Storm Prediction Center · 18 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.spc.noaa.gov/publications/leitman/stough.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -7326,6 +7678,17 @@ Bruce S. Rudy, DEd; Michele L. Shaffer; Andrea H. Horne, MA · *Journal of Emerg
 [DOI](https://doi.org/10.5055/jem.2009.0032) · [Evidence](https://api.crossref.org/works/10.5055%2Fjem.2009.0032)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-df6bfb5aee4d"></a>
+**2009 · Estimating Potential Severe Weather Societal Impacts Using Probabilistic Forecasts Issued by the NWS Storm Prediction Center**
+
+R. S. Schneider; A. R. Dean; H. E. Brooks · *23rd Conf. Weather Analysis and Forecasting, Omaha NE · 7 pp.* · `conference` · `context` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/schneider/wftorpop.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -8093,7 +8456,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Laura Giede · *Minds at UW (University of Wisconsin)* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://digital.library.wisc.edu/1793/41251) · [Evidence](https://openalex.org/W2921535231)
+[Primary source](https://digital.library.wisc.edu/1793/41251) · [Open PDF](https://minds.wisc.edu/bitstreams/6c58adde-c366-4a3a-a1a5-5fdd33fbeee8/download) · [Evidence](https://openalex.org/W2921535231)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -8181,7 +8544,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 Harold E. Brooks; Charles A. Doswell III · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0354%3Aditmoc%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C0354%3Aditmoc%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0354%3Aditmoc%3E2.0.co%3B2) · [Open PDF](https://zenodo.org/records/1234651/files/article.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C0354%3Aditmoc%3E2.0.co%3B2) · [Evidence](https://zenodo.org/records/1234651)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -9483,6 +9846,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-8e434f0aeeca"></a>
+**1984 · Tornado disaster in two communities: A public administration perspective**
+
+Charles Barry Schepart · *University of Southern California* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.25549/usctheses-c36-576227) · [Evidence](https://digitallibrary.usc.edu/asset-management/2A3BF16MU2J3) · [Evidence](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22091NCNU0142013%22.&searchmode=basic)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-251e8075b8dd"></a>
 **1983 · The December 2, 1982 tornado of Saline and Pulaski counties: implications for injury prevention**
 
@@ -9620,7 +9994,7 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 Verta Taylor · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=osu1487000473417406) · [Evidence](https://openalex.org/W2620603928)
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=osu1487000473417406) · [Open PDF](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1487000473417406&disposition=inline) · [Evidence](https://openalex.org/W2620603928)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -9642,7 +10016,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Joseph G. Galway · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281975%29103%3C0737%3Arotdts%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281975%29103%3C0737%3Arotdts%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281975%29103%3C0737%3Arotdts%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/galway/wwdeaths.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281975%29103%3C0737%3Arotdts%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -9664,7 +10038,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 Jack Douglas Taylor · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=osu148699688753017) · [Evidence](https://openalex.org/W2727164723)
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=osu148699688753017) · [Open PDF](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu148699688753017&disposition=inline) · [Evidence](https://openalex.org/W2727164723)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -9939,7 +10313,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Will C. Kennedy et al. (author metadata incomplete) · *Library, Museums and Press - UDSpace (University of Delaware)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://udspace.udel.edu/handle/19716/1151) · [Evidence](https://openalex.org/W106669490)
+[Primary source](https://udspace.udel.edu/handle/19716/1151) · [Open PDF](https://udspace.udel.edu/bitstreams/32a3d793-5cde-4d5e-944b-b8a2ab8cef5c/download) · [Evidence](https://openalex.org/W106669490)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 

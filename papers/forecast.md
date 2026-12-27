@@ -1,6 +1,6 @@
 # Probabilistic guidance & operations
 
-概率预报、数值模式与业务应用 · 614 records · snapshot 2026-12-27
+概率预报、数值模式与业务应用 · 697 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -216,6 +216,26 @@ Code availability: author-linked release above.
 
 ---
 
+<a id="ref-df41ac027871"></a>
+### 2026 · Improving Medium-Range Severe Weather Prediction through Transformer Postprocessing of AI Weather Forecasts
+
+Zhanxiang Hua; Ryan A. Sobash; David John Gagne; Yingkai Sha; Alexandra Anderson-Frey · *Artificial Intelligence for the Earth Systems · vol. 5 · no. 1* · **journal** · `context` · `annotated`
+
+Forecast fields from successive times enter a transformer as an ordered sequence. The study evaluates medium-range severe weather guidance against other postprocessing approaches.
+
+研究把连续时次的全球 AI 预报场组成序列，比较 Transformer 与其他后处理方法在 3 至 8 天综合强天气展望上的表现。
+
+- **Method / input:** Decoder-only transformer postprocessing / Sequences of global AI weather forecasts.
+- **Target & horizon:** Combined severe weather outlook at 3–8 days.
+- **Reading caution:** The combined event includes hazards beyond tornadoes. Its skill cannot be read as tornado-only skill.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/aies-d-25-0045.1) · [arXiv](https://arxiv.org/abs/2505.11750) · [arXiv PDF](https://arxiv.org/pdf/2505.11750) · [Evidence](https://openalex.org/W4416667943) · [Evidence](https://doi.org/10.48550/arxiv.2505.11750)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-a056c00ce236"></a>
 **2026 · Improving Short‐Term Analyses and Forecasts of an EF2 Tornadic Supercell Through EnKF X‐Band Phased Array Radar Assimilation**
 
@@ -247,6 +267,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-efeffaf987cf"></a>
+**2026 · Lessons Learned from the Development and Implementation of AI Forecast Guidance at the U.S. National Weather Service’s Storm Prediction Center**
+
+David Harrison; Israel Jirak; Patrick Marsh · *EGU General Assembly 2026* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/egusphere-egu26-4103) · [Evidence](https://openalex.org/W7135214640)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-442937e83e7c"></a>
 **2026 · Linking boundary type, storm mode, and tornado intensity in Illinois**
 
@@ -263,9 +294,31 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Sin Ki Lai; Tsz Ki Lau; Chun Kit Ho; Sze Ning Chong; P.W. Chan · *Atmosphere* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos17070640) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos17070640)
+[DOI](https://doi.org/10.3390/atmos17070640) · [Open PDF](https://mdpi-res.com/d_attachment/atmosphere/atmosphere-17-00640/article_deploy/atmosphere-17-00640.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos17070640)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2cdede97b130"></a>
+**2026 · Microscale Variability of Convective Storm Forecasting Parameters in a Numerical Simulation of a Strongly Sheared, Turbulent Environment**
+
+Benjamin S. Henry; Paul M. Markowski · *Weather and Forecasting · vol. 41 · no. 8 · pp. 1593–1615* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-26-0008.1) · [Evidence](https://openalex.org/W7165804639)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-40523813f3fb"></a>
+**2026 · Novel approaches to very short-period forecasting**
+
+Evan James Travis · *University of Missouri* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.32469/10355/113051) · [Evidence](https://openalex.org/W7224080497)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -291,6 +344,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-fc8225a9e9e7"></a>
+### 2026 · Severe Weather Forecasts from Artificial Intelligence Weather Prediction Models
+
+Evan White; Aaron J. Hill · *Artificial Intelligence for the Earth Systems · vol. 5 · no. 1* · **journal** · `direct` · `annotated`
+
+White and Hill train separate random forests on the environments predicted by three global AI models. Their evaluation compares daily individual and combined hazard guidance with operational ensemble guidance across 2024.
+
+White 和 Hill 分别对盘古气象、FourCastNet v2-small 与 GraphCast 输出做随机森林后处理，给出未来 1 至 8 天的龙卷、冰雹、大风和综合强天气概率。作者用 2024 年的预报与业务产品比较。
+
+- **Method / input:** Random forest postprocessing of three global AI weather models / PanguWeather, FourCastNet v2-small and GraphCast forecast environments.
+- **Target & horizon:** Daily tornado, hail, wind and combined severe weather probabilities at 1–8 days.
+- **Reading caution:** The verification unit is an outlook area and time period. The study does not locate individual tornadoes or establish eight days of warning.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/aies-d-25-0065.1) · [Evidence](https://journals.ametsoc.org/view/journals/aies/5/1/AIES-D-25-0065.1.xml)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-c9ede2663d0d"></a>
 **2026 · Sources of skillful seasonal forecasts of springtime CONUS tornado activity**
 
@@ -313,6 +386,17 @@ Preprint. Check for later revisions and independent evidence before citing the r
 
 ---
 
+<a id="ref-a8765c1947b2"></a>
+**2026 · The 2025 and 2026 NOAA Hazardous Weather Testbed Severe Weather Extended Range Forecasting and Verification Experiment**
+
+Thomas J. Galarneau Jr.; Israel L. Jirak; Adam J. Clark; Kimberly A. Hoogewind; Michael J. Hosek; Kent H. Knopfmeier; Timothy A. Supinie · *NOAA Hazardous Weather Testbed* · `report` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.25923/zfd5-h214) · [Open PDF](https://repository.library.noaa.gov/view/noaa/78023/noaa_78023_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/78023)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-59eea6c0ed11"></a>
 ### 2026 · The Combined Impacts of Midlevel Humidity and Low-Level Shear on Supercell Evolution on 22 May 2019
 
@@ -330,6 +414,17 @@ No tornado formed in the southwestern watch area. Several supercells produced to
 [DOI](https://doi.org/10.1175/mwr-d-25-0081.1) · [Evidence](https://openalex.org/W7140705930)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-80bbcf6e4217"></a>
+**2026 · Understanding Left-Moving Supercells: Environmental Factors and Forecasting Challenges**
+
+Aaron W. Zeeb; John T. Allen; Matthew Van Den Broeke · *Weather and Forecasting · vol. 41 · no. 6 · pp. 1143–1162* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-25-0153.1) · [arXiv](https://arxiv.org/abs/2604.10668) · [arXiv PDF](https://arxiv.org/pdf/2604.10668) · [Research materials](https://doi.org/10.5281/zenodo.15939413) · [Evidence](https://par.nsf.gov/biblio/10689517) · [Evidence](https://arxiv.org/pdf/2604.10668#page=29) · [Evidence](https://doi.org/10.5281/zenodo.10551964)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -419,6 +514,61 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-29c317788a74"></a>
+**2025 · AR-CHaMo probabilistic forecasts of convective hazards with ECMWF ensemble**
+
+Ivan Tsonevsky; Pieter Groenemeijer; Francesco Battaglioli; Tomàš Púčik; Andreea Barascu; Mateusz Taszarek · *European Conference on Severe Storms 2025* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-31) · [Evidence](https://openalex.org/W4413132019)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-27a3cf1c363c"></a>
+**2025 · Atmospheric Rivers Effects on Severe Convective Storm Environments from 1979 to 2023**
+
+Jacob Otto Tatum · *VTechWorks (Virginia Tech)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10919/135394) · [Evidence](https://openalex.org/W7112081298)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-cbd930b5f676"></a>
+**2025 · Automated Severe Thunderstorm Oulooks from thundeR Package (ASTORP)**
+
+Mateusz Taszarek; Patryk Matczak · *European Conference on Severe Storms 2025* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-226) · [Evidence](https://openalex.org/W4413132404)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-2b7097842edb"></a>
+**2025 · Characterizing and Forecasting Severe Convective Storms using Deep Learning**
+
+Zhanxiang Hua · *University of Washington* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1773/53378) · [Evidence](https://openalex.org/W7126316451)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-7829fb5b2cfc"></a>
+**2025 · Comparação entre observações do prevots e previsões numéricas de um eventos de tempo severo que ocorreu em 30 de junho no sul do Brasil**
+
+José Marcelo Lopes Júnior; Mayana Vitória Oliveira e Sousa; Bruno Zanetti Ribeiro; Éder Paulo Vendrasco · *Instituto Nacional de Pesquisas Espaciais (INPE)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://urlib.net/sid.inpe.br/mtc-m16d/2025/12.20.16.31) · [Evidence](https://openalex.org/W7116824113)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-9f4b8886303a"></a>
 **2025 · Creation and Use of Automated Storm-Based Probabilistic Hazard Information for National Weather Service Forecasting and Warnings**
 
@@ -474,6 +624,37 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 ---
 
+<a id="ref-5deaf2e77d59"></a>
+### 2025 · Extended Range Machine Learning Severe Weather Guidance Based on the Operational GEFS
+
+Adam J. Clark; Kimberly A. Hoogewind; Aaron J. Hill; Eric D. Loken; Michael J. Hosek · *Weather and Forecasting · vol. 40 · no. 8 · pp. 1325–1343* · **journal** · `context` · `annotated`
+
+The authors compare training on operational GEFS forecasts with training on retrospective forecasts. They examine the sensitivity of guidance to ensemble size and feature choices.
+
+研究对比用 GEFS 业务预报或回报资料训练随机森林，分析集合成员数和特征选择对未来 1 至 15 天综合强天气展望的影响。
+
+- **Method / input:** Random forest training with operational forecasts and reforecasts / Global Ensemble Forecast System fields.
+- **Target & horizon:** Combined severe weather guidance from day 1 to day 15.
+- **Reading caution:** The extended range applies to combined hazards. It does not establish a 15-day prediction of individual tornadoes.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/waf-d-24-0116.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75340/noaa_75340_DS1.pdf) · [Evidence](https://journals.ametsoc.org/view/journals/wefo/40/8/WAF-D-24-0116.1.xml) · [Evidence](https://repository.library.noaa.gov/view/noaa/75340)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-8786ccaff0c9"></a>
+**2025 · Flow-Dependent Evaluation and Training of Random Forest–Based Probabilistic Forecasts of Severe Weather Hazards**
+
+Andrew Shearer; Aaron Johnson; Xuguang Wang · *Weather and Forecasting · vol. 40 · no. 11 · pp. 2357–2379* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0204.1) · [Evidence](https://openalex.org/W4413176758)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-84b9d1c4c664"></a>
 **2025 · Forecasting U.S. Tornado Outbreak Activity and Associated Environments in the Global Ensemble Forecast System (GEFS)**
 
@@ -485,6 +666,46 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-f89a7fa20339"></a>
+### 2025 · Impact of NWP Model Configuration and Training Sample Characteristics on Random Forest‐Based Day‐1 Convective Outlook Guidance
+
+Aaron Johnson; Xuguang Wang · *Earth and Space Science · vol. 12 · no. 2 · e2024EA003822* · **journal** · `direct` · `annotated`
+
+The authors train and test random forests across a forecast model upgrade. They vary the training years to separate configuration effects from case selection.
+
+作者分别使用模式升级前后的春季样本训练和检验随机森林，考察 FV3 区域集合配置变化和训练样本选择对首日龙卷、冰雹和大风概率的影响。
+
+- **Method / input:** Random forests evaluated across an ensemble configuration change / FV3 limited-area ensemble forecasts from spring 2019, 2021 and 2022.
+- **Target & horizon:** Day-one probabilities for tornadoes, hail, wind and combined hazards.
+- **Reading caution:** Year, weather regime and model version all vary. Check results for the tornado target separately.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1029/2024ea003822) · [Evidence](https://openalex.org/W4407347555) · [Evidence](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024EA003822)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-dbaa145d0da0"></a>
+### 2025 · Improving WoFS-PHI Watch to Warning Severe Weather Guidance through new Predictor and Target Datasets
+
+Ryan Martz · *University of Oklahoma* · **thesis** · `direct` · `annotated`
+
+Martz varies predictors, verification windows and target datasets separately. Adding ProbSevere v3 and TORP modestly improves skill, particularly for tornadoes, in the thesis experiments.
+
+Martz 逐项替换预报输入、验证时间窗和目标标签。加入 ProbSevere 第 3 版和 TORP 后，龙卷预报改进较明显。论文还比较了 1 小时和 2 小时窗口，以及使用实况报告或预警作标签的差异。
+
+- **Method / input:** WoFS-PHI probabilistic machine learning and predictor ablation / Warn-on-Forecast ensembles, ProbSevere versions 2 and 3, TORP and reports or warnings.
+- **Target & horizon:** Hazard-specific guidance out to 4 h using 1- and 2-hour windows.
+- **Reading caution:** Thesis abstract. A model trained on warnings can learn forecaster behavior. Check which target was used for each score.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://shareok.org/items/72ee2b56-27d0-4e46-b0cf-da7956f47f6a) · [Related software](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi) · [Evidence](https://openalex.org/W7137498526) · [Evidence](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-phi/blob/e4e60970f8766235dc2cc9f158fdf3288bc51613/README.md)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-bebba1420e00"></a>
 **2025 · Ingredient-Based Analysis and Simulation of Violent European F4/F5 Tornadoes between 1965 and 197**
 
@@ -493,6 +714,48 @@ Jerome Schyns; Lisa Schielicke; Christoph Gatzen · *European Conference on Seve
 [DOI](https://doi.org/10.5194/ecss2025-129) · [Evidence](https://openalex.org/W4413131670)
 
 Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a9728af625d9"></a>
+**2025 · Insights from machine learning-based forecasts of convective hazards and environments**
+
+Alexandra Callahan Mazurek · *Colorado State University* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.25675/3.04279) · [Open PDF](https://mountainscholar.org/bitstreams/45f4ffd4-39b3-4b7f-9a1e-b4f69692ace4/download) · [Evidence](https://mountainscholar.org/handle/10217/241078)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-03f171cf9fce"></a>
+**2025 · Limitations of Short-Term Thunderstorm Forecasts from Convection-Allowing Models with 3-km Horizontal Grid Spacing**
+
+Christopher A. Kerr; Patrick S. Skinner; Derek R. Stratman; Brian C. Matilla; Yunheng Wang; Nusrat Yussouf · *Weather and Forecasting · vol. 40 · no. 1 · pp. 223–234* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0100.1) · [Evidence](https://openalex.org/W4405646435)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-740dab8789b0"></a>
+### 2025 · Postprocessing Global AI Weather Prediction Models for Severe Weather Forecasting
+
+Aaron Hill; Evan White · *European Conference on Severe Storms 2025* · **abstract** · `direct` · `annotated`
+
+The contribution extends the GEFS machine learning framework to three AI weather models and compares ways to combine their daily hazard outlooks.
+
+作者将原先用于 GEFS 集合预报的后处理方法用于三个全球 AI 模式，分别估计未来 8 天内每天的龙卷、冰雹和大风概率，并尝试组合不同模式。
+
+- **Method / input:** Machine learning postprocessing of global AI forecasts / PanguWeather, GraphCast and FourCastNet output fields.
+- **Target & horizon:** Daily tornado, hail and wind probabilities through day 8.
+- **Reading caution:** Check the final article for verification details. A daily outlook gives regional guidance.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.5194/ecss2025-140) · [Evidence](https://openalex.org/W4413246226)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -638,7 +901,7 @@ Simulated large hail followed several pathways. A region near the updraft allowe
 - **Reading caution:** Supercell hail study. The authors link the CM1 implementation of 4D HAILCAST. The repository does not establish availability of every analysis script or input.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/mwr-d-23-0073.1) · [Code](https://github.com/adams-selin/cm1_4dhailcast) · [Evidence](https://openalex.org/W4388262398) · [Evidence](https://github.com/adams-selin/cm1_4dhailcast/blob/0edf4f44630d311482fef9abbc275c96c0d1c20f/readme.md)
+[DOI](https://doi.org/10.1175/mwr-d-23-0073.1) · [Code](https://github.com/adams-selin/cm1_4dhailcast) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10657589) · [Evidence](https://openalex.org/W4388262398) · [Evidence](https://github.com/adams-selin/cm1_4dhailcast/blob/0edf4f44630d311482fef9abbc275c96c0d1c20f/readme.md) · [Evidence](https://par.nsf.gov/biblio/10657589)
 
 Code availability: author-linked release above.
 
@@ -719,6 +982,28 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-d773b07ff473"></a>
+**2024 · Convective environments in AI-models - What have AI-models learned about atmospheric profiles?**
+
+Monika Feldmann; Louis Poulain-Auzeau; Milton Gomez; Tom Beucler; Olivia Martius · *EGU General Assembly 2024* · `abstract` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/egusphere-egu24-5373) · [Evidence](https://openalex.org/W4392589232)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-6f98175694f0"></a>
+**2024 · Data-Driven Prediction of Severe Convection at Deutscher Wetterdienst (DWD): A Brief Overview of Recent Developments**
+
+Richard Müller; Axel Barleben · *Atmosphere · vol. 15 · no. 4 · p. 499* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/atmos15040499) · [Open PDF](https://mdpi-res.com/d_attachment/atmosphere/atmosphere-15-00499/article_deploy/atmosphere-15-00499.pdf) · [Evidence](https://openalex.org/W4394956830)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-956d55a03828"></a>
 **2024 · Developing and Evaluating First-Guess Watch Guidance Within SPC Operations**
 
@@ -749,6 +1034,37 @@ Michael F Sessa · *Illinois Digital Environment for Access to Learning and Scho
 [Primary source](https://hdl.handle.net/2142/125561) · [Evidence](https://openalex.org/W7220800471)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5fa5479ba221"></a>
+### 2024 · Lightning‐Fast Convective Outlooks: Predicting Severe Convective Environments With Global AI‐Based Weather Models
+
+Monika Feldmann; Tom Beucler; Milton Gomez; Olivia Martius · *Geophysical Research Letters · vol. 51 · no. 22 · e2024GL110960* · **journal** · `context` · `annotated`
+
+The study examines the vertical and joint structure of atmospheric ingredients in global AI forecasts. It includes code for data processing and analysis.
+
+研究评估三个全球 AI 模式对强对流相关环境参数及垂直结构的预报，时效最长 10 天。附有处理预报数据和绘图的作者代码。
+
+- **Method / input:** Process-based evaluation of global AI weather models / GraphCast, Pangu-Weather, FourCastNet and reference forecasts.
+- **Target & horizon:** Convective environmental parameters out to 10 days.
+- **Reading caution:** This is a test of environmental fields. Additional event verification is needed for tornado guidance.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1029/2024gl110960) · [arXiv](https://arxiv.org/abs/2406.09474) · [Code](https://github.com/feldmann-m/AI-storm) · [arXiv PDF](https://arxiv.org/pdf/2406.09474) · [Evidence](https://arxiv.org/pdf/2406.09474#page=12) · [Evidence](https://doi.org/10.5281/zenodo.12527391)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-f40ab906b859"></a>
+**2024 · Predictability of Severe Convective Storm Environments in Global Ensemble Forecast System, Version 12, Reforecasts**
+
+Andrew H. Berrington; Kimberly A. Hoogewind; Adam J. Clark; Mateusz Taszarek · *Weather and Forecasting · vol. 39 · no. 11 · pp. 1571–1589* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-24-0004.1) · [Evidence](https://openalex.org/W4402319111)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -786,7 +1102,7 @@ Updates hazard-specific operational guidance with multi-platform, multiscale pre
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The author supplies training and evaluation scripts for models similar to ProbSevere v3. Operational deployment files may differ.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/67694) · [DOI](https://doi.org/10.1175/WAF-D-24-0076.1) · [Code](https://github.com/jlc248/ProbSevere_v3_paper_2024) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67694/noaa_67694_DS1.pdf)
+[Primary source](https://repository.library.noaa.gov/view/noaa/67694) · [DOI](https://doi.org/10.1175/WAF-D-24-0076.1) · [Code](https://github.com/jlc248/ProbSevere_v3_paper_2024) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67694/noaa_67694_DS1.pdf) · [Research materials](https://doi.org/10.5281/zenodo.10891478)
 
 Code availability: author-linked release above.
 
@@ -803,6 +1119,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-77face647a65"></a>
+**2024 · Severe Convective Storms in Limited Instability Organized by Pattern and Distribution**
+
+Trevor A. Campbell; Gary M. Lackmann; Maria J. Molina; Matthew D. Parker · *Weather and Forecasting · vol. 39 · no. 1 · pp. 217–240* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-23-0130.1) · [Evidence](https://journals.ametsoc.org/view/journals/wefo/39/1/WAF-D-23-0130.1.xml)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-43bf8ffee4a3"></a>
 **2024 · Short-term forecasting of waterspout-risk conditions for the coastal water of the Black Sea based on the improved index WRI**
 
@@ -811,6 +1138,17 @@ O.V. Kalmykova et al. (author metadata incomplete) · *Hydrometeorological resea
 [DOI](https://doi.org/10.37162/2618-9631-2024-3-23-41) · [Evidence](https://api.crossref.org/works/10.37162%2F2618-9631-2024-3-23-41)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5631b4175ea5"></a>
+**2024 · Short-Term Hazard Intensity Forecasting at the Storm Prediction Center -- An Update**
+
+B. T. Smith; J. S. Grams; N. A. Wendt; R. M. Mosier; C. D. Karstens; I. L. Jirak · *31st Conference on Severe Local Storms, Virginia Beach, VA, P44 · 6 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/smith/sti.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -844,6 +1182,28 @@ Piero Lionello; Aqsa Muhammadi · *EGU General Assembly · EGU24-12741* · `abst
 [DOI](https://doi.org/10.5194/egusphere-egu24-12741) · [Evidence](https://openalex.org/W4392602587)
 
 Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9a7abb24573b"></a>
+**2024 · Updraft Helicity Skewness as a Parameter to Forecast Probability of Convective Mode**
+
+D. E. Jahn; I. L. Jirak · *31st Conference on Severe Local Storms, Virginia Beach, VA, 16B.4 · 6 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/jahn/uh-mode2.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-75162fcd1334"></a>
+**2024 · Upgrades to the Storm Prediction Center Mesoanalysis: A Low-Latency, 3-km HRRR-Based Objective Mesoanalysis**
+
+K. T. Halbert; N. A. Dahl; I. L. Jirak; P. T. Marsh · *31st Conference on Severe Local Storms, Virginia Beach, VA, 17A.1 · 11 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/halbert/oa3hrrr.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -905,7 +1265,7 @@ Extends the map to medium-range hazard guidance rather than only near-storm dete
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/53429) · [DOI](https://doi.org/10.1175/WAF-D-22-0143.1) · [arXiv PDF](https://arxiv.org/pdf/2208.02383)
+[Primary source](https://repository.library.noaa.gov/view/noaa/53429) · [DOI](https://doi.org/10.1175/WAF-D-22-0143.1) · [arXiv PDF](https://arxiv.org/pdf/2208.02383) · [Research materials](https://doi.org/10.5061/dryad.c2fqz61cv) · [Evidence](https://datadryad.org/dataset/doi:10.5061/dryad.c2fqz61cv)
 
 Code availability: not verified in this snapshot.
 
@@ -963,6 +1323,19 @@ Samuel K. Degelia; Xuguang Wang; Yongming Wang; Aaron Johnson · *Monthly Weathe
 [DOI](https://doi.org/10.1175/mwr-d-23-0057.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60424/noaa_60424_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60424)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-813d15c556a7"></a>
+**2023 · Development of an Early Indicator Index for Tornadic Storms in the Euro-Mediterranean Region**
+
+Also indexed as *Avrupa-Akdeniz bölgesi'ndeki tornadik fırtınalar için erken gösterge endeksinin geliştirilmesi*
+
+Ömer Kutay Mıhlıardıç · *Istanbul Technical University* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11527/26211) · [Open PDF](https://polen.itu.edu.tr/bitstreams/1f61d866-b692-4f56-9100-c988748fb057/download) · [Evidence](https://openalex.org/W7112770960)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -1051,6 +1424,28 @@ Robert Davies-Jones · *European Conference on Severe Storms · ECSS2023-44* · 
 [DOI](https://doi.org/10.5194/ecss2023-44) · [Evidence](https://openalex.org/W4323046168)
 
 Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4662088cfe8f"></a>
+**2023 · Predictions of Severe Weather with Random Forests and the Global Ensemble Forecast System**
+
+Aaron Hill; Russ Schumacher · *European Conference on Severe Storms 2023* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-67) · [Evidence](https://openalex.org/W4323043447)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-9ef70eeea766"></a>
+**2023 · Probability of occurrence of tornadoes as a function of meteorological variables**
+
+Piero Lionello; Roberto Ingrosso; Mario Marcello Miglietta; Gianfausto Salvadori · *28th IUGG General Assembly* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.57757/iugg23-3966) · [Evidence](https://gfzpublic.gfz.de/pubman/item/item_5019867)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -1153,6 +1548,17 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-8f10990abd03"></a>
+**2022 · Advanced Method for Forecasting and Warning of Severe Convective Weather and Local-scale Hazards**
+
+V. Spiridonov; N. Sladić; B. Jakimovski; M. Ćurić · *Journal of Atmospheric Science Research · vol. 5 · no. 1 · pp. 34–53* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.30564/jasr.v5i1.4375) · [Evidence](https://openalex.org/W4213232608)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-e2864596672c"></a>
 **2022 · An Experimental 1-km Warn-on-Forecast System for Hazardous Weather Events**
 
@@ -1161,6 +1567,37 @@ Yaping Wang; Nusrat Yussouf; Christopher A. Kerr; Derek R. Stratman; Brian C. Ma
 [DOI](https://doi.org/10.1175/mwr-d-22-0094.1) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/46614/noaa_46614_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/46614)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-9ad0c9cce0a1"></a>
+**2022 · Analysis of Subjective and Objective Evaluations of Calibrated Tornado Guidance in the Hazardous Weather Testbed**
+
+D. E. Jahn; E. D. Loken; B. T. Gallo; C. D. Karstens; B. Hempel · *30th Conference on Severe Local Storms, Santa Fe, NM, P47 · 6 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/jahn/hwt-calt.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-21a7eab25a4b"></a>
+### 2022 · Comparing and Interpreting Differently Designed Random Forests for Next-Day Severe Weather Hazard Prediction
+
+Eric D. Loken; Adam J. Clark; Amy McGovern · *Weather and Forecasting · vol. 37 · no. 6 · pp. 871–899* · **journal** · `direct` · `annotated`
+
+The authors compare features from individual ensemble members at a point with ensemble means across nearby locations. Predictor subsets help interpret how each forest makes its forecasts.
+
+作者比较单个格点的不同集合成员与邻近多格点的集合平均两种特征构造方法，并用特征子集分析次日强天气预报。可单独查看龙卷分项。
+
+- **Method / input:** Random forests with individual-member or ensemble-mean features / HREF v2.1 convection-allowing ensemble forecasts.
+- **Target & horizon:** Next-day severe weather probabilities including tornadoes.
+- **Reading caution:** The experiments use HREF v2.1. Recheck calibration and sampling after a change in ensemble design.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/waf-d-21-0138.1) · [Evidence](https://openalex.org/W4226470217)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1191,7 +1628,7 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 Daan Liang; Zhen Cong; Guofeng Cao · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-21-0089.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-21-0089.1)
+[DOI](https://doi.org/10.1175/wcas-d-21-0089.1) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10386548) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-21-0089.1) · [Evidence](https://par.nsf.gov/biblio/10386548)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1252,6 +1689,19 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-9a5ae97ef0fe"></a>
+**2022 · Object-Oriented Estimation of the Short-Term Forecast of Convective Hazardous Weather Events in Perm Krai by the WRF Model**
+
+Also indexed as *Object-oriented assessment of short-term forecast of convective hazardous weather events with the WRF model in Perm region*
+
+N. A. Kalinin; A. V. Bykov; A. N. Shikhov · *Atmospheric and Oceanic Optics · vol. 35 · no. 4 · pp. 423–433* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1134/s1024856022040054) · [Evidence](https://openalex.org/W4291604176) · [Evidence](https://doi.org/10.15372/aoo20220308) · [Evidence](https://openalex.org/W4225645740)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-5a187e4f94fc"></a>
 **2022 · Predictability of a tornado environment index from El Niño–Southern Oscillation (ENSO) and the Arctic Oscillation**
 
@@ -1262,6 +1712,26 @@ Michael K. Tippett; Chiara Lepore; Michelle L. L’Heureux · *Weather and Clima
 [DOI](https://doi.org/10.5194/wcd-3-1063-2022) · [Open PDF](https://wcd.copernicus.org/articles/3/1063/2022/wcd-3-1063-2022.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/63744) · [Evidence](https://doi.org/10.5194/wcd-2022-25-supplement) · [Evidence](https://doi.org/10.5194/wcd-2022-25) · [Evidence](https://wcd.copernicus.org/articles/3/1063/2022/wcd-3-1063-2022-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-3-1063-2022)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fae49b022a37"></a>
+### 2022 · Predictability of Large-Scale Patterns that Lead to Tornado Outbreaks at Lead Times Out to 14 Days
+
+A. L. Brannan; S. Gertonson; I. L. Jirak; B. Roberts; A. D. Lyons; J. L. Guyer · *30th Conference on Severe Local Storms, Santa Fe, NM, 9.2 · 7 pp.* · **conference** · `direct` · `annotated`
+
+The study examines predictability of broad patterns associated with outbreaks. It converts reports to convective days and uses a spatially smoothed report field to identify outbreak periods.
+
+作者将报告按对流日汇总并做空间平滑，识别龙卷暴发时段，再评估相关大尺度形势的可预报性。14 天指研究覆盖的最长时效，不能定位某次龙卷。
+
+- **Method / input:** Large-scale pattern verification against outbreak periods / Atmospheric forecasts and gridded tornado reports.
+- **Target & horizon:** Outbreak-favorable patterns at lead times up to 14 days.
+- **Reading caution:** An outbreak pattern is a regional target. Its lead time is not the warning time at a point.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/brannan/to14days.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1295,6 +1765,17 @@ Laura Morgan Fischer; Ginger Orton; Jeannette Sutton; Madison Wallace · *Journa
 [DOI](https://doi.org/10.4148/1051-0834.2440) · [Open PDF](https://repository.library.noaa.gov/view/noaa/73143/noaa_73143_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/73143) · [Evidence](https://api.crossref.org/works/10.4148%2F1051-0834.2440)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c3a793aae0b7"></a>
+**2022 · Storm Mode and Tornado Potential Determination Using Statistical Moments of Updraft Helicity Distribution**
+
+D. E. Jahn; I. L. Jirak; A. Wade; J. Milne · *31st Conf. Weather Analysis and Forecasting/27th Conf. Numerical Weather Prediction (virtual), 460 · 5 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/jahn/uh-mode.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -1377,6 +1858,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-0724fd9783fa"></a>
+**2022 · Utilizing the High-Resolution Ensemble Forecast System to Produce Calibrated Probabilistic Thunderstorm Guidance**
+
+David R. Harrison; Matthew S. Elliott; Israel L. Jirak; Patrick T. Marsh · *Weather and Forecasting · vol. 37 · no. 7 · pp. 1103–1115* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-22-0001.1) · [Open PDF](https://www.spc.noaa.gov/publications/harrison/hrefcalb.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-d0f1abca72c8"></a>
 **2021 · A Fast Linear Semi-Lagrangian Advection Scheme Coupled with Spectral (bin) Microphysics to Simulate an Idealized Super Cell Storm in WRF**
 
@@ -1437,7 +1929,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Chen Wang; Kun Zhao; Kefeng Zhu; Hao Huang; Yinghui Lu; Zhengwei Yang; Peiling Fu; Yu Zhang; Binghong Chen; Dongming Hu · *Journal of Advances in Modeling Earth Systems* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2020ms002441) · [Open PDF](https://www.osti.gov/servlets/purl/1823463) · [Evidence](https://api.crossref.org/works/10.1029%2F2020ms002441) · [Evidence](https://doi.org/10.5281/zenodo.4384031)
+[DOI](https://doi.org/10.1029/2020ms002441) · [Open PDF](https://www.osti.gov/servlets/purl/1823463) · [Evidence](https://api.crossref.org/works/10.1029%2F2020ms002441) · [Evidence](https://doi.org/10.5281/zenodo.4384031) · [Evidence](https://doi.org/10.5281/zenodo.4384032) · [Evidence](https://zenodo.org/records/4384032)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1448,7 +1940,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 John T. Allen; Edwina R. Allen; Harald Richter; Chiara Lepore · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0248.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0248.1)
+[DOI](https://doi.org/10.1175/mwr-d-20-0248.1) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10227078) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0248.1) · [Evidence](https://par.nsf.gov/biblio/10227078)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1573,6 +2065,17 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-bdb483c01fd4"></a>
+**2021 · The creation and analysis of next-day random forest-based high-impact weather forecasts**
+
+Eric D. Loken · *University of Oklahoma* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/329566) · [Evidence](https://openalex.org/W3168652104)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-60b43841dda4"></a>
 **2021 · The damaging tornado in Luxembourg on 9 August 2019: towards better operational forecasts**
 
@@ -1611,7 +2114,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Makenzie J. Krocak; Harold E. Brooks · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-21-0052.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0052.1)
+[DOI](https://doi.org/10.1175/waf-d-21-0052.1) · [Open PDF](https://www.spc.noaa.gov/publications/krocak/watchwrn.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0052.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1697,7 +2200,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Miroslav Šinger; Tomáš Púčik · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos11080821) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11080821)
+[DOI](https://doi.org/10.3390/atmos11080821) · [Open PDF](https://mdpi-res.com/d_attachment/atmosphere/atmosphere-11-00821/article_deploy/atmosphere-11-00821.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11080821)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1842,6 +2345,37 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-cc5f3c8764b0"></a>
+### 2020 · Generating Probabilistic Next-Day Severe Weather Forecasts from Convection-Allowing Ensembles Using Random Forests
+
+Eric D. Loken; Adam J. Clark; Christopher D. Karstens · *Weather and Forecasting · vol. 35 · no. 4 · pp. 1605–1631* · **journal** · `direct` · `annotated`
+
+The paper relates ensemble variables to reports of individual hazards, including tornadoes. It also describes the conversion of probabilities into categorical outlooks.
+
+论文用随机森林把 SSEO 集合预报变量与各类强天气报告配对，给出首日龙卷等灾种的概率，并进一步形成分档风险展望。
+
+- **Method / input:** Random forest postprocessing of convection-allowing ensembles / SSEO ensemble initialized at 0000 UTC and observed storm reports.
+- **Target & horizon:** Day-one hazard probabilities and outlooks valid 1200–1200 UTC.
+- **Reading caution:** Outlook categories concern occurrence risk. The categories do not rate the intensity of a tornado.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/waf-d-19-0258.1) · [Evidence](https://openalex.org/W3033714468)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-2c5ae45d9ff1"></a>
+**2020 · Generating Probabilistic Severe Timing Information from SPC Outlooks using the HREF**
+
+I. L. Jirak; M. S. Elliott; C. D. Karstens; R. S. Schneider; P. T. Marsh; W. F. Bunting · *Severe Local Storms Symp., Boston, MA, 3.1 · 4 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/jirak/timing.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-09bb472c7ca8"></a>
 **2020 · Hindcasting the First Tornado Forecast in Europe: 25 June 1967**
 
@@ -1928,6 +2462,17 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 ---
 
+<a id="ref-bfecd6830e02"></a>
+**2020 · Refining CAM-Based Tornado Probability Forecasts Using Storm-Inflow and Storm-Attribute Information**
+
+D. E. Jahn; B. T. Gallo; C. Broyles; B. T. Smith; I. L. Jirak; J. Milne · *26th Conf. Numerical Weather Prediction, Boston, MA, 2A4 · 5 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/jahn/camtor.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-64c450291843"></a>
 **2020 · Relationships between WMAXSHEAR parameter and atmospheric patterns associated with tornado outbreaks in USA**
 
@@ -1944,7 +2489,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Alexander Chernokulsky; Andrey Shikhov; Alexey Bykov; Igor Azhigov · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos11111146) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11111146)
+[DOI](https://doi.org/10.3390/atmos11111146) · [Open PDF](https://mdpi-res.com/d_attachment/atmosphere/atmosphere-11-01146/article_deploy/atmosphere-11-01146.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11111146)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1958,6 +2503,17 @@ Jayme E. Walters; Lisa Reyes Mason; Kelsey Ellis; Betsy Winchester · *Weather a
 [DOI](https://doi.org/10.1175/waf-d-19-0090.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52392/noaa_52392_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52392) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0090.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e6bf763c41ae"></a>
+**2020 · Storm-scale Ensemble-based Severe Weather Guidance: Development of an Object-based Verification Framework and Applications of Machine Learning**
+
+Montgomery L. Flora · *University of Oklahoma* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/326598) · [Evidence](https://openalex.org/W3111277298)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -1988,7 +2544,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Simona Andrei; Meda Daniela Andrei; Mihăiţă Huştiu; Sorin Cheval; Bogdan Antonescu · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos11090966) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11090966)
+[DOI](https://doi.org/10.3390/atmos11090966) · [Open PDF](https://mdpi-res.com/d_attachment/atmosphere/atmosphere-11-00966/article_deploy/atmosphere-11-00966.pdf) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos11090966)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2005,12 +2561,54 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-36aaf6fc9ff9"></a>
+### 2020 · Using Deep Learning to Improve Prediction and Understanding of High-impact Weather
+
+Ryan Lagerquist · *University of Oklahoma* · **thesis** · `direct` · `annotated`
+
+Lagerquist tests two convolutional networks for next-hour tornado occurrence and interprets the spatial patterns the networks learn. The dissertation also covers a separate weather task.
+
+Lagerquist 的博士论文比较两个卷积网络，研究一个风暴单体在随后一小时内是否产生龙卷，并分析网络学到的空间特征。附上实验室列出的风暴追踪与深度学习代码。
+
+- **Method / input:** Convolutional storm classifiers and model interpretation / Storm-centered input grids and atmospheric observations.
+- **Target & horizon:** Whether an individual storm will produce a tornado in the next hour.
+- **Reading caution:** One hour is the label window. The linked library supports multiple studies and may not contain every trained checkpoint.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://hdl.handle.net/11244/324145) · [Code](https://github.com/thunderhoser/GewitterGefahr) · [Open PDF](https://mcgovern-fagg.org/idea_html/pubs/lagerquist_dissetation_2020.pdf) · [Evidence](https://openalex.org/W3029296926) · [Evidence](https://mcgovern-fagg.org/idea_html/theses/lagerquist_phd/)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-00319b042a78"></a>
+**2020 · Utilizing the High-Resolution Ensemble Forecast (HREF) to Produce Calibrated Probabilistic Thunderstorm Guidance at the Storm Prediction Center**
+
+D. R. Harrison; I. L. Jirak; M. D. Elliott · *26th Conf. Numerical Weather Prediction, Boston, MA, 12B.3 · 6 pp.* · `conference` · `context` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/harrison/hreftstm.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
+<a id="ref-0a2b23da590d"></a>
+**2020 · What Does a Convection-Allowing Ensemble of Opportunity Buy Us in Forecasting Thunderstorms?**
+
+Brett Roberts; Burkely T. Gallo; Israel L. Jirak; Adam J. Clark; David C. Dowell; Xuguang Wang; Yongming Wang · *Weather and Forecasting · vol. 35 · no. 6 · pp. 2293–2316* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-20-0069.1) · [Open PDF](https://www.spc.noaa.gov/publications/roberts/hrefcomp.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-33578f178f89"></a>
 **2020 · What is the Intrinsic Predictability of Tornadic Supercell Thunderstorms?**
 
 Paul M. Markowski · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0076.1) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0076.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L441)
+[DOI](https://doi.org/10.1175/mwr-d-20-0076.1) · [Manuscript PDF](https://par.nsf.gov/servlets/purl/10186158) · [Related software](https://github.com/NCAR/CM1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0076.1) · [Evidence](https://github.com/NCAR/CM1/blob/38ea3449b33e9e8547419ef6959f2df8d1a75c63/docs/research_results.md#L441) · [Evidence](https://par.nsf.gov/biblio/10186158)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2587,6 +3185,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-60a7a7a8292e"></a>
+**2018 · A new post-processing paradigm? Improving high-impact weather forecasts with machine learning**
+
+Gregory Reid Herman · *Colorado State University* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.25675/3.020697) · [Open PDF](https://mountainscholar.org/bitstreams/aded9a54-fed2-4273-8295-b3713ba7b4e4/download) · [Evidence](https://openalex.org/W2976493830) · [Evidence](https://mountainscholar.org/handle/10217/193203)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-525d9a53f574"></a>
 **2018 · Advancing from Convection-Allowing NWP to Warn-on-Forecast: Evidence of Progress**
 
@@ -3070,10 +3679,10 @@ Uses an ensemble of nonhydrostatic forecasts to study low-level mesocyclones, th
 
 - **Method / input:** Data assimilation and high-resolution ensemble forecasting / Japan Meteorological Agency model simulations of the 6 May 2012 Tsukuba supercell.
 - **Target & horizon:** Mesocyclone development and tornadogenesis in a single storm.
-- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified. The University of Tokyo repository provides a summary PDF only.
+- **Reading caution:** Metadata and topic checked. Results and code execution remain unverified. The University of Tokyo repository provides a summary PDF only. Thesis summary, 78 pages.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.15083/00075073) · [Evidence](https://repository.dl.itc.u-tokyo.ac.jp/records/49952) · [Evidence](https://openalex.org/W7143685002) · [Evidence](https://repository.dl.itc.u-tokyo.ac.jp/record/49952/files/B18261_summary.pdf)
+[DOI](https://doi.org/10.15083/00075073) · [Research materials](https://repository.dl.itc.u-tokyo.ac.jp/record/49952/files/B18261_summary.pdf) · [Evidence](https://repository.dl.itc.u-tokyo.ac.jp/records/49952) · [Evidence](https://openalex.org/W7143685002)
 
 Code availability: not verified in this snapshot.
 
@@ -3095,7 +3704,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Ken-ichi Shimose; Shingo Shimizu; Ryohei Kato; Koyuru Iwanami et al. (author metadata incomplete) · *Journal of Disaster Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.20965/jdr.2017.p0956) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2017.p0956)
+[DOI](https://doi.org/10.20965/jdr.2017.p0956) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2017.p0956) · [Evidence](https://ams.confex.com/ams/28SLS/webprogram/Paper300869.html) · [Evidence](https://openalex.org/W2786537064)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3208,6 +3817,17 @@ Benny Benyamin Nasution; Rahmat Widia Sembiring; Bakti Viyata Sundawa; Gunawan; 
 [DOI](https://doi.org/10.1007/978-3-319-68486-4_13) · [Open PDF](https://inria.hal.science/hal-03213125v1/file/458554_1_En_13_Chapter.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-319-68486-4_13)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ea1cb5968d6a"></a>
+**2017 · Forecasting Severe Convective Storms**
+
+Stephen Corfidi · *Oxford Research Encyclopedia of Climate Science* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1093/acrefore/9780190228620.013.59) · [Evidence](https://openalex.org/W2739980515)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -3515,7 +4135,7 @@ Bibliographic metadata only. Methods and results have not been independently eva
 
 Marcus Johnson; Youngsun Jung; Daniel T. Dawson; Ming Xue · *Monthly Weather Review · vol. 144 · no. 3 · pp. 971–996* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-15-0233.1) · [Evidence](https://openalex.org/W2213781776)
+[DOI](https://doi.org/10.1175/mwr-d-15-0233.1) · [Open PDF](https://twister.caps.ou.edu/papers/JohnsonEtal_MWR2016.pdf) · [Evidence](https://openalex.org/W2213781776)
 
 Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
@@ -3728,6 +4348,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-2be204978f22"></a>
+**2016 · Prediction and Ensemble Forecast Verification of Hail in the Supercell Storms of 20 May 2013**
+
+Nathan Snook; Youngsun Jung; Jerald Brotzge; Bryan Putnam; Ming Xue · *Weather and Forecasting · vol. 31 · no. 3 · pp. 811–825* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/waf-d-15-0152.1) · [Open PDF](https://twister.caps.ou.edu/papers/Snook_etal_WAF2016.pdf)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-daea03340a2e"></a>
 **2016 · Reexamining the United Kingdom’s Greatest Tornado Outbreak: Forecasting the Limited Extent of Tornadoes along a Cold Front**
 
@@ -3821,7 +4452,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Christian David Feliciano-Camacho · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `direct` · `bibliographic`
 
-[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=osu1460930859) · [Evidence](https://openalex.org/W2745629980)
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=osu1460930859) · [Open PDF](https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1460930859&disposition=inline) · [Evidence](https://openalex.org/W2745629980)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -3854,7 +4485,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 James Taylor; D. Sgarbossa; H. Richter · *28th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
 
-[Primary source](https://ams.confex.com/ams/28SLS/webprogram/Paper302027.html) · [Open PDF](https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper302027/EWD_Taylor%20et%20al_extended%20abstract%20SLSC%202016.pdf) · [Evidence](https://openalex.org/W2787113156)
+[Primary source](https://ams.confex.com/ams/28SLS/webprogram/Paper302027.html) · [Open PDF](https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper302027/EWD_Taylor%20et%20al_extended%20abstract%20SLSC%202016.pdf) · [Evidence](https://openalex.org/W2787113156) · [Evidence](https://doi.org/10.13140/rg.2.2.15423.20649) · [Evidence](https://www.researchgate.net/doi/10.13140/RG.2.2.15423.20649)
 
 Bibliographic metadata only. No independent assessment of methods or results.
 
@@ -3992,6 +4623,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-8bdfe70bc227"></a>
+**2015 · Forecasting Severe Weather in the United Kingdom and Ireland**
+
+Paul Knightley · *Extreme Weather · pp. 235–246* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/9781118949986.ch12) · [Evidence](https://openalex.org/W2500128008)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-ea7959d4c9cc"></a>
 **2015 · Implementation of the geo-correlation methodology for predictability of catastrophic weather events: long-term US tornado season and short-term hurricanes**
 
@@ -4000,6 +4642,17 @@ Lev Eppelbaum; Alexander Isakov · *Environmental Earth Sciences* · `journal` �
 [DOI](https://doi.org/10.1007/s12665-015-4373-z) · [Evidence](https://api.crossref.org/works/10.1007%2Fs12665-015-4373-z)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-133bc72669d4"></a>
+**2015 · Improvement of forecast skill for severe weather by merging radar-based extrapolation and storm-scale NWP corrected forecast**
+
+Gaili Wang; Wai-Kin Wong; Yang Hong; Liping Liu; Jili Dong; Ming Xue · *Atmospheric Research · vol. 154 · pp. 14–24* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2014.10.021) · [Open PDF](https://twister.caps.ou.edu/papers/WangEtal_AR2015.pdf)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -4047,6 +4700,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-033b4a25ca2c"></a>
+**2015 · Overview of the Storm Prediction Center**
+
+R. Edwards; G. W. Carbin; S. F. Corfidi · *13th History Symp., Phoenix, AZ · 11 pp.* · `conference` · `context` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/edwards/spc-over.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-065eec75e063"></a>
 **2015 · P116 対流性降水のアンサンブル同化による場の修正 : 2012年5月6日と2013年9月2日の竜巻事例について(ポスター・セッション)**
 
@@ -4077,6 +4741,17 @@ Bimal Kanti Paul; Mitchel Stimers; Marcellus Caldas · *Disasters* · `journal` 
 [DOI](https://doi.org/10.1111/disa.12087) · [Evidence](https://api.crossref.org/works/10.1111%2Fdisa.12087)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-63c2f229f3fe"></a>
+**2015 · Proximity Soundings of Severe and Nonsevere Thunderstorms in Central Europe**
+
+Tomáš Púčik; Pieter Groenemeijer; David Rýva; Miroslav Kolář · *Monthly Weather Review · vol. 143 · no. 12 · pp. 4805–4821* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/mwr-d-15-0104.1) · [Open PDF](https://www.essl.org/cms/wp-content/uploads/Pucik_T._et_al_Proximity_soundings_of_severe_and_nonsevere_thunderstorms_in_Central_Europe.pdf)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4118,7 +4793,7 @@ Supercell or storm environment research. The title alone does not establish torn
 
 Daniel T. Dawson II; Ming Xue; Jason A. Milbrandt; Alan Shapiro · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-14-00279.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00279.1)
+[DOI](https://doi.org/10.1175/mwr-d-14-00279.1) · [Open PDF](https://twister.caps.ou.edu/papers/DawsonEtal_MWR2015.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00279.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4228,7 +4903,7 @@ The Chinese title and author order follow the Nanjing University publication lis
 
 Matthew J. Onderlinde; Henry E. Fuelberg · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-13-00086.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00086.1)
+[DOI](https://doi.org/10.1175/waf-d-13-00086.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00086.1) · [Evidence](https://ams.confex.com/ams/25SLS/webprogram/Paper175996.html) · [Evidence](https://openalex.org/W2790430480)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4275,6 +4950,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 [Meeting record](https://cir.nii.ac.jp/crid/2050870366979023616) · [Evidence](https://openalex.org/W416025147)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a18d2cdea9c2"></a>
+**2014 · Combining Probabilistic Ensemble Information from the Environment with Simulated Storm Attributes to Generate Calibrated Probabilities of Severe Weather Hazards**
+
+I. L. Jirak; C. J. Melick; S. J. Weiss · *27th Conference on Severe Local Storms, Madison, WI · 7 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/jirak/calprob.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4415,7 +5101,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Ming Xue; Ming Hu; Alexander D. Schenkman · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-13-00029.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00029.1)
+[DOI](https://doi.org/10.1175/waf-d-13-00029.1) · [Open PDF](https://twister.caps.ou.edu/papers/Xue_Hu_SchenkmanWAF2013.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00029.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4448,7 +5134,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 James B. Elsner; Holly M. Widen · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-13-00014.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00014.1)
+[DOI](https://doi.org/10.1175/mwr-d-13-00014.1) · [Open PDF](https://myweb.fsu.edu/jelsner/PDF/Research/ElsnerWiden2014.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00014.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4476,6 +5162,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-635d76c06a0d"></a>
+**2014 · Severe Weather Parameter Reanalysis Project at the Storm Prediction Center**
+
+P. D. Bothwell; B. T. Smith; R. L. Thompson; A. R. Dean; J. S. Kain · *27th Conference on Severe Local Storms, Madison, WI · 3 pp.* · `conference` · `context` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/bothwell/SWPRP.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-14c99cc1565b"></a>
 **2014 · The Tornado Outbreak of 17 November 2013: Operational Considerations for a High Impact Event and Anticipating Tornado Development within a QLCS**
 
@@ -4484,6 +5181,17 @@ Jeff Logsdon; C. Obergfell; T. Holsten · *27th Conference on Severe Local Storm
 [Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254478.html) · [Evidence](https://openalex.org/W2790459653)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-53ab709d0f93"></a>
+**2014 · The Utility of Storm-scale Ensemble Forecasts of Cool Season Severe Weather Events from the SPC Perspective**
+
+J. L. Guyer; I. L. Jirak · *27th Conference on Severe Local Storms, Madison, WI · 6 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/guyer/camcool.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4635,7 +5343,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Robin L. Tanamachi; Louis J. Wicker; David C. Dowell; Howard B. Bluestein; Daniel T. Dawson; Ming Xue · *Monthly Weather Review · vol. 141 · no. 2 · pp. 625–648* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-12-00099.1) · [Evidence](https://openalex.org/W2085812666)
+[DOI](https://doi.org/10.1175/mwr-d-12-00099.1) · [Open PDF](https://twister.caps.ou.edu/papers/RanamachiEtal_MWR2012.pdf) · [Evidence](https://openalex.org/W2085812666)
 
 Bibliographic record. Consult the paper for methods and results.
 
@@ -4690,7 +5398,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Guoqing Ge; Jidong Gao; Ming Xue · *Advances in Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1155/2013/947874) · [Evidence](https://api.crossref.org/works/10.1155%2F2013%2F947874)
+[DOI](https://doi.org/10.1155/2013/947874) · [Open PDF](https://twister.caps.ou.edu/papers/GeGaoXueAM2013.pdf) · [Evidence](https://api.crossref.org/works/10.1155%2F2013%2F947874)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4701,7 +5409,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Guoqing Ge; Jidong Gao; Ming Xue · *Monthly Weather Review · vol. 141 · no. 8 · pp. 2759–2777* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-12-00193.1) · [Evidence](https://openalex.org/W2094102455)
+[DOI](https://doi.org/10.1175/mwr-d-12-00193.1) · [Open PDF](https://twister.caps.ou.edu/papers/Ge_Gao_XueJTech2012.pdf) · [Evidence](https://openalex.org/W2094102455)
 
 Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
@@ -4712,7 +5420,7 @@ Supercell or storm environment research. The title alone does not establish torn
 
 Daniel T. Dawson II; Louis J. Wicker; Edward R. Mansell; Youngsun Jung; Ming Xue · *Advances in Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1155/2013/818394) · [Evidence](https://api.crossref.org/works/10.1155%2F2013%2F818394)
+[DOI](https://doi.org/10.1155/2013/818394) · [Open PDF](https://twister.caps.ou.edu/papers/DawsonEtalAM2013.pdf) · [Evidence](https://api.crossref.org/works/10.1155%2F2013%2F818394)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4726,6 +5434,17 @@ Lev V. Eppelbaum · *Natural Hazards* · `journal` · `direct` · `bibliographic
 [DOI](https://doi.org/10.1007/s11069-013-0787-7) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-013-0787-7)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-3837fbcd20b1"></a>
+**2013 · Overview of the Storm Prediction Center**
+
+Roger Edwards · *XIX Jornades de Meteorologia Eduard Fontserè, Barcelona · 13 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/edwards/barcaspc.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4820,9 +5539,20 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Adam J. Clark; Jidong Gao; Patrick T. Marsh; Travis Smith; John S. Kain; James Correia Jr.; Ming Xue; Fanyou Kong · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-12-00038.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-12-00038.1)
+[DOI](https://doi.org/10.1175/waf-d-12-00038.1) · [Open PDF](https://twister.caps.ou.edu/papers/ClarkEtal_WAF2013.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-12-00038.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-13284544b5df"></a>
+**2013 · Tropical Cyclone Tornadoes: History and State of Understanding**
+
+R. Edwards · *XIX Jornades de Meteorologia Eduard Fontsere, Barcelona, Spain · 10 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/edwards/barcatct.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -4919,7 +5649,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Nathan Snook; Ming Xue; Youngsun Jung · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-11-00117.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-11-00117.1)
+[DOI](https://doi.org/10.1175/mwr-d-11-00117.1) · [Open PDF](https://twister.caps.ou.edu/papers/Snook_Xue_JungMWR2011b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-11-00117.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4955,6 +5685,17 @@ Adam J. Clark; John S. Kain; Patrick T. Marsh; James Correia Jr.; Ming Xue; Fany
 [DOI](https://doi.org/10.1175/waf-d-11-00147.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-11-00147.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-2609fa952f29"></a>
+**2012 · Identifying precursor condition for “puting beliung” event in Pangkalpinang**
+
+Siswanto; Supari · *Widyariset · vol. 15 · no. 3 · pp. 599–610* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://garuda.kemdiktisaintek.go.id/documents/detail/351402) · [Evidence](https://openalex.org/W2595585515)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -5051,7 +5792,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Bradley Pirtle; Ross Kimes; Amy McGovern; Rodger Brown · *Proceedings of the 1st Conference of the Extreme Science and Engineering Discovery Environment: Bridging from the eXtreme to the campus and beyond* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1145/2335755.2335831) · [Evidence](https://api.crossref.org/works/10.1145%2F2335755.2335831)
+[DOI](https://doi.org/10.1145/2335755.2335831) · [Open PDF](https://mcgovern-fagg.org/idea_html/pubs/Pirtle_XSEDE_2012.pdf) · [Evidence](https://api.crossref.org/works/10.1145%2F2335755.2335831)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5148,7 +5889,7 @@ Bibliographic record. Consult the paper for methods and results.
 
 Alexander D. Schenkman; Ming Xue; Alan Shapiro; Keith Brewster; Jidong Gao · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-10-05051.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-10-05051.1)
+[DOI](https://doi.org/10.1175/mwr-d-10-05051.1) · [Open PDF](https://twister.caps.ou.edu/papers/SchenkmanEtal_MWR2011b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-10-05051.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5264,6 +6005,19 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-6751bc8d6f1a"></a>
+**2011 · 不同类型大尺度环流背景下强对流天气的短时临近预报预警研究**
+
+Also indexed as *The Short-Time Forecasting and Early-Warning Research on Severe Convective Weather Under Different Types of Large-Scale Circulation Background*
+
+郑媛媛; 姚晨; 郝莹 et al. (author metadata incomplete) · *气象 · vol. 37 · no. 7 · pp. 795–801* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://oversea.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&filename=QXXX201107004) · [Evidence](https://openalex.org/W2374076816) · [Evidence](https://pubs.cstam.org.cn/data/article/qxxb/preview/pdf/qxxb-76-2-196.pdf#page=17) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb2018.032)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-d19021c91c62"></a>
 **2011 · 竜巻発生確度ナウキャスト・竜巻注意情報について : 突風に関する防災気象情報の改善**
 
@@ -5360,6 +6114,17 @@ Amanda K. Kis; J. Straka · *25th Conference on Severe Local Storms (11 - 14 Oct
 [Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176078.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176078.pdf) · [Evidence](https://openalex.org/W2788838292)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-16743a3fe44e"></a>
+**2010 · On the use of areal coverage of parameters favorable for severe weather to discriminate major outbreaks**
+
+Chad M. Shafer; Charles A. Doswell III; Lance M. Leslie; Michael B. Richman · *E-Journal of Severe Storms Meteorology · vol. 5 · no. 7 · pp. 1–44* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v5i7.27) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/27/27) · [Evidence](https://ejssm.com/ojs/index.php/site/article/view/27)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -5493,6 +6258,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-fed950f76805"></a>
+**2009 · Evaluation of thunderstorm indices from ECMWF analyses, lightning data and severe storm reports**
+
+Rudolf Kaltenböck; Gerhard Diendorfer; Nikolai Dotzek · *Atmospheric Research · vol. 93 · no. 1-3 · pp. 381–396* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2008.11.005) · [Open PDF](https://www.essl.org/dotzek/pdf/Kal_al07-sub-rev2.pdf)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-1bb7a9e2b2eb"></a>
 **2009 · Evaluation of WRF Forecasts of Tornadic and Nontornadic Outbreaks When Initialized with Synoptic-Scale Input**
 
@@ -5531,7 +6307,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jennifer M. Collins; Charles H. Paxton; Alicia N. Williams et al. (author metadata incomplete) · *Digital Commons - University of South Florida (University of South Florida)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://digitalcommons.usf.edu/geo_facpub/163) · [Evidence](https://openalex.org/W2125757149)
+[Primary source](https://digitalcommons.usf.edu/geo_facpub/163) · [Open PDF](https://nwafiles.nwas.org/ej/pdf/2009-EJ12.pdf) · [Evidence](https://openalex.org/W2125757149)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -5564,9 +6340,20 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Mark M. Wheeler et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/2060/20090015330) · [Evidence](https://openalex.org/W757941427)
+[Primary source](https://hdl.handle.net/2060/20090015330) · [Open PDF](https://ntrs.nasa.gov/api/citations/20090015330/downloads/20090015330.pdf) · [Evidence](https://openalex.org/W757941427)
 
 Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-b0f3bf8f1403"></a>
+**2009 · Short Range Ensemble Forecast (SREF) Calibrated Thunderstorm Probability Forecasts: 2007-2008 Verification and Recent Enhancements**
+
+D. R. Bright; J. S. Grams · *4th Conf. Meteorological Applications of Lightning Data, Phoenix, AZ · 12 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/bright/calthun.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -5757,6 +6544,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-b9e36fe14bf4"></a>
+**2008 · Forecast Challenges at the NWS Storm Prediction Center Relating to the Frequency of Favorable Severe Storm Environments**
+
+A. R. Dean; R. S. Schneider · *24th Conference on Severe Local Storms, Savannah GA · 11 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/dean/fcstchal.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-bd4453ab1d43"></a>
 **2008 · Forecasting the Super Tuesday tornado outbreak at the Storm Prediction Center: Why forecast uncertainty does not necessarily decrease as you get closer to a high impact weather event**
 
@@ -5812,6 +6610,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-cbba32f0c2e2"></a>
+**2008 · The Temporal Evolution of Convective Indices in Storm-Producing Environments**
+
+Timothy J. Wagner; Wayne F. Feltz; Steven A. Ackerman · *Weather and Forecasting · vol. 23 · no. 5 · pp. 786–794* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/2008waf2007046.1) · [Evidence](https://openalex.org/W2125446217)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-840ffcc34aa5"></a>
 **2008 · The “Super Tuesday Tornado Outbreak” of February 5-6, 2008, SPC Forecasts and Historical Perspective**
 
@@ -5820,6 +6629,17 @@ Gregory W. Carbin; J. T. Schaefer · *36th Conference on Broadcast Meteorology* 
 [Meeting record](https://ams.confex.com/ams/36Broadcast/webprogram/Paper140502.html) · [Evidence](https://openalex.org/W2891840622)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6e331c5da01f"></a>
+**2008 · Tropical Cyclone Tornadoes -- A Research and Forecasting Overview. Part 1: Climatologies, Distribution and Forecast concepts**
+
+R. Edwards · *24th Conference on Severe Local Storms, Savannah GA · 8 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/edwards/hurr-sls.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -5892,7 +6712,7 @@ Defines effective inflow-layer helicity and bulk shear to compare storm environm
 - **Reading caution:** Environmental discrimination alone does not establish when or where a tornado will form. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/waf969.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf969.1)
+[DOI](https://doi.org/10.1175/waf969.1) · [Open PDF](https://www.spc.noaa.gov/publications/thompson/effective.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf969.1)
 
 Code availability: not verified in this snapshot.
 
@@ -5925,7 +6745,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Ming Hu; Ming Xue; Keith Brewster · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr3092.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr3092.1)
+[DOI](https://doi.org/10.1175/mwr3092.1) · [Open PDF](https://twister.caps.ou.edu/papers/Hu_etalMWR2006a.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr3092.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5936,7 +6756,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Ming Hu; Ming Xue; Jidong Gao; Keith Brewster · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr3093.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr3093.1)
+[DOI](https://doi.org/10.1175/mwr3093.1) · [Open PDF](https://twister.caps.ou.edu/papers/Hu_etalMWR2006b.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr3093.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5986,6 +6806,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-aef82b4fdbb3"></a>
+**2006 · High-Resolution Analysis Products to Support Severe Weather and Cloud-to-Ground Lightning Threat Assessments over Florida**
+
+Jonathan Case; Scott Spratt; David Sharp · *National Weather Association Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/citations/20120003629) · [Presentation materials](https://ntrs.nasa.gov/api/citations/20120003629/downloads/20120003629.pdf) · [Evidence](https://openalex.org/W1767141471)
+
+Conference abstract or poster. Consult the author or conference for a full paper. Conference abstract or poster.
+
+---
+
 <a id="ref-6c544dd6a38f"></a>
 **2006 · Identification and early warning of tornadic storms by geostationary satellite-inferred cloud microstructure**
 
@@ -6005,6 +6836,17 @@ Fanyou Kong; Kelvin K. Droegemeier; Nicki L. Hickmon · *Monthly Weather Review*
 [DOI](https://doi.org/10.1175/mwr3097.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr3097.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9f4b763bbbde"></a>
+**2006 · Post Processed Short Range Ensemble Forecasts of Severe Convective Storms**
+
+D. R. Bright; M. S. Wandishin · *18th Conf. Probability and Statistics in the Atmos. Sciences, Atlanta GA · 10 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/bright/calibsvr.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6162,6 +7004,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-e2d3729141e2"></a>
+**2002 · An Assessment of Supercell and Tornado Forecast Parameters with RUC-2 Model Close Proximity Soundings**
+
+R. L. Thompson; R. Edwards; J. A. Hart · *21st Conference on Severe Local Storms, San Antonio TX · 4 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/thompson/rucparms.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-0fa8f9810307"></a>
 **2002 · An updated look at some severe weather forecast parameters**
 
@@ -6170,6 +7023,17 @@ Kenneth D. LaPenta; George J. Maglaras; Center, John W.; Sarah A. Munafo; Charle
 [Primary source](https://repository.library.noaa.gov/view/noaa/6666) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6666/noaa_6666_DS1.pdf)
 
 Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-3eee5001437d"></a>
+**2002 · Evaluation and Interpretation of the Supercell Composite and Significant Tornado Parameters at the Storm Prediction Center**
+
+R. L. Thompson; R. Edwards; J. A. Hart · *21st Conference on Severe Local Storms, San Antonio TX · 4 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/thompson/sigtor.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6228,6 +7092,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-18961f735db5"></a>
+**2002 · The Oklahoma Tornado Outbreak and Flash Flood Event of 4-5 October 1998**
+
+J. P. Racy; J. A. Rogash · *21st Conference on Severe Local Storms, San Antonio TX · 4 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/racy/4oct98.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-aa6fdbd7ea13"></a>
 **2002 · The Sensitivity of Numerically Simulated Cyclic Mesocyclogenesis to Variations in Model Physical and Computational Parameters**
 
@@ -6258,6 +7133,17 @@ A. Dasgupta; D.W. Callahan · *Vehicular Technology Conference. IEEE 55th Vehicu
 [DOI](https://doi.org/10.1109/vtc.2002.1002551) · [Evidence](https://api.crossref.org/works/10.1109%2Fvtc.2002.1002551) · [Evidence](https://openalex.org/W1542816491)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
+
+---
+
+<a id="ref-3f61f954d1df"></a>
+**2002 · Warning Decision Making: The Relative Roles of Conceptual Models, Technology, Strategy, and Forecaster Expertise on 3 May 1999**
+
+David L. Andra; Elizabeth M. Quoetone; William F. Bunting · *Weather and Forecasting · vol. 17 · no. 3 · pp. 559–566* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C0559%3Awdmtrr%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2173443109)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6448,12 +7334,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b45f6c1befe4"></a>
+**1999 · The Birth and Early Years of the Storm Prediction Center**
+
+S. F. Corfidi · *Weather and Forecasting · vol. 14 · no. 4 · pp. 507–525* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281999%29014%3C0507%3Atbaeyo%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/corfidi/birthspc.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-fc57c7ae1c5b"></a>
 **1999 · The First Operational Tornado Forecast Twenty Million to One**
 
 Robert C. Miller; Charlie A. Crisp · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0434%281999%29014%3C0479%3Atfotft%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281999%29014%3C0479%3Atfotft%3E2.0.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0434%281999%29014%3C0479%3Atfotft%3E2.0.co%3B2) · [Open PDF](https://zenodo.org/records/1234641/files/article.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281999%29014%3C0479%3Atfotft%3E2.0.co%3B2) · [Evidence](https://zenodo.org/records/1234641)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6481,6 +7378,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-7f2d693126b7"></a>
+**1998 · A Baseline Climatology of Sounding-Derived Supercell and Tornado Forecast Parameters**
+
+Erik N. Rasmussen; David O. Blanchard · *Weather and Forecasting · vol. 13 · no. 4 · pp. 1148–1164* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281998%29013%3C1148%3Aabcosd%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2148847360)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-6fc81b07b0e5"></a>
 **1998 · Comment on AMS Policy Statement on Tornado Forecasting and Warning**
 
@@ -6489,6 +7397,17 @@ Joel N. Myers · *Bulletin of the American Meteorological Society* · `journal` 
 [DOI](https://doi.org/10.1175/1520-0477-79.4.660) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-79.4.660)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-3ea2433309fa"></a>
+**1998 · Objective Prediction of Severe Thunderstorm Environments: Preliminary Results Linking a Decision Tree with an Operational Regional NWP Model**
+
+G. A. Mills; J. R. Colquhoun · *Weather and Forecasting · vol. 13 · no. 4 · pp. 1078–1092* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281998%29013%3C1078%3Aoposte%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2102400473)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6525,6 +7444,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-0a551debb340"></a>
+**1997 · The 27 March 1994 Tornado Outbreak in the Southeast U.S.--The Forecast Process from a Storm Prediction Center Perspective**
+
+J. E. Jr. Hales; M. D. Vescio; S. E. Koch · *National Weather Digest* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://www.spc.noaa.gov/publications/hales/27mar94.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-c0fff359d37b"></a>
 **1997 · The Discrimination between Tornadic and Nontornadic Supercell Environments: A Forecasting Challenge in the Southern United States**
 
@@ -6558,6 +7488,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-d5d57793479c"></a>
+**1995 · Recent progress in the operational forecasting of summer severe weather**
+
+Paul Joe; Cliff Crozier; Norman Donaldson; Dave Etkin; Erik Brun; Steve Clodman; Jim Abraham; Stan Siok; Henri‐Paul Biron; Mike Leduc; Phil Chadwick; Steve Knott; Jamie Archibald; Glenn Vickers; Steve Blackwell; Rick Drouillard; Alan Whitman; Harold Brooks; Nick Kouwen; Richard Verret; Gilles Fournier; Bob Kochtubajda · *Atmosphere-Ocean · vol. 33 · no. 2 · pp. 249–302* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1080/07055900.1995.9649534) · [Evidence](https://openalex.org/W1975104306)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-20ec913b7a6e"></a>
 **1994 · A WSR-88D approach to waterspout forecasting**
 
@@ -6566,6 +7507,17 @@ Barry K. Choy; Scott M. Spratt et al. (author metadata incomplete) · *National 
 [Primary source](https://repository.library.noaa.gov/view/noaa/7264) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7264/noaa_7264_DS1.pdf) · [Evidence](https://openalex.org/W2800720569)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-07392c49272d"></a>
+**1994 · The Operational Recognition of Supercell Thunderstorm Environments and Storm Structures**
+
+Alan R. Moller; Charles A. Doswell; Michael P. Foster; Gary R. Woodall · *Weather and Forecasting · vol. 9 · no. 3 · pp. 327–347* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281994%29009%3C0327%3Atorost%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2012773768)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -6646,14 +7598,58 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-1e3a6450ab92"></a>
+**1992 · Early Severe Thunderstorm Forecasting and Research by the United States weather Bureau**
+
+Joseph O. Galway · *Weather and Forecasting · vol. 7 · no. 4 · pp. 564–587* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281992%29007%3C0564%3Aestfar%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/galway/earlysvr.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-f6bc2442daab"></a>
 **1992 · Observables for anticipating tornadogenesis in mesocyclones**
 
 G. Carrier; F. Fendell; J. Mitchell; M. Bronstein et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://ntrs.nasa.gov/citations/19930007444) · [Evidence](https://openalex.org/W809807653)
+[Primary source](https://ntrs.nasa.gov/citations/19930007444) · [Open PDF](https://ntrs.nasa.gov/api/citations/19930007444/downloads/19930007444.pdf) · [Evidence](https://openalex.org/W809807653)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6c17b97f4c59"></a>
+**1992 · Operations of the National Severe Storms Forecast Center**
+
+Frederick P. Ostby · *Weather and Forecasting · vol. 7 · no. 4 · pp. 546–563* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281992%29007%3C0546%3Aootnss%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/ostby/1992summ.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-7f079eb6d114"></a>
+**1992 · Severe Local Storms Forecasting**
+
+Robert H. Johns; Charles A. Doswell III · *Weather and Forecasting · vol. 7 · no. 4 · pp. 588–612* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281992%29007%3C0588%3Aslsf%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/johns/sls4cast.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-12d7f371271a"></a>
+**1992 · Some Aspects of Forecasting Severe Thunderstorms during Cool-Season Return-Flow Episodes**
+
+Steven J. Weiss · *Journal of Applied Meteorology · vol. 31 · no. 8 · pp. 964–982* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281992%29031%3C0964%3Asaofst%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/weiss/return.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6676,6 +7672,17 @@ Gary Woodall et al. (author metadata incomplete) · *National Oceanic and Atmosp
 [Primary source](https://repository.library.noaa.gov/view/noaa/7309) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7309/noaa_7309_DS1.pdf) · [Evidence](https://openalex.org/W2800181249)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-02f4428fe1a6"></a>
+**1990 · The Crucial Role of Tornado Watches in the Issuance of Warnings for Significant Tornadoes**
+
+J. E. Jr. Hales · *National Weather Digest* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://www.spc.noaa.gov/publications/hales/watchwrn.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6786,6 +7793,17 @@ Allan H. Murphy; Robert L. Winkler · *Monthly Weather Review* · `journal` · `
 [DOI](https://doi.org/10.1175/1520-0493%281982%29110%3C1288%3Asptfse%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281982%29110%3C1288%3Asptfse%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1a93f6a43abf"></a>
+**1981 · A Statistical Approach to Short-Term Thunderstorm Outlooks**
+
+Richard P. McNulty · *Journal of Applied Meteorology · vol. 20 · no. 7 · pp. 765–771* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0450%281981%29020%3C0765%3Aasatst%3E2.0.co%3B2) · [Open PDF](https://www.spc.noaa.gov/publications/mcnulty/statotlk.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -6915,7 +7933,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Bernard W. Magor · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0477-40.10.499) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-40.10.499)
+[DOI](https://doi.org/10.1175/1520-0477-40.10.499) · [Open PDF](https://www.spc.noaa.gov/publications/magor/operanal.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-40.10.499)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 

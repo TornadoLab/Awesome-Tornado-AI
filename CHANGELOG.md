@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.10.0 — 2026-12-27
+
+- Reviewed [776 candidates](data/curation/2026-12-27-r6-screen.csv) and added 514 publications and reports. The 9,340 entries include 8,481 tornado-specific records.
+- Added [eight task filters](papers/AI_TASKS.md) covering 181 distinct records, 45 reading notes, 17 software projects, downloadable filtered CSV and release details. A separate group identifies neighboring weather AI tasks.
+- Checked [711 new PDF links and 12 supporting documents](data/curation/2026-12-27-r6-pdf-checks.csv). Removed one withdrawn preprint link while retaining its journal paper. The catalog now links 3,335 open PDFs.
+- Added 19 primary author-code links and verified [110 distinct public GitHub repositories](data/curation/2026-12-27-r6-search.json). The site distinguishes 137 primary author code links from 134 supporting materials and 131 related tools.
+
 ## 0.9.0 — 2026-12-27
 
 - Added [193 Monthly Weather Review records](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/ef0a7aed0443e8691616bcb85754930757786753/papers/NEW_PAPERS.csv) from 245 candidates. Checked 400 earlier [NOAA scans](data/curation/2026-12-27-r5-archive.csv) and recovered 25 bylines. The catalog now contains 8,826 entries, including 2,625 with open PDFs.

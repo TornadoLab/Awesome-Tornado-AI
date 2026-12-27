@@ -2,6 +2,16 @@
 
 The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
 
+## Edition 0.10.0
+
+| Check | Observed result |
+|---|---|
+| Coverage | 9,340 records. 8,481 direct, 843 context and 16 transfer. 543 reading notes and 8,797 bibliographic records. |
+| Selection | [776 decisions](../data/curation/2026-12-27-r6-screen.csv) yielded 514 additions, 13 versions, 33 related records, 169 exclusions and 47 deferred candidates. The 514 comprise 238 journal entries, 127 conference papers, 59 theses, 52 abstracts or presentations, 28 reports, 5 preprints, 4 chapters and one book. |
+| Access | [723 file checks](../data/curation/2026-12-27-r6-pdf-checks.csv) cover 711 open PDFs and 12 other documents. One withdrawn preprint was removed. Totals are 3,335 open PDFs, 134 supporting materials, 6,153 DOI fields and 148 arXiv IDs. |
+| Software | 137 primary paper-code links, including 120 links across 110 public GitHub projects. [Repository checks](../data/curation/2026-12-27-r6-search.json) include 9 nonempty subdirectories and one archived project. 131 related software links and 10 additional release links are separate. |
+| Task filters | [181 unique records](../papers/AI_TASKS.csv) across eight overlapping groups. 91 link to a PDF and 33 have primary GitHub code. The browser checks cover combined filters, shared links, downloaded rows and citations, release details, mobile layout, motion and offline use. They do not execute the linked software. |
+
 ## Edition 0.9.0
 
 | Check | Observed result |

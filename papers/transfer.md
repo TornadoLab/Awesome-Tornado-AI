@@ -1,8 +1,70 @@
 # Transferable weather AI
 
-可迁移的天气 AI 方法 · 6 records · snapshot 2026-12-27
+可迁移的天气 AI 方法 · 11 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-11b41e719f86"></a>
+### 2026 · Can LLM Agents Add Forecast Skill by Editing Network Weights? Lessons from a Thunderstorm-Nowcasting Experiment
+
+Christoph Metzl; Kianusch Vahid Yousefnia; Tobias Bölle · *arXiv* · **preprint** · `transfer` · `annotated`
+
+The authors ask language model agents to edit a trained neural network under a fixed protocol. They evaluate one selected edit on a held-out season.
+
+研究让大语言模型智能体按预定协议修改已训练网络的权重，并把选出的修改放到独立季节上测试。目标是 3 小时后的闪电，适合参考实验设计。
+
+- **Method / input:** LLM agents editing the weights of a convolutional model / A trained thunderstorm nowcasting network.
+- **Target & horizon:** Lightning occurrence three hours ahead.
+- **Reading caution:** Preprint. The only target here is lightning. Transfer to tornadoes remains untested.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://arxiv.org/abs/2612.35333) · [DOI](https://doi.org/10.48550/arxiv.2612.35333) · [arXiv PDF](https://arxiv.org/pdf/2612.35333)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b75119be5371"></a>
+### 2026 · Environment-conditioned deep learning for severe convection nowcasting
+
+Also indexed as *FuXi-Nowcast: Environment-conditioned deep learning for severe convection nowcasting*
+
+Lei Chen; Zijian Zhu; Xiaoran Zhuang; Tianyuan Qi; Yuxuan Feng; Xiaohui Zhong; Hao Li · *npj Climate and Atmospheric Science* · **journal** · `transfer` · `annotated`
+
+FuXi-Nowcast combines local observations with forecast environments to model growth and decay of convection. The evaluation covers April through July 2024.
+
+伏羲临近预报结合精细观测和三维大气预报场，预测未来 12 小时内的反射率、降水、阵风和地面变量。论文在华东地区检验，提供推理和数据处理工具。
+
+- **Method / input:** FuXi-Nowcast environment-conditioned deep learning / High-resolution observations and three-dimensional atmospheric forecasts.
+- **Target & horizon:** Reflectivity, precipitation, gusts and surface fields up to 12 hours.
+- **Reading caution:** No tornado label is evaluated here. The software release covers inference and data utilities.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1038/s41612-026-01558-7) · [arXiv](https://arxiv.org/abs/2512.08974) · [Code](https://doi.org/10.5281/zenodo.19911638) · [arXiv PDF](https://arxiv.org/pdf/2512.08974) · [Evidence](https://openalex.org/W7216340175) · [Evidence](https://doi.org/10.48550/arxiv.2512.08974) · [Evidence](https://arxiv.org/pdf/2512.08974#page=19)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-f00d770dd5ea"></a>
+### 2026 · Kilometer-scale convection-allowing model emulation using generative diffusion modeling
+
+Jaideep Pathak; Yair Cohen; Piyush Garg; Peter Harrington; Noah Brenowitz; Dale Durran; Morteza Mardani; Arash Vahdat; Shaoming Xu; Karthik Kashinath; Michael Pritchard · *Science Advances · vol. 12 · no. 5 · eadv0423* · **journal** · `transfer` · `annotated`
+
+StormCast emulates a convection-allowing numerical model. The publication links training examples, an archive and an earlier manuscript. A tornado application would need a separate diagnostic and event validation.
+
+StormCast 用扩散模型模拟 HRRR，以一小时为步长推演 99 个大气变量。可以用这些场构造龙卷预报输入，仍需单独建立龙卷判据并用事件检验。
+
+- **Method / input:** StormCast autoregressive generative diffusion model / HRRR atmospheric fields.
+- **Target & horizon:** Hourly evolution of 99 atmospheric variables at kilometer scale.
+- **Reading caution:** Model field fidelity does not quantify tornado detection or warning skill.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1126/sciadv.adv0423) · [arXiv](https://arxiv.org/abs/2408.10958) · [Code](https://github.com/NVIDIA/physicsnemo/tree/main/examples/weather/regional_weather_diffusion) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12857735.1/PMC12857735.1.pdf) · [Evidence](https://doi.org/10.48550/arxiv.2408.10958) · [Evidence](https://www.science.org/doi/10.1126/sciadv.adv0423) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC12857735/) · [Evidence](https://pmc-oa-opendata.s3.amazonaws.com/PMC12857735.1/PMC12857735.1.pdf#page=17) · [Evidence](https://github.com/NVIDIA/physicsnemo/blob/main/examples/generative/stormcast/README.md) · [Evidence](https://github.com/NVIDIA/physicsnemo/blob/main/examples/weather/regional_weather_diffusion/README.md) · [Evidence](https://doi.org/10.5281/zenodo.15588531)
+
+Code availability: author-linked release above.
+
+---
 
 <a id="aurora2025"></a>
 ### 2025 · A foundation model for the Earth system
@@ -19,6 +81,37 @@ An adaptable foundation-model design to consider for transfer research.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
 [Primary source](https://www.nature.com/articles/s41586-025-09005-y) · [DOI](https://doi.org/10.1038/s41586-025-09005-y) · [arXiv](https://arxiv.org/abs/2405.13063) · [Code](https://github.com/microsoft/aurora) · [arXiv PDF](https://arxiv.org/pdf/2405.13063) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41586-025-09005-y)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-dc6ffd381031"></a>
+**2025 · MeteorPred: A Meteorological Multimodal Large Model and Dataset for Severe Weather Event Prediction**
+
+Shuo Tang; Jian Xu; Jiadong Zhang; Yi Chen; Qizhao Jin; Lingdong Shen; Chenglin Liu; Shiming Xiang · *arXiv* · `preprint` · `transfer` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/2508.06859) · [DOI](https://doi.org/10.48550/arxiv.2508.06859) · [arXiv PDF](https://arxiv.org/pdf/2508.06859)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
+<a id="ref-7d91f14c0899"></a>
+### 2024 · Exploiting radar polarimetry for nowcasting thunderstorm hazards using deep learning
+
+Nathalie Rombeek; Jussi Leinonen; Ulrich Hamann · *Natural Hazards and Earth System Sciences · vol. 24 · no. 1 · pp. 133–144* · **journal** · `transfer` · `annotated`
+
+The study evaluates how polarimetric radar variables affect threshold probabilities for three thunderstorm hazards. Both software and a separate archive of patches and weights are available.
+
+研究比较加入双偏振变量前后的雷暴灾害概率预报，按 5 分钟间隔预报未来 60 分钟的冰雹、闪电和强降雨。代码、样本和模型权重分开提供。
+
+- **Method / input:** Recurrent convolutional hazard nowcasting / Swiss operational radar including polarimetric fields.
+- **Target & horizon:** Hail, lightning and heavy rain in five-minute steps through 60 min.
+- **Reading caution:** None of the three targets is a tornado. The underlying radar archive has separate access conditions.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.5194/nhess-24-133-2024) · [Code](https://github.com/MeteoSwiss/c4dl-polar) · [Open PDF](https://nhess.copernicus.org/articles/24/133/2024/nhess-24-133-2024.pdf) · [Research materials](https://doi.org/10.5281/zenodo.7760740) · [Evidence](https://nhess.copernicus.org/articles/24/133/2024/) · [Evidence](https://doi.org/10.5194/egusphere-egu23-12127) · [Evidence](https://openalex.org/W4322001589) · [Evidence](https://doi.org/10.5194/ecss2023-59) · [Evidence](https://openalex.org/W4323043499) · [Evidence](https://github.com/MeteoSwiss/c4dl-polar/blob/5e0e1658b5683142198d5bd45d1a1928679e7247/README.md) · [Evidence](https://nhess.copernicus.org/articles/24/133/2024/nhess-24-133-2024.pdf#page=9) · [Evidence](https://doi.org/10.5281/zenodo.6802292)
 
 Code availability: author-linked release above.
 

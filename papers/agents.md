@@ -1,8 +1,19 @@
 # Multimodal reasoning & agents
 
-多模态推理与智能体 · 8 records · snapshot 2026-12-27
+多模态推理与智能体 · 13 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-522e62e2e2f2"></a>
+**2026 · A Locally-Hosted Agentic LLM Framework for Resilience-Focused Power System Planning**
+
+Eric Keller; Jonathan M. Snodgrass; Thomas J. Overbye · *2026 58th North American Power Symposium (NAPS) · pp. 1–6* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/naps73692.2026.11799963) · [Evidence](https://openalex.org/W7242001165)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
 
 <a id="ref-ddae294b8d2b"></a>
 ### 2026 · A Multimodal Engineering GraphRAG Framework for Post-Wind-Event Building Assessment and Recovery Inference
@@ -84,6 +95,17 @@ Code availability: author-linked release above.
 
 ---
 
+<a id="ref-2e666a080f82"></a>
+**2025 · Pixels and Predictions: Potential of GPT-4V in Meteorological Imagery Analysis and Forecast Communication**
+
+John R. Lawson; Joseph E. Trujillo-Falcón; David M. Schultz; Montgomery L. Flora; Kevin H. Goebbert; Seth N. Lyman; Corey K. Potvin; Adam J. Stepanek · *Artificial Intelligence for the Earth Systems · vol. 4 · no. 1* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/aies-d-24-0029.1) · [arXiv](https://arxiv.org/abs/2404.15166) · [arXiv PDF](https://arxiv.org/pdf/2404.15166) · [Evidence](https://journals.ametsoc.org/view/journals/aies/4/1/AIES-D-24-0029.1.xml) · [Evidence](https://doi.org/10.48550/arxiv.2404.15166)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="radarqa2025"></a>
 ### 2025 · RadarQA: Multi-modal Quality Analysis of Weather Radar Forecasts
 
@@ -124,6 +146,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-c7e8971c27a2"></a>
+**2024 · Recursive Multi-agent Wind Structure Estimation Formulation**
+
+Nafis Mohammad Nayeem; Imraan Faruque · *AIAA SCITECH 2024 Forum* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2514/6.2024-2822) · [Evidence](https://openalex.org/W4391324728)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="weatherqa2024"></a>
 ### 2024 · WeatherQA: Can Multimodal Language Models Reason about Severe Weather?
 
@@ -161,3 +194,25 @@ Explores whether generated images help explain a rotating storm. Visual plausibi
 [DOI](https://doi.org/10.1109/icast57874.2023.10359310) · [Evidence](https://ieeexplore.ieee.org/document/10359310/)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-1c1bd5e17571"></a>
+**2013 · Multiagent meta-level control for radar coordination**
+
+Shanjun Cheng; Anita Raja; Victor Lesser · *Web Intelligence and Agent Systems: An International Journal · vol. 11 · no. 1 · pp. 81–105* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3233/wia-130264) · [Open PDF](https://mas.cs.umass.edu/Documents/WIAS_NetRads_Cheng.pdf) · [Evidence](https://openalex.org/W1506538356)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-e8922b1aaa7d"></a>
+**2010 · Multiagent Meta-level Control for a Network of Weather Radars**
+
+Shanjun Cheng; Anita Raja; Victor Lesser · *2010 IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology · pp. 157–164* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/wi-iat.2010.97) · [Open PDF](https://mas.cs.umass.edu/Documents/lesser/Cheng_IAT10.pdf) · [Evidence](https://openalex.org/W2084763257) · [Evidence](https://dblp.uni-trier.de/db/conf/iat/iat2010.html#ChengRL10) · [Evidence](https://openalex.org/W2487743205)
+
+Bibliographic record. Consult the paper for methods and results.

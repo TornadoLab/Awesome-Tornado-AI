@@ -1,11 +1,13 @@
 # Datasets & benchmarks
 
-数据集与基准 · 67 records · snapshot 2026-12-27
+数据集与基准 · 75 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
 <a id="ref-f511fb9afaf1"></a>
 ### 2026 · Accelerating Tornado Disaster Response with Automated Level of Damage Classification: Dataset and Benchmark
+
+Also indexed as *Accelerating Tornado Disaster Response with Automated Level of Damage Classification*
 
 Da Hu; Tracy Le; Chao He · *Computing in Civil Engineering 2025* · **conference** · `direct` · `annotated`
 
@@ -18,9 +20,20 @@ Introduces a visual benchmark for automating damage classification during post-t
 - **Reading caution:** An image label alone cannot determine the peak wind speed along an entire tornado path.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1061/9780784486443.040) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784486443.040) · [Evidence](https://ascelibrary.org/doi/10.1061/9780784486443.040)
+[DOI](https://doi.org/10.1061/9780784486443.040) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784486443.040) · [Evidence](https://ascelibrary.org/doi/10.1061/9780784486443.040) · [Evidence](https://digitalcommons.kennesaw.edu/undergradsymposiumksu/spring2025/spring2025/181) · [Evidence](https://openalex.org/W7127248326)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-8fd8441df6eb"></a>
+**2026 · AFTERMAP: A FEMA-Aligned Dataset for Damaged Structure Segmentation in UAV Imagery**
+
+Sultan Al Shafian; Chao He; Kiara O’Neal; Honghui Xu; Adeel Khalid; Da Hu · *Buildings · vol. 16 · no. 15 · p. 2943* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3390/buildings16152943) · [Open PDF](https://mdpi-res.com/d_attachment/buildings/buildings-16-02943/article_deploy/buildings-16-02943.pdf) · [Research materials](https://github.com/sultankennesaw-Civil/AFTERMAP-Dataset) · [Evidence](https://openalex.org/W7170474716) · [Evidence](https://mdpi-res.com/d_attachment/buildings/buildings-16-02943/article_deploy/buildings-16-02943.pdf#page=26)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -117,14 +130,45 @@ Meeting abstract, poster or presentation. A full proceedings paper was not estab
 
 ---
 
+<a id="ref-2379ed40191f"></a>
+**2025 · Advancing AI Challenges for the United States Department of the Air Force**
+
+Christian Prothmann; Vijay Gadepally; Jeremy Kepner; Koley Borchard; Luca Carlone; Zachary Folcik; J. Daniel Grith; Michael Houle; Jonathan P. How; Nathan Hughes; Ifueko Igbinedion; Hayden Jananthan; Tejas Jayashankar; Michael Jones; Sertac Karaman; Binoy G. Kurien; Alejandro Lancho; Giovanni Lavezzi; Gary C. F. Lee; Charles E. Leiserson; Richard Linares; Lindsey McEvoy; Peter Michaleas; Chasen Milner; Alex Pentland; Yury Polyanskiy; Jovan Popovich; Jeffrey Price; Tim W. Reid; Stephanie Riley; Siddharth Samsi; Peter Saunders; Olga Simek; Mark S. Veillette; Amir Weiss; Gregory W. Wornell; Daniela Rus; Scott T. Ruppel · *arXiv* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/2511.00267) · [DOI](https://doi.org/10.48550/arxiv.2511.00267) · [arXiv PDF](https://arxiv.org/pdf/2511.00267) · [Related software](https://github.com/mit-ll/tornet) · [Evidence](https://arxiv.org/pdf/2511.00267#page=7)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-26caf31038d2"></a>
+**2025 · Enhancement of the South American Meteorological Hazards and Impacts Database (SAMHI) through Atmospheric Electrical Activity as a Proxy for Severe Weather Event Detection**
+
+Constanza Inés Villagran Asiares; M. Gabriela Nicora; Paola Salio; Hernan Bechis; Vito Galligani; Eldo E. Avila; Amalia Meza · *European Conference on Severe Storms 2025* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-99) · [Evidence](https://openalex.org/W4413246264)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-b626e3bbb251"></a>
-**2025 · KANs Layer Integration: Benchmarking Deep Learning Architectures for Tornado Prediction**
+### 2025 · KANs Layer Integration: Benchmarking Deep Learning Architectures for Tornado Prediction
 
-Shuo (Luna) Yang; Ehsaneh Vilataj; Muhammad Faizan Raza; Satish Mahadevan Srinivasan · *Big Data and Cognitive Computing* · `journal` · `direct` · `bibliographic`
+Shuo (Luna) Yang; Ehsaneh Vilataj; Muhammad Faizan Raza; Satish Mahadevan Srinivasan · *Big Data and Cognitive Computing* · **journal** · `direct` · `annotated`
 
-[DOI](https://doi.org/10.3390/bdcc9120324) · [Evidence](https://api.crossref.org/works/10.3390%2Fbdcc9120324)
+The authors vary both the classification head and the optimizer. The experiments address class imbalance and report detection metrics on temporal splits.
 
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+作者在 TorNet 上对比三种网络、五种优化器和两种分类头，检验换成 KAN 分类头后对少数类龙卷样本的识别表现。比较时需保持骨干网络和优化器一致。
+
+- **Method / input:** CNN, VGG19 and Xception with conventional or Kolmogorov–Arnold network heads / TorNet polarimetric radar volumes.
+- **Target & horizon:** Tornadic versus non-tornadic radar samples.
+- **Reading caution:** The reported classification metrics concern detection. They do not establish a forecast horizon.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.3390/bdcc9120324) · [Open PDF](https://mdpi-res.com/d_attachment/BDCC/BDCC-09-00324/article_deploy/BDCC-09-00324.pdf) · [Related software](https://github.com/mit-ll/tornet) · [Evidence](https://api.crossref.org/works/10.3390%2Fbdcc9120324)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -338,6 +382,17 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-84c845b4d9a7"></a>
+**2022 · Errors, Oddities and Artifacts in U.S. Tornado Data, 1995-2021**
+
+R. Edwards; M. S. Elliott; P. T. Marsh; D. A. Speheger · *30th Conference on Severe Local Storms, Santa Fe, NM, 8.3B · 10 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/edwards/oddities.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-42eaed762433"></a>
 **2022 · Northern Tornadoes Project. Annual Report 2021**
 
@@ -346,6 +401,28 @@ David Sills · *Western University* · `report` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.5206/ntpar1003) · [Open PDF](https://uwo.scholaris.ca/bitstreams/58fa588c-6d3b-4e64-a16a-b06d280aa939/download) · [Evidence](https://uwo.scholaris.ca/items/af807dbf-3ff5-4272-8e2a-bdc768333736)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-cc447d3211c4"></a>
+**2022 · Over a Quarter Century of TCTOR: Tropical Cyclone Tornadoes in the WSR-88D Era**
+
+R. Edwards; R. M. Mosier · *30th Conference on Severe Local Storms, Santa Fe, NM, P171 · 14 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/edwards/27yr-sls.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-5afe7b326225"></a>
+**2022 · Visualization Tools for the Storm Prediction Center's Tropical Cyclone Tornado Database**
+
+R. M. Mosier; R. Edwards · *30th Conference on Severe Local Storms, Santa Fe, NM, P172 · 5 pp.* · `conference` · `direct` · `bibliographic`
+
+[Preprint PDF](https://www.spc.noaa.gov/publications/mosier/tcttool.pdf) · [Evidence](https://www.spc.noaa.gov/publications/)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -385,6 +462,8 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-37449ae127d8"></a>
 ### 2021 · Performance Benchmarking of Parallel Hyperparameter Tuning for Deep Learning Based Tornado Predictions
 
+Also indexed as *Performance Benchmarking of Data Augmentation and GPU Count Variability for Deep Learning Tornado Predictions*
+
 Jonathan N. Basalyga; Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Big Data Research* · **journal** · `direct` · `annotated`
 
 The study compares parallel strategies for training and tuning storm prediction networks. It distinguishes time per training run from the time needed to evaluate many configurations.
@@ -396,7 +475,7 @@ The study compares parallel strategies for training and tuning storm prediction 
 - **Reading caution:** The authors’ PGML link in reference 8 returned HTTP 404. The linked software is a course notebook for the input data.
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.bdr.2021.100212) · [Open PDF](https://hpcf-files.umbc.edu/research/papers/Barajas_BDR2021.pdf) · [Related software](https://github.com/djgagne/ams-ml-python-course/blob/6f3cf91739d1f60e9d204270a7348c9210ffc59e/module_2/ML_Short_Course_Module_2_Basic.ipynb) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.bdr.2021.100212)
+[DOI](https://doi.org/10.1016/j.bdr.2021.100212) · [Open PDF](https://hpcf-files.umbc.edu/research/papers/Barajas_BDR2021.pdf) · [Related software](https://github.com/djgagne/ams-ml-python-course/blob/6f3cf91739d1f60e9d204270a7348c9210ffc59e/module_2/ML_Short_Course_Module_2_Basic.ipynb) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.bdr.2021.100212) · [Evidence](https://doi.org/10.13016/m2xlmo-btc0) · [Evidence](https://mdsoar.org/handle/11603/25889)
 
 Code availability: not verified in this snapshot.
 
@@ -631,6 +710,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-178d4d78dd2b"></a>
+**2013 · Tool for Automated Retrieval of Generic Event Tracks (TARGET)**
+
+Thomas L. Clune; Shawn Freeman; Carlos Alberto dos Santos Cruz; Robert W. Burns; Kwo‐Sen Kuo; Jules Kouatchou · *NASA Tech Briefs · August · p. 22* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ntrs.nasa.gov/citations/20130014435) · [Open PDF](https://ntrs.nasa.gov/api/citations/20130014435/downloads/20130014435.pdf) · [Evidence](https://openalex.org/W260119009)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-02e89332ad50"></a>
 **2012 · Creation of a Spatial Decision Support System as a Risk Assessment Tool Based on Kentucky Tornado Climatology**
 
@@ -689,9 +779,20 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Mariah Morales; Joan Arús; M. C. Llasat; Salvador Castán et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency)* · `conference` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/20.500.11765/5981) · [Evidence](https://openalex.org/W3021348906)
+[Primary source](https://hdl.handle.net/20.500.11765/5981) · [Research materials](https://repositorio.aemet.es/bitstream/20.500.11765/5981/1/Database_tornadic_Cataloni.pdf) · [Evidence](https://openalex.org/W3021348906)
 
-Bibliographic metadata only. No independent assessment of methods or results.
+Bibliographic metadata only. No independent assessment of methods or results. Conference poster.
+
+---
+
+<a id="ref-f10499a8b2da"></a>
+**2009 · Overview of ESSL's severe convective storms research using the European Severe Weather Database ESWD**
+
+Nikolai Dotzek; Pieter Groenemeijer; Bernold Feuerstein; Alois M. Holzer · *Atmospheric Research · vol. 93 · no. 1-3 · pp. 575–586* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.atmosres.2008.10.020) · [Open PDF](https://www.essl.org/dotzek/pdf/Dot_al07c-sub-rev.pdf)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 

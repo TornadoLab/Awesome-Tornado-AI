@@ -1,5 +1,40 @@
 # Collection log / 检索与搜集记录
 
+## 2026-12-27 · 0.10.0 · 9,340 records
+
+[专题选读](../papers/AI_TASKS.md) · [去重 CSV](../papers/AI_TASKS.csv) · [逐条决定](../data/curation/2026-12-27-r6-screen.csv) · [公开文档核对](../data/curation/2026-12-27-r6-pdf-checks.csv) · [代码检索](../data/curation/2026-12-27-r6-github.csv) · [来源、范围和仓库核验](../data/curation/2026-12-27-r6-search.json)
+
+### 按任务查找龙卷 AI 论文
+
+[图像与视频](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=recognition) · [雷达检测](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=detection) · [强度分级](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=intensity) · [发生与路径预测](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=forecast)。181 条选读中有 44 条发表于 2026 年。各任务可交叉，CSV 按文献标识去重。
+
+- [DeepNado 预印本](https://github.com/deepnado/deepnado/blob/4ba23c5d5e49914871dfe0a6d6f3bd30da342921/docs/paper/deepnado-temporal-paper.pdf) 使用此前约 15 分钟的 4 次体扫检测当前龙卷。[发生时刻试验](https://github.com/jakeryderv/tornado-onset/blob/a60b025482281af2c18a17635f58f97f86740f18/report.qmd) 则要求输入时还没有龙卷，研究 5 至 10 分钟后的发生。这两份作者自存材料分别列作预印本与报告。
+- [Cui 等](https://doi.org/10.1029/2026JH001490) 对比不同 EF 强度分组。[Kim 等](https://repository.library.noaa.gov/view/noaa/74014) 区分 11 类非住宅建筑。前者研究龙卷强度，后者为灾调提供建筑类型。
+- [MTP-Net](https://doi.org/10.1109/TGRS.2026.3705532) 研究未来位置。[White 与 Hill](https://doi.org/10.1175/AIES-D-25-0065.1) 研究未来 1 至 8 天的分灾种展望。[Clark 等](https://repository.library.noaa.gov/view/noaa/75340) 的 1 至 15 天展望针对综合强天气。
+- [印尼单偏振雷达案例](https://doi.org/10.12928/telkomnika.v24i1.27451) 在同一案例内测试与留出整个案例测试时得到不同结果。比较方法前应检查训练和测试是否共享同一风暴。
+
+### 候选如何产生
+
+[五个数据库的查询和分页记录](../data/curation/2026-12-27-r6-queries.csv) 覆盖 OpenAlex、Crossref、arXiv、DataCite 和 Europe PMC。22,850 条返回记录按主标识聚合为 15,792 个检索键，3,537 个匹配原目录。在其余结果中以题名、摘要、出版类型和领域相关性初筛。另检索七种期刊的 13,656 条元数据，并追查 NSF PAR、NOAA 风暴预报中心、学术会议、作者目录和公开项目。不同来源有交叉，检索有分页上限。这里只对列入候选表的记录作了逐条决定。
+
+| 来源 | 新增 | 同作版本 | 相关记录 | 排除 | 待确认 |
+|---|---:|---:|---:|---:|---:|
+| 数据库初筛 | 293 | 11 | 32 | 58 | 46 |
+| 期刊追查 | 44 | 0 | 0 | 109 | 0 |
+| NSF PAR | 34 | 1 | 0 | 2 | 1 |
+| NOAA SPC | 102 | 0 | 0 | 0 | 0 |
+| 档案、机构、会议 | 36 | 1 | 1 | 0 | 0 |
+| 项目手稿与报告 | 5 | 0 | 0 | 0 | 0 |
+| 合计 | 514 | 13 | 33 | 169 | 47 |
+
+新增 390 条直接龙卷研究、119 条背景文献、5 条可迁移方法。新增 339 个主 DOI 均核到注册目标。47 条待确认记录多为来源不明的转载、报告或机构条目，未计入文献总数。
+
+### 全文和软件的证据
+
+核验 723 个 PDF 文件，记录页数、SHA-256 和匹配依据。其中 442 篇旧文、269 篇新文补入可打开的论文或手稿，另有 12 份摘要、海报或其他材料。[作者撤回说明](https://arxiv.org/abs/physics/0612216) 对应的旧稿不再列作在用全文，保留 [2008 年期刊版本](https://doi.org/10.1029/2007JD009027)。公开 PDF 从 2,625 个增至 3,335 个。未将任何论文全文复制到项目里。
+
+GitHub 文件检索 2,020 次，另做 50 次公开仓库检索。按署名、论文自述和代码目录核对后，新增 19 个作者代码入口，含 17 个 GitHub 链接。全库 120 个主 GitHub 链接分属 110 个公开仓库，另核实了 9 个子目录。与代码相关的权重、输入数据、第三方工具和同作补充仓库单独显示。检索命中不证明作者关系，公开仓库也不保证实验可复现。
+
 ## 2026-12-27 · 0.9.0 · 8,826 records
 
 [新增 193 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.9.0) · [245 条筛选决定](../data/curation/2026-12-27-r5-screen.csv) · [400 份旧刊档案](../data/curation/2026-12-27-r5-archive.csv) · [PDF 核验](../data/curation/2026-12-27-r5-pdf-checks.csv) · [检索与代码证据](../data/curation/2026-12-27-r5-search.json)
