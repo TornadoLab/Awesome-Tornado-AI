@@ -3975,9 +3975,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-3d5a6d4b3fa8"></a>
 **2017 · Short-term Forecasts of Left-Moving Supercells from an Experimental Warn-on-Forecast System**
 
-Cooperative Institute for Mesoscale Meteorological Studies, University of Oklahoma, Norman, Oklahoma; THOMAS A. JONES; CAMERON NIXON; Texas Tech University, Lubbock, Texas · *Journal of Operational Meteorology · vol. 05 · no. 13 · pp. 161–170* · `journal` · `context` · `bibliographic`
+Thomas A. Jones; Cameron Nixon · *Journal of Operational Meteorology · vol. 5 · no. 13 · pp. 161–170* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2017.0513) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32238/noaa_32238_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32238)
+[DOI](https://doi.org/10.15191/nwajom.2017.0513) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32238/noaa_32238_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32238) · [Evidence](https://nwafiles.nwas.org/file/nwafiles/jom/articles/2017/2017-JOM13/2017-JOM13.pdf)
 
 Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.
 

@@ -653,6 +653,26 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(any('institutional_byline' in error for error in
                             validate([dict(item,editor_byline=True)],categories,config,[])))
 
+    def test_affiliations_do_not_become_authors(self):
+        papers,categories,config,_=self.data
+        index={p['id']:p for p in papers}
+        article=index['ref-d1806a04bc44']
+        self.assertEqual(article['authors'],['Adelyn Heuer','Ehsan Salari'])
+        self.assertIn('author = {Adelyn Heuer and Ehsan Salari}',bibtex(article))
+        self.assertEqual(len(index['ref-59eb2fcf352f']['authors']),10)
+        self.assertEqual(len(index['ref-6c160ad5b673']['authors']),6)
+        agency=index['ref-7085c9f94b3b']
+        self.assertIn('author = {{South Carolina Department of Natural Resources} and others}',
+                      bibtex(agency))
+        self.assertFalse(agency['authors_complete'])
+        for affiliation in ('Wichita State University','School of Engineering, Wichita, KS',
+                            'NOAA/NWS, Jackson, Mississippi'):
+            bad=dict(article,authors=[article['authors'][0],affiliation,article['authors'][1]])
+            self.assertTrue(any('possible affiliation' in e for e in validate([bad],categories,config,[])))
+        # Two contributors with the same name can still be different people.
+        names=dict(article,authors=['J. Lee','J. Lee'])
+        self.assertFalse(any('affiliation' in e for e in validate([names],categories,config,[])))
+
     def test_repository_copy_does_not_change_journal_authorship_or_date(self):
         index={p['id']:p for p in self.data[0]}
         for key,year,pid in [('ward1972',1972,31332),('ref-843363053a36',1986,14121),('ref-669c85cc2239',1994,14477)]:

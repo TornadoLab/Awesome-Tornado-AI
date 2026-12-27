@@ -27,7 +27,7 @@ python -m http.server 8000 --directory docs
 
 [中国龙卷年度研究 2018—2025](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=china-annual) 按龙卷发生年份排列。比较强度分布前，请先看各年的天气过程数、龙卷总数和有强度分级的样本数。
 
-**第 0.10.0 版** · [筛查 1048 条候选](data/curation/2026-12-27-r6-screen.csv)，[新增 754 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.10.0)。另关联 17 条同作版本和 61 条相关记录，排除 169 条，47 条暂缺可靠出处。补入 [781 个公开 PDF](data/curation/2026-12-27-r6-pdf-checks.csv)，其中 448 个属于原有文献。新增 [22 个作者代码入口](papers/NEW_CODE_LINKS.csv)。
+**第 0.10.0 版** · [筛查 1048 条候选](data/curation/2026-12-27-r6-screen.csv)，[新增 754 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.10.0)。另关联 17 条同作版本和 61 条相关记录，排除 169 条，47 条暂缺可靠出处。补入 [783 个公开 PDF](data/curation/2026-12-27-r6-pdf-checks.csv)，其中 450 个属于原有文献。新增 [22 个作者代码入口](papers/NEW_CODE_LINKS.csv)。
 
 **按研究任务选读** · [图像与视频识别](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=recognition) · [雷达检测](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=detection) · [强度与分级](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=intensity) · [发生与路径预测](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=forecast) · [环境判别](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=environment) · [灾损评估](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=damage) · [传统方法](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=reference)
 
@@ -43,7 +43,7 @@ python -m http.server 8000 --directory docs
 
 [从结果中排除只有索引或引文出处的条目](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=source)
 
-**查找全文和代码** · 全库 [3405 条有公开 PDF](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1)，含预印本。[140 条有作者或机构的代码入口](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1)，其中 [123 条指向 GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1)，涉及 112 个不同仓库。[检索数据与工具](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [304 条配套资料及 132 条相关软件链接](papers/CODE_INDEX.md)
+**查找全文和代码** · 全库 [3407 条有公开 PDF](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1)，含预印本。[140 条有作者或机构的代码入口](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1)，其中 [123 条指向 GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1)，涉及 112 个不同仓库。[检索数据与工具](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [304 条配套资料及 132 条相关软件链接](papers/CODE_INDEX.md)
 
 全库含 [1338 条会议摘要或报告](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract)，可[从结果中排除](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract)。[161 条的主链接指向题录索引](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=index)。另有 [7 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=reference)只查到已发表文章中的引文，可点 **Citing article** 查看引用出处。
 

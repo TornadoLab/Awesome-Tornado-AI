@@ -143,6 +143,13 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
             errors.append(f'{name}: unknown category')
         if not isinstance(p['authors'], list) or not all(isinstance(a,str) and a.strip() for a in p['authors']):
             errors.append(f'{name}: authors must be non-empty strings')
+        elif len(p['authors']) > 1 and not p.get('institutional_byline'):
+            # Some registries interleave affiliation rows with personal names.
+            # Require a byline review instead of silently deleting a contributor.
+            for author in p['authors']:
+                if re.search(r'\b(?:University|Department of|Faculty of|School of|Weather Forecast Office)\b|^NOAA/NWS[/,]', author, re.I):
+                    errors.append(f'{name}: possible affiliation in author list, check the printed byline')
+                    break
         elif not p['authors'] and (p['authors_complete'] is not False or not byline_reference(p)):
             errors.append(f'{name}: missing byline requires a citable identifier and incomplete author flag')
         if type(p['authors_complete']) is not bool:

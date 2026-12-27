@@ -5609,7 +5609,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-6c160ad5b673"></a>
 **2017 · Lower Mississippi River Valley Quasi-Linear Convective System Tornado Environments and Radar Signatures**
 
-NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma; JARET W ROGERS; BROOKE A HAGENHOFF; University of North Dakota, Grand Forks, North Dakota; ARIEL E. COHEN; NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma; RICHARD L. THOMPSON; NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma; BRYAN T SMITH; NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma; ERIC E. CARPENTER; NOAA/NWS, Jackson, Mississippi · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+Jaret W. Rogers; Brooke A. Hagenhoff; Ariel E. Cohen; Richard L. Thompson; Bryan T. Smith; Eric E. Carpenter · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.15191/nwajom.2017.0504) · [Open PDF](https://www.spc.noaa.gov/publications/rogers/lmvqlcst.pdf) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2017.0504)
 

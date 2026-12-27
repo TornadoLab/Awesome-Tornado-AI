@@ -58,19 +58,24 @@
     "ref-10cdfedab052",
     "ref-e183b85650d3",
     "ref-4242f45f93cf",
+    "ref-d6a1b93ad7d0",
     "ref-e6eda8be1412",
     "ref-d3f43024b1c5",
     "ref-8eeef8ee16db",
+    "ref-c6a4fe564723",
     "ref-a497ff4ec186",
     "ref-464dd8cf296e",
     "ref-b9e4e95505c7",
     "ref-6c160ad5b673",
     "ref-6689464af100",
     "ref-2ebddfb5007d",
+    "ref-4688b350dbfe",
     "ref-86fa9cf04b45",
+    "ref-21d897ba1be5",
     "ref-4da268df31c1",
     "ref-90ea1a7ab319",
     "ref-1607b782c641",
+    "ref-59eb2fcf352f",
     "ref-a75120ea51c8",
     "ref-c51153aba71b",
     "ref-02c23425b260",
@@ -430,6 +435,7 @@
     "ref-101e70676602",
     "ref-740d22468eaa",
     "ref-a558e97d6480",
+    "ref-7085c9f94b3b",
     "ref-0ec619717d17",
     "ref-bf21cb091905",
     "ref-65de05413f36",
@@ -527,6 +533,7 @@
     "ref-71437a77dee6",
     "ref-126467bf1f68",
     "ref-4d7d040e6c63",
+    "ref-3d5a6d4b3fa8",
     "ref-1844ff0a4f3c",
     "ref-ee635e8f5da3",
     "ref-f6239c9106b8",
@@ -934,6 +941,12 @@
       "new": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6099912.1/PMC6099912.1.pdf"
     },
     {
+      "catalog_id": "ref-21d897ba1be5",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://nwafiles.nwas.org/file/nwafiles/jom/articles/2018/2018-JOM1/2018-JOM1.pdf"
+    },
+    {
       "catalog_id": "ref-4da268df31c1",
       "field": "open_pdf_url",
       "old": null,
@@ -950,6 +963,12 @@
       "field": "open_pdf_url",
       "old": null,
       "new": "https://par.nsf.gov/servlets/purl/10145956"
+    },
+    {
+      "catalog_id": "ref-59eb2fcf352f",
+      "field": "open_pdf_url",
+      "old": null,
+      "new": "https://www.jstage.jst.go.jp/article/jdr/14/2/14_235/_pdf/-char/en"
     },
     {
       "catalog_id": "ref-a75120ea51c8",
@@ -7481,7 +7500,7 @@
     }
   ],
   "metadata": {
-    "documents_checked": 962,
+    "documents_checked": 964,
     "reading_notes_added_to_existing": 8,
     "added_with_reading_note": 50,
     "reference_only": 7,
@@ -7498,10 +7517,10 @@
     "added": 333,
     "previous": 2625,
     "removed": 1,
-    "attached_to_older_entries": 448,
-    "total": 3405,
+    "attached_to_older_entries": 450,
+    "total": 3407,
     "evidence": "2026-12-27-r6-pdf-checks.csv",
-    "sha256_lf": "34eb36326b18a6b6890ce3526be883f1a5bae295aa4e4ddd5ac4f8d46a7bbf9a"
+    "sha256_lf": "7740a58c7fced927ed3740141fa58a09fc565d177fc4fff6a3ef31c101302fa3"
   },
   "repository_search": {
     "provider": "GitHub repository and file search, paper metadata and software bibliographies",
@@ -7536,9 +7555,9 @@
     "github_materials_only": 12
   },
   "pdf_link_check": {
-    "documents_linked": 962,
+    "documents_linked": 964,
     "by_field": {
-      "open_pdf_url": 781,
+      "open_pdf_url": 783,
       "materials_url": 181
     },
     "new_document_versions": {

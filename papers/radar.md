@@ -2619,9 +2619,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 <a id="ref-59eb2fcf352f"></a>
 **2019 · Development of Multi-Parameter Phased Array Weather Radar (MP-PAWR) and Early Detection of Torrential Rainfall and Tornado Risk**
 
-Nobuhiro Takahashi; Tomoo Ushio; Katsuhiro Nakagawa; Fumihiko Mizutani; Koyuru Iwanami; Akihiko Yamaji; Takeshi Kawagoe; Masahiko Osada; Takehiro Ohta; Masaki Kawasaki; Nagoya University Furo-cho, Chikusaku, Nagoya, Aichi 464-8601, Japan; Tokyo Metropolitan University, Tokyo, Japan; National Institute of Information and Communications Technology, Tokyo, Japan; Toshiba Infrastructure Systems and Solutions Corporation, Kanagawa, Japan; National Research Institute for Earth Science and Disaster Resilience, Ibaraki, Japan; Japan Weather Association, Tokyo, Japan; Railway Technical Research Institute, Tokyo, Japan; Saitama University, Saitama, Japan; Yamaguchi University, Yamaguchi, Japan; National Institute for Land and Infrastructure Management, Ibaraki, Japan · *Journal of Disaster Research* · `journal` · `direct` · `bibliographic`
+Nobuhiro Takahashi; Tomoo Ushio; Katsuhiro Nakagawa; Fumihiko Mizutani; Koyuru Iwanami; Akihiko Yamaji; Takeshi Kawagoe; Masahiko Osada; Takehiro Ohta; Masaki Kawasaki · *Journal of Disaster Research · vol. 14 · no. 2 · pp. 235–247* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.20965/jdr.2019.p0235) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2019.p0235)
+[DOI](https://doi.org/10.20965/jdr.2019.p0235) · [Open PDF](https://www.jstage.jst.go.jp/article/jdr/14/2/14_235/_pdf/-char/en) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2019.p0235) · [Evidence](https://www.fujipress.jp/jdr/dr/dsstr001400020235/?lang=ja)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 

@@ -8,6 +8,8 @@ The [task list](../data/ai_tasks.json) groups selected works by the target evalu
 
 The [candidate ledger](../data/curation/2026-12-27-r6-screen.csv) records version and companion decisions separately from new publications. For a withdrawn arXiv deposit, document the notice in the ledger, record the unversioned identifier in `withdrawn_arxiv` and remove all active copies of that deposit. Keep published records and their own identifiers. A correction or a partial manuscript requires separate review.
 
+Check the title page or journal credits when a metadata provider places affiliations among the author names. Preserve institutional credits for group-authored documents. A shared surname and initials alone cannot establish duplicate authorship.
+
 For new PDF links, verify file type, page count and title or provenance. A supplementary file belongs in materials. For conference volumes, link to the PDF page where each contribution begins and record the checksum and page count of the whole volume. Keep programme-only records separate from open papers. For a data or weight deposit, record the provider and paper relationship. Document the scope of additional repositories or third-party software separately from the primary author release. [Search hits](../data/curation/2026-12-27-r6-github.csv) can indicate citations only.
 
 ## Sources and retrieval

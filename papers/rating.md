@@ -859,9 +859,9 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 <a id="ref-21d897ba1be5"></a>
 **2018 · Relationship of Low-Level Instability and Tornado Damage Rating Based on Observed Soundings**
 
-National Weather Service Weather Forecast Office, New Braunfels, Texas; NICHOLAS HAMPSHIRE; RICHARD MOSIER; NOAA/NWS/NCEP Storm Prediction Center, Norman, Oklahoma; TED RYAN; National Weather Service Weather Forecast Office, Fort Worth, Texas; DENNIS CAVANAUGH; National Weather Service Weather Forecast Office, Little Rock, Arkansas · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
+Nicholas L. Hampshire; Richard M. Mosier; Ted M. Ryan; Dennis E. Cavanaugh · *Journal of Operational Meteorology · vol. 6 · no. 1 · pp. 1–12* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2018.0601) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2018.0601)
+[DOI](https://doi.org/10.15191/nwajom.2018.0601) · [Open PDF](https://nwafiles.nwas.org/file/nwafiles/jom/articles/2018/2018-JOM1/2018-JOM1.pdf) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2018.0601)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1454,9 +1454,9 @@ Conference abstract or poster. Consult the author or conference for a full paper
 <a id="ref-d6a1b93ad7d0"></a>
 **2013 · Development of the EF-Scale for Tornado Intensity**
 
-Kishor C. Mehta; National Wind Institute (NWI), Texas Tech University, 2500 Broadway, Lubbock, TX 79409, USA · *Journal of Disaster Research* · `journal` · `direct` · `bibliographic`
+Kishor C. Mehta · *Journal of Disaster Research · vol. 8 · no. 6 · pp. 1034–1041* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.20965/jdr.2013.p1034) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2013.p1034)
+[DOI](https://doi.org/10.20965/jdr.2013.p1034) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2013.p1034) · [Evidence](https://www.fujipress.jp/jdr/dr/dsstr000800061034/)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1551,7 +1551,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-c6a4fe564723"></a>
 **2013 · Wind Speed of Tornado to Make a Road Damage**
 
-Minoru Noda; The University of Tokushima, 2-1 Minami-Josanjima, Tokushima 770-8506, Japan; Fumiaki Nagao · *Journal of Disaster Research* · `journal` · `direct` · `bibliographic`
+Minoru Noda; Fumiaki Nagao · *Journal of Disaster Research · vol. 8 · no. 6 · pp. 1090–1095* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.20965/jdr.2013.p1090) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2013.p1090)
 

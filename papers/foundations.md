@@ -834,7 +834,7 @@ An illustrative calculation under model assumptions. Do not treat the computed q
 <a id="ref-66dfaa9bf1bd"></a>
 **2026 · SUPERCELL DYNAMICS AND TORNADOGENESIS IN THE VENETO REGION: SYNOPTIC AND MESOSCALE REANALYSIS OF THE 8 JULY 2015 EF4 TORNADO**
 
-Center for Climate Change, Institute for Interdisciplinary and Multidisciplinary Studies, University of Montenegro, Cetinjska br. 2, 81000 Podgorica, Montenegro,      Department of Geography, Faculty of Philosophy, University of Montenegro, Danila Bojovića bb., 81400 Nikšić, Montenegro; Jovan MIHAJLOVIĆ; Zorica VULOVIĆ; Department of Tourism, Faculty of Geography, University of Belgrade, Studentski trg 3/III, 11000 Belgrade, Republic of Serbia · *Carpathian Journal of Earth and Environmental Sciences* · `journal` · `direct` · `bibliographic`
+Jovan Mihajlović; Zorica Vulović · *Carpathian Journal of Earth and Environmental Sciences* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.26471/cjees/2026/021/360) · [Open PDF](https://www.cjees.ro/actions/actionDownload.php?fileId=1749) · [Evidence](https://api.crossref.org/works/10.26471%2Fcjees%2F2026%2F021%2F360)
 
@@ -6574,17 +6574,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-4688b350dbfe"></a>
 **2018 · Numerical Investigation on Temperature and Flow Characteristics of a Tornado-Like Vortex by using Large-Eddy Simulation**
 
-K. Li; School of Energy
-                        and Environment, Inner Mongolia University of Science and Technology,
-                        Baotou, Inner Mongolia, 014010, China; M. Xiang; College of
-                        Aerospace Science and Engineering, National University of Defense
-                        Technology, Changsha, Hunan, 410073, P.R. China; Y. Hu; Institute of
-                        Thermal Engineering, Tsinghua University, Beijing 100084,
-                        China; X. L. Huang; Institute of
-                        Thermal Engineering, Tsinghua University, Beijing 100084,
-                        China; H. Y. Qi; Institute of
-                        Thermal Engineering, Tsinghua University, Beijing 100084,
-                        China · *Journal of Applied Fluid Mechanics* · `journal` · `direct` · `bibliographic`
+K. Li; M. Xiang; Y. Hu; X. L. Huang; H. Y. Qi · *Journal of Applied Fluid Mechanics · vol. 11 · no. 3 · pp. 585–595* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.29252/jafm.11.03.28239) · [Evidence](https://api.crossref.org/works/10.29252%2Fjafm.11.03.28239)
 

@@ -5685,11 +5685,11 @@ No reliable author byline in the available metadata.
 <a id="ref-9472d1cfafae"></a>
 **1923 · The Austin, Texas, Tornadoes of May 4, 1922**
 
-University Of Texas At Austin · *University of Texas at Austin* · `report` · `direct` · `bibliographic`
+Frederic W. Simonds · *University of Texas Bulletin · no. 2307 · 15 February 1923* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15781/t25m62k30) · [Evidence](https://repositories.lib.utexas.edu/handle/2152/53911)
+[DOI](https://doi.org/10.15781/t25m62k30) · [Evidence](https://repositories.lib.utexas.edu/handle/2152/53911) · [Evidence](https://www.aoml.noaa.gov/general/lib/Disaster%20Series/Natural%20Disaster%20Series%20Bibliographies.pdf#page=41)
 
-Bibliographic record. Consult the paper for methods and results.
+NOAA’s Natural Disaster Series bibliography credits Frederic W. Simonds. The university repository lists the institution.
 
 ---
 

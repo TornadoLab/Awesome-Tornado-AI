@@ -17769,8 +17769,7 @@
     "year": 2013,
     "title": "Development of the EF-Scale for Tornado Intensity",
     "authors": [
-      "Kishor C. Mehta",
-      "National Wind Institute (NWI), Texas Tech University, 2500 Broadway, Lubbock, TX 79409, USA"
+      "Kishor C. Mehta"
     ],
     "authors_complete": true,
     "venue": "Journal of Disaster Research",
@@ -17792,13 +17791,15 @@
     "caveat": "Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.",
     "sources": [
       "https://doi.org/10.20965/jdr.2013.p1034",
-      "https://api.crossref.org/works/10.20965%2Fjdr.2013.p1034"
+      "https://api.crossref.org/works/10.20965%2Fjdr.2013.p1034",
+      "https://www.fujipress.jp/jdr/dr/dsstr000800061034/"
     ],
     "verification": {
       "level": "metadata",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-27",
       "reproduced": false
-    }
+    },
+    "citation_locator": "vol. 8 · no. 6 · pp. 1034–1041"
   },
   {
     "id": "ref-55c9ee740d22",
@@ -18743,7 +18744,6 @@
     "title": "Wind Speed of Tornado to Make a Road Damage",
     "authors": [
       "Minoru Noda",
-      "The University of Tokushima, 2-1 Minami-Josanjima, Tokushima 770-8506, Japan",
       "Fumiaki Nagao"
     ],
     "authors_complete": true,
@@ -18770,9 +18770,10 @@
     ],
     "verification": {
       "level": "metadata",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-27",
       "reproduced": false
-    }
+    },
+    "citation_locator": "vol. 8 · no. 6 · pp. 1090–1095"
   },
   {
     "id": "ref-421b3757d0c5",
@@ -22652,18 +22653,12 @@
     "year": 2017,
     "title": "Lower Mississippi River Valley Quasi-Linear Convective System Tornado Environments and Radar Signatures",
     "authors": [
-      "NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma",
-      "JARET W ROGERS",
-      "BROOKE A HAGENHOFF",
-      "University of North Dakota, Grand Forks, North Dakota",
-      "ARIEL E. COHEN",
-      "NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma",
-      "RICHARD L. THOMPSON",
-      "NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma",
-      "BRYAN T SMITH",
-      "NOAA/NWS/NCEP/Storm Prediction Center, Norman, Oklahoma",
-      "ERIC E. CARPENTER",
-      "NOAA/NWS, Jackson, Mississippi"
+      "Jaret W. Rogers",
+      "Brooke A. Hagenhoff",
+      "Ariel E. Cohen",
+      "Richard L. Thompson",
+      "Bryan T. Smith",
+      "Eric E. Carpenter"
     ],
     "authors_complete": true,
     "venue": "Journal of Operational Meteorology",
@@ -22690,7 +22685,7 @@
     ],
     "verification": {
       "level": "metadata",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-27",
       "reproduced": false
     },
     "open_pdf_url": "https://www.spc.noaa.gov/publications/rogers/lmvqlcst.pdf"
@@ -23813,15 +23808,10 @@
     "title": "Numerical Investigation on Temperature and Flow Characteristics of a Tornado-Like Vortex by using Large-Eddy Simulation",
     "authors": [
       "K. Li",
-      "School of Energy\n                        and Environment, Inner Mongolia University of Science and Technology,\n                        Baotou, Inner Mongolia, 014010, China",
       "M. Xiang",
-      "College of\n                        Aerospace Science and Engineering, National University of Defense\n                        Technology, Changsha, Hunan, 410073, P.R. China",
       "Y. Hu",
-      "Institute of\n                        Thermal Engineering, Tsinghua University, Beijing 100084,\n                        China",
       "X. L. Huang",
-      "Institute of\n                        Thermal Engineering, Tsinghua University, Beijing 100084,\n                        China",
-      "H. Y. Qi",
-      "Institute of\n                        Thermal Engineering, Tsinghua University, Beijing 100084,\n                        China"
+      "H. Y. Qi"
     ],
     "authors_complete": true,
     "venue": "Journal of Applied Fluid Mechanics",
@@ -23847,9 +23837,10 @@
     ],
     "verification": {
       "level": "metadata",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-27",
       "reproduced": false
-    }
+    },
+    "citation_locator": "vol. 11 · no. 3 · pp. 585–595"
   },
   {
     "id": "ref-8f10dd8f4f41",
@@ -24094,14 +24085,10 @@
     "year": 2018,
     "title": "Relationship of Low-Level Instability and Tornado Damage Rating Based on Observed Soundings",
     "authors": [
-      "National Weather Service Weather Forecast Office, New Braunfels, Texas",
-      "NICHOLAS HAMPSHIRE",
-      "RICHARD MOSIER",
-      "NOAA/NWS/NCEP Storm Prediction Center, Norman, Oklahoma",
-      "TED RYAN",
-      "National Weather Service Weather Forecast Office, Fort Worth, Texas",
-      "DENNIS CAVANAUGH",
-      "National Weather Service Weather Forecast Office, Little Rock, Arkansas"
+      "Nicholas L. Hampshire",
+      "Richard M. Mosier",
+      "Ted M. Ryan",
+      "Dennis E. Cavanaugh"
     ],
     "authors_complete": true,
     "venue": "Journal of Operational Meteorology",
@@ -24123,13 +24110,16 @@
     "caveat": "Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.",
     "sources": [
       "https://doi.org/10.15191/nwajom.2018.0601",
-      "https://api.crossref.org/works/10.15191%2Fnwajom.2018.0601"
+      "https://api.crossref.org/works/10.15191%2Fnwajom.2018.0601",
+      "https://nwafiles.nwas.org/file/nwafiles/jom/articles/2018/2018-JOM1/2018-JOM1.pdf"
     ],
     "verification": {
       "level": "metadata",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-27",
       "reproduced": false
-    }
+    },
+    "citation_locator": "vol. 6 · no. 1 · pp. 1–12",
+    "open_pdf_url": "https://nwafiles.nwas.org/file/nwafiles/jom/articles/2018/2018-JOM1/2018-JOM1.pdf"
   },
   {
     "id": "ref-7e304a6ca81b",
@@ -24615,17 +24605,7 @@
       "Takeshi Kawagoe",
       "Masahiko Osada",
       "Takehiro Ohta",
-      "Masaki Kawasaki",
-      "Nagoya University Furo-cho, Chikusaku, Nagoya, Aichi 464-8601, Japan",
-      "Tokyo Metropolitan University, Tokyo, Japan",
-      "National Institute of Information and Communications Technology, Tokyo, Japan",
-      "Toshiba Infrastructure Systems and Solutions Corporation, Kanagawa, Japan",
-      "National Research Institute for Earth Science and Disaster Resilience, Ibaraki, Japan",
-      "Japan Weather Association, Tokyo, Japan",
-      "Railway Technical Research Institute, Tokyo, Japan",
-      "Saitama University, Saitama, Japan",
-      "Yamaguchi University, Yamaguchi, Japan",
-      "National Institute for Land and Infrastructure Management, Ibaraki, Japan"
+      "Masaki Kawasaki"
     ],
     "authors_complete": true,
     "venue": "Journal of Disaster Research",
@@ -24647,13 +24627,17 @@
     "caveat": "Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.",
     "sources": [
       "https://doi.org/10.20965/jdr.2019.p0235",
-      "https://api.crossref.org/works/10.20965%2Fjdr.2019.p0235"
+      "https://api.crossref.org/works/10.20965%2Fjdr.2019.p0235",
+      "https://www.fujipress.jp/jdr/dr/dsstr001400020235/?lang=ja",
+      "https://www.jstage.jst.go.jp/article/jdr/14/2/14_235/_pdf/-char/en"
     ],
     "verification": {
       "level": "metadata",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-27",
       "reproduced": false
-    }
+    },
+    "citation_locator": "vol. 14 · no. 2 · pp. 235–247",
+    "open_pdf_url": "https://www.jstage.jst.go.jp/article/jdr/14/2/14_235/_pdf/-char/en"
   },
   {
     "id": "ref-d568a73650e4",
@@ -34832,10 +34816,8 @@
     "year": 2026,
     "title": "SUPERCELL DYNAMICS AND TORNADOGENESIS IN THE VENETO REGION: SYNOPTIC AND MESOSCALE REANALYSIS OF THE 8 JULY 2015 EF4 TORNADO",
     "authors": [
-      "Center for Climate Change, Institute for Interdisciplinary and Multidisciplinary Studies, University of Montenegro, Cetinjska br. 2, 81000 Podgorica, Montenegro,      Department of Geography, Faculty of Philosophy, University of Montenegro, Danila Bojovića bb., 81400 Nikšić, Montenegro",
-      "Jovan MIHAJLOVIĆ",
-      "Zorica VULOVIĆ",
-      "Department of Tourism, Faculty of Geography, University of Belgrade, Studentski trg 3/III, 11000 Belgrade, Republic of Serbia"
+      "Jovan Mihajlović",
+      "Zorica Vulović"
     ],
     "authors_complete": true,
     "venue": "Carpathian Journal of Earth and Environmental Sciences",
@@ -34862,7 +34844,7 @@
     ],
     "verification": {
       "level": "metadata",
-      "checked_on": "2026-09-29",
+      "checked_on": "2026-12-27",
       "reproduced": false
     },
     "open_pdf_url": "https://www.cjees.ro/actions/actionDownload.php?fileId=1749"
@@ -227815,7 +227797,8 @@
     "open_pdf_url": "https://dnr.sc.gov/climate/sco/Publications/April13Tornadoes_Final.pdf",
     "caveat": "Repository or technical item. Publication format and peer review may be unspecified.",
     "summary": "Tornadoes · Foundations & dynamics. Bibliographic record.",
-    "summary_zh": "龙卷 · 物理基础与龙卷动力学。已收录题录，方法与结果待核。"
+    "summary_zh": "龙卷 · 物理基础与龙卷动力学。已收录题录，方法与结果待核。",
+    "institutional_byline": true
   },
   {
     "id": "ref-0ec619717d17",
@@ -316022,10 +316005,8 @@
     "year": 2017,
     "title": "Short-term Forecasts of Left-Moving Supercells from an Experimental Warn-on-Forecast System",
     "authors": [
-      "Cooperative Institute for Mesoscale Meteorological Studies, University of Oklahoma, Norman, Oklahoma",
-      "THOMAS A. JONES",
-      "CAMERON NIXON",
-      "Texas Tech University, Lubbock, Texas"
+      "Thomas A. Jones",
+      "Cameron Nixon"
     ],
     "authors_complete": true,
     "venue": "Journal of Operational Meteorology",
@@ -316048,12 +316029,13 @@
       "reproduced": false
     },
     "added_in": "0.7.0",
-    "citation_locator": "vol. 05 · no. 13 · pp. 161–170",
+    "citation_locator": "vol. 5 · no. 13 · pp. 161–170",
     "caveat": "Background research. Bibliographic metadata only. Methods and results have not been independently evaluated.",
     "sources": [
       "https://doi.org/10.15191/nwajom.2017.0513",
       "https://repository.library.noaa.gov/view/noaa/32238/noaa_32238_DS1.pdf",
-      "https://repository.library.noaa.gov/view/noaa/32238"
+      "https://repository.library.noaa.gov/view/noaa/32238",
+      "https://nwafiles.nwas.org/file/nwafiles/jom/articles/2017/2017-JOM13/2017-JOM13.pdf"
     ],
     "summary": "Context · Probabilistic guidance & operations. Bibliographic record.",
     "summary_zh": "背景研究 · 概率预报、数值模式与业务应用。已收录题录，方法与结果待核。",
@@ -344600,10 +344582,10 @@
     "year": 1923,
     "title": "The Austin, Texas, Tornadoes of May 4, 1922",
     "authors": [
-      "University Of Texas At Austin"
+      "Frederic W. Simonds"
     ],
     "authors_complete": true,
-    "venue": "University of Texas at Austin",
+    "venue": "University of Texas Bulletin",
     "publication_status": "report",
     "category": "impacts",
     "scope": "direct",
@@ -344619,7 +344601,8 @@
     "preprint_year": null,
     "sources": [
       "https://doi.org/10.15781/t25m62k30",
-      "https://repositories.lib.utexas.edu/handle/2152/53911"
+      "https://repositories.lib.utexas.edu/handle/2152/53911",
+      "https://www.aoml.noaa.gov/general/lib/Disaster%20Series/Natural%20Disaster%20Series%20Bibliographies.pdf#page=41"
     ],
     "verification": {
       "level": "metadata",
@@ -344629,7 +344612,8 @@
     "added_in": "0.10.0",
     "summary": "Tornadoes · Damage recognition & impacts. Bibliographic record.",
     "summary_zh": "龙卷 · 灾后视觉识别与影响评估。已收录题录，方法与结果待核。",
-    "caveat": "Bibliographic record. Consult the paper for methods and results."
+    "caveat": "NOAA’s Natural Disaster Series bibliography credits Frederic W. Simonds. The university repository lists the institution.",
+    "citation_locator": "no. 2307 · 15 February 1923"
   },
   {
     "id": "ref-4ef3e218946c",
@@ -347918,10 +347902,8 @@
     "year": 2024,
     "title": "Time-series Analysis of Impact of Severe Weather Events on Traffic and Mobility Patterns",
     "authors": [
-      "Wichita State University",
       "Adelyn Heuer",
-      "Ehsan Salari",
-      "Wichita State University"
+      "Ehsan Salari"
     ],
     "authors_complete": true,
     "venue": "IISE Annual Conference & Expo 2024",

@@ -1467,7 +1467,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-d1806a04bc44"></a>
 **2024 · Time-series Analysis of Impact of Severe Weather Events on Traffic and Mobility Patterns**
 
-Wichita State University; Adelyn Heuer; Ehsan Salari; Wichita State University · *IISE Annual Conference & Expo 2024 · pp. 1095–1100* · `conference` · `direct` · `bibliographic`
+Adelyn Heuer; Ehsan Salari · *IISE Annual Conference & Expo 2024 · pp. 1095–1100* · `conference` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.21872/2024iise_7141) · [Open PDF](https://par.nsf.gov/servlets/purl/10689779) · [Evidence](https://openalex.org/W4413419708) · [Evidence](https://par.nsf.gov/biblio/10689779)
 
