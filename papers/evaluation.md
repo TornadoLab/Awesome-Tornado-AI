@@ -1,6 +1,6 @@
 # Evaluation, uncertainty & reviews
 
-评估、不确定性与综述 · 308 records · snapshot 2026-12-27
+评估、不确定性与综述 · 314 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -497,7 +497,7 @@ Bibliographic record. Consult the paper for methods and results.
 
 Mariana G. Cains; Christopher D. Wirz; Julie L. Demuth; Ann Bostrom; David John Gagne; Amy McGovern; Ryan A. Sobash; Deianna Madlambayan · *Weather and Forecasting · vol. 39 · no. 8 · pp. 1219–1241* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-23-0180.1) · [Evidence](https://journals.ametsoc.org/view/journals/wefo/39/8/WAF-D-23-0180.1.xml)
+[DOI](https://doi.org/10.1175/waf-d-23-0180.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70844/noaa_70844_DS1.pdf) · [Evidence](https://journals.ametsoc.org/view/journals/wefo/39/8/WAF-D-23-0180.1.xml) · [Evidence](https://repository.library.noaa.gov/view/noaa/70844)
 
 Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
@@ -1172,7 +1172,7 @@ Traces how observing systems, physical understanding and numerical prediction ch
 - **Reading caution:** This broad historical review does not replace tornado-specific validation. Metadata/abstract-level review; experiments not independently reproduced.
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/amsmonographs-d-18-0026.1) · [Evidence](https://api.crossref.org/works/10.1175%2Famsmonographs-d-18-0026.1)
+[DOI](https://doi.org/10.1175/amsmonographs-d-18-0026.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52712/noaa_52712_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Famsmonographs-d-18-0026.1) · [Evidence](https://repository.library.noaa.gov/view/noaa/52712)
 
 Code availability: not verified in this snapshot.
 
@@ -2128,6 +2128,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a06aaa130749"></a>
+**2013 · Verification of multi-categorical thunderstorm forecasts at the European Storm Forecast Experiment over the period 2009-2013**
+
+Oscar van der Velde; Pieter Groenemeijer; Helge Tuschy; Christoph Gatzen; Johannes Dahl; Oliver Schlenczek; Tomas Pucik; Marko Korosec; Georg Pistotnik; Thilo Kühne · *7th European Conference on Severe Storms · ECSS 2013 · 191* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A191)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-0fbb1b050707"></a>
 **2013 · 为了龙卷风预警：从约翰·芬利到藤田哲也**
 
@@ -2839,6 +2850,17 @@ Bibliographic record. Consult the paper for methods and results.
 
 ---
 
+<a id="ref-c16362273171"></a>
+**1999 · A Review of Research and Development Activity Related to WSR-88D Algorithms (12 March 1999)**
+
+System Technology Associates, Inc. · *WSR-88D Operational Support Facility · 12 March 1999 · 100 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/1999.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/welcome.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-b95a023522f7"></a>
 **1999 · Improved Accuracy in Severe Storm Forecasting by the Severe Local Storms Unit during the Last 25 Years: Then versus Now**
 
@@ -2869,6 +2891,17 @@ R.E. Peterson · *Journal of Wind Engineering and Industrial Aerodynamics* · `j
 [DOI](https://doi.org/10.1016/s0167-6105%2898%2900010-5) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0167-6105%2898%2900010-5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c997edf1e20d"></a>
+**1998 · A Review of Research and Development Activity Related to WSR-88D Algorithms (6 March 1998)**
+
+System Technology Associates, Inc. · *WSR-88D Operational Support Facility · 6 March 1998 · 108 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/1998.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/welcome.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -2949,6 +2982,17 @@ Institutional publication. Consult the archived report for methods and results.
 
 ---
 
+<a id="ref-36d46d02b118"></a>
+**1997 · A Review of Research and Development Activity Related to WSR-88D Algorithms (27 March 1997)**
+
+System Technology Associates, Inc. · *WSR-88D Operational Support Facility · 27 March 1997 · 131 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/1997.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/welcome.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-354fb9ff9a0c"></a>
 **1997 · March 1, 1997, Arkansas tornado outbreak**
 
@@ -2968,6 +3012,17 @@ Bob Boreman; Axel Graumann; Neal Lott; Doug Ross; Tom Ross; Matthew C. Sittel ·
 [Primary source](https://repository.library.noaa.gov/view/noaa/13822) · [Open PDF](https://repository.library.noaa.gov/view/noaa/13822/noaa_13822_DS1.pdf)
 
 Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-f6e83fb8431c"></a>
+**1996 · A Review of Research and Development Activity Related to WSR-88D Algorithms (25 March 1996)**
+
+System Technology Associates, Inc. · *WSR-88D Operational Support Facility · 25 March 1996 · 121 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/1996.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/welcome.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -3032,6 +3087,19 @@ Institutional publication. Consult the archived report for methods and results.
 [Bibliographic index](https://openalex.org/W900859898)
 
 Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-5394bd79a4ae"></a>
+**1994 · Review of Research, Development, and Evaluation Activity of WSR-88D Algorithms (29 October 1994)**
+
+Also indexed as *Review of Research, Development, and Evaluation Activity of WSR-88D Algorithms*
+
+System Technology Associates, Inc. · *WSR-88D Operational Support Facility · 29 October 1994 · 165 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/1994.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/welcome.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 

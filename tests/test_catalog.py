@@ -786,7 +786,8 @@ class CatalogTests(unittest.TestCase):
         deposits = {r['url'] for r in audit['materials_checks'] if r.get('kind')=='deposit'
                     and r.get('check') and safe_url(r.get('evidence','')) and
                     r['url'].startswith(('https://doi.org/10.5281/zenodo.', 'https://doi.org/10.5061/dryad.',
-                                         'https://doi.org/10.6084/m9.figshare.', 'https://figshare.com/projects/'))}
+                                         'https://doi.org/10.6084/m9.figshare.', 'https://figshare.com/projects/',
+                                         'https://huggingface.co/nvidia/'))}
         self.assertEqual(deposits,{r['url'] for r in audit['materials_checks'] if r.get('kind')=='deposit'})
         repos = deposits | {r['url'] for r in audit['materials_checks'] if r.get('commit') and r['url'].startswith('https://github.com/')}
         expected=[(p['id'],field,p[field]) for p in papers if p.get('added_in')==audit['edition']

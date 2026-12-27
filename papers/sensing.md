@@ -1,6 +1,6 @@
 # Novel sensing & observation
 
-新型观测与传感 · 511 records · snapshot 2026-12-27
+新型观测与传感 · 522 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -465,6 +465,17 @@ Conference abstract or poster. Consult the author or conference for a full paper
 
 ---
 
+<a id="ref-ff1e59bd0d38"></a>
+**2024 · PODRADS: Low-power, low-cost vertically pointing radars to observe vertical velocities in tornadoes and convective storms**
+
+J. Snyder; P. Servello; D. Wasielewski · *12th European Conference on Radar in Meteorology and Hydrology · ID 363 · p. 260* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=260) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-ebfd7ff9e607"></a>
 **2024 · Pressure Measurements and Video Observations Near and Inside Three EF2 Tornadoes**
 
@@ -837,6 +848,17 @@ Brandon C. White; Ujjval Patel · *AIAA SCITECH 2022 Forum* · `conference` · `
 [DOI](https://doi.org/10.2514/6.2022-2615) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70610/noaa_70610_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70610) · [Evidence](https://api.crossref.org/works/10.2514%2F6.2022-2615)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4ea9761a587e"></a>
+**2022 · Radar deployments in the PERILS (Propagation, Evolution and Rotation in Linear Storms) southeastern tornado study**
+
+Karen Kosiba; Josh Wurman; Jeff Trapp; Steve Nesbitt; Matt Parker · *11th European Conference on Radar in Meteorology and Hydrology · p. 97* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=97) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -1429,7 +1451,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Paul M. Markowski; Nathan T. Lis; David D. Turner; Temple R. Lee; Michael S. Buban · *Monthly Weather Review · vol. 147 · no. 10 · pp. 3811–3824* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-19-0091.1) · [Evidence](https://openalex.org/W2968780500)
+[DOI](https://doi.org/10.1175/mwr-d-19-0091.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25553/noaa_25553_DS1.pdf) · [Evidence](https://openalex.org/W2968780500) · [Evidence](https://repository.library.noaa.gov/view/noaa/25553)
 
 Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
 
@@ -2481,6 +2503,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-47a89483124b"></a>
+**2013 · AN OVERVIEW OF THE ELECTRICAL ACTIVITY RECORDED DURING PEACH, THE ATMOSPHERIC ELECTRICITY COMPONENT OF HYMEX**
+
+Eric Defer; Sylvain Coquillat; Jean-Pierre Pinty; Serge Soula; Jean-Michel Martin; Serge Prieur; Evelyne Richard; William Rison; Paul Krehbiel; Ronald Thomas; Daniel Rodeheffer; Veronique Ducrocq; Olivier Bousquet; Odile Roussot; Laurent Labatut; Thomas Farges; Christian Vergeiner; Wolfgang Schulz; Graeme Anderson; Stephane Pedeboy; Hans-Dieter Betz; Kostas Lagouvardos; Pascal Ortega; Gilles Molinie; Patrice Blanchet · *7th European Conference on Severe Storms · ECSS 2013 · 169* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A169) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/169.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-b2d07304f060"></a>
 **2013 · Cloud-to-Ground Lightning Features of Tornadic Storms Occurred in Kanto, Japan, on May 6, 2012**
 
@@ -2552,9 +2585,20 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Joanna Zuzanna Popławska; Katarzyna Grabowska et al. (author metadata incomplete) · *Analele stiintifice ale Universitatii "Alexandru Ioan Cuza" din Iasi - seria Geografie · vol. 59 · no. 2 · pp. 31–47* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://www.analegeo.uaic.ro/index.php/SciGeo/article/download/280/pdf_16) · [Evidence](https://openalex.org/W2182926027)
+[Primary source](https://www.analegeo.uaic.ro/index.php/SciGeo/article/download/280/pdf_16) · [Research materials](https://www.essl.org/ECSS/2013/programme/abstracts/26.pdf) · [Evidence](https://openalex.org/W2182926027) · [Evidence](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A26)
 
-Bibliographic metadata only. No independent assessment of methods or results.
+Bibliographic metadata only. No independent assessment of methods or results. The linked conference material is a related contribution separate from this publication.
+
+---
+
+<a id="ref-f6ad1672eb13"></a>
+**2013 · Photogrammetric analysis of Tsukuba tornado**
+
+Koji Sassa; Hiromori Miyagi · *7th European Conference on Severe Storms · ECSS 2013 · 227* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A227) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/227.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -2875,6 +2919,39 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-b1471fdb67a8"></a>
+**2011 · Comparison and validation of satellite-based overshooting top detection methods**
+
+Petra Mikus; Kristopher Bedka; Natasa Strelec Mahovic · *6th European Conference on Severe Storms · ECSS 2011 · 53* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A53) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/53.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/53.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-3063aa4444cb"></a>
+**2011 · Correlating overshooting tops and severe weather**
+
+Petra Mikus; Natasa Strelec Mahovic · *6th European Conference on Severe Storms · ECSS 2011 · 16* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A16) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/16.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/16.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-140a376197e0"></a>
+**2011 · Infrasound generation by strong convective storms**
+
+Mariam Akhalkatsi; Grigol Gogoberidze · *6th European Conference on Severe Storms · ECSS 2011 · 17* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A17)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-c7a8a364dcc7"></a>
 ### 2011 · NASA satellite data assist in tornado damage assessments
 
@@ -2892,6 +2969,28 @@ Describes how NASA imagery can extend damage surveys of tornado paths in the sou
 [DOI](https://doi.org/10.1029/2011eo400002)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-6bf95011f763"></a>
+**2011 · Objective Satellite-Based Overshooting Top and Enhanced-V/Cold Ring Signature Detection: Validation and Their Relationships With Severe Weather**
+
+Kristopher Bedka; Jason Brunner; Richard Dworak; Wayne Feltz · *6th European Conference on Severe Storms · ECSS 2011 · 200* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A200) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/200.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/200.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-cd97292f5a17"></a>
+**2011 · Overshooting Tops derived from Meteosat/SEVIRI data – climatological approach.**
+
+Monika Pajek · *6th European Conference on Severe Storms · ECSS 2011 · 254* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A254)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -3164,6 +3263,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-601d35fef50d"></a>
+**2009 · Mobile mesonet observations in VORTEX2**
+
+Yvette P. Richardson; Paul M. Markowski; Joshua M. Wurman; Karen Kosiba · *5th European Conference on Severe Storms · ECSS 2009 · P09-08* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P09-08-richardson.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-d3ae4e6829c6"></a>
+**2009 · Mobile sounding measurements of the near-storm environment during VORTEX2**
+
+Matthew D. Parker; Adam J. French; Casey E. Letkewicz; Matthew J. Morin; Katherine Rojowsky; David Stark; George H. Bryan · *5th European Conference on Severe Storms · ECSS 2009 · P09-07* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P09-07-parker.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-0f1f59bbe84f"></a>
 **2009 · P101 放射線と磁場を捉えた、竜巻・積乱雲を再現した室内実験**
 
@@ -3202,7 +3323,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Nicolau Pineda; Joan Bech; Tomeu Rigo; Juan Montañá Puig; Oscar Arnoud Van der Velde et al. (author metadata incomplete) · *Universitat Politècnica de Catalunya* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://upcommons.upc.edu/handle/2117/7441) · [Evidence](https://openalex.org/W1875689671)
+[Primary source](https://upcommons.upc.edu/handle/2117/7441) · [Research materials](https://www.essl.org/ECSS/2009/preprints/P02-07-pineda.pdf) · [Evidence](https://openalex.org/W1875689671)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 

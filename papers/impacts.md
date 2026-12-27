@@ -1,6 +1,6 @@
 # Damage recognition & impacts
 
-灾后视觉识别与影响评估 · 493 records · snapshot 2026-12-27
+灾后视觉识别与影响评估 · 497 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -1502,6 +1502,17 @@ Martin Cupal; Josef Čech; Monika Doležalová; Vítězslava Hlavinková; Pavel 
 [DOI](https://doi.org/10.13164/si.2021.4.29) · [Evidence](https://openalex.org/W4206958043)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-58beb8a276f5"></a>
+**2021 · 1924年6月22日龍捲風事件的氣象特徵與救災應變**
+
+凃函君; 談珮華; 孟憲康; 陳家琦; 黃文亭 · *天氣分析與預報研討會 · 110 年 · A4-15* · `conference` · `direct` · `bibliographic`
+
+[Open PDF](https://conf.cwa.gov.tw/media/cwa_past_conferences/110/fulltext/A4/A4-15_4_O_%E5%87%83%E5%87%BD%E5%90%9B_1924%E5%B9%B4.pdf) · [Evidence](https://conf.cwa.gov.tw/media/cwa_past_conferences/110/fulltext_main.htm)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -3013,6 +3024,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-305c603e195a"></a>
+**2015 · 梅雨季台南地區龍捲風致災事件分析**
+
+張智昇; 劉清煌 · *天氣分析與預報研討會 · 104 年 · 1-12* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://conf.cwa.gov.tw/media/cwa_past_conferences/104/104%E5%B9%B4%E5%85%A8%E6%96%87/1.%E5%A4%A7%E6%B0%A3%E7%9B%A3%E6%B8%AC%E8%88%87%E5%88%86%E6%9E%90/1-12-%E5%BC%B5%E6%99%BA%E6%98%87-%E6%A2%85%E9%9B%A8%E5%AD%A3%E5%8F%B0%E5%8D%97%E5%9C%B0%E5%8D%80%E9%BE%8D%E6%8D%B2%E9%A2%A8%E8%87%B4%E7%81%BD%E4%BA%8B%E4%BB%B6%E5%88%86%E6%9E%90.pdf) · [Evidence](https://conf.cwa.gov.tw/media/cwa_past_conferences/104/issue.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-421b3757d0c5"></a>
 **2014 · 20 May 2013 Moore, Oklahoma, Tornado: Damage Survey and Analysis**
 
@@ -3852,9 +3874,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 M. Putsay; A. Simon; I. Szenyán; J. Kerkmann; Gy. Horváth · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2010.08.008) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.08.008)
+[DOI](https://doi.org/10.1016/j.atmosres.2010.08.008) · [Research materials](https://www.essl.org/ECSS/2009/preprints/P07-18-putsay.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.08.008)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
+
+---
+
+<a id="ref-e395080df3e6"></a>
+**2011 · Consequences of Tornadic Storms in Urban Areas: Case Study of the Paris Tornado (France) in September 10, 1896**
+
+Emmanuel Wesolek; Pierre Mahieu · *6th European Conference on Severe Storms · ECSS 2011 · 112* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A112) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/112.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/112.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -3910,6 +3943,17 @@ Melissa Wagner · *Arizona State University Library Digital Repository (Arizona 
 [Primary source](https://hdl.handle.net/2286/R.I.8969) · [Evidence](https://openalex.org/W2187754932)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4d73b90bb742"></a>
+**2011 · The 14 July 2010 severe MCS event over parts of central Europe**
+
+Helge Tuschy; Marcus Beyer · *6th European Conference on Severe Storms · ECSS 2011 · 42* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A42) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/42.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/42.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -3995,9 +4039,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Veronika Beck; Nikolai Dotzek · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/2010jamc2254.1) · [Open PDF](https://elib.dlr.de/65098/1/Beck_and_Dotzek_2010.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F2010jamc2254.1)
+[DOI](https://doi.org/10.1175/2010jamc2254.1) · [Open PDF](https://elib.dlr.de/65098/1/Beck_and_Dotzek_2010.pdf) · [Research materials](https://www.essl.org/ECSS/2009/preprints/O11-05-beck.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F2010jamc2254.1)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
 
 ---
 

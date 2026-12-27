@@ -1,6 +1,6 @@
 # Statistical & classical ML
 
-统计学习与传统机器学习 · 129 records · snapshot 2026-12-27
+统计学习与传统机器学习 · 133 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -1218,6 +1218,37 @@ Bibliographic record. Consult the paper for methods and results.
 
 ---
 
+<a id="ref-e95a1c24bc44"></a>
+**2013 · On the identification of synoptic-scale controls associated with the presence or absence of tornado outbreaks**
+
+Chad Shafer; Charles Doswell; Lance Leslie; Michael Richman; Andrew Mercer; Mason Rowell; Stacey Hitchcock · *7th European Conference on Severe Storms · ECSS 2013 · 109* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A109) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/109.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-4e8f70dab385"></a>
+### 2013 · Using self-organizing maps to classify supercell proximity soundings from the rapid update cycle.
+
+Christopher Nowotarski; Anders Jensen · *7th European Conference on Severe Storms · ECSS 2013 · 51* · **abstract** · `direct` · `annotated`
+
+The authors group vertical profiles by their shape and examine how the frequency of tornado-producing storms varies among clusters. They consider weak and significant tornadic supercells separately.
+
+作者用自组织映射对 1,185 份邻近探空廓线聚类，再比较不同类别中弱龙卷、显著龙卷及其他风暴的分布。
+
+- **Method / input:** Self-organizing maps of atmospheric profiles / 1,185 Rapid Update Cycle proximity soundings.
+- **Target & horizon:** Classify environments by observed storm type.
+- **Reading caution:** Conference abstract on environmental classification. No fixed warning lead time is established.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A51)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-627326f2557e"></a>
 **2011 · Identification of severe weather outbreaks using kernel principal component analysis**
 
@@ -1279,6 +1310,17 @@ The model learns relationships among evolving weather objects. The paper examine
 [DOI](https://doi.org/10.1002/sam.10128) · [Open PDF](https://mcgovern-fagg.org/idea_html/pubs/mcgovern_sadm2011.pdf) · [Evidence](https://openalex.org/W1999317054)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b73b577215f9"></a>
+**2011 · Using the Spatial Coverage of Favorable Severe Weather Parameters in Forecasts of Severe Convection**
+
+Chad M. Shafer; Charles A. Doswell; Michael B. Richman; Lance M. Leslie; Andrew E. Mercer · *6th European Conference on Severe Storms · ECSS 2011 · 109* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A109) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/109.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -1385,6 +1427,17 @@ Applies support vector machines to spatiotemporal tornado prediction, providing 
 [DOI](https://doi.org/10.1080/03081070601068629) · [Evidence](https://api.crossref.org/works/10.1080%2F03081070601068629)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b355974a7895"></a>
+**2009 · Towards a power law distribution of tornadoes and cyclones and the relation to the Gutenberg-Richter law of earthquakes**
+
+Lisa Schielicke; Peter Névir · *5th European Conference on Severe Storms · ECSS 2009 · P01-05* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P01-05-schielicke.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 

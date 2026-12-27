@@ -1,6 +1,6 @@
 # Warnings, health & social response
 
-预警传播、健康与社会响应 · 965 records · snapshot 2026-12-27
+预警传播、健康与社会响应 · 966 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -6378,6 +6378,17 @@ Deanna Martin · *Health facilities management · vol. 26 · no. 7 · p. 48* · 
 [Primary source](https://pubmed.ncbi.nlm.nih.gov/23930433/) · [Evidence](https://openalex.org/W2241748578)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c0564c1072f5"></a>
+**2013 · Lay severe weather competence - A pilot study on Brazil, India, and Germany**
+
+Alexander G. Keul; Luci Hidalgo Nunes; Maria Luiza De Andrade Benini; Sanjay Sharma; Devajyoti Dutta; Melanie Korff · *7th European Conference on Severe Storms · ECSS 2013 · 87* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A87) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/abstracts/87.pdf) · [Evidence](https://www.essl.org/ECSS/2013/programme/presentations/87.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 

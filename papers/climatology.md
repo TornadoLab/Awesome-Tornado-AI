@@ -1,6 +1,6 @@
 # Climatology & environments
 
-气候统计、环境与区域研究 · 1260 records · snapshot 2026-12-27
+气候统计、环境与区域研究 · 1292 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -1982,6 +1982,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-dac39675afbf"></a>
+**2023 · 2016年至2022年台灣地區水陸龍捲分布與統計**
+
+王建棠 · *天氣分析與預報研討會 · 112 年 · A1-2* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://conf.cwa.gov.tw/media/cwa_past_conferences/112/A1/A1-2_O_%E7%8E%8B%E5%BB%BA%E6%A3%A0_2016%E5%B9%B4.pdf) · [Evidence](https://conf.cwa.gov.tw/media/cwa_past_conferences/112/fulltext_main.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-fce12a83eddb"></a>
 ### 2023 · 2022年中国龙卷活动及灾情特征
 
@@ -2759,6 +2770,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4a10767be0a5"></a>
+**2022 · Severe convective storm environments of northwestern Italy: Differences between coastal and inland areas**
+
+Enrico Solazzo; Francesco Battaglioli; Antonio Iengo; Davide Sacchetti · *11th European Conference on Radar in Meteorology and Hydrology · p. 230* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=230) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-7c47fba7d7f6"></a>
 **2022 · SPC Mesoscale Analysis Compared to Field-Project Soundings: Implications for Supercell Environment Studies**
 
@@ -2932,13 +2954,22 @@ Code availability: not verified in this snapshot.
 ---
 
 <a id="ref-94b4fff1f3a5"></a>
-**2021 · A characterisation of Alpine mesocyclone occurrence**
+### 2021 · A characterisation of Alpine mesocyclone occurrence
 
-Monika Feldmann; Urs Germann; Marco Gabella; Alexis Berne · *Weather and Climate Dynamics* · `journal` · `context` · `bibliographic`
+Monika Feldmann; Urs Germann; Marco Gabella; Alexis Berne · *Weather and Climate Dynamics* · **journal** · `context` · `annotated`
 
-[DOI](https://doi.org/10.5194/wcd-2-1225-2021) · [Open PDF](https://wcd.copernicus.org/articles/2/1225/2021/wcd-2-1225-2021.pdf) · [Evidence](https://doi.org/10.5281/zenodo.5122519) · [Evidence](https://doi.org/10.5194/wcd-2021-53) · [Evidence](https://wcd.copernicus.org/articles/2/1225/2021/wcd-2-1225-2021-discussion.html) · [Evidence](https://doi.org/10.5281/zenodo.5122518) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-2-1225-2021)
+The study maps the occurrence of Alpine mesocyclones. The author's implementation identifies cyclonic and anticyclonic rotation within detected thunderstorm boundaries.
 
-Crossref metadata. Study design, results and code execution remain unverified.
+论文研究阿尔卑斯地区中气旋的分布。作者提供的程序在雷暴轮廓内识别气旋式和反气旋式旋转。
+
+- **Method / input:** M-DATING Doppler mesocyclone detection / Swiss radar network observations and thunderstorm contours.
+- **Target & horizon:** Identify and characterize rotating parent storms.
+- **Reading caution:** The released algorithm detects rotating storms. Surface tornado confirmation requires separate evidence.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.5194/wcd-2-1225-2021) · [Code](https://github.com/feldmann-m/M-DATING) · [Open PDF](https://wcd.copernicus.org/articles/2/1225/2021/wcd-2-1225-2021.pdf) · [Evidence](https://doi.org/10.5281/zenodo.5122519) · [Evidence](https://doi.org/10.5194/wcd-2021-53) · [Evidence](https://wcd.copernicus.org/articles/2/1225/2021/wcd-2-1225-2021-discussion.html) · [Evidence](https://doi.org/10.5281/zenodo.5122518) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-2-1225-2021) · [Evidence](https://github.com/feldmann-m/M-DATING/blob/f189d1a2d2ae50d0743cae1c1534b045928dcf86/README.md)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -5048,6 +5079,17 @@ Chris Broyles; C. K. Potvin; C. C. Crosbie; R. M. Rabin; P. S. Skinner · *29th 
 [Primary source](https://ams.confex.com/ams/29SLS/webprogram/Paper348397.html) · [Preprint PDF](https://www.spc.noaa.gov/publications/broyles/violjets.pdf) · [Evidence](https://openalex.org/W3083965425)
 
 The conference listing supplies the original abstract. The PDF is the longer SPC conference preprint.
+
+---
+
+<a id="ref-89fcce2185fa"></a>
+**2018 · Mesoscale Patterns Supporting EF3-EF5 Tornadoes across Eastern Kansas and Vicinity**
+
+William P. Gargan; Ryan C. Bunker; Bryan M. Baerg; Ariel E. Cohen · *National Weather Service · Central Region Technical Attachment · 18-02 · 35 pp.* · `report` · `direct` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/crh/publications/TA/TA_1802.pdf) · [Evidence](https://www.weather.gov/crh/TA_list)
+
+Bibliographic record. Consult the paper for methods and results.
 
 ---
 
@@ -7321,6 +7363,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-98c4d899dc30"></a>
+**2014 · Tornado Statistics for the WFO San Joaquin Valley-Hanford County Warning Area**
+
+Gary E. Sanger; James R. Andersen Jr. · *National Weather Service · Western Region Technical Attachment Lite · 14-04 · 30 pp.* · `report` · `direct` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/talite/talite1404.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_talite14)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-30d777d01e65"></a>
 **2014 · Tornadoes in the Central United States and the “Clash of Air Masses”**
 
@@ -7508,6 +7561,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-efcee137f008"></a>
+**2013 · Assessment of the European Severe Convective Storm Climatology using Reanalysis Data**
+
+Georg Pistotnik; Pieter Groenemeijer; Thilo Kühne · *7th European Conference on Severe Storms · ECSS 2013 · 183* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A183)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-b6d88615f6e8"></a>
 **2013 · Associating U.S. monthly tornado activity with environmental parameters**
 
@@ -7574,6 +7638,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-bf25cccd656b"></a>
+**2013 · Composite mean and anomaly of synoptic conditions for waterspout days over South Aegean Sea (S. Greece)**
+
+Ioannis T. Matsangouras; Panagiotis T. Nastos · *7th European Conference on Severe Storms · ECSS 2013 · 236* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A236) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/abstracts/236.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-5ea34c40ba77"></a>
 **2013 · Comprehensive analysis of tornado statistics in comparison to earthquakes: intensity and temporal behaviour**
 
@@ -7582,6 +7657,17 @@ L. Schielicke; P. Névir · *Nonlinear Processes in Geophysics* · `journal` · 
 [DOI](https://doi.org/10.5194/npg-20-47-2013) · [Open PDF](https://npg.copernicus.org/articles/20/47/2013/npg-20-47-2013.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Fnpg-20-47-2013)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3d894eb3c6b9"></a>
+**2013 · Comprehensive comparison of tornado and earthquake statistics**
+
+Lisa Schielicke; Peter Nevir · *7th European Conference on Severe Storms · ECSS 2013 · 209* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A209)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -7629,6 +7715,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-cb511164924f"></a>
+**2013 · Environment of tornadogenesis in outer rainband of tropical cyclone**
+
+Masahiko Ebara; Koji Sassa · *7th European Conference on Severe Storms · ECSS 2013 · 205* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A205)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-9eb5573741b8"></a>
 **2013 · Frequency path-length scaling of severe tornadoes during individual tornado outbreaks**
 
@@ -7648,6 +7745,28 @@ Justin I. Pullin; L. J. Hopper Jr. · *93rd American Meteorological Society Annu
 [Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper224605.html) · [Evidence](https://openalex.org/W2808602354)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ff3a8714213f"></a>
+**2013 · Increased variability of tornado occurrence in the United States in recent years**
+
+Harold Brooks · *7th European Conference on Severe Storms · ECSS 2013 · 42* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A42) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/42.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-a1a7af3b553a"></a>
+**2013 · Investigation of high shear, low CAPE severe convection in the Southeastern and Mid-Atlantic United States**
+
+Jason M. Davis; Keith D. Sherburn; Matthew D. Parker · *7th European Conference on Severe Storms · ECSS 2013 · 260* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A260)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -7717,14 +7836,25 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-6d5217f1f20a"></a>
+**2013 · Obstacles and barriers in research work on historical tornadoes in Central Europe**
+
+Thilo Kühne; Georg Pistotnik; Emmanuel Wesolek; Pierre Mahieu; Artur Surowiecki · *7th European Conference on Severe Storms · ECSS 2013 · 248* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A248) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/248.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-9185964074c5"></a>
 **2013 · On space–time distribution of tornado events in Bulgaria (1956–2010) with brief analyses of two cases**
 
 Petio Simeonov; Lilia Bocheva; Ilian Gospodinov · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2012.07.003) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2012.07.003)
+[DOI](https://doi.org/10.1016/j.atmosres.2012.07.003) · [Research materials](https://www.essl.org/ECSS/2011/programme/abstracts/189.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2012.07.003) · [Evidence](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A189) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/189.pdf)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -7781,6 +7911,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-433ca9e67ab0"></a>
+**2013 · Severe storm reports of the 17th Century: Examples from the UK and France**
+
+Katrin Pfeifer; Niki Pfeifer · *7th European Conference on Severe Storms · ECSS 2013 · 100* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A100) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/abstracts/100.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-9e72615cd923"></a>
 **2013 · Severe Thunderstorms and Tornadoes in the United States**
 
@@ -7792,12 +7933,23 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-48e912f5f803"></a>
+**2013 · Sounding-derived parameters and their ability to forecast individual severe weather threats for the region of central Europe.**
+
+Tomas Pucik; Miroslav Kolar; David Ryva · *7th European Conference on Severe Storms · ECSS 2013 · 70* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A70) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/abstracts/70.pdf) · [Evidence](https://www.essl.org/ECSS/2013/programme/presentations/70.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-99d6365e7926"></a>
 **2013 · Sounding-derived parameters associated with tornado occurrence in Poland and Universal Tornadic Index**
 
 M. Taszarek; L. Kolendowicz · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2013.07.016) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2013.07.016)
+[DOI](https://doi.org/10.1016/j.atmosres.2013.07.016) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2013.07.016) · [Evidence](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A81)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -7811,6 +7963,17 @@ Rebecca Wooten et al. (author metadata incomplete) · *International Journal on 
 [Primary source](https://www.ifnaworld.org/ojs/index.php/IJES/article/view/82) · [Evidence](https://openalex.org/W2180049505)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3317cf1e1f8e"></a>
+**2013 · Synoptic and mesoscale analysis of waterspouts in the Adriatic (2001 – 2011 preliminary climatology)**
+
+Tanja Renko; Josipa Kuzmic; Natasa Strelec Mahovic · *7th European Conference on Severe Storms · ECSS 2013 · 14* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A14) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/abstracts/14.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -7855,6 +8018,28 @@ Daniel B. Thompson; Paul E. Roundy · *Monthly Weather Review* · `journal` · `
 [DOI](https://doi.org/10.1175/mwr-d-12-00173.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-12-00173.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-5166f1478cf8"></a>
+**2013 · Tornado and Severe Hail Environments of Turkey**
+
+Abdullah Kahraman · *7th European Conference on Severe Storms · ECSS 2013 · 211* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A211)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-090b3276357b"></a>
+**2013 · Tornado and waterspout climatological risk for Greece**
+
+Michalis Sioutas · *7th European Conference on Severe Storms · ECSS 2013 · 184* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A184)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -8248,14 +8433,47 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-8e352eb75ed3"></a>
+**2011 · A 300 years climatology of tornadoes, waterspouts and funnel clouds over Greece**
+
+Ioannis Matsangouras; Panagiotis Nastos; Michalis Sioutas · *6th European Conference on Severe Storms · ECSS 2011 · 215* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A215)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-28e06f694e62"></a>
+**2011 · A climatology of supercells for south-eastern Romania**
+
+Sorin Burcea; Bogdan Antonescu; Daniel Carbunaru; Monica Sasu; Aurora Bell · *6th European Conference on Severe Storms · ECSS 2011 · 95* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A95) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/presentations/95.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-d9c6843434ba"></a>
+**2011 · A provisional climatology of tornadic and non-tornadic linear convective systems in the UK**
+
+Matthew Clark · *6th European Conference on Severe Storms · ECSS 2011 · 88* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A88) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/88.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/88.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-10cdfedab052"></a>
 **2011 · A tornado and waterspout climatology for Greece**
 
 Michalis V. Sioutas · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2010.08.011) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.08.011)
+[DOI](https://doi.org/10.1016/j.atmosres.2010.08.011) · [Research materials](https://www.essl.org/ECSS/2009/preprints/O03-09-sioutas.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.08.011)
 
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -8300,6 +8518,17 @@ Michael A. Graf; Michael Sprenger; Richard W. Moore · *Atmospheric Research* ·
 [DOI](https://doi.org/10.1016/j.atmosres.2011.01.007) · [Open PDF](https://calhoun.nps.edu/server/api/core/bitstreams/690a0cb4-5a95-462c-9a88-3402e06e1b6b/content) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2011.01.007)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2556208b13d3"></a>
+**2011 · Climate change impacts on severe thunderstorms in Finland**
+
+Andrea Vajda; Jenni Rauhala · *6th European Conference on Severe Storms · ECSS 2011 · 143* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A143) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/posters/143.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -8358,6 +8587,28 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-c670b1cdb32b"></a>
+**2011 · Frequency of supercells over the western part of Serbia in period from 2005. to 2009.**
+
+Miodrag Stojanovic · *6th European Conference on Severe Storms · ECSS 2011 · 54* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A54)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-1c42dc3d8384"></a>
+**2011 · Global comparison of regional severe tornado maxima**
+
+Grayum Vickers · *6th European Conference on Severe Storms · ECSS 2011 · 239* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A239)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-dfbb2dc0140a"></a>
 **2011 · Going Forward: Using Societal Impacts Research to Reduce Tornado Risk**
 
@@ -8369,6 +8620,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3cf41bb7220c"></a>
+**2011 · Impact of Alps-Apennines orography in distribution of severe weather and tornadic events through northern Italy**
+
+Angelo Bertozzi; Pierluigi Randi; Niccolò Ubalducci; Andrea Griffa; Andrea Chini · *6th European Conference on Severe Storms · ECSS 2011 · 96* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A96)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-1c9ef62735a2"></a>
 **2011 · In the heart of Tornado Alley**
 
@@ -8377,6 +8639,28 @@ Jay M. Price; Craig L. Torbenson; Sadonia Corns; Jessica Nellis; Keith Wondra et
 [Primary source](https://hdl.handle.net/10057/26456) · [Evidence](https://openalex.org/W7137696907)
 
 Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-996b1562447c"></a>
+**2011 · Interannual variations in tornado frequency and their association with regional atmospheric conditions: Implications for seasonal predictions**
+
+Robert Trapp · *6th European Conference on Severe Storms · ECSS 2011 · 207* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A207) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/presentations/207.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-d6436b3df2bd"></a>
+**2011 · Low CAPE, high shear tornadoes**
+
+Fulvio Stel; Dario B. Giaiotti · *6th European Conference on Severe Storms · ECSS 2011 · 12* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A12) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/12.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -8446,6 +8730,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-0d1d701f3938"></a>
+**2011 · Tornado and Water Spout Climatology in Brazil**
+
+Luci Hidalgo Nunes; Laura De Bona; Daniel Henrique Candido · *6th European Conference on Severe Storms · ECSS 2011 · 209* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A209) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/209.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/209.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-0e8ec95d518e"></a>
 **2011 · Tornado Climatology and Society’s Tornado Risk**
 
@@ -8473,9 +8768,9 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Miquel Gayà · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2010.10.019) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.10.019)
+[DOI](https://doi.org/10.1016/j.atmosres.2010.10.019) · [Research materials](https://www.essl.org/ECSS/2009/preprints/P10-gaya.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2010.10.019)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -8487,6 +8782,17 @@ M. Rosales; Juan Carlos Ortíz; C. Ortiz Saavedra et al. (author metadata incomp
 [Primary source](https://revcolfis.org/ojs/index.php/rcf/article/view/430222) · [Evidence](https://openalex.org/W308921487)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4ca61e10b561"></a>
+**2011 · Using historical information sources to reconstruct historical severe storm cases in Central Europe**
+
+Thilo Kühne; Heiko Wichmann · *6th European Conference on Severe Storms · ECSS 2011 · 208* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A208) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/208.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/208.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -9078,9 +9384,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Lisa Schielicke; Peter Névir · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2008.09.021) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.09.021)
+[DOI](https://doi.org/10.1016/j.atmosres.2008.09.021) · [Research materials](https://www.essl.org/ECSS/2007/abs/07-Climatology/1179091771.schielicke-1-sec07.oral.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.09.021) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
+
+---
+
+<a id="ref-424901b15846"></a>
+**2009 · Recent severe rain/hail storms and several tornado events in Bulgaria (2001–2008)**
+
+Petio Simeonov; Ilian Gospodinov; Rangel Petrov; Lilia Bocheva · *5th European Conference on Severe Storms · ECSS 2009 · P03-04* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P03-04-simeonov.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -9111,9 +9428,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Montserrat Aran; Jéssica Amaro; Joan Arús; Joan Bech; Francesc Figuerola; Miquel Gayà; Eliseu Vilaclara · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2008.09.031) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.09.031)
+[DOI](https://doi.org/10.1016/j.atmosres.2008.09.031) · [Research materials](https://www.essl.org/ECSS/2007/abs/02-Case-study/1177936109.aran-1-sec02-poster.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.09.031) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -9122,9 +9439,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Matthew R. Clark · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2008.10.008) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.10.008)
+[DOI](https://doi.org/10.1016/j.atmosres.2008.10.008) · [Research materials](https://www.essl.org/ECSS/2007/abs/02-Case-study/1177947302.clark-1-sec02.poster.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.10.008) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -9513,6 +9830,17 @@ Bibliographic record. Consult the paper for methods and results.
 
 ---
 
+<a id="ref-60d23b7a5942"></a>
+**2007 · Environment Favorable for a Rare Tornado in Northern Montana 13 June 2006**
+
+David Bernhardt · *National Weather Service · Western Region Technical Attachment Lite · 07-05 · 9 pp.* · `report` · `direct` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/talite/talite0705.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_talite07)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-e21d21744c97"></a>
 **2007 · European climatology of severe convective storm environmental parameters: A test for significant tornado events**
 
@@ -9590,6 +9918,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-77611545077c"></a>
+**2007 · Tornadic environment in Romania**
+
+Bogdan Antonescu; Aurora Stan-Sion · *4th European Conference on Severe Storms · ECSS 2007 · 07.14* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/07-Climatology/1179145592.Antonescu-1-sec07.oral.pdf) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-17bfd98cb52b"></a>
+**2007 · Tornado clusters in Ireland: the case of 1st January 2005**
+
+John Tyrrell · *4th European Conference on Severe Storms · ECSS 2007 · 02.07* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/02-Case-study/NON-1177969204.tyrrell-1-sec02.oral.pdf) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-0895d822c7bc"></a>
 **2007 · Tornado outbreaks associated with landfalling hurricanes in the North Atlantic Basin: 1954–2004**
 
@@ -9598,6 +9948,17 @@ S. M. Verbout; D. M. Schultz; L. M. Leslie; H. E. Brooks; D. J. Karoly; K. L. El
 [DOI](https://doi.org/10.1007/s00703-006-0256-x) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00703-006-0256-x)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bb31340a8b0c"></a>
+**2007 · Tornadoes in Birmingham, England, in 1931 and 1946–2005, and inferences about Britain’s tornado climatology**
+
+G. Terence Meaden; Christopher R. Chatfield · *4th European Conference on Severe Storms · ECSS 2007 · 07.05* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/07-Climatology/1177947148.meaden-1-sec07.oral.pdf) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -12910,7 +13271,7 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 ALF C. MODAHL; WILLIAM M. GRAY · *Monthly Weather Review · vol. 99 · no. 11 · pp. 877–882* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0877%3Asofcoa%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/099/mwr-099-11-0877.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0877%3Asofcoa%3E2.3.co%3B2)
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0877%3Asofcoa%3E2.3.co%3B2) · [Open PDF](https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/099/mwr-099-11-0877.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281971%29099%3C0877%3Asofcoa%3E2.3.co%3B2) · [Evidence](https://tropical.atmos.colostate.edu/Includes/Documents/Publications/modahlgray1971.pdf)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 

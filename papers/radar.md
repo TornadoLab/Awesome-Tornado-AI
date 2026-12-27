@@ -1,6 +1,6 @@
 # Radar signatures & tracking
 
-雷达特征、识别与追踪 · 858 records · snapshot 2026-12-27
+雷达特征、识别与追踪 · 914 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -814,6 +814,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-f852cac401ff"></a>
+**2024 · Advancements in radar-driven convective cell detection and nowcasting at Deutscher Wetterdienst (DWD)**
+
+M. Werner; R. Feger; L. Josipovic; C. Berndt; C. Strube · *12th European Conference on Radar in Meteorology and Hydrology · ID 131 · p. 151* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=151) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-ce795d63a585"></a>
 **2024 · Characterization and Application of S-Band Polarimetric Radar and X-Band Phased Array Radar for a Tornadic Storm Event on June 16, 2022**
 
@@ -822,6 +833,17 @@ Bing-hong CHEN; Pei-ling FU; Yu ZHANG; Ran SU; Cong-cong TIAN; Chao CHEN · *Jou
 [DOI](https://doi.org/10.3724/j.1006-8775.2024.017) · [Evidence](https://api.crossref.org/works/10.3724%2Fj.1006-8775.2024.017)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-da50dbd69b5c"></a>
+**2024 · Classification of convective systems yielding tornadoes in Japan**
+
+T. Shibayama; K. Sassa · *12th European Conference on Radar in Meteorology and Hydrology · ID 286 · p. 204* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=204) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -891,6 +913,17 @@ Crossref metadata. Study design, results and code execution remain unverified. M
 
 ---
 
+<a id="ref-b62c42760ee9"></a>
+**2024 · On the use of polarimetric Doppler spectra to investigate the boundary layer of tornadoes**
+
+H. Bluestein; D. Schvartzman; A. Naik; D. Bodine; M. Tzeng; L. Swinney; B. Cheong; T. Yu; T. Greenwood · *12th European Conference on Radar in Meteorology and Hydrology · ID 40 · p. 225* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=225) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-96442e5c9830"></a>
 **2024 · Operational Phased Array Radar Network for Natural Hazard Monitoring and Warnings in Urban Environments over the Greater Bay Area, China**
 
@@ -899,6 +932,41 @@ Kun Zhao; Hao Huang; Yinghui Lu; Haonan Chen; Chong Wu; Guo Zhao; Yiqing Zhu; Zh
 [DOI](https://doi.org/10.1175/bams-d-23-0298.1) · [Evidence](https://openalex.org/W4404464399) · [Evidence](https://doi.org/10.5194/egusphere-egu26-8855) · [Evidence](https://openalex.org/W7135206716)
 
 Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-f3366860b01c"></a>
+**2024 · Polarimetric radar observations of a tornadic supercell in Jersey, Channel Islands, on 1–2 November 2023**
+
+M. Clark; S. Best · *12th European Conference on Radar in Meteorology and Hydrology · ID 171 · p. 83* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=83) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-6564d3bcc215"></a>
+**2024 · Propagation and Evolution of Rotation in Linear Systems (PERiLS): Attricutes of tornadic and non-tornadic vortices**
+
+Also indexed as *Propagation and Evolution of Rotation in Linear Systems (PERiLS): Attributes of tornadic and non-tornadic vortices*
+
+K. Kosiba; J. Wurman · *12th European Conference on Radar in Meteorology and Hydrology · ID 274 · p. 105* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=105) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-09500df54ced"></a>
+**2024 · Radar and lightning characteristics of tornadic storms in Catalonia**
+
+O. Rodríguez; H. San Segundo; P. Altube · *12th European Conference on Radar in Meteorology and Hydrology · ID 56 · p. 53* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=53) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -913,6 +981,39 @@ Background research. Bibliographic metadata only. Methods and results have not b
 
 ---
 
+<a id="ref-a0fbec1d71c7"></a>
+**2024 · Radar characteristics of wind hazards associated with deep moist convection**
+
+M. Staněk; F. Najman; J. Horák · *12th European Conference on Radar in Meteorology and Hydrology · ID 336 · p. 208* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=208) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-6a09fba7b1ac"></a>
+**2024 · Radar polarimetric signatures of severe convective storms: Towards an early warning system for Lake Victoria Basin**
+
+A. del Moral Méndez; T. Weckwerth; J. Wilson; R. Roberts · *12th European Conference on Radar in Meteorology and Hydrology · ID 187 · p. 324* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=324) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-4171819cd740"></a>
+**2024 · Radar products at the ESSL Testbed and the TIM field campaign**
+
+P. Groenemeijer; A. M. Holzer; T. Púčik; F. Battaglioli; S. Eisenbach; J. Fischer · *12th European Conference on Radar in Meteorology and Hydrology · ID 379 · p. 404* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=404) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-1d86617c25c2"></a>
 **2024 · Radar Signatures Associated with Quasi-Linear Convective System Mesovortices**
 
@@ -921,6 +1022,17 @@ Charles M. Kuster; Keith D. Sherburn; Vivek N. Mahale; Terry J. Schuur; Olivia F
 [DOI](https://doi.org/10.1175/waf-d-23-0144.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67934/noaa_67934_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67934)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-a45900264b35"></a>
+**2024 · Rapid-scan observations of tornadogenesis and sensitivities to radar-based thresholds: Trends, questions, and operational implications**
+
+J. Houser; H. B. Bluestein · *12th European Conference on Radar in Meteorology and Hydrology · ID 226 · p. 163* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=163) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -943,6 +1055,17 @@ Matthew S. Van Den Broeke; Erik R. Green · *Remote Sensing · vol. 16 · no. 22
 [DOI](https://doi.org/10.3390/rs16224314) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69673/noaa_69673_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69673)
 
 Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-fb62d33d49a4"></a>
+**2024 · Tornadic supercell structures, BEST tornado study, extended tornado climatologies**
+
+J. Wurman; K. Kosiba · *12th European Conference on Radar in Meteorology and Hydrology · ID 272 · p. 103* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=103) · [Evidence](https://zenodo.org/records/14099624)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -1084,6 +1207,17 @@ Rachael N. Cross; David J. Bodine; Robert D. Palmer; Casey Griffin; Boonleng Che
 [DOI](https://doi.org/10.1175/jtech-d-22-0141.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60241/noaa_60241_DS1.pdf) · [Related software](https://github.com/ouradar/SimRadar) · [Evidence](https://repository.library.noaa.gov/view/noaa/60241) · [Evidence](https://api.crossref.org/works/10.1175%2Fjtech-d-22-0141.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-1ec017f8a381"></a>
+**2023 · Hailstorms and rainstorms versus supercells—a regional analysis of convective storm types in the Alpine region**
+
+Monika Feldmann; Alessandro Hering; Marco Gabella; Alexis Berne · *npj Climate and Atmospheric Science · vol. 6 · article 19* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1038/s41612-023-00352-z) · [Code](https://github.com/feldmann-m/M-DATING) · [Evidence](https://www.nature.com/articles/s41612-023-00352-z) · [Evidence](https://github.com/feldmann-m/M-DATING/blob/f189d1a2d2ae50d0743cae1c1534b045928dcf86/README.md)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -1352,6 +1486,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-581d4ccb73fe"></a>
+**2022 · An arguable influence of terrain on intensity of supercells based on two-dimensional radar reflectivity data**
+
+Robert Kvak; Ľuboslav Okon; Ladislav Méri; Vojtěch Bližňák; Marek Kašpar · *11th European Conference on Radar in Meteorology and Hydrology · p. 88* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=88) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-1e04001b4467"></a>
 **2022 · An environmental and polarimetric study of the 19 November 2015 supercell and multiple-vortex tornado in Marechal Cândido Rondon, southern Brazil**
 
@@ -1394,6 +1539,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-60d7d73e84da"></a>
+**2022 · C-band weather radar comparison of the 24th June 2021 tornado event seen by Austrian, Czech and Slovakian radar network**
+
+Rudolf Kaltenboeck; Marián Jurašek; Petr Novak · *11th European Conference on Radar in Meteorology and Hydrology · p. 231* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=231) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-6d3b02846112"></a>
+**2022 · Classification of parent convective systems of tornadoes by using radar reflectivity**
+
+Kotaro Fujii; Koji Sassa · *11th European Conference on Radar in Meteorology and Hydrology · Extended abstracts · pp. 8–11* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_7b14dc8596834622b2481789472adfa5.pdf#page=8) · [Evidence](https://www.erad2022.ch/book-of-extended-abstracts) · [Evidence](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=42)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-5a3d9263c939"></a>
 **2022 · Damage Analysis and Close-Range Radar Observations of the 13 April 2019 Greenwood Springs, Mississippi, Tornado during VORTEX-SE Meso18-19**
 
@@ -1427,6 +1594,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a18d4a58420c"></a>
+**2022 · Exploring tornado debris signature hypotheses using radar simulations and large-eddy simulations**
+
+Rachael Cross; David Bodine; Robert Palmer; Casey Griffin; Boonleng Cheong; Sebastian Torres; Caleb Fulton; Javier Lujan; Takashi Maruyama · *11th European Conference on Radar in Meteorology and Hydrology · p. 110* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=110) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-24a9bfe42813"></a>
 **2022 · Identification of Small Tornado Event Using Weather Radar and Himawari-8 Products (Case Study: Puting Beliung Event on November 22, 2018 in Jakarta)**
 
@@ -1448,6 +1626,17 @@ Kornél Komjáti; Ákos János Varga; Ladislav Méri; Hajnalka Breuer; Sándor K
 [DOI](https://doi.org/10.28974/idojaras.2022.4.2) · [Open PDF](https://www.met.hu/downloads.php?fn=/metadmin/newspaper/2022/11/e3e175b3a655289d4e10c4e9e2fb60a1-126-4-2-komjati.pdf) · [Evidence](https://api.crossref.org/works/10.28974%2Fidojaras.2022.4.2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-97050ebc52f5"></a>
+**2022 · Mesocyclone detection at Météo-France**
+
+Tony Le Bastard; Clotilde Augros; Jean Imbert; Nicolas Gaussiat · *11th European Conference on Radar in Meteorology and Hydrology · p. 236* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=236) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -1484,6 +1673,39 @@ Parent storm or related method. Check the original target before drawing conclus
 
 ---
 
+<a id="ref-5bd1d23e0b6f"></a>
+**2022 · Rapid-scan, polarimetric Doppler-radar observations of the life cycle of an anticyclonic tornado in a cyclonically-rotating supercell**
+
+Howard Bluestein; Jake Margraf; Samuel Emmerson; Trey Greenwood; David Bodine; Boonleng Cheong; Tian You Yu · *11th European Conference on Radar in Meteorology and Hydrology · p. 92* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=92) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-079b62ca650e"></a>
+**2022 · Relationships between changes in tornado wind field and tornadic debris signature structure with variations in terrain and land cover**
+
+Jana Houser; Howard Bluestein; Zachary Wienhoff; Kyle Thiem · *11th European Conference on Radar in Meteorology and Hydrology · p. 89* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=89) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-2d81cd1e3c26"></a>
+**2022 · Results from a climatology of polarimetric radar features in supercells**
+
+Michael French; Darrel Kingfield; Kristofer S. Tuftedal; Jacob Segall · *11th European Conference on Radar in Meteorology and Hydrology · p. 234* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=234) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-f1e83c2b1ef6"></a>
 ### 2022 · Scan-by-Scan Storm-Motion Deviations for Concurrent Tornadic and Nontornadic Supercells
 
@@ -1501,6 +1723,50 @@ Compares motion departures of tornadic and nontornadic supercells that occurred 
 [DOI](https://doi.org/10.1175/waf-d-21-0153.1) · [Code](https://github.com/mwilson14/StormMotionDeltas) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52735/noaa_52735_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52735) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0153.1)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="ref-7fec373b7dcb"></a>
+**2022 · Supercells vs. hailstorms and rainstorms – A radar-based comparison of severe thunderstorms in the Alpine region**
+
+Monika Feldmann; Marco Gabella; Alexis Berne · *11th European Conference on Radar in Meteorology and Hydrology · p. 86* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=86) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-f1839e3aca76"></a>
+**2022 · T- and M-DATING – Detection and tracking of thunderstorms and mesocyclones**
+
+Monika Feldmann; Marco Gabella; Alexis Berne · *11th European Conference on Radar in Meteorology and Hydrology · p. 87* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=87) · [Related software](https://github.com/feldmann-m/M-DATING) · [Evidence](https://www.erad2022.ch/bookofabstracts2022) · [Evidence](https://github.com/feldmann-m/M-DATING/blob/f189d1a2d2ae50d0743cae1c1534b045928dcf86/README.md)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-d5683f4399a6"></a>
+**2022 · The mitigation of debris-induced bias in tornadic Doppler velocity measurements**
+
+Morgan Schneider; David Bodine; Sebastian Torres; Robert Palmer; Boonleng Cheong; Caleb Fulton; Casey Griffin; Rachael Cross; Howard Bluestein; Takashi Maruyama; Javier Lujan · *11th European Conference on Radar in Meteorology and Hydrology · p. 407* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=407) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-c2fceed4afe2"></a>
+**2022 · The relationship between ZDR arcs and storm-relative helicity in simulated tornadic and non-tornadic thunderstorms**
+
+Allison LaFleur; Robin Tanamachi · *11th European Conference on Radar in Meteorology and Hydrology · p. 228* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.erad2022.ch/_files/ugd/25a7b1_23b223c508be440ca402c5a29bba166e.pdf#page=228) · [Evidence](https://www.erad2022.ch/bookofabstracts2022)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -4779,6 +5045,28 @@ Bibliographic record. Consult the paper for methods and results.
 
 ---
 
+<a id="ref-0306fd270920"></a>
+**2013 · Dense weather radar network for observation of severe storm in Helsinki metropolitan area**
+
+Roberto Cremonini; Dmitri Moisseev; V. Chandrasekar; Pekka J Rossi; Susanna Lautaportti; Laura Rojas; Annakaisa von Lerber · *7th European Conference on Severe Storms · ECSS 2013 · 158* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A158) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/158.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-a940ae3fafb8"></a>
+**2013 · Detection of mesocyclone signatures in the 3D Doppler data of the DWD radar network**
+
+Thomas Hengstebeck; Dirk Heizenreder; Paul Joe; Peter Lang · *7th European Conference on Severe Storms · ECSS 2013 · 135* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A135)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-a1311b15485a"></a>
 **2013 · Finescale Radar Observations of Tornado and Mesocyclone Structures**
 
@@ -4922,6 +5210,17 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 ---
 
+<a id="ref-b5aa3efe3775"></a>
+**2013 · Radar detection of local severe storms in Austria and their impact to aviation.**
+
+Rudolf Kaltenboeck · *7th European Conference on Severe Storms · ECSS 2013 · 244* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A244)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-6488ccdb46f1"></a>
 **2013 · Radar Studies of a VORTEX2 Tornadic Supercell: 7 June 2010**
 
@@ -4974,6 +5273,17 @@ Tetsuya Kobayashi; K. Sassa; H. Uyeda · *36th Conference on Radar Meteorology (
 [Primary source](https://ams.confex.com/ams/36Radar/webprogram/Paper229072.html) · [Open PDF](https://studio.m-anage.com/ams/36Radar/webprogram/Manuscript/Paper229072/AMSradar2013koba_extendedabst_final.pdf) · [Research materials](https://studio.m-anage.com/ams/36Radar/webprogram/Handout/Paper229072/AMSradar2013koba_poster_final.pdf) · [Evidence](https://openalex.org/W2787430262)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-87671cc22a52"></a>
+**2013 · Tornadogenic versus non tornadogenic SuperCell discrimination using radar in Portugal**
+
+Paulo Pinto · *7th European Conference on Severe Storms · ECSS 2013 · 143* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A143) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/143.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -5103,9 +5413,9 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 James Marquis; Y. P. Richardson; P. M. Markowski; D. C. Dowell; J. M. Wurman; K. A. Kosiba; P. Robinson · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `conference` · `direct` · `bibliographic`
 
-[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper211344.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper211344/slsJIM_v3.pdf) · [Evidence](https://openalex.org/W2903543248)
+[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper211344.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper211344/slsJIM_v3.pdf) · [Research materials](https://www.essl.org/ECSS/2013/programme/presentations/242.pdf) · [Evidence](https://openalex.org/W2903543248) · [Evidence](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A242)
 
-Bibliographic metadata only. No independent assessment of methods or results.
+Bibliographic metadata only. No independent assessment of methods or results. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -5391,6 +5701,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-e4be2576bc43"></a>
+**2011 · Comparisons of kinematical retrievals within a simulated supercell: Dual-Doppler analysis vs. EnKF data assimilation**
+
+Corey Potvin; Louis Wicker; Alan Shapiro · *6th European Conference on Severe Storms · ECSS 2011 · 93* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A93) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/93.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/93.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-cee7c1d01b00"></a>
 **2011 · Coupling Between Doppler Radar Signatures and Tornado Damage Tracks**
 
@@ -5446,6 +5767,26 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-6a87475e26fc"></a>
+### 2011 · Evaluating the Vortex Detection And Characterization (VDAC) technique using real multiple-Doppler observations of supercell thunderstorms
+
+Corey Potvin; Alan Shapiro; Michael Biggerstaff; Joshua Wurman · *6th European Conference on Severe Storms · ECSS 2011 · 25* · **abstract** · `direct` · `annotated`
+
+The method fits a translating vortex and environmental flow to radial winds. Observations enter the fit at the times and positions of the original samples.
+
+该方法把平移涡旋和环境风场拟合到多部雷达的径向风观测，利用采样时刻和位置估计涡旋大小、强度和移动速度。
+
+- **Method / input:** Vortex Detection and Characterization (VDAC) / Radial winds from at least two Doppler radars.
+- **Target & horizon:** Locate and estimate the size, strength and motion of vortices.
+- **Reading caution:** Multiple radars and a parametric flow model are needed. The target includes mesocyclones and other vortices.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A25) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/25.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/25.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="alberts2011"></a>
 ### 2011 · Evaluation of Weather Radar with Pulse Compression: Performance of a Fuzzy Logic Tornado Detection Algorithm
 
@@ -5488,6 +5829,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-4175de83cb0e"></a>
+**2011 · Identification of Convective Modes and Tracking of Storm Systems Based on Radar Data**
+
+Oliver Schlenczek; Mark G. Lawrence · *6th European Conference on Severe Storms · ECSS 2011 · 28* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A28) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/28.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/28.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-e6ef694f08a8"></a>
 **2011 · Monitoring of Two Radar Echoes for a Tornado in Mountain**
 
@@ -5498,6 +5850,17 @@ Also indexed as *一次山区龙卷的双部雷达回波监测分析*
 [Primary source](https://www.gyqx.ac.cn/EN/abstract/abstract3067.shtml) · [Evidence](https://www.cnki.com.cn/Article/CJFDTotal-GYQX201106031.htm) · [Evidence](https://openalex.org/W2907450797)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a3848e16bcc6"></a>
+**2011 · Observations of Low Level Mesocyclonegenesis Using a New Trajectory Mapping Technique**
+
+Daniel Betten; Michael Biggerstaff; Gordon Carrie · *6th European Conference on Severe Storms · ECSS 2011 · 81* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A81) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/81.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/81.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -5545,6 +5908,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-e2be99792b1d"></a>
+**2011 · Radar and in situ observations in a winter bow echo and associated meso-vortices over the Japan Sea area**
+
+Kenichi Kusunoki; Hanako Inoue; Masahisa Nakazato; Kotaro Bessho; Shunsuke Hoshino; Wataru Mashiko; Syugo Hayashi; Hiroyuki Morishima; Keiji Adachi · *6th European Conference on Severe Storms · ECSS 2011 · 212* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A212) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/212.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/212.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-c6571643b864"></a>
 **2011 · Radar Tornadic Debris Signatures on 27 April 2011**
 
@@ -5572,7 +5946,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Joshua Wurman; K. A. Kosiba; P. Robinson · *35th Conference on Radar Meteorology* · `abstract` · `direct` · `bibliographic`
 
-[Meeting record](https://ams.confex.com/ams/35Radar/webprogram/Paper191577.html) · [Evidence](https://openalex.org/W2793016847)
+[Meeting record](https://ams.confex.com/ams/35Radar/webprogram/Paper191577.html) · [Evidence](https://openalex.org/W2793016847) · [Evidence](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A121)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
 
@@ -5597,6 +5971,17 @@ Nolan Atkins; R. M. Wakimoto; J. Wurman · *35th Conference on Radar Meteorology
 [Meeting record](https://ams.confex.com/ams/35Radar/webprogram/Paper191401.html) · [Evidence](https://openalex.org/W2797400414)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-64b15fb3341e"></a>
+**2011 · The Mesocyclone Detection Algorithm of DWD**
+
+Thomas Hengstebeck; Dirk Heizenreder; Paul Joe; Peter Lang · *6th European Conference on Severe Storms · ECSS 2011 · 196* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A196) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/196.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/196.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -5842,7 +6227,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Joshua Wurman; K. A. Kosiba; P. Robinson · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
 
-[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176032.html) · [Evidence](https://openalex.org/W2975539512)
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176032.html) · [Evidence](https://openalex.org/W2975539512) · [Evidence](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A122)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
 
@@ -6081,6 +6466,28 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-859f25174639"></a>
+**2009 · Detection and analysis of supercell – case study May 22nd 2007**
+
+Olga Brujic; Ana Pjevic · *5th European Conference on Severe Storms · ECSS 2009 · P07-06* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P07-06-brujic.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-b6e5e89ab78b"></a>
+**2009 · Doppler radar observations of a tornadic squall line over southeast England**
+
+Matthew Clark · *5th European Conference on Severe Storms · ECSS 2009 · P07-08* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P07-08-clark.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-0a97165f13e4"></a>
 **2009 · Dual-Doppler windfields and in situ thermodynamic fields in and near tornadoes obtained during VORTEX2**
 
@@ -6114,6 +6521,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-6cb63aac23a9"></a>
+**2009 · High resolution X-band Doppler radar observation of misocyclones along the convergence line**
+
+Hanako Y. Inoue; Kenichi Kusunoki; Wataru Mashiko; Syugo Hayashi; Hiroshi Yamauchi; Wataru Kato; Keiji Araki; Kotaro Bessho; Shunsuke Hoshino; Masahisa Nakazato; Osamu Suzuki; Toshiaki Imai; Yasuhiro Hono; Tetsuya Takemi; Takaaki Fukuhara; Toru Shibata · *5th European Conference on Severe Storms · ECSS 2009 · P09-13* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P09-13-inoue.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-2af4c63351c2"></a>
 **2009 · Investigation of Non-Gaussian Doppler Spectra Observed by Weather Radar in a Tornadic Supercell**
 
@@ -6130,7 +6548,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Ivan PopStefanija; Jeffrey B. Knorr; Michael M. French; Robert Bluth; Howard B. Bluestein et al. (author metadata incomplete) · *Calhoun: The Naval Postgraduate School Institutional Archive (Naval Postgraduate School)* · `report` · `direct` · `bibliographic`
 
-[Primary source](https://hdl.handle.net/10945/41257) · [Evidence](https://openalex.org/W777344520)
+[Primary source](https://hdl.handle.net/10945/41257) · [Research materials](https://www.essl.org/ECSS/2009/preprints/O07-4-bluestein.pdf) · [Evidence](https://openalex.org/W777344520)
 
 Repository or technical item. Publication format and peer review may be unspecified.
 
@@ -6242,9 +6660,9 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Joan Bech; Miquel Gayà; Montserrat Aran; Francesc Figuerola; Jéssica Amaro; Joan Arús · *Atmospheric Research* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.atmosres.2008.10.016) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.10.016)
+[DOI](https://doi.org/10.1016/j.atmosres.2008.10.016) · [Research materials](https://www.essl.org/ECSS/2007/abs/02-Case-study/1177974332.bech-1-sec02.oral.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.10.016) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+Crossref metadata. Study design, results and code execution remain unverified. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -6629,6 +7047,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-464b368d5d86"></a>
+**2007 · Application of the shear and curvature vorticity equations to the mid-level mesocyclogenesis**
+
+Johannes M. L. Dahl · *4th European Conference on Severe Storms · ECSS 2007 · 01.12* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/01-Theory/1178828308.dahl-1-sec01.poster.pdf) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-4c5b16dd88b7"></a>
 **2007 · Automatic identification of mesocyclones and significant wind structures in Doppler radar images**
 
@@ -6763,6 +7192,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-b02e87ffd45c"></a>
+**2007 · DOW Observations of Tornado Structure, Genesis, and Evolution**
+
+Joshua Wurman et al. (author metadata incomplete) · *4th European Conference on Severe Storms · ECSS 2007 · 02.11* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm#:~:text=DOW%20Observations%20of%20Tornado%20Structure) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+The meeting programme identifies a presenter. A full author list and paper have not been confirmed.
+
+---
+
 <a id="ref-54fbba905d61"></a>
 **2007 · Dual-Doppler Analysis of Winds and Vorticity Budget Terms near a Tornado**
 
@@ -6862,6 +7302,28 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-774e0387a19f"></a>
+**2007 · Mesocyclone**
+
+Milovan Radmanovac et al. (author metadata incomplete) · *4th European Conference on Severe Storms · ECSS 2007 · 02.42* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/02-Case-study/1178957005.radmanovac-1-sec05.poster.pdf) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+Meeting document. The conference index identifies the presenter, and a complete byline is unconfirmed.
+
+---
+
+<a id="ref-973cc0027426"></a>
+**2007 · Mobile Doppler radar observations of tornadoes**
+
+Howard B. Bluestein · *4th European Conference on Severe Storms · ECSS 2007 · 05.02* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/05-Radars/bluestein-1177432754.pdf) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-d126ee8a9739"></a>
 **2007 · Mobile Radar Based Dynamic Climatology of Tornadoes**
 
@@ -6892,6 +7354,17 @@ Matthew R. Kumjian; A. V. Ryzhkov · *33rd Conference on Radar Meteorology (6–
 [Primary source](https://ams.confex.com/ams/33Radar/webprogram/Paper122882.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/122882.pdf) · [Evidence](https://openalex.org/W2793556024)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b0d521bd8c9e"></a>
+**2007 · Polarimetric Doppler radar analysis of the 3rd August 2006 supercell storm**
+
+M. Celano; A. Fornasiero; P. Mezzasalma; F. Grazzini; P. P. Alberoni · *4th European Conference on Severe Storms · ECSS 2007 · 05.05* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2007/abs/05-Radars/1178188232.celano-1-sec05.oral.pdf) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -7063,9 +7536,9 @@ Parent storm or related method. Check the original target before drawing conclus
 
 Jenni Teittinen; J. G. LaDue; H. Hohti; R. A. Brown · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
 
-[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115430.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115430.pdf) · [Evidence](https://openalex.org/W2807654491)
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115430.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115430.pdf) · [Research materials](https://www.essl.org/ECSS/2007/abs/05-Radars/1177938917.teittinen_1_SEC05.oral.pdf) · [Evidence](https://openalex.org/W2807654491) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
 
-Bibliographic metadata only. No independent assessment of methods or results.
+Bibliographic metadata only. No independent assessment of methods or results. The linked conference material is a related contribution separate from this publication.
 
 ---
 
@@ -7562,6 +8035,17 @@ Parent storm or related method. Check the original target before drawing conclus
 
 ---
 
+<a id="ref-85a7cbf8aee7"></a>
+**2004 · An Example of a Heavy Precipitation (HP) Supercell Producing Record Rainfall Rates in Downtown Sacramento, CA**
+
+James H. Mathews · *National Weather Service · Western Region Technical Attachment Lite · 04-42 · 9 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/talite/talite0442.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_talite04)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-65031a69ae4b"></a>
 **2004 · Association between NSSL Mesocyclone Detection Algorithm-Detected Vortices and Tornadoes**
 
@@ -7671,6 +8155,17 @@ Terry J. Schuur; A. V. Ryzhkov; D. W. Burgess; D. S. Zrnic · *11th Conference o
 [Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81504.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81504.pdf) · [Evidence](https://openalex.org/W2898975518)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8ae9eb6ed3ac"></a>
+**2004 · Rotated Supercell Structure in a Severe Weather Event over Northern Arizona on 14 August 2003**
+
+Michael Staudenmaier · *National Weather Service · Western Region Technical Attachment Lite · 04-17 · 8 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/talite/talite0417.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_talite04)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -7817,6 +8312,17 @@ Bibliographic record. Consult the paper for methods and results.
 
 ---
 
+<a id="ref-496a5369fd14"></a>
+**2003 · Evaluation of KHNX WSR-88D Storm-Relative Velocity Products during a Tornadic Thunderstorm**
+
+Jeffrey Nesmith · *National Weather Service · Western Region Technical Attachment Lite · 03-15 · 8 pp.* · `report` · `direct` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/talite/talite0315.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_talite03)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-e42b869ea9ab"></a>
 ### 2003 · Hydrometer habits and their relation to the electrification of two tornadic storms as revealed by a polarimetric doppler radar
 
@@ -7900,6 +8406,26 @@ Matthew S. Gilmore; Louis J. Wicker · *Monthly Weather Review · vol. 130 · no
 [DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C2349%3Aiotleo%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2157928608)
 
 Supercell or storm environment research. The title alone does not establish tornado detection or forecast skill.
+
+---
+
+<a id="ref-ef263d248705"></a>
+### 2002 · Performance and Optimization of the Dodge City, Kansas WSR-88D Build 10.0 Tornado Detection Algorithm
+
+David D. Thede · *National Weather Service · Central Region Technical Attachment · 02-03 · 4 pp.* · **report** · `direct` · `annotated`
+
+The report tests a site-specific parameter set against the operational defaults using events within 230 km of the Dodge City radar.
+
+报告用道奇城雷达 230 公里范围内的 54 次已确认龙卷事件，比较本地调整参数与默认参数下的探测和误报。
+
+- **Method / input:** Local parameter tuning for the WSR-88D Build 10 tornado detector / Archived Level II radar data and 54 confirmed tornadic events.
+- **Target & horizon:** Evaluate radar detections and false alarms at one site.
+- **Reading caution:** This retrospective single-site optimization requires separate validation in other radar domains.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://www.weather.gov/media/crh/publications/TA/TA_0203.pdf) · [Evidence](https://www.weather.gov/crh/TA_list)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -8361,6 +8887,17 @@ Parent storm or related method. Check the original target before drawing conclus
 
 ---
 
+<a id="ref-4111a27eadea"></a>
+**1999 · Combined Shear Algorithm Description**
+
+WSR-88D Operational Support Facility · *WSR-88D Algorithm Report for Build 10 Software Release · NX-DR-03-033/04 · 19 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/combined_shear.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/introduction.pdf)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-9376fd168933"></a>
 **1999 · Descending and Nondescending Tornadic Vortex Signatures Detected by WSR-88Ds**
 
@@ -8372,6 +8909,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8ce413d7906b"></a>
+**1999 · Mesocyclone Detection Algorithm Description**
+
+WSR-88D Operational Support Facility · *WSR-88D Algorithm Report for Build 10 Software Release · NX-DR-03-002/34 · 21 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/mesocyclone_detection.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/introduction.pdf)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
+<a id="ref-cc57a739584f"></a>
+**1999 · Storm Cell Tracking Algorithm Description**
+
+WSR-88D Operational Support Facility · *WSR-88D Algorithm Report for Build 10 Software Release · NX-DR-03-038/01 · 11 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/storm_cell_tracking.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/introduction.pdf)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
 <a id="ref-b6dcd29ea3c0"></a>
 **1999 · Storm Reflectivity and Mesocyclone Evolution Associated with the 15 April 1994 Squall Line over Kentucky and Southern Indiana**
 
@@ -8380,6 +8939,26 @@ Theodore W. Funk; Kevin E. Darmofal; Joseph D. Kirkpatrick; Van L. DeWald; Ron W
 [DOI](https://doi.org/10.1175/1520-0434%281999%29014%3C0976%3Asramea%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281999%29014%3C0976%3Asramea%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b552dacc737f"></a>
+### 1999 · Tornado Detection Algorithm Description
+
+WSR-88D Operational Support Facility · *WSR-88D Algorithm Report for Build 10 Software Release · NX-DR-03-039/01 · 31 pp.* · **report** · `direct` · `annotated`
+
+The specification starts with large velocity differences between neighboring gates. It describes how the radar selects candidates using reflectivity, range and height constraints.
+
+文档从相邻距离库的径向速度差开始，说明传统龙卷探测算法如何利用反射率、距离和高度限制筛选强旋转信号。
+
+- **Method / input:** WSR-88D Tornado Detection Algorithm / Mean radial velocity and reflectivity with height and range limits.
+- **Target & horizon:** Identify intense circulations in a radar scan.
+- **Reading caution:** This is an algorithm specification. Use an independent verification study for detection rates.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/tornado_detection.pdf) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/algorithms.htm) · [Evidence](https://www2.mmm.ucar.edu/episodes/ROC/WSR-88D_algorithms/pdfs/introduction.pdf)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -8426,6 +9005,17 @@ Carl Morgan; Jeff Orrock; Nezette Rydell; Jimmy Don Ward et al. (author metadata
 [Primary source](https://repository.library.noaa.gov/view/noaa/6395) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6395/noaa_6395_DS1.pdf) · [Evidence](https://openalex.org/W2792707366)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a314c54eed44"></a>
+**1998 · Examination of Mesocyclone Core Evolution of a Nocturnal Supercell Thunderstorm in Central Oregon**
+
+Scott Birch; Joe Solomon · *National Weather Service · Western Region Technical Attachment · 98-25 · 15 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/TAs/ta9825.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_TA98)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -8532,6 +9122,17 @@ A key operational-algorithm reference for the transition from signatures to auto
 [Primary source](https://journals.ametsoc.org/view/journals/wefo/13/2/1520-0434_1998_013_0352_tnsslt_2_0_co_2.xml) · [DOI](https://doi.org/10.1175/1520-0434%281998%29013%3C0352%3Atnsslt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281998%29013%3C0352%3Atnsslt%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-4e65665d6017"></a>
+**1998 · The Observation of a Supercell Thunderstorm over High Terrain in Northern Arizona**
+
+Tony Perez · *National Weather Service · Western Region Technical Attachment · 98-15 · 17 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/TAs/ta9815.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_TA98)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -8740,6 +9341,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4e05fa774668"></a>
+**1996 · Oregon Supercell of July 9, 1995 as Seen by the KRTX WSR-88D**
+
+Paul Tolleson · *National Weather Service · Western Region Technical Attachment · 96-01 · 9 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/TAs/ta9601.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_TA96)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
+
+---
+
+<a id="ref-734886594dee"></a>
+**1996 · WSR-88D TVS Parameter Study**
+
+Steve Vasiloff · *National Weather Service · Western Region Technical Attachment Lite · 96-11 · 11 pp.* · `report` · `direct` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/talite/talite9611.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_talite96)
+
+Bibliographic record. Consult the paper for methods and results.
+
+---
+
 <a id="ref-43b6e295ffc6"></a>
 **1995 · Characteristics of tornadic vortex signatures detected by WSR-88D radars**
 
@@ -8770,6 +9393,17 @@ David H. Kitzmiller; Jay P. Breidenbach · *NOAA Technical Memorandum NWS TDL 82
 [Primary source](https://repository.library.noaa.gov/view/noaa/13616) · [Open PDF](https://repository.library.noaa.gov/view/noaa/13616/noaa_13616_DS1.pdf)
 
 Institutional publication. Consult the archived report for methods and results.
+
+---
+
+<a id="ref-bf2f32a57883"></a>
+**1995 · Doppler Radar Identification of a Supercell Thunderstorm in the Idaho Mountains**
+
+Michael C. Conger; David R. Sanders; Lawrence B. Dunn · *National Weather Service · Western Region Technical Attachment · 95-11 · 13 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/TAs/ta9511.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_TA95)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 
@@ -8856,6 +9490,17 @@ John P. Monteverdi et al. (author metadata incomplete) · *National Oceanic and 
 [Primary source](https://repository.library.noaa.gov/view/noaa/14476) · [Open PDF](https://repository.library.noaa.gov/view/noaa/14476/noaa_14476_DS1.pdf) · [Evidence](https://openalex.org/W2789960623)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fe62ed37cbff"></a>
+**1993 · A Supercell Thunderstorm on the WSR-88D**
+
+Larry Dunn; David Sanders · *National Weather Service · Western Region Technical Attachment · 93-25 · 4 pp.* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://www.weather.gov/media/wrh/online_publications/TAs/ta9325.pdf) · [Evidence](https://www.weather.gov/wrh/wrh_TA93)
+
+Parent storm or related method. Check the original target before drawing conclusions about tornadoes.
 
 ---
 

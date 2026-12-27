@@ -472,22 +472,34 @@ def main() -> None:
             assert page.locator('#pager-top [data-page="prev"]').is_disabled()
             record('Jump, bookmark, first and last page controls use the filtered length')
 
-            # Read the rendered DOM after each navigation. Compare the entire sequence to
-            # the catalog instead of inferring coverage from the counter or first page.
-            for order in ('title', 'newest', 'oldest'):
-                page.locator('#sort').select_option(order)
-                ids = page.evaluate('''() => {
-                    const records=[];
+            # Check the actual cards, not just the result counter. Traversal also
+            # covers every default-size page, including a partial last page.
+            def walk_pages(size):
+                batches = page.evaluate('''size => {
+                    const pages=[];
                     const next=document.querySelector('#pager-bottom [data-page="next"]');
                     const last=Number(document.getElementById('page-number').max);
+                    const total=TORNADO_CATALOG.papers.length;
                     for (let n=1;n<=last;n++) {
                         if (Number(document.getElementById('page-number').value)!==n || next.disabled!==(n===last)) throw Error('page '+n);
-                        records.push(...Array.from(document.querySelectorAll('.paper-card'),e=>e.dataset.id));
+                        const ids=Array.from(document.querySelectorAll('.paper-card'),e=>e.dataset.id);
+                        const first=(n-1)*size+1, end=Math.min(n*size,total);
+                        if (ids.length!==end-first+1 || document.getElementById('page-range').textContent!=='Showing '+first+'–'+end+' of '+total)
+                            throw Error('invalid range on page '+n);
+                        pages.push(ids);
                         if (n<last) next.click();
                     }
-                    return records;
-                }''')
+                    return pages;
+                }''',size)
+                assert len(batches)==(total+size-1)//size
+                ids=[key for batch in batches for key in batch]
                 assert len(ids)==total and set(ids)=={p['id'] for p in papers}
+                return ids
+
+            # Downloads from the final page must include the entire sorted result.
+            for order in ('title', 'newest', 'oldest'):
+                page.locator('#sort').select_option(order)
+                ids = walk_pages(192)
                 if order!='title':
                     years={p['id']:p['year'] for p in papers}
                     assert [years[k] for k in ids]==sorted(years.values(),reverse=order=='newest')
@@ -496,7 +508,16 @@ def main() -> None:
                       const titles=new Map(TORNADO_CATALOG.papers.map(p=>[p.id,p.title]));
                       return ids.every((id,i)=>!i || titles.get(ids[i-1]).localeCompare(titles.get(id))<=0);
                     }''',ids)
+                with page.expect_download() as data:
+                    page.locator('#export-csv').click()
+                target=args.output/'all-pages.csv'
+                data.value.save_as(str(target))
+                with target.open(encoding='utf-8-sig',newline='') as handle:
+                    assert [row['id'] for row in csv.DictReader(handle)]==ids, order
+                if order=='newest':
+                    newest_ids=ids
             record(f'Each of {total} records appears exactly once across {last_page} pages in all three sort orders')
+            record('Full CSV from the last page matches every displayed ID in all three sort orders')
             page.locator('#page-size').select_option('48')
             assert page.locator('#page-number').input_value()==str((last_page-1)*4+1)
             page.locator('#pdf-only').check()
@@ -505,6 +526,10 @@ def main() -> None:
             page.locator('#clear-filters').click()
             assert page.locator('#page-size').input_value()=='12'
             record('Changing page size keeps the anchor record and filters restart on page one')
+
+            assert walk_pages(12)==newest_ids
+            record(f'All {(total+11)//12} default pages contain the same records in the same order')
+            page.locator('#clear-filters').click()
 
             counts={key:sum(p['category']==key for p in papers) for key in {p['category'] for p in papers}}
             for key,expected in counts.items():

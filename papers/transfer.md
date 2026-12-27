@@ -1,6 +1,6 @@
 # Transferable weather AI
 
-可迁移的天气 AI 方法 · 11 records · snapshot 2026-12-27
+可迁移的天气 AI 方法 · 12 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -61,6 +61,28 @@ StormCast 用扩散模型模拟 HRRR，以一小时为步长推演 99 个大气�
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
 [DOI](https://doi.org/10.1126/sciadv.adv0423) · [arXiv](https://arxiv.org/abs/2408.10958) · [Code](https://github.com/NVIDIA/physicsnemo/tree/main/examples/weather/regional_weather_diffusion) · [Open PDF](https://pmc-oa-opendata.s3.amazonaws.com/PMC12857735.1/PMC12857735.1.pdf) · [Evidence](https://doi.org/10.48550/arxiv.2408.10958) · [Evidence](https://www.science.org/doi/10.1126/sciadv.adv0423) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC12857735/) · [Evidence](https://pmc-oa-opendata.s3.amazonaws.com/PMC12857735.1/PMC12857735.1.pdf#page=17) · [Evidence](https://github.com/NVIDIA/physicsnemo/blob/main/examples/generative/stormcast/README.md) · [Evidence](https://github.com/NVIDIA/physicsnemo/blob/main/examples/weather/regional_weather_diffusion/README.md) · [Evidence](https://doi.org/10.5281/zenodo.15588531)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-261a7e409ebe"></a>
+### 2026 · Skillful Thunderstorm Forecasts Learned Directly from Observations
+
+Also indexed as *Learning Accurate Storm-Scale Evolution from Observations*
+
+Jaideep Pathak; Mohammad Shoaib Abbas; Peter Harrington; Corey Potvin; Adam Clark; Patrick Skinner; Aayush Gupta; Tao Ge; Suman Ravuri; Corey Adams; Noah Brenowitz; Alberto Carpentieri; Jason Stock; Jussi Leinonen; Zeyuan Hu; Oliver Hennigh; Nicholas Geneva; Mike Pritchard; Dale Durran · *arXiv · 2601.17268v2 · 30 October 2026* · **preprint** · `transfer` · `annotated`
+
+StormScope learns to forecast evolving convective features directly from observations. The linked example runs inference. The separate training configuration identifies the earlier model version.
+
+StormScope 从卫星、雷达和闪电观测学习强对流的短时演变。主仓库提供推理示例，附加仓库提供早期版本的训练配置。
+
+- **Method / input:** StormScope generative nowcasting / Satellite, radar and lightning observations.
+- **Target & horizon:** Storm evolution and strong radar echoes over the first two hours.
+- **Reading caution:** The paper evaluates convective observables. Strong-echo forecast scores do not measure tornado warning skill.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://arxiv.org/abs/2601.17268) · [DOI](https://doi.org/10.48550/arxiv.2601.17268) · [Code](https://github.com/NVIDIA/earth2studio/tree/b433a69608cbe9db22085ec72d17da93164e5dfa/examples/04_nowcasting) · [arXiv PDF](https://arxiv.org/pdf/2601.17268v2) · [Research materials](https://huggingface.co/nvidia/stormscope-goes-mrms) · [Evidence](https://arxiv.org/abs/2601.17268v2) · [Evidence](https://arxiv.org/abs/2601.17268v1) · [Evidence](https://arxiv.org/pdf/2601.17268v2#page=19) · [Evidence](https://github.com/NVIDIA/physicsnemo/tree/d727d21513458b6d9421146b0adcaa05a6635d28/examples/weather/regional_weather_diffusion) · [Evidence](https://github.com/NVIDIA/physicsnemo/blob/d727d21513458b6d9421146b0adcaa05a6635d28/examples/weather/regional_weather_diffusion/README.md)
 
 Code availability: author-linked release above.
 

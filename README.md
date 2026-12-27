@@ -4,9 +4,9 @@
 <p align="center"><strong>A living research atlas for understanding, detecting, rating and anticipating tornadoes.</strong><br>Physics → Radar → Statistics → Deep Learning → Multimodal Reasoning</p>
 <p align="center"><a href="https://tornadolab.github.io/Awesome-Tornado-AI/">Live website</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="papers/README.md">Paper atlas</a> · <a href="guides/READING_ROUTES.md">Reading routes</a> · <a href="RESOURCES.md">Data & tools</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 
-> **9340 source-linked records · 15 directions · 1786–2026 · checked 2026-12-27**
+> **9580 source-linked records · 15 directions · 1786–2026 · checked 2026-12-27**
 >
-> **543 annotated entries · 8797 bibliography-only entries · 137 entries with code links.** 8481 tornado-specific records, 843 severe-storm/operational-context records and 16 transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
+> **556 annotated entries · 9024 bibliography-only entries · 140 entries with code links.** 8638 tornado-specific records, 925 severe-storm/operational-context records and 17 transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
 
 ## Enter the observatory
 
@@ -25,11 +25,11 @@ The vortex rotates, sways and carries drifting particles. The site has a pause/p
 
 [China’s 2018–2025 annual tornado studies](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=china-annual) follow the event year. Compare storm counts and rating coverage before comparing intensity distributions.
 
-**Edition 0.10.0** · [776 candidates](data/curation/2026-12-27-r6-screen.csv) yielded [514 additions](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.10.0), 13 versions, 33 companion records, 169 exclusions and 47 records awaiting stronger sources. We linked [711 open PDFs](data/curation/2026-12-27-r6-pdf-checks.csv), including 442 for earlier entries, and [19 author code releases](papers/NEW_CODE_LINKS.csv).
+**Edition 0.10.0** · [1048 candidates](data/curation/2026-12-27-r6-screen.csv) yielded [754 additions](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.10.0), 17 versions, 61 companion records, 169 exclusions and 47 records awaiting stronger sources. We linked [781 open PDFs](data/curation/2026-12-27-r6-pdf-checks.csv), including 448 for earlier entries, and [22 author code releases](papers/NEW_CODE_LINKS.csv).
 
 **Read by task** · [Visual recognition](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=recognition) · [Radar detection](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=detection) · [Intensity and rating](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=intensity) · [Tornado forecasting](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=forecast) · [Environments](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=environment) · [Damage assessment](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=damage) · [Traditional methods](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=reference)
 
-[181 selected readings](papers/AI_TASKS.md) · [Download unique entries](papers/AI_TASKS.csv) · [2026 selection](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=all&year=2026) · [PDF and GitHub together](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=all&github=1&pdf=1) · [Supporting materials](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?materials=1). [Related weather AI](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=transfer) covers reflectivity, lightning and combined hazards separately.
+[211 selected readings](papers/AI_TASKS.md) · [Download unique entries](papers/AI_TASKS.csv) · [2026 selection](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=all&year=2026) · [PDF and GitHub together](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=all&github=1&pdf=1) · [Supporting materials](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?materials=1). [Related weather AI](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?ai=transfer) covers reflectivity, lightning and combined hazards separately.
 
 [Queries](data/curation/2026-12-27-r6-queries.csv) · [GitHub file searches](data/curation/2026-12-27-r6-github.csv) · [Evidence](data/curation/2026-12-27-r6-search.json) · [400 earlier scan checks](data/curation/2026-12-27-r5-archive.csv) · [From eyewitness to radar](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?route=archive)
 
@@ -39,9 +39,9 @@ The [table of 1,742 decisions with current links](papers/REVIEW_1742.csv) preser
 
 [Search 156 datasets, software releases and supporting files](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [Browse by use](papers/RESOURCES.md) · [Resource CSV](papers/RESOURCES.csv). These releases have a separate index and do not increase the publication count.
 
-**What you can open** · [3335 open PDFs](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1) include preprints. Among [137 records with author-linked code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1), [120 link to GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1) across 110 distinct repositories. [Search software and data](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [134 supporting materials and 131 related software links](papers/CODE_INDEX.md)
+**What you can open** · [3405 open PDFs](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1) include preprints. Among [140 records with author-linked code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1), [123 link to GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1) across 112 distinct repositories. [Search software and data](https://tornadolab.github.io/Awesome-Tornado-AI/#resources) · [304 supporting materials and 132 related software links](papers/CODE_INDEX.md)
 
-The collection includes [1159 meeting abstracts or presentations](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract). You can [exclude them](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract). [161 entries point to a bibliographic index](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=index). For [7 entries](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=reference) only a citation has been located. The **Citing article** button opens its source. [Exclude both groups](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=source).
+The collection includes [1338 meeting abstracts or presentations](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract). You can [exclude them](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract). [161 entries point to a bibliographic index](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=index). For [7 entries](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=reference) only a citation has been located. The **Citing article** button opens its source. [Exclude both groups](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?curation=source).
 
 **Reading path** · Trace the shift from [real-time Doppler display warnings](papers/radar.md#ref-63d40075c7bd) to [neuro-fuzzy detection](papers/ml.md#ref-8bde6cc15414) and [random forests for WSR-88D](papers/ml.md#ref-c49f7dc93f22). Compare [path-based intensity classification](papers/ml.md#ref-29471c0875ed) with [satellite damage mapping](papers/impacts.md#ref-53311bd78af2) and [street-view recovery tracking](papers/dl.md#ref-32227e0d95b2).
 
@@ -53,21 +53,21 @@ Try [early observations](papers/foundations.md#perkins1786), [NOAA’s revised d
 
 | # | Research direction | Records |
 |---|---|---:|
-| 01 | [Foundations & dynamics](papers/foundations.md) | 2809 |
-| 02 | [Climatology & environments](papers/climatology.md) | 1260 |
-| 03 | [Radar signatures & tracking](papers/radar.md) | 858 |
-| 04 | [Intensity & damage-based rating](papers/rating.md) | 197 |
-| 05 | [Statistical & classical ML](papers/ml.md) | 129 |
-| 06 | [Deep tornado detection & prediction](papers/dl.md) | 37 |
-| 07 | [Probabilistic guidance & operations](papers/forecast.md) | 697 |
-| 08 | [Datasets & benchmarks](papers/data.md) | 75 |
+| 01 | [Foundations & dynamics](papers/foundations.md) | 2885 |
+| 02 | [Climatology & environments](papers/climatology.md) | 1292 |
+| 03 | [Radar signatures & tracking](papers/radar.md) | 914 |
+| 04 | [Intensity & damage-based rating](papers/rating.md) | 204 |
+| 05 | [Statistical & classical ML](papers/ml.md) | 133 |
+| 06 | [Deep tornado detection & prediction](papers/dl.md) | 45 |
+| 07 | [Probabilistic guidance & operations](papers/forecast.md) | 724 |
+| 08 | [Datasets & benchmarks](papers/data.md) | 80 |
 | 09 | [Multimodal reasoning & agents](papers/agents.md) | 13 |
-| 10 | [Damage recognition & impacts](papers/impacts.md) | 493 |
-| 11 | [Novel sensing & observation](papers/sensing.md) | 511 |
-| 12 | [Evaluation, uncertainty & reviews](papers/evaluation.md) | 308 |
-| 13 | [Transferable weather AI](papers/transfer.md) | 11 |
-| 14 | [Wind engineering & structural resilience](papers/engineering.md) | 977 |
-| 15 | [Warnings, health & social response](papers/social.md) | 965 |
+| 10 | [Damage recognition & impacts](papers/impacts.md) | 497 |
+| 11 | [Novel sensing & observation](papers/sensing.md) | 522 |
+| 12 | [Evaluation, uncertainty & reviews](papers/evaluation.md) | 314 |
+| 13 | [Transferable weather AI](papers/transfer.md) | 12 |
+| 14 | [Wind engineering & structural resilience](papers/engineering.md) | 979 |
+| 15 | [Warnings, health & social response](papers/social.md) | 966 |
 
 The scope deliberately includes non-AI foundations. A stronger network does not remove the need to understand a tornado vortex signature, debris signature, damage label, sampling limitation or causal forecast horizon.
 

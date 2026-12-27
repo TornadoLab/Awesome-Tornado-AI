@@ -1,6 +1,6 @@
 # Intensity & damage-based rating
 
-强度估计与灾损分级 · 197 records · snapshot 2026-12-27
+强度估计与灾损分级 · 204 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -1440,6 +1440,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-84ae526230e5"></a>
+**2013 · Damage surveys at the Royal Meteorological Institute of Belgium**
+
+Karim Hamid · *7th European Conference on Severe Storms · ECSS 2013 · 261* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A261)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-d6a1b93ad7d0"></a>
 **2013 · Development of the EF-Scale for Tornado Intensity**
 
@@ -1492,6 +1503,17 @@ Joshua Wurman; Karen Kosiba; Paul Robinson · *Bulletin of the American Meteorol
 [DOI](https://doi.org/10.1175/bams-d-12-00114.1) · [Evidence](https://doi.org/10.1175/bams-d-12-00114) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-12-00114.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-d8171ce69d0f"></a>
+**2013 · Integrated In Situ, DOW, and damage observations in tornadoes**
+
+Karen Kosiba; Josh Wurman · *7th European Conference on Severe Storms · ECSS 2013 · 3* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A3) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/3.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -1645,6 +1667,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-3cfad57b945b"></a>
+**2011 · Contribution to an European adaptation of the Enhanced Fujita Scale : Analysis of Damage caused by Tornadoes in France**
+
+Emmanuel Wesolek; Pierre Mahieu · *6th European Conference on Severe Storms · ECSS 2011 · 111* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A111) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/111.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/presentations/111.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-563b92891a14"></a>
+**2011 · Enhancing tornado climatologies with Doppler radar**
+
+Mallie Toth; Jeff Trapp; Josh Wurman; Karen Kosiba · *6th European Conference on Severe Storms · ECSS 2011 · 21* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A21) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/presentations/21.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-941548fcbf8d"></a>
 **2011 · Enhancing tornado intensity estimates with Doppler radar**
 
@@ -1667,6 +1711,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-03e981fb50a1"></a>
+**2011 · On the Difficulties of separating Downburst Damages from Tornadic Damages of fast-moving Storms: Case Study of a high-impact Event in Austria**
+
+Georg Pistotnik; Rudolf Kaltenböck · *6th European Conference on Severe Storms · ECSS 2011 · 234* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A234)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-0dae41122120"></a>
 **2011 · Simulated tornado debris tracks: implications for inferring corner flow structure**
 
@@ -1675,6 +1730,17 @@ M. I. Zimmerman; D. C. Lewellen et al. (author metadata incomplete) · *Bulletin
 [Meeting record](https://meetings-archive.aps.org/dfd/2011/l25/1/) · [Evidence](https://openalex.org/W2599914539)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0aedf3717a0c"></a>
+**2011 · Towards an improved wind speed scale vs. damage description adapted for Central Europe**
+
+Bernold Feuerstein; Pieter Groenemeijer; Erik Dirksen; Martin Hubrig; Alois M. Holzer; Thilo Kühne; Nikolai Dotzek · *6th European Conference on Severe Storms · ECSS 2011 · 260* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A260) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/presentations/260.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 
@@ -1744,6 +1810,17 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-e39ffdd9f6b1"></a>
+**2009 · An illustrated verbal description of the TORRO- and Fujita-scales adapted for Central Europe considering building structure and vegetation characteristics**
+
+Bernold Feuerstein; Erik Dirksen; Nikolai Dotzek; Pieter Groenemeijer; Alois Holzer; Martin Hubrig; Ernst Rauch · *5th European Conference on Severe Storms · ECSS 2009 · P11-06* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P11-06-feuerstein.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-85dd0e2a9cd2"></a>
 **2009 · Derivation of physically motivated wind speed scales**
 
@@ -1766,10 +1843,10 @@ Discusses how implementing the Enhanced Fujita scale affects damage-based wind e
 
 - **Method / input:** Review of EF-scale implementation / Damage-based rating history and EF-scale practice.
 - **Target & horizon:** Interpretation and comparability of intensity ratings.
-- **Reading caution:** Damage indicators depend on exposed structures and construction practices. Metadata/abstract-level review; experiments not independently reproduced.
+- **Reading caution:** Damage indicators depend on exposed structures and construction practices. Metadata/abstract-level review; experiments not independently reproduced. The linked conference material is a related contribution separate from this publication.
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.atmosres.2008.11.003) · [Open PDF](https://elib.dlr.de/59709/1/dos.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.11.003)
+[DOI](https://doi.org/10.1016/j.atmosres.2008.11.003) · [Open PDF](https://elib.dlr.de/59709/1/dos.pdf) · [Research materials](https://www.essl.org/ECSS/2007/abs/07-Climatology/1178293242.doswell-1-sec07.oral.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.11.003) · [Evidence](https://www.essl.org/ECSS/2007/abs/list_abstracts.htm)
 
 Code availability: not verified in this snapshot.
 

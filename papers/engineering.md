@@ -1,6 +1,6 @@
 # Wind engineering & structural resilience
 
-风工程、结构荷载与抗灾设计 · 977 records · snapshot 2026-12-27
+风工程、结构荷载与抗灾设计 · 979 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -6322,6 +6322,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-344c7b6b8620"></a>
+**2013 · Convective storm hazards from a reinsurance perspective**
+
+Angelika Werner · *7th European Conference on Severe Storms · ECSS 2013 · 259* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A259) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/259.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-85c0b20b6330"></a>
 **2013 · Debrief Meeting on Grant-in-Aid for Special Purposes “Comprehensive Investigation of a Generating Mechanism and Damage of Tornadoes Which Occurred in Northern Kanto on May 6, 2012”**
 
@@ -6341,6 +6352,17 @@ C.T.F. Ross; D. Tabner; G. Hockin; T. Smith; A.P.F. Little · *Civil-Comp Procee
 [DOI](https://doi.org/10.4203/ccp.102.138) · [Evidence](https://api.crossref.org/works/10.4203%2Fccp.102.138) · [Evidence](https://openalex.org/W4243885415)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
+
+---
+
+<a id="ref-b43a1e8041bb"></a>
+**2013 · Estimating Severe Thunderstorm Risk in North America**
+
+Scott Stransky; Tomas Girnius; Eric Robinson · *7th European Conference on Severe Storms · ECSS 2013 · 44* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2013/programme/abstracts/papers.html#A44) · [Presentation materials](https://www.essl.org/ECSS/2013/programme/presentations/44.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 

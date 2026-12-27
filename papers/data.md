@@ -1,6 +1,6 @@
 # Datasets & benchmarks
 
-数据集与基准 · 75 records · snapshot 2026-12-27
+数据集与基准 · 80 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -763,6 +763,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-25b3f78f3f80"></a>
+**2011 · New Event Types for the European Severe Weather Database (ESWD)**
+
+Alois M. Holzer; Pieter Groenemeijer; Nikolai Dotzek; Bernold Feuerstein; Thomas Krennert; Thilo Kühne; Zhongjian Liang; Susanne Haeseler · *6th European Conference on Severe Storms · ECSS 2011 · 262* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A262) · [Presentation materials](https://www.essl.org/ECSS/2011/programme/abstracts/262.pdf) · [Evidence](https://www.essl.org/ECSS/2011/programme/posters/262.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-bc5cee7cbf19"></a>
+**2011 · The Verification of the Origins of Rotation in Tornadoes 2 (VORTEX2)**
+
+Josh Wurman; Louis Wicker; Yvette Richardson; Erik Rasmussen; Paul Markowski; David Dowell; Don Burgess; Howie Bluestein · *6th European Conference on Severe Storms · ECSS 2011 · 203* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2011/programme/abstracts/papers.html#A203)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-d4818317c84f"></a>
 **2010 · VORTEX2: Inside the Biggest Tornado Chase in History**
 
@@ -785,6 +807,17 @@ Bibliographic metadata only. No independent assessment of methods or results. Co
 
 ---
 
+<a id="ref-8f4e1b7318a9"></a>
+**2009 · New capabilities of the European Severe Weather Database**
+
+P. Groenemeijer; T. Kühne; Z. Liang; N. Dotzek · *5th European Conference on Severe Storms · ECSS 2009 · O10-3* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/O10-3-groenemeijer.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="ref-f10499a8b2da"></a>
 **2009 · Overview of ESSL's severe convective storms research using the European Severe Weather Database ESWD**
 
@@ -793,6 +826,28 @@ Nikolai Dotzek; Pieter Groenemeijer; Bernold Feuerstein; Alois M. Holzer · *Atm
 [DOI](https://doi.org/10.1016/j.atmosres.2008.10.020) · [Open PDF](https://www.essl.org/dotzek/pdf/Dot_al07c-sub-rev.pdf)
 
 Bibliographic record. Consult the paper for methods and results.
+
+---
+
+<a id="ref-514f18dae011"></a>
+**2009 · The International Centre for Waterspout Research**
+
+M. Sioutas; W. Szilagyi; A. Keul · *5th European Conference on Severe Storms · ECSS 2009 · P10-02* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/P10-02-sioutas.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
+<a id="ref-b7c4b0227534"></a>
+**2009 · VORTEX2: The Second Verification of the Origins of Rotation in Tornadoes Experiment**
+
+Howie Bluestein; Don Burgess; David Dowell; Paul Markowski; Erik Rasmussen; Yvette Richardson; Lou Wicker; Josh Wurman · *5th European Conference on Severe Storms · ECSS 2009 · O09-06* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.essl.org/ECSS/2009/preprints/O09-06-bluestein.pdf)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
 
 ---
 

@@ -6,11 +6,12 @@ The current [source data](../data/papers.json) generate the website, reference l
 
 | Check | Observed result |
 |---|---|
-| Coverage | 9,340 records. 8,481 direct, 843 context and 16 transfer. 543 reading notes and 8,797 bibliographic records. |
-| Selection | [776 decisions](../data/curation/2026-12-27-r6-screen.csv) yielded 514 additions, 13 versions, 33 related records, 169 exclusions and 47 deferred candidates. The 514 comprise 238 journal entries, 127 conference papers, 59 theses, 52 abstracts or presentations, 28 reports, 5 preprints, 4 chapters and one book. |
-| Access | [723 file checks](../data/curation/2026-12-27-r6-pdf-checks.csv) cover 711 open PDFs and 12 other documents. One withdrawn preprint was removed. Totals are 3,335 open PDFs, 134 supporting materials, 6,153 DOI fields and 148 arXiv IDs. |
-| Software | 137 primary paper-code links, including 120 links across 110 public GitHub projects. [Repository checks](../data/curation/2026-12-27-r6-search.json) include 9 nonempty subdirectories and one archived project. 131 related software links and 10 additional release links are separate. |
-| Task filters | [181 unique records](../papers/AI_TASKS.csv) across eight overlapping groups. 91 link to a PDF and 33 have primary GitHub code. The browser checks cover combined filters, shared links, downloaded rows and citations, release details, mobile layout, motion and offline use. They do not execute the linked software. |
+| Coverage | 9,580 records. 8,638 direct, 925 context and 17 transfer. 556 reading notes and 9,024 bibliographic records. |
+| Selection | [1,048 decisions](../data/curation/2026-12-27-r6-screen.csv) yielded 754 additions, 17 versions, 61 related records, 169 exclusions and 47 deferred candidates. The 754 comprise 243 journal entries, 131 conference papers, 59 theses, 231 abstracts or presentations, 79 reports, 6 preprints, 4 chapters and one book. |
+| Access | [962 document links](../data/curation/2026-12-27-r6-pdf-checks.csv) cover 781 open PDFs and 181 supporting document links. They refer to 933 distinct file hashes because a volume may contain multiple abstracts. One withdrawn preprint was removed. Totals are 3,405 open PDFs, 304 supporting materials, 6,160 DOI fields and 149 arXiv IDs. |
+| Software | 140 primary paper-code links, including 123 links across 112 public GitHub projects. [Repository checks](../data/curation/2026-12-27-r6-search.json) include 10 nonempty subdirectories and one archived project. 132 related software links and 11 additional release links are separate. |
+| Task filters | [211 unique records](../papers/AI_TASKS.csv) across eight overlapping groups. 107 link to a PDF and 35 have primary GitHub code. The browser checks cover combined filters, shared links, downloaded rows and citations, release details, mobile layout, motion and offline use. They do not execute the linked software. |
+| Collection navigation | [Browser checks](../tools/browser_smoke.py) compare every rendered record ID with the source catalog. They cover all 799 default pages, 50 pages per sort order at 192 records per page, full CSV downloads from the last page, all 15 categories, empty reading lists and the unfiltered collection link. |
 
 ## Edition 0.9.0
 

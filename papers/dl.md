@@ -1,6 +1,6 @@
 # Deep tornado detection & prediction
 
-深度学习检测与发生预测 · 37 records · snapshot 2026-12-27
+深度学习检测与发生预测 · 45 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -124,6 +124,37 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-8880dbe6f9e5"></a>
+### 2026 · Smart radar: an edge-AI-integrated Doppler radar architecture for adaptive tornado-vortex detection and human-in-the-loop model improvement
+
+Kenichi Kusunoki; Tomofumi Kitamura; Ken-Ichiro Arai; Naoki Ishitsu; Toru Adachi · *Intelligence, Informatics and Infrastructure · vol. 7 · no. 3 · pp. 145–172* · **journal** · `direct` · `annotated`
+
+The design processes scans locally and transmits compact track summaries. The authors benchmark the classifier offline. A likely vortex would trigger more frequent low-elevation scans.
+
+雷达在本地识别低层涡旋并生成轨迹摘要。作者离线测试了轻量化模型，并提出在发现疑似涡旋后加密低仰角扫描。
+
+- **Method / input:** VGG-16 reference and a structurally pruned Swin Transformer V2 / Candidate low-level vortices from a portable Doppler radar.
+- **Target & horizon:** On-site vortex detection, track updates and proposed adaptive scans.
+- **Reading caution:** The 30–60 s cycle is a design target. The offline results do not measure end-to-end warning latency or forecast lead time.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.11532/jsceiiai.7.3_145) · [Open PDF](https://www.jstage.jst.go.jp/article/jsceiiai/7/3/7_145/_pdf/-char/en) · [Evidence](https://www.jstage.jst.go.jp/article/jsceiiai/7/3/7_145/_html/-char/en)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b148e60fd775"></a>
+**2026 · Smart Radar: An Edge-AI-Integrated Doppler Radar System for Real-Time Tornado Vortex Detection**
+
+Kenichi Kusunoki; Tomofumi Kitamura; Kenichiro Arai; Naoki Ishitsu; Toru Adachi · *13th European Conference on Radar in Meteorology and Hydrology · 27 August · poster session* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://event.fourwaves.com/erad2026/abstracts/b97e5e78-512c-495e-aad5-82b87fa31ef3) · [Evidence](https://www.jstage.jst.go.jp/article/jsceiiai/7/3/7_145/_html/-char/en)
+
+Conference abstract or poster. Consult the author or conference for a full paper.
+
+---
+
 <a id="darknet2026"></a>
 ### 2026 · TDA-DARKNet: A Deep Learning Model Based on Dual-Polarization Radar Data for Tornado Detection
 
@@ -244,6 +275,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-b689bda7d375"></a>
+**2026 · 天气雷达龙卷特征数据集的构建与人工智能识别方法研究**
+
+滕玉鹏 et al. (author metadata incomplete) · *第三届全国气象雷达应用年会 · 2026-11-11 · 16:50–17:00* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://3rd-radar.cms1924.org/cn/web/speaker-detail/32479?user_id=UU5_jg7SdaBlBwzbUWXARsg_d_d) · [Evidence](https://3rd-radar.cms1924.org/cn/web/program/32479)
+
+The meeting programme identifies a presenter. A full author list and paper have not been confirmed.
+
+---
+
 <a id="zhou2024"></a>
 ### 2025 · A novel hybrid approach for Tornado prediction in the United States: Kalman-convolutional BiLSTM with multi-head attention
 
@@ -357,6 +399,26 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-6f09887bc3b1"></a>
+### 2024 · Deep learning-based tornado vortex detection through the BRIDGE program: advancing technology and multidisciplinary applications
+
+Kenichi Kusunoki; Naoki Ishitsu; Toru Adachi; Osamu Suzuki; Ken-Ichiro Arai; Hiroto Suzuki; Chusei Fujiwara; Takuo Shinomiya; Kengo Ashikawa; Takeru Suda; Ichitaro Ogawa · *Intelligence, Informatics and Infrastructure · vol. 5 · no. 2 · pp. 22–39* · **journal** · `direct` · `annotated`
+
+BRIDGE compares neural classifiers on radar patches. The reported test has 894 samples, including 398 positives. The paper also outlines how the detection system could support location-aware alerts.
+
+BRIDGE 用 894 个雷达样本测试低层涡旋分类器，其中 398 个标为正样本。论文还讨论了如何把探测结果用于按位置推送的预警。
+
+- **Method / input:** VGG, MobileNetV3, EfficientNetV2 and Swin Transformer V2 comparison / Doppler radar patches around candidate vortices.
+- **Target & horizon:** Classify low-level rotation candidates at observation time.
+- **Reading caution:** The test unit is a radar sample. Multiple samples can describe one storm. Do not treat the positive count as distinct tornadoes.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.11532/jsceiiai.5.2_22) · [Open PDF](https://www.jstage.jst.go.jp/article/jsceiiai/5/2/5_22/_pdf) · [Evidence](https://www.jstage.jst.go.jp/article/jsceiiai/5/2/5_22/_article/-char/ja/) · [Evidence](https://www.jstage.jst.go.jp/article/jsceiiai/5/2/5_22/_html/-char/en)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="sha2024ensemble"></a>
 ### 2024 · Generative Ensemble Deep Learning Severe Weather Prediction from a Deterministic Convection-Allowing Model
 
@@ -397,6 +459,26 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-43b979f7178a"></a>
+### 2024 · Real-time tornado detection system using deep learning – Towards mitigation of localized and sudden meteorological disasters
+
+K. Kusunoki; T. Adachi; O. Suzuki; N. Ishitsu; K. Arai · *12th European Conference on Radar in Meteorology and Hydrology · ID 240 · p. 168* · **abstract** · `direct` · `annotated`
+
+The conference summary outlines the first year of a project that extends railway gust detection to other users. It describes candidate model families and plans for location-aware delivery.
+
+会议摘要介绍如何将铁路沿线的突风检测扩展到其他场景，包括模型比较、涡旋跟踪和按位置分发信息。
+
+- **Method / input:** Comparison of deep-learning approaches in the BRIDGE project / High-resolution weather radar and user position.
+- **Target & horizon:** Detect and track low-level vortices for localized alerts.
+- **Reading caution:** Project overview in the ERAD 2024 abstract book. The related journal article provides the classifier comparison.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://zenodo.org/records/14099624/files/Book_Of_Abstract_DEF.pdf?download=1#page=168) · [Evidence](https://zenodo.org/records/14099624)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-6ba8eba76cda"></a>
 ### 2024 · Using Deep Learning and Advanced Image Processing for the Automated Estimation of Tornado-Induced Treefall
 
@@ -417,6 +499,28 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-4d49291d26a8"></a>
+### 2023 · Automatic detection of hock echo by using deep learning
+
+Also indexed as *Automatic detection of hook echo by using deep learning*
+
+Koji Sassa; Masaya Yamawaki; Rie Honda · *16th International Conference on Wind Engineering · ICWE16 · 760 · 4 pp.* · **conference** · `direct` · `annotated`
+
+Detection worked better on close views of the storm than on images of the full radar domain. The target is the shape of a reflectivity echo.
+
+研究用 SSD 识别反射率图中的钩状回波。放大到风暴附近时，识别效果优于直接使用全域雷达图。
+
+- **Method / input:** Single Shot MultiBox Detector (SSD) / Radar reflectivity images of convective storms.
+- **Target & horizon:** Locate hook echoes in the parent storm.
+- **Reading caution:** A hook echo can occur without a tornado. The method cannot locate a tornado from a hook that is absent.
+- **Provenance:** full_text checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://web.aimgroupinternational.com/2023/icwe/papers/ICWE2023_AbstractSubmission-760_2023-01-31%2016_03_27.pdf)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-d98da7d5c3d4"></a>
 ### 2023 · Diagnosing Storm Mode with Deep Learning in Convection-Allowing Models
 
@@ -432,6 +536,26 @@ Compares four classifiers for recognizing storm mode in forecast fields. The res
 - **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
 [DOI](https://doi.org/10.1175/mwr-d-22-0342.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60434/noaa_60434_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60434)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-7dd1ce458aaa"></a>
+### 2023 · 竜巻等の自動検知・進路予測システム開発
+
+気象庁気象研究所 · *PRISM · 令和4年度成果 · 国-6 · 令和5年3月* · **report** · `direct` · `annotated`
+
+The programme describes work on detecting rotating signatures in radar and finding funnel clouds in camera images. It reports on track prediction separately.
+
+项目报告分别介绍多普勒雷达涡旋检测、地面相机漏斗云识别和路径预测。可从中了解两类传感器各自观测的对象。
+
+- **Method / input:** Deep learning for radar and camera observations / Doppler radar scans and ground-based camera images.
+- **Target & horizon:** Detection and tracking of vortices and recognition of funnel clouds.
+- **Reading caution:** Six-slide programme report. Separate demonstrations do not establish the skill of a fused model.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://www8.cao.go.jp/cstp/prism/seika/kensetu_r4/kakushin_11.pdf)
 
 Code availability: not verified in this snapshot.
 
@@ -478,6 +602,28 @@ A CNN trained on present-climate storms is tested in a simulated future climate.
 [DOI](https://doi.org/10.1029/2020ea001490) · [Code](https://github.com/mariajmolina/deep-conus) · [Research materials](https://doi.org/10.5281/zenodo.4052585) · [Evidence](https://openalex.org/W3097792698) · [Evidence](https://doi.org/10.1002/essoar.10504498.1) · [Evidence](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020EA001490) · [Evidence](https://github.com/mariajmolina/deep-conus/blob/f0104c97ddd885b04df49d0f9f8058373f52843b/README.md) · [Evidence](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2020EA001490)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="ref-17ebef90e2b0"></a>
+### 2021 · CNNを利用した突風探知システムの改良
+
+Also indexed as *Improvement in Wind Gust Detection System using CNN*
+
+石津 尚喜; 楠 研一; 足立 透; 猪上 華子; 藤原 忠誠; 新井 健一郎; 鈴木 博人 · *人工知能学会全国大会論文集 第35回 (2021) · 1F4-GS-10c-04 · pp. 1–2* · **conference** · `direct` · `annotated`
+
+The study compares a CNN with a physical model fitted to velocity patterns. Its aim is to reduce missed detections and false identifications of low-level rotation.
+
+作者用卷积神经网络判断雷达径向速度极大值和极小值组成的图案是否对应涡旋，并与拟合涡旋模型的方法比较。
+
+- **Method / input:** Convolutional neural network compared with fitting a vortex model / Paired Doppler radial-velocity extrema.
+- **Target & horizon:** Decide whether a candidate velocity pattern contains a vortex.
+- **Reading caution:** A detected rotation signature alone cannot establish that a tornado reached the ground.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.11517/pjsai.jsai2021.0_1f4gs10c04) · [Open PDF](https://www.jstage.jst.go.jp/article/pjsai/JSAI2021/0/JSAI2021_1F4GS10c04/_pdf/-char/ja) · [Evidence](https://www.jstage.jst.go.jp/article/pjsai/JSAI2021/0/JSAI2021_1F4GS10c04/_article/-char/ja)
+
+Code availability: not verified in this snapshot.
 
 ---
 
