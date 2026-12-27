@@ -10,6 +10,9 @@ These links are listed separately from the paper and code count. The release typ
 
 | Project | What is available |
 |---|---|
+| [CSSL treefall segmentation](https://github.com/Canadian-Severe-Storms-Laboratory/tornado-treefall-seg-ml-arcgis) | The Canadian Severe Storms Laboratory provides ArcGIS integration and inference code to delineate treefall damage. |
+| [SPC tornado track plotter](https://github.com/kylejgillett/TORNADO-TRACK-PLOTTER-TOOL) | A Jupyter notebook for plotting historical tornado tracks from Storm Prediction Center data. |
+| [torcnn](https://github.com/jlc248/torcnn) | An independent CNN project using data from [Sandmæl et al.](papers/ml.md#sandmael2023). |
 | [PhyFormer](https://github.com/Xunxingle/PhyFormer-Tornado-Detection) · [archived release](https://doi.org/10.5281/zenodo.24567792) | Radar candidate verification with a physics-aware transformer. The repository supplies model architecture, weights, inference and a demonstration case. A complete training pipeline has not been established. |
 | [TORP utilities at NSSL](https://github.com/NOAA-National-Severe-Storms-Laboratory/torp) | The maintainers describe this as an unofficial repository for the Tornado Probability Algorithm. |
 | [Nadocast](https://github.com/brianhempel/nadocast) | Gradient-boosted tree postprocessing of weather-model outputs for probabilistic severe-weather guidance, including tornadoes. |

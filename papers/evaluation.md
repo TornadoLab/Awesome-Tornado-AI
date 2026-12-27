@@ -1,6 +1,6 @@
 # Evaluation, uncertainty & reviews
 
-评估、不确定性与综述 · 128 records · snapshot 2026-12-26
+评估、不确定性与综述 · 185 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -74,6 +74,17 @@ Jacob H. Segall; Scott D. Loeffler; Matthew. B. Wilson · *Journal of Atmospheri
 [DOI](https://doi.org/10.1175/jtech-d-24-0150.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjtech-d-24-0150.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-6652faad4025"></a>
+**2026 · Evaluating Impact-Based Warning Guidelines for Tornado Emergency Issuance**
+
+Elijah M Conklin; Evan T Gustafson; Leanne Blind-Doskocil; Edward C Wolff; James S Goodnight; Joseph E Trujillo-Falcón et al. (author metadata incomplete) · *ValpoScholar (Valparaiso University)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://scholar.valpo.edu/cus/1525) · [Evidence](https://openalex.org/W7163722913)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -622,6 +633,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8a1e4549d8ed"></a>
+**2020 · Forecasting a Continuum of Environmental Threats (FACETs): Verification of the Tornado and Lightning Plumes**
+
+Ian Gesell; K. M. Calhoun; H. E. Brooks · *100th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2020Annual/webprogram/Paper367270.html) · [Evidence](https://openalex.org/W3083200872)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-c71ea720e298"></a>
 **2020 · In the Dark: Public Perceptions of and National Weather Service Forecaster Considerations for Nocturnal Tornadoes in Tennessee**
 
@@ -630,6 +652,17 @@ Kelsey Ellis; Lisa Reyes Mason; Krissy Hurley · *Bulletin of the American Meteo
 [DOI](https://doi.org/10.1175/bams-d-19-0245.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-19-0245.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-785b97f23496"></a>
+**2020 · Verification of the Tornado and Lightning Plumes and Evaluation of a New Kernel for the Tornado and Lightning Plumes**
+
+Ian Gesell et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/325322) · [Evidence](https://openalex.org/W3185704417)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -684,6 +717,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-3663ebdcf192"></a>
+**2019 · A Comparison of Tornadic and False Alarm Convective Cells in the Outer Rainbands of Hurricane Harvey**
+
+Rebekah Cheatham; C. J. Nowotarski; M. Brown · *99th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2019Annual/webprogram/Paper356373.html) · [Evidence](https://openalex.org/W3001853693)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-af2948d1c924"></a>
 **2019 · Ensemble Kalman Filter Assimilation of Polarimetric Radar Observations for the 20 May 2013 Oklahoma Tornadic Supercell Case**
 
@@ -717,6 +761,28 @@ No reliable author byline in the available metadata. A retrospective with excerp
 
 ---
 
+<a id="ref-5173357db63d"></a>
+**2019 · Verification of Thunderstorm, Mesocyclone, and Tornado Forecasts from an Experimental Warn-on-Forecast System**
+
+Patrick S. Skinner; Kent H. Knopfmeier; Anthony E. Reinhart; Montgomery L. Flora; Nusrat Yussouf; Thomas A. Jones; Burkely T. Gallo; Corey K. Potvin; Jessica J. Choate; Susan L. Beveridge; Katie A. Wilson; Gerry Creager; David C. Dowell; T. Ladwig; Curtis R. Alexander; Louis J. Wicker; Pamela L. Heinselman et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2019* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2019AGUFM.A34C..05S/abstract) · [Evidence](https://openalex.org/W3114144337)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-864b982ebd41"></a>
+**2018 · A Radar and Warning Decision Analysis of an Anomalous Tornadic Supercell in the Texas Panhandle**
+
+Mark R. Conder; S. Cobb; G. Skwira · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper330100.html) · [Evidence](https://openalex.org/W2787479689)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-e52e7b24b205"></a>
 **2018 · An empirical assessment of impact based tornado warnings on shelter in place decisions**
 
@@ -725,6 +791,28 @@ Mark A. Casteel · *International Journal of Disaster Risk Reduction* · `journa
 [DOI](https://doi.org/10.1016/j.ijdrr.2018.01.036) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2018.01.036)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-404f2c3d229c"></a>
+**2018 · How Forecasters Anticipate Nocturnal, Cool-Season Southern Tornado Events**
+
+David P. Nowicki; A. Gerard; K. E. Klockow-McClain; A. E. Cohen; J. Hart · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper338336.html) · [Evidence](https://openalex.org/W2793921071)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c8f136494265"></a>
+**2018 · Human Factors Affecting Tornado Warning Decisions in National Weather Service Forecast Offices**
+
+Frank Alsheimer; T. Johnstone; D. Sharp; V. Brown; L. Myers · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper326524.html) · [Evidence](https://openalex.org/W2786335827)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -759,6 +847,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-7095bb99cda8"></a>
+**2018 · Quantitative Verification of Storm Prediction Center 1300 UTC Tornado Outlooks**
+
+Alex Erwin; J. W. Frame · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper338501.html) · [Evidence](https://openalex.org/W2787083789)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fe614c9c0625"></a>
+**2018 · The Impact of NWS Weather Forecast Office Culture on Tornado Warning Performance**
+
+Stephan B. Smith · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper335985.html) · [Evidence](https://openalex.org/W2784609844)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-deddaa7ebcc2"></a>
 ### 2018 · Verification of the Forecasted Development of Tornadoes with 30-Minute Tornado Warning Lead Times
 
@@ -776,6 +886,17 @@ Studies the relationship between warning duration, storm type and verification. 
 [DOI](https://doi.org/10.31274/cc-20240624-1586) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/cf2e66eb-a68f-493c-9786-64979cfe7cde/content) · [Evidence](https://dr.lib.iastate.edu/handle/20.500.12876/55842)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-6e6045cb836c"></a>
+**2018 · Verifying the John P. Finley 19th Century Historical Tornado Database**
+
+Timothy W. Troutman · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper337549.html) · [Presentation materials](https://studio.m-anage.com/ams/98Annual/webprogram/Manuscript/Paper337549/Finley_Abstract_Final.pdf) · [Evidence](https://openalex.org/W2784775013)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -819,6 +940,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-360ea9ca8ec2"></a>
+**2017 · Assessing Tornado Watches for Accuracy, Impacts on Daily Activities, and Potential Economic Impacts**
+
+Barrett Gutter · *Doctoral dissertation (NASA ADS)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/2017PhDT........61G/abstract) · [Evidence](https://openalex.org/W3030241248)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a712271dbe7a"></a>
 **2017 · Influences of Larger-Scale Vortex Variability on Tornado Pressure Minima in an Outer-Flow Region: Explorations Using a Parametric Tangential Wind Model**
 
@@ -827,6 +959,17 @@ Vincent T. Wood; Robin L. Tanamachi; Luther W. White · *Monthly Weather Review*
 [DOI](https://doi.org/10.1175/mwr-d-16-0191.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0191.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-35f0511ce012"></a>
+**2017 · John P. Finley: Tornado Forecasting**
+
+Brittany Boone; Brent Purkaple et al. (author metadata incomplete) · *SHAREOK (University of Oklahoma; University of Central Oklahoma)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/51910) · [Evidence](https://openalex.org/W3103886878)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -956,6 +1099,94 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c128a4915fda"></a>
+**2016 · Further Analysis and Verification of Storm Prediction Center 1300 UTC Tornado Outlooks**
+
+Alex Erwin; J. W. Frame; G. Marion · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301752.html) · [Presentation materials](https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper301752/PosterPresentation_ErwinUpdate.pdf) · [Evidence](https://openalex.org/W2887960152)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8f9812647166"></a>
+**2016 · Geo-Targeting Performance of Wireless Emergency Alerts in Imminent Threat Scenarios, Volume 1: Tornado Warnings**
+
+Daniel Gonzales; Lisa Miyashiro; Jan Osburg; Shoshana R. Shelton; Dulani Woods; Henry H. Willis; Jack Riley; Anita Chandra et al. (author metadata incomplete) · *RAND Corporation* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.rand.org/pubs/external_publications/EP66658.html) · [Evidence](https://openalex.org/W2902679505)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-58ce2957aa84"></a>
+**2016 · Learning from and Teaching about Disaster: The Case of the April 2011 Tornado Outbreak**
+
+Beverly Ray; Martha Hocutt et al. (author metadata incomplete) · *American Secondary Education · vol. 44 · no. 2 · pp. 66–84* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=EJ1100220) · [Evidence](https://openalex.org/W2403305567)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7a84b91ae1c6"></a>
+**2016 · New Verification Techniques for FACETs: Geospatial Warning Verification System Performance on the 2007-2015 Storm-based Tornado Warning Database**
+
+Gregory J. Stumpf; B. R. Smith · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300180.html) · [Presentation materials](https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper300180/Poster-3-89_Stumpf_Greg_PHI_Verification.pdf) · [Evidence](https://openalex.org/W2887991976)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-23742b06d3a4"></a>
+**2016 · Tornado warning verification for the Lincoln, IL, Indianapolis, IN, and Wilmington, OH National Weather Service Offices**
+
+Michael Anthony Behrens · *Cardinal Scholar (Ball State University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://cardinalscholar.bsu.edu/handle/123456789/200407) · [Evidence](https://openalex.org/W2516645782)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ed92476ab8e9"></a>
+**2016 · Verification of RUC Analyses using VORTEX2 Soundings for Nontornadic and Tornadic Supercell Environments**
+
+Brice E. Coffer · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper299924.html) · [Presentation materials](https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper299924/SLS16poster.pdf) · [Evidence](https://openalex.org/W2792953863)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d9e538eaecc6"></a>
+**2016 · Warnings (Tornado) Facts: Considerations, Reflections, and Perspectives on 30 Years of Warning Performance Metrics in the NWS**
+
+Harold E. Brooks; J. Correia Jr. · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper298260.html) · [Evidence](https://openalex.org/W2794343686)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fb5ad1079d2f"></a>
+**2016 · WSR-88D Radar Parameters Associated with Tornado Warning False Alarms**
+
+Steven E. Nelson; J. C. Varian · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300940.html) · [Evidence](https://openalex.org/W2886007693)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-320a7d468b58"></a>
 **2015 · 31 May 2013 El Reno Tornadoes: Advantages of Rapid-Scan Phased-Array Radar Data from a Warning Forecaster’s Perspective**
 
@@ -964,6 +1195,17 @@ Charles M. Kuster; Pamela L. Heinselman; Marcus Austin · *Weather and Forecasti
 [DOI](https://doi.org/10.1175/waf-d-14-00142.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-14-00142.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cf3e190364ab"></a>
+**2015 · False alarms and close calls : evaluating the efficacy of nomograms in tornado prediction**
+
+A. Wardle · *Cardinal Scholar (Ball State University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://cardinalscholar.bsu.edu/handle/123456789/199944) · [Open PDF](https://cardinalscholar.bsu.edu/server/api/core/bitstreams/d99d6942-287c-4c79-8f99-f47020988fd9/content) · [Evidence](https://openalex.org/W935524790)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1000,6 +1242,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-9bb15d9f883e"></a>
+**2015 · Rapid-Scan, Dual-Polarization Radar Observations of Tornadic and Nontornadic Supercells in the Context of Forecaster Conceptual Models**
+
+Charles M. Kuster; P. L. Heinselman · *37th Conference on Radar Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/37RADAR/webprogram/Paper274991.html) · [Presentation materials](https://studio.m-anage.com/ams/37RADAR/webprogram/Manuscript/Paper274991/Kuster_Heinselman_37Radar_Extended_Abstract.pdf) · [Evidence](https://openalex.org/W2800203308)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-9cf80abe14b9"></a>
 **2015 · Rapid-Scan, Polarimetric, Doppler Radar Observations of Tornadogenesis and Tornado Dissipation in a Tornadic Supercell: The “El Reno, Oklahoma” Storm of 24 May 2011**
 
@@ -1022,6 +1275,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-650a6aa07ab6"></a>
+**2014 · A Review of Near Storm Environmental and Storm Structure Characteristics of Thunderstorms that Resulted in False Alarm Tornado Warnings Across Central and Eastern Iowa**
+
+Rodney A. Donavon · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper254806.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254806/27thAMSSLS_Extended_%20Abstract_12B.5_Donavon.pdf) · [Evidence](https://openalex.org/W2800162419)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ede747c4a007"></a>
 **2014 · A Revised Tornado Definition and Changes in Tornado Taxonomy**
 
@@ -1041,6 +1305,28 @@ James Marquis; Yvette Richardson; Paul Markowski; David Dowell; Joshua Wurman; K
 [DOI](https://doi.org/10.1175/mwr-d-13-00007.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00007.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b3442daf2eb3"></a>
+**2014 · Can total lightning data help give warning lead time for non-supercell tornadoes?**
+
+Edward J. Szoke; D. Bikos; R. Mazur; R. Cox; D. Barjenbruch; R. Kleyla; R. Glancy · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254311.html) · [Evidence](https://openalex.org/W2805064503)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c57882e4c5f7"></a>
+**2014 · Demonstrating the Utility of Conditional Probabilities of Tornado Damage Rating in the Impact-Based Warning Era**
+
+Bryan T. Smith; R. L. Thompson; A. R. Dean; P. T. Marsh; R. Wagenmaker; M. Hudson; J. T. Ferree · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper254668.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254668/Conditional_Tornado_Probabilities_and_IBW.pdf) · [Research materials](https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper254668/Conditional_Tornado_Probability_IBW_89_poster.pdf) · [Evidence](https://openalex.org/W2795971327)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1077,6 +1363,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e31bdfe382ca"></a>
+**2014 · The 3 May 2013 tornadic supercell in the Po River Valley, Italy: a case study for evaluating WRF-ARW at convection-allowing scale in the 24h forecasting range**
+
+Ernani de Lima Nascimento; R. Ferretti · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper256017.html) · [Evidence](https://openalex.org/W2792652750)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-220d44438797"></a>
 **2014 · What we know and don’t know about tornado formation**
 
@@ -1085,6 +1382,17 @@ Paul Markowski; Yvette Richardson · *Physics Today* · `journal` · `direct` ·
 [DOI](https://doi.org/10.1063/pt.3.2514) · [Evidence](https://api.crossref.org/works/10.1063%2Fpt.3.2514)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-82d8744a2d4e"></a>
+**2014 · Wilder Weather: Laura Ingalls Wilder and Her Famous Tornado**
+
+Barbara Mayes Boustead et al. (author metadata incomplete) · *Lincoln (University of Nebraska)* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://digitalcommons.unl.edu/usdeptcommercepub/562) · [Evidence](https://openalex.org/W2593462759)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1107,6 +1415,17 @@ T. LEFORT · *MAUSAM* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.54302/mausam.v64i3.733) · [Open PDF](https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/733/629) · [Evidence](https://api.crossref.org/works/10.54302%2Fmausam.v64i3.733)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b115afb757e7"></a>
+**2013 · Simulated NWS Tornado Warning Decisions Using Rapid-scan Radar Data**
+
+Pamela L. Heinselman; D. LaDue; D. M. Kingfield; R. Hoffman; B. W. MacAloney II · *93rd American Meteorological Society Annual Meeting* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/93Annual/webprogram/Paper219547.html) · [Open PDF](https://studio.m-anage.com/ams/93Annual/webprogram/Manuscript/Paper219547/Heinselman-etal-PARISE2012-ConfPaper-EIPT-Final-31Jan2013.pdf) · [Evidence](https://openalex.org/W2793859390)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1143,6 +1462,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-0fbb1b050707"></a>
+**2013 · 为了龙卷风预警：从约翰·芬利到藤田哲也**
+
+闻新宇; 朱清照; 贾喆 · *气象科技进展 · no. 6 · pp. 72–76* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2013/201306/wsgc/rw/201401/t20140107_55329.htm) · [Open PDF](https://cmalibrary.cn/amst/2013/201306/wsgc/rw/201401/P020140107749755023006.pdf) · [Evidence](https://openalex.org/W1123155391)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-3e8c9b60a421"></a>
 **2012 · Mobile, X-band, Polarimetric Doppler Radar Observations of the 4 May 2007 Greensburg, Kansas, Tornadic Supercell**
 
@@ -1151,6 +1481,17 @@ Robin L. Tanamachi; Howard B. Bluestein; Jana B. Houser; Stephen J. Frasier; Ker
 [DOI](https://doi.org/10.1175/mwr-d-11-00142.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-11-00142.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-b0a6b0aa6800"></a>
+**2012 · Relationships between Convective Mode and Tornado Warning Probability of Detection and Lead Time**
+
+Steven E. Nelson; J. A. Brotzge; R. L. Thompson; B. T. Smith · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper213071.html) · [Evidence](https://openalex.org/W2788930869)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -1182,6 +1523,17 @@ Examines how tornado-warning false alarms vary with location, timing and observa
 [DOI](https://doi.org/10.1175/waf-d-10-05004.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-10-05004.1) · [Evidence](https://doi.org/10.1175/waf-d-10-05004) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-10-05004)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-7cb9220d6d46"></a>
+**2011 · ASSESSMENT OF TORNADOS WITH THE ENHANCED FUJITA SCALE IN ROMANIA**
+
+C. NUCUŢĂ; C. TIMIŞ; C. BUŢIU; O. SCRIDONESI et al. (author metadata incomplete) · *Aerul şi apa, componente ale mediului · pp. 568–575* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://doaj.org/article/f605c10b34634552918d354a3cbe3527) · [Evidence](https://openalex.org/W3009125349)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1218,6 +1570,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-28cc1fa4aeac"></a>
+**2010 · A multi-tiered verification of SPC tornado watches**
+
+Aaron Christenberry; A. L. Lamers; B. A. Mejia; A. R. Dean; S. J. Weiss · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176209.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176209.pdf) · [Evidence](https://openalex.org/W2796382234)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-10f3bedb44fa"></a>
+**2010 · Characteristics and Estimated Warning Success Rates of QLCS and Supercell-Produced Significant Tornadoes in the Southeast United States**
+
+Steven E. Nelson; G. D. Combs · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper183452.html) · [Evidence](https://openalex.org/W2784715621)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-62179a7b7569"></a>
 **2010 · The Three-Dimensional Axisymmetric Wind Field Structure of the Spencer, South Dakota, 1998 Tornado**
 
@@ -1226,6 +1600,17 @@ Karen Kosiba; Joshua Wurman · *Journal of the Atmospheric Sciences* · `journal
 [DOI](https://doi.org/10.1175/2010jas3416.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2010jas3416.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-fe5bab2aeb51"></a>
+**2010 · Tornadoes and windstorms : background, research and hazard mitigation**
+
+Sarah L. Gilbert et al. (author metadata incomplete) · *Nova Science Publishers eBooks* · `book` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/ncid/BB07621153) · [Evidence](https://openalex.org/W567105188)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1246,6 +1631,17 @@ Checks model soundings against observed profiles before storms initiated. Enviro
 [DOI](https://doi.org/10.5065/t28h-ra24) · [Evidence](https://opensky.ucar.edu/islandora/object/manuscripts:618) · [Evidence](https://openalex.org/W2612589545)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-12c13c3dd290"></a>
+**2010 · Verification of the origin of rotation in tornadoes experiment, part 2 (VORTEX2): data from the NOAA (NSSL) x-band dual-polarized radar**
+
+Christopher M. Schwarz; D. W. Burgess · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176159.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176159.pdf) · [Evidence](https://openalex.org/W2802144418)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1271,6 +1667,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-af82e3328bf9"></a>
+**2009 · 突風に関する防災気象情報の改善 : 竜巻注意情報の発表開始(気象業務の窓)**
+
+瀧下 洋一 et al. (author metadata incomplete) · *天気 · vol. 56 · no. 3 · pp. 167–175* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/naid/110007339808) · [Evidence](https://openalex.org/W623665870)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e15adbe69407"></a>
 **2008 · An analysis of the axisymmetric three‐dimensional low level wind field in a tornado using mobile radar observations**
 
@@ -1282,6 +1689,50 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-22bcd3211166"></a>
+**2008 · Evaluation of NWS Watch and Warning Performance Related to Tornadic Events**
+
+Kelly M. Keene; P. T. Schlatter; J. E. Hales; H. Brooks · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper142183.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/142183.pdf) · [Evidence](https://openalex.org/W2803212922)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6eeaaf9915d8"></a>
+**2008 · Reanalysis of Southern New England Tornadogenesis Events from 1997 - 2006 to Improve Forecast Verifications**
+
+Daniel M. Brook · *Lyndon State College* · `thesis` · `direct` · `bibliographic`
+
+[Open PDF](https://www.danbrook.org/DB_Thesis_Final.pdf) · [Evidence](https://openalex.org/W2182980618)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ae2188637852"></a>
+**2007 · Service Assessment: Tornadoes in Southern Alabama and Georgia on March 1, 2007**
+
+John L. Hayes et al. (author metadata incomplete) · *Homeland Security Digital Library* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.hsdl.org/?abstract&did=737458) · [Evidence](https://openalex.org/W3182494621)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-9a237fac3fd8"></a>
+**2006 · A closer look at verification statistics for two tornado outbreaks in 2006**
+
+John T. Ferree; D. McCarthy; H. E. Brooks · *23rd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23SLS/webprogram/Paper115514.html) · [Evidence](https://openalex.org/W2805409623)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-6d1c2308819f"></a>
 **2006 · From Tornadoes to Earthquakes: Forecast Verification for Binary Events Applied to the 1999 Chi-Chi, Taiwan,Earthquake**
 
@@ -1290,6 +1741,39 @@ Chien-Chih Chen; John B. Rundle; Hsien-Chi Li; James R. Holliday; Kazuyoshi Z. N
 [DOI](https://doi.org/10.3319/tao.2006.17.3.503%28t%29) · [Evidence](https://api.crossref.org/works/10.3319%2Ftao.2006.17.3.503%28t%29)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cc559dfff317"></a>
+**2006 · Lead time and time under tornado warnings: 1986 - 2004**
+
+Somer A. Erickson; H. Brooks · *23rd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23SLS/webprogram/Paper115194.html) · [Evidence](https://openalex.org/W2805979904)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-db4cd4b40199"></a>
+**2006 · Preliminary evaluation of a parameter to forecast environments conducive to non-mesocyclone tornadogenesis**
+
+Dan A. Baumgardt; K. R. Cook · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115294.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115294.pdf) · [Evidence](https://openalex.org/W2808907317)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f322ad1b6989"></a>
+**2006 · Sampling Issues Associated with the Evansville Tornado and other nearby Supercells on the Early Morning of 6 November 2005: Challenges to Operational Forecasters**
+
+Patrick J. Spoden; R. Przybylinski; C. Wielgos; R. Shanklin · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115287.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115287.pdf) · [Evidence](https://openalex.org/W2796090208)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1315,6 +1799,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-efdf3eb3867f"></a>
+**2005 · Alfred Wegener's tornado research and his influence on Johannes Letzmann: Scientific achievements decades ahead of their time**
+
+Nikolai Dotzek; Alois M. Holzer; Richard E. Peterson; Cornelia Lüdecke et al. (author metadata incomplete) · *German Aerospace Center (DLR)* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://elib.dlr.de/21595/) · [Evidence](https://openalex.org/W38783291)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-c77c9d6057e8"></a>
 **2005 · Diagnosed Three-Dimensional Axisymmetric Structure of the Mulhall Tornado on 3 May 1999**
 
@@ -1323,6 +1818,17 @@ Wen-Chau Lee; Joshua Wurman · *Journal of the Atmospheric Sciences* · `journal
 [DOI](https://doi.org/10.1175/jas3489.1) · [Open PDF](https://zenodo.org/records/1234581/files/article.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas3489.1) · [Evidence](https://zenodo.org/records/1234581)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-cc63fa7cb0b3"></a>
+**2005 · Evaluating the skill of daily explicit predictions of mesocyclones in multiple high–resolution WRF model forecasts during the 2005 SPC/NSSL Spring Program**
+
+Steven J. Weiss; J. S. Kain; L. J. Wicker; R. Davies-Jones; D. R. Bright; J. J. Levit; G. W. Carbin; M. E. Baldwin · *32nd Conference on Radar Meteorology/11th Conference on Mesoscale Processes* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper97393.html) · [Evidence](https://openalex.org/W2800902936)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -1445,6 +1951,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-87a1561c0bf6"></a>
+**2000 · Tornadoes and disaster management**
+
+E Weir · *CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne · vol. 163 · no. 6 · p. 756* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://pubmed.ncbi.nlm.nih.gov/11022595/) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC80190/) · [Evidence](https://openalex.org/W1584592246)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-461c14b276c9"></a>
+**2000 · Verification of the tornado events in the Norman Oklahoma NWSFO county warning area for the May 3, 1999 severe weather outbreak**
+
+Gregory J. Stumpf; D. Speheger; D. W. Burgess · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16424.html) · [Evidence](https://openalex.org/W2908361278)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-98240feed6e7"></a>
 **1998 · A historical review of tornadoes in Italy**
 
@@ -1498,6 +2026,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-ffd7ff9ee245"></a>
+**1995 · 浅谈龙卷风,冰雹,寒潮的成因及危害**
+
+林应雄 et al. (author metadata incomplete) · *海运科技 · no. 9 · pp. 10–11* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W900859898)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-8777adbcbcf4"></a>
 **1993 · A review of tornado observations**
 
@@ -1510,13 +2049,13 @@ Crossref metadata. Study design, results and code execution remain unverified.
 ---
 
 <a id="ref-7a0c0021004a"></a>
-**1993 · Tornadoes and toraadic storms: A review of conceptual models**
+**1993 · Tornadoes and tornadic storms: A review of conceptual models**
 
 Charles A. Doswell III; Donald W. Burgess · *Geophysical Monograph Series* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/gm079p0161) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0161)
+[DOI](https://doi.org/10.1029/gm079p0161) · [Evidence](https://cir.nii.ac.jp/crid/1572543024235048960) · [Evidence](https://openalex.org/W3108723533) · [Evidence](https://api.crossref.org/works/10.1029%2Fgm079p0161)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+The DOI index misspells “tornadic”. The alternate bibliographic source confirms the title.
 
 ---
 
@@ -1531,6 +2070,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-549d151771bf"></a>
+**1991 · An investigation of the detection of tornadic thunderstorms by observing storm top features using geosynchronous satellite imagery**
+
+Charles E. Anderson et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2060/19910011276) · [Evidence](https://openalex.org/W759302879)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-9b400965311b"></a>
+**1989 · How Things Work--Doppler Radar: The Speed of the Air in a Tornado**
+
+H. R. Crane et al. (author metadata incomplete) · *Physics Teacher · vol. 27 · no. 3 · pp. 212–213* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=EJ391152) · [Evidence](https://openalex.org/W333063094)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-93852dd1ae23"></a>
 **1988 · The Lack of Warnings before Toe Saragosa Tornado**
 
@@ -1542,6 +2103,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-55839ab7446f"></a>
+**1986 · Utilizing Tornado Data for Classroom Exercises**
+
+Fred Kohler et al. (author metadata incomplete) · *ERIC (Education Resources Information Center)* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=ED275605) · [Open PDF](https://files.eric.ed.gov/fulltext/ED275605.pdf) · [Evidence](https://openalex.org/W265134613)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-eeeeadcb3414"></a>
 **1982 · A review of recent advances in tornado vortex dynamics**
 
@@ -1550,6 +2122,61 @@ John T. Snow · *Reviews of Geophysics* · `journal` · `direct` · `bibliograph
 [DOI](https://doi.org/10.1029/rg020i004p00953) · [Evidence](https://api.crossref.org/works/10.1029%2Frg020i004p00953)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-8b4cb3438fc3"></a>
+**1979 · Conference on Research Related to Wichita Falls Tornado - Summary Report**
+
+Joseph E. Minor; Kishor C. Mehta et al. (author metadata incomplete) · *OakTrust (Texas A&M University Libraries)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1969.3/27006) · [Evidence](https://openalex.org/W2790419066)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1358bb4d2ce5"></a>
+**1975 · Detection of Incipient Tornadoes by a Spaceborne Doppler Radar - A Literature Search**
+
+Ralph E. Hiatt et al. (author metadata incomplete) · *Deep Blue (University of Michigan)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://deepblue.lib.umich.edu/bitstreams/8f43d517-9806-467a-8f61-887d8db0c810/download) · [Evidence](https://openalex.org/W814404740)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-21d38aaf9a1f"></a>
+**1975 · Some New Ideas About Tornadoes**
+
+Edwin P. Weigel et al. (author metadata incomplete) · *Science and Children* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=EJ128320) · [Evidence](https://openalex.org/W17424485)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-401a68d23107"></a>
+**1973 · Summary of 1969 and 1970 public severe thunderstorm and tornado watches : within the National Weather Service Eastern Region**
+
+Marvin E. Miller et al. (author metadata incomplete) · *University of Michigan Library Repository* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2027/uiug.30112077325881) · [Evidence](https://openalex.org/W2736928044)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-052ddce61566"></a>
+**1971 · Preliminary Results of Tornado Watch Experiment 1971**
+
+T. T. Fujita; J. J. Tecson et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 99* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://swco-ir.tdl.org/swco-ir/handle/10605/261886) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2622263278)
+
+Citation checked against the National Wind Institute bibliography and the archive record.
 
 ---
 

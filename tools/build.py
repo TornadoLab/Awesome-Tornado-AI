@@ -20,13 +20,14 @@ def md(p: dict) -> str:
             links.append(f'[{label}]({url})')
             seen.add(url)
     if not p['doi'] or p['url'] != doi_url(p['doi']):
-        link('Primary source',p['url'])
+        link('Open PDF' if p.get('open_pdf_url')==p['url'] else 'Bibliographic index' if p.get('index_only') else 'Meeting record' if p['publication_status']=='abstract' else 'Primary source',p['url'])
     if p['doi'] and not p['url'].startswith('https://api.crossref.org/works/'):
         link('DOI',doi_url(p['doi']))
     if p['arxiv']:link('arXiv',f"https://arxiv.org/abs/{p['arxiv']}")
     link('Code',p['code_url'])
     link('Open PDF',p.get('open_pdf_url'))
-    link('Research materials',p.get('materials_url'))
+    link('Presentation materials' if p['publication_status']=='abstract' else 'Research materials',p.get('materials_url'))
+    link('Related software',p.get('related_code_url'))
     for url in p['sources']:
         link('Evidence',url)
     if p['record_type']=='bibliographic':
@@ -68,6 +69,22 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
     checks={r['catalog_id']:r for r in report['code_checks']}
     updated_code=set(report.get('updated_code_ids',[]))
     byid={p['id']:p for p in papers}
+    # Keep anchors from earlier editions when the active manifest changes.
+    moved={}
+    retired={}
+    # The first snapshot has no edition field. Its '-search' suffix sorts
+    # after '-r2-search', so filename order is not release order.
+    editions = [json.loads(path.read_text(encoding='utf-8'))
+                for path in manifest.parent.glob('*-search.json')]
+    def version(item):
+        return tuple(int(n) for n in item.get('edition','0').split('.'))
+    for history in sorted(editions,key=version):
+        if version(history) > version(report):
+            break
+        for item in history.get('recategorized',[]):
+            moved[item['old'],item['catalog_id']]=item
+        for item in history.get('retired',[]):
+            retired[item['previous_category'],item['catalog_id']]=item
     counts=Counter(p['category'] for p in papers)
     scopes=Counter(p['scope'] for p in papers)
     detail=Counter(p['record_type'] for p in papers)
@@ -87,12 +104,12 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
         body=f"# {c['name']}\n\n{c['name_zh']} · {len(subset)} records · snapshot {config['snapshot_date']}\n\n[Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)\n\n"+'\n---\n\n'.join(md(p) for p in subset)
         # Keep previously shared links usable without double-counting moved entries.
         notices=[]
-        for item in report.get('recategorized',[]):
-            if item['old']==c['id']:
+        for item in moved.values():
+            if item['old']==c['id'] and item['catalog_id'] in byid and byid[item['catalog_id']]['category']!=c['id']:
                 p=byid[item['catalog_id']]
                 notices.append(f"""<a id="{p['id']}"></a>\nMoved to [{p['title']}]({p['category']}.md#{p['id']}).""")
-        for item in report.get('retired',[]):
-            if item['previous_category']==c['id']:
+        for item in retired.values():
+            if item['previous_category']==c['id'] and item['catalog_id'] not in byid:
                 notices.append(f"""<a id="{item['catalog_id']}"></a>\nRetired [{item['title']}]({item['source']}). {item['reason']}""")
         if notices:
             body+='\n## Previous links / 旧链接\n\n'+'\n\n'.join(notices)+'\n'
@@ -125,7 +142,7 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
         if host=='doi.org':
             label={'10.24433':'Code Ocean','10.5281':'Zenodo','10.26208':'Penn State','10.6084':'Figshare'}.get(p['code_url'].split('/')[3],label)
         title=p['title'].replace('|','\\|')
-        pdf=f" · [PDF]({p['open_pdf_url']})" if p.get('open_pdf_url') else ''
+        pdf=f" · [PDF]({p['open_pdf_url']})" if p.get('open_pdf_url') and p['open_pdf_url']!=p['url'] else ''
         check=checks.get(p['id'],{})
         scope=check.get('release_scope','See the archived release for scope.').replace('|','\\|')
         if check.get('evidence'):
@@ -138,6 +155,11 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
     for r in routes:
         route_lines.append(f"### {r['level']} · {r['name']} / {r['name_zh']}\n\n{r['description']} {r['description_zh']}\n\n"+'\n'.join(f"{i+1}. [{byid[k]['year']} — {byid[k]['title']}](../papers/{byid[k]['category']}.md#{k})" for i,k in enumerate(r['papers'])))
     out['guides/READING_ROUTES.md']='# Three routes into the storm\n\nRoutes are editorial suggestions, not quality rankings. Read primary papers and inspect data availability before implementing.\n\n'+'\n\n'.join(route_lines)+'\n\n**Do not skip the timestamp audit.** A convincing model can still learn from observations unavailable at its claimed forecast issue time.\n'
+    related=[p for p in ordered if p.get('related_code_url')]
+    if related:
+        out['papers/CODE_INDEX.md']+='\n## Related software / 相关软件\n\nThese implementations or dependencies may help readers. They are excluded from the counts above.\n\n'
+        for p in related:
+            out['papers/CODE_INDEX.md']+=f"- {p['year']} · [{p['title']}]({p['url']}) · [Related software]({p['related_code_url']}) · [Details]({p['category']}.md#{p['id']})\n"
     materials=[p for p in ordered if p.get('materials_url')]
     if materials:
         out['papers/CODE_INDEX.md']+='\n## Related materials / 配套资料\n\nData, configurations, slides or documents. These links are tracked separately from software releases.\n\n'
@@ -145,13 +167,16 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
             out['papers/CODE_INDEX.md']+=f"- {p['year']} · [{p['title']}]({p['url']}) · [Materials]({p['materials_url']}) · [Details]({p['category']}.md#{p['id']})\n"
     replacements={'COUNT':str(len(papers)),'CATEGORY_COUNT':str(len(categories)),'DATE':config['snapshot_date'],'START_YEAR':str(min(p['year'] for p in papers)),'END_YEAR':str(max(p['year'] for p in papers)),'DIRECT_COUNT':str(scopes['direct']),'CONTEXT_COUNT':str(scopes['context']),'TRANSFER_COUNT':str(scopes['transfer']),'CATEGORY_TABLE_EN':table_en,'CATEGORY_TABLE_ZH':table_zh}
     pdf_count=sum(bool(p.get('open_pdf_url')) for p in papers)
+    abstract_count=sum(p['publication_status']=='abstract' for p in papers)
+    index_count=sum(bool(p.get('index_only')) for p in papers)
+    replacements.update({'ABSTRACT_COUNT':str(abstract_count),'INDEX_COUNT':str(index_count),'RELATED_COUNT':str(len(related))})
     replacements.update({'PDF_COUNT':str(pdf_count),'MATERIALS_COUNT':str(len(materials)), 'PREVIOUS_COUNT':str(config['previous_count']), 'CURATION_PREFIX':config['curation_prefix'], 'EDITION':config['edition']})
     replacements.update({'ANNOTATED_COUNT':str(detail['annotated']),'BIBLIOGRAPHIC_COUNT':str(detail['bibliographic']),'CODE_COUNT':str(sum(bool(p['code_url']) for p in papers)),'ADDED_COUNT':str(len(latest)),'NEW_CODE_COUNT':str(len(updated_code)),'GITHUB_COUNT':str(len(github_links)),'GITHUB_REPOS':str(len(github_repos)),'WEBSITE_URL':config['website_url']})
     for name in ['README.md','README.zh-CN.md']:
         text=(root/'templates'/name).read_text(encoding='utf-8')
         for key,value in replacements.items():text=text.replace('{{'+key+'}}',value)
         out[name]=text
-    out['data/stats.json']=json.dumps({'records':len(papers),'categories':len(categories),'by_scope':dict(sorted(scopes.items())),'by_category':dict(sorted(counts.items())),'by_record_type':dict(sorted(detail.items())),'by_status':dict(sorted(Counter(p['publication_status'] for p in papers).items())),'doi_links':sum(bool(p['doi']) for p in papers),'arxiv_links':sum(bool(p['arxiv']) for p in papers),'github_links':len(github_links),'github_repositories':len(github_repos),'edition':config['edition'],'new_records':len(latest),'new_code_links':len(updated_code),'code_links':sum(bool(p['code_url']) for p in papers),'open_pdf_links':pdf_count,'materials_links':len(materials),'snapshot':config['snapshot_date']},indent=2,ensure_ascii=False)+'\n'
+    out['data/stats.json']=json.dumps({'records':len(papers),'categories':len(categories),'by_scope':dict(sorted(scopes.items())),'by_category':dict(sorted(counts.items())),'by_record_type':dict(sorted(detail.items())),'by_status':dict(sorted(Counter(p['publication_status'] for p in papers).items())),'doi_links':sum(bool(p['doi']) for p in papers),'arxiv_links':sum(bool(p['arxiv']) for p in papers),'github_links':len(github_links),'github_repositories':len(github_repos),'edition':config['edition'],'new_records':len(latest),'new_code_links':len(updated_code),'code_links':sum(bool(p['code_url']) for p in papers),'open_pdf_links':pdf_count,'materials_links':len(materials),'related_software_links':len(related),'index_only':index_count,'snapshot':config['snapshot_date']},indent=2,ensure_ascii=False)+'\n'
     # Keep one canonical SVG; inline it so motion controls work offline and over HTTP.
     page=(root/'templates/index.html').read_text(encoding='utf-8')
     out['docs/index.html']=page.replace('{{EDITION}}',config['edition']).replace('{{CURATION_PREFIX}}',config['curation_prefix']).replace('{{STORM_SVG}}',(root/'docs/storm.svg').read_text(encoding='utf-8').strip())

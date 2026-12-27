@@ -15,7 +15,7 @@
 <header class="topbar">
   <a class="brand" href="#" aria-label="TornadoLab home"><svg viewBox="0 0 36 36" aria-hidden="true"><ellipse cx="18" cy="9" rx="13" ry="4"/><path d="M7 16q11 8 22 0M11 24q7 5 14 0M15 31h6"/></svg><span>TORNADO<span class="dim">LAB</span></span></a>
   <nav aria-label="Main navigation"><a href="#collection">The atlas</a><a href="#routes">Reading routes</a><a href="https://github.com/TornadoLab/Awesome-Tornado-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
-  <span class="edition">OPEN RESEARCH / 003</span>
+  <span class="edition">OPEN RESEARCH / {{EDITION}}</span>
 </header>
 <main>
 <section class="hero" aria-labelledby="hero-title">
@@ -50,11 +50,12 @@
       <div class="filters">
         <label>Scope<select id="scope"><option value="">All scopes</option><option value="direct">Direct tornado research</option><option value="context">Storm / operational context</option><option value="transfer">Transferable weather AI</option></select></label>
         <label>Year<select id="year"><option value="">All years</option></select></label>
-        <label>Publication<select id="status"><option value="">All statuses</option><option value="journal">Journal</option><option value="conference">Conference</option><option value="preprint">Preprint</option><option value="report">Report</option><option value="chapter">Chapter</option><option value="thesis">Thesis</option></select></label>
+        <label>Publication<select id="status"><option value="">All statuses</option><option value="nonabstract">Exclude meeting abstracts</option><option value="journal">Journal</option><option value="conference">Conference paper</option><option value="abstract">Meeting abstract / presentation</option><option value="book">Book</option><option value="preprint">Preprint</option><option value="report">Report</option><option value="chapter">Chapter</option><option value="thesis">Thesis</option></select></label>
         <label>Entry detail<select id="curation"><option value="">All entries</option><option value="annotated">With annotations</option><option value="bibliographic">Bibliographic records</option></select></label>
+        <label>Added in<select id="edition"><option value="">All updates</option></select></label>
         <label>Order<select id="sort"><option value="newest">Year: newest</option><option value="oldest">Year: oldest</option><option value="title">Title: A–Z</option></select></label>
       </div>
-      <div class="result-summary"><span id="result-count" role="status" aria-live="polite"></span><label class="check"><input type="checkbox" id="recent-only"> New this update</label><label class="check"><input type="checkbox" id="code-only"> With code</label><label class="check"><input type="checkbox" id="pdf-only"> Open PDF</label><button id="clear-filters" class="text-button">Reset</button><button id="export-bib" class="text-button">Export BibTeX ↓</button></div>
+      <div class="result-summary"><span id="result-count" role="status" aria-live="polite"></span><label class="check"><input type="checkbox" id="recent-only"> New this update</label><label class="check"><input type="checkbox" id="code-only"> With code</label><label class="check"><input type="checkbox" id="github-only"> GitHub only</label><label class="check"><input type="checkbox" id="pdf-only"> Open PDF</label><button id="clear-filters" class="text-button">Reset</button><button id="export-bib" class="text-button">Export BibTeX ↓</button></div>
       <div id="active-route" class="active-route" hidden></div>
       <div id="papers" class="paper-grid"></div>
       <div class="load-row"><button class="button ghost" id="load-more">More signals ↓</button></div>

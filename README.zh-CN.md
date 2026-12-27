@@ -4,9 +4,9 @@
 <p align="center"><strong>一张持续生长的龙卷研究地图：理解、识别、检测、分级、预测与推理。</strong><br>物理机制 → 雷达证据 → 传统统计 → 深度学习 → 多模态智能体</p>
 <p align="center"><a href="https://tornadolab.github.io/Awesome-Tornado-AI/">在线网站</a> · <a href="README.md">English</a> · <a href="papers/README.md">论文地图</a> · <a href="guides/READING_ROUTES.md">阅读路线</a> · <a href="RESOURCES.md">数据与工具</a> · <a href="SETUP.zh-CN.md">部署说明</a></p>
 
-> **已收录 4792 条文献 · 15 个研究方向 · 1786—2026 · 检索快照 2026-12-26**
+> **已收录 7546 条文献 · 15 个研究方向 · 1786—2026 · 检索快照 2026-12-27**
 >
-> **292 条已有方法注释，4500 条为待深入阅读的书目记录，84 条有作者或机构提供的代码入口。** 龙卷直接相关 4637 条、强对流与业务背景 144 条、可迁移天气 AI 11 条。检索范围广，但**尚未穷尽全领域**；元数据核验不等于全文精读或独立复现。
+> **308 条已有方法注释，7238 条为待深入阅读的书目记录，88 条有作者或机构提供的代码入口。** 龙卷直接相关 7210 条、强对流与业务背景 325 条、可迁移天气 AI 11 条。检索范围广，但**尚未穷尽全领域**；元数据核验不等于全文精读或独立复现。
 
 ## 不只是一个很长的 README
 
@@ -25,11 +25,13 @@ python -m http.server 8000 --directory docs
 
 龙卷图包含旋转流线、漏斗摆动和尘粒动画，支持播放、暂停及离屏暂停。系统开启“减少动态效果”时默认暂停，仍可点击 **Play tornado** 主动播放。README 的 SVG 横幅也包含动画；不支持 SVG 动画的阅读器仍能显示静态图。
 
-**第 0.4.0 版** · 上轮暂缓的 1,742 条候选已全部筛查，[新增 1021 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?recent=1)，并从原有 3773 条中移除两篇同名误收。[新增清单 CSV](papers/NEW_PAPERS.csv) · [逐条筛选结果与理由](data/curation/2026-12-26-r2-screen.csv) · [检索范围和限制](guides/COLLECTION_LOG.md)
+**第 0.5.0 版** · [逐条筛查](data/curation/2026-12-27-screen.csv)了 75 条此前搁置的记录和 4,250 条检索时没有 DOI 的 OpenAlex 记录。[新增 2754 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.5.0)，合并 155 个版本，关联 126 条配套记录，排除 1,290 条。[新增清单 CSV](papers/NEW_PAPERS.csv) · [上一轮 1,742 条的去向](data/curation/2026-12-26-r2-screen.csv) · [检索记录](guides/COLLECTION_LOG.md)
 
-全库 [711 条有公开 PDF](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1)，含预印本。[84 条有代码入口](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1)，其中 73 条指向 68 个不同的 GitHub 仓库。本轮[补齐 39 条代码链接（CSV）](papers/NEW_CODE_LINKS.csv)，涵盖新旧条目。另有 10 条[配套资料](papers/CODE_INDEX.md)单独列出。
+**查找全文和代码** · 全库 [1244 条有公开 PDF](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1)，含预印本。[88 条有作者或机构的代码入口](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1)，其中 [77 条指向 GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1)，涉及 71 个不同仓库。[5 条新增或更新的代码链接](papers/NEW_CODE_LINKS.csv) · [94 条配套资料及 4 条相关软件链接](papers/CODE_INDEX.md)
 
-**本轮选读** · 从[两个台风环流中龙卷的雷达特征](papers/radar.md#ref-8c74a92f7874)和 [73 个龙卷的近地风速观测](papers/rating.md#ref-a6503c678f78)入手，比较[筑波龙卷的高分辨率集合预报](papers/forecast.md#ref-1132aff6d48e)与[基于环境探空的机器学习预测](papers/ml.md#ref-e5858abe368e)，再看[应急管理者如何理解龙卷监视概率](papers/social.md#ref-de83c9914468)。
+全库含 [1028 条会议摘要或报告](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract)，可[从结果中排除](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract)。有 95 条尚未确认可用的出版页面，主链接指向 OpenAlex 索引。
+
+**本轮选读** · 从[多普勒速度显示与实时预警](papers/radar.md#ref-63d40075c7bd)读到[神经模糊检测](papers/ml.md#ref-8bde6cc15414)和[基于 WSR-88D 的随机森林](papers/ml.md#ref-c49f7dc93f22)。再比较[按路径长宽推断强度](papers/ml.md#ref-29471c0875ed)、[卫星影像灾损测绘](papers/impacts.md#ref-53311bd78af2)与[街景影像灾后追踪](papers/dl.md#ref-32227e0d95b2)。
 
 **延伸阅读** · [NOAA 龙卷检测算法改进报告](papers/radar.md#mccrone2026tda)和[中国组网雷达 TDA-RF](papers/ml.md#zeng2023tdarf)分别讨论检测参数与随机森林分类。[MRMS 与 EF 分级研究](papers/rating.md#cui2026mrms)比较不同强度分组。[Tornado4D](papers/sensing.md#zhu2026tornado4d)重建实验室涡旋。[盘古、风乌和伏羲的个例评估](papers/evaluation.md#luo2026env)检验提前 24 至 168 小时对龙卷环境的预报能力，不能把这个时间当成单次龙卷的预警提前量。
 
@@ -39,21 +41,21 @@ python -m http.server 8000 --directory docs
 
 | # | 研究方向 | 条目 |
 |---|---|---:|
-| 01 | [物理基础与龙卷动力学](papers/foundations.md) | 1462 |
-| 02 | [气候统计、环境与区域研究](papers/climatology.md) | 774 |
-| 03 | [雷达特征、识别与追踪](papers/radar.md) | 300 |
-| 04 | [强度估计与灾损分级](papers/rating.md) | 74 |
-| 05 | [统计学习与传统机器学习](papers/ml.md) | 55 |
-| 06 | [深度学习检测与发生预测](papers/dl.md) | 25 |
-| 07 | [概率预报、数值模式与业务应用](papers/forecast.md) | 263 |
-| 08 | [数据集与基准](papers/data.md) | 33 |
+| 01 | [物理基础与龙卷动力学](papers/foundations.md) | 2352 |
+| 02 | [气候统计、环境与区域研究](papers/climatology.md) | 1036 |
+| 03 | [雷达特征、识别与追踪](papers/radar.md) | 644 |
+| 04 | [强度估计与灾损分级](papers/rating.md) | 149 |
+| 05 | [统计学习与传统机器学习](papers/ml.md) | 77 |
+| 06 | [深度学习检测与发生预测](papers/dl.md) | 30 |
+| 07 | [概率预报、数值模式与业务应用](papers/forecast.md) | 464 |
+| 08 | [数据集与基准](papers/data.md) | 53 |
 | 09 | [多模态推理与智能体](papers/agents.md) | 7 |
-| 10 | [灾后视觉识别与影响评估](papers/impacts.md) | 263 |
-| 11 | [新型观测与传感](papers/sensing.md) | 206 |
-| 12 | [评估、不确定性与综述](papers/evaluation.md) | 128 |
+| 10 | [灾后视觉识别与影响评估](papers/impacts.md) | 414 |
+| 11 | [新型观测与传感](papers/sensing.md) | 368 |
+| 12 | [评估、不确定性与综述](papers/evaluation.md) | 185 |
 | 13 | [可迁移的天气 AI 方法](papers/transfer.md) | 6 |
-| 14 | [风工程、结构荷载与抗灾设计](papers/engineering.md) | 648 |
-| 15 | [预警传播、健康与社会响应](papers/social.md) | 548 |
+| 14 | [风工程、结构荷载与抗灾设计](papers/engineering.md) | 900 |
+| 15 | [预警传播、健康与社会响应](papers/social.md) | 861 |
 
 网站也为每篇文献显示研究方法、输入、目标与预测时间窗。传统研究不是 AI 的陪衬：TVS、TDS、环境判据、EF 分级、人工警报验证，都决定了一个机器学习实验究竟在解决什么。
 

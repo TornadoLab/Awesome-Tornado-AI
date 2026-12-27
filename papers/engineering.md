@@ -1,6 +1,6 @@
 # Wind engineering & structural resilience
 
-风工程、结构荷载与抗灾设计 · 648 records · snapshot 2026-12-26
+风工程、结构荷载与抗灾设计 · 900 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -202,6 +202,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-43246c5a5116"></a>
+**2026 · Fragility analysis of electrical transmission towers through physics-based modeling of tornado-induced wind and debris impact loads**
+
+Himamshu Poudel · *Open Research Oklahoma* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14446/350498) · [Open PDF](https://openresearch.okstate.edu/bitstreams/df111ed9-3506-4001-9c73-10b3a6c47b2f/download) · [Related software](https://github.com/bdgiffin/SWIRL/tree/v0.1-alpha) · [Evidence](https://openalex.org/W7203801921)
+
+Related software is linked separately from the work’s own code.
+
+---
+
 <a id="ref-9270d5025306"></a>
 **2026 · Historic Buildings Affected by the 2021 Quad State Tornadoes**
 
@@ -345,6 +356,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-c7b13ba52e35"></a>
+**2026 · Roof Panel Failure in Low-Rise Industrial Buildings under Tornado Loads: Effect of Opening Size and Location**
+
+Zhekun Zhu · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://uwo.scholaris.ca/bitstreams/8c1e5a44-0bbc-4fee-ad44-94f5fc0c9064/download) · [Evidence](https://openalex.org/W7208111636)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f50b6e219b26"></a>
 **2026 · Sensitivity Analysis of Transmission Tower-Line Systems Under Tornado**
 
@@ -441,6 +463,17 @@ Jiahao Wen; Shilong Zhang; Lei Zhou; Changyong Liu; Xuzhan Xiao; Mingxuan Wang; 
 [DOI](https://doi.org/10.1016/j.oceaneng.2026.127053) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.oceaneng.2026.127053)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6b1f34289cc4"></a>
+**2026 · TRANSMISSION LINES UNDER TORNADOES – CODIFICATION, SYSTEM BEHAVIOUR AND RELIABILITY ASSESSMENT**
+
+Nour El-Heweity · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/40908) · [Evidence](https://openalex.org/W7242363494)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -573,6 +606,17 @@ Fabrizio Santamato; Valentina Busini · *Reliability Engineering & System Safety
 [DOI](https://doi.org/10.1016/j.ress.2025.111419) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ress.2025.111419)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-69261065eaad"></a>
+**2025 · Development of Design Load Provisions for Horizontal-Axis Onshore Wind Turbines Subjected to Tornado Wind Fields**
+
+Shaoqing Yu · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://uwo.scholaris.ca/bitstreams/f1dd68b3-56d7-46a3-9f56-0095cde8146d/download) · [Evidence](https://openalex.org/W7207315265)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -840,6 +884,17 @@ English index title: Wind tunnel test on wind load characteristics of transmissi
 
 ---
 
+<a id="ref-6f13a31afed0"></a>
+**2025 · 龙卷风环境下连续梁顶推施工阶段导梁极值响应分析**
+
+刘瑞; 王海彦; 姜宝林; 张天睿; 徐智伟 et al. (author metadata incomplete) · *Shandong Nongye Daxue xuebao · vol. 56 · no. 3* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cjournal.hep.com.cn/1000-2324/CN/CNKI:SUN:SCHO.0.2025-03-018) · [Evidence](https://openalex.org/W7253071905)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2265d8193a7f"></a>
 **2024 · A Comparison of ASCE/SEI 7–22 Tornado-Induced Load Provisions for Residential Low-Rise Buildings to Those Evaluated Using Physical Simulation**
 
@@ -848,6 +903,17 @@ Gabriel Narancio; Djordje Romanic; Jubayer Chowdhury; Han-Ping Hong; Horia Hanga
 [DOI](https://doi.org/10.3390/wind4040021) · [Evidence](https://api.crossref.org/works/10.3390%2Fwind4040021)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2cedc720869b"></a>
+**2024 · Achieving Greater Tornado Resilience through Informed Decision- Making about Reinforcing the Anchorage of Mobile and Manufactured Homes**
+
+Schumann, Ronald L., III et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc2538526/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc2538526/m2/1/high_res_d/Schumann_NOAA_OU_FinalReport.pdf) · [Evidence](https://openalex.org/W7112346600)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1195,7 +1261,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Ngoc-Tinh Nguyen; Thanh-Viet Tran; Quoc-Lam Nguyen · *Lecture Notes in Civil Engineering* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/978-981-97-1972-3_74) · [Evidence](https://api.crossref.org/works/10.1007%2F978-981-97-1972-3_74)
+[DOI](https://doi.org/10.1007/978-981-97-1972-3_74) · [Evidence](https://journalces.ir/index.php/JCES/article/view/43) · [Evidence](https://openalex.org/W7220456973) · [Evidence](https://api.crossref.org/works/10.1007%2F978-981-97-1972-3_74)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1231,6 +1297,17 @@ Cheng Yang; Weihao Yin; Xueting Liu; Yanwen Huang; Dagang Lu; Jie Zhang · *Reli
 [DOI](https://doi.org/10.1016/j.ress.2024.110239) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ress.2024.110239)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c9a8e10958d9"></a>
+**2024 · Tornado-induced wind loads on a community of low-rise buildings**
+
+Ruijia Yang · *McGill University* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14905/109067) · [DOI](https://doi.org/10.82308/35394) · [Open PDF](https://mcgill.scholaris.ca/bitstreams/52c04b85-261c-4e88-91b6-04b4434b5976/download) · [Evidence](https://openalex.org/W7161982242)
+
+Independent 2024 McGill thesis preceding the 2025 journal article.
 
 ---
 
@@ -1771,6 +1848,17 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-253cb6623c34"></a>
+**2022 · Investigation of Wind Effects on Bridges Induced by Tornadoes for Tornado-Resistance Design – Phase II**
+
+Guirong Yan; Zhi Li et al. (author metadata incomplete) · *ROSA P* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://rosap.ntl.bts.gov/view/dot/77868) · [Open PDF](https://rosap.ntl.bts.gov/view/dot/77868/dot_77868_DS1.pdf) · [Evidence](https://openalex.org/W7233685816)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6257155384ae"></a>
 **2022 · Numerical analysis of the transmission tower in tornado disaster**
 
@@ -2101,6 +2189,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1ccc4af9fc82"></a>
+**2021 · Evaluation of mechanical properties of the steel materials take from the electric transmission towers damaged by tornado**
+
+Martin Šperl et al. (author metadata incomplete) · *Digital Repository (National Repository of Grey Literature)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.nusl.cz/ntk/nusl-508215) · [Evidence](https://openalex.org/W7135703578)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-1b89b8b35c0f"></a>
 **2021 · Experimental Investigation of the Movement of an Offshore Floating Platform in Straight Wind, Tornadic Wind, and Downburst Conditions**
 
@@ -2109,6 +2208,17 @@ Sarah Nichol; Rupp Carriveau; Lindsay Miller; D. S-K. Ting; Djordje Romanic; Adr
 [DOI](https://doi.org/10.3390/en14072020) · [Evidence](https://api.crossref.org/works/10.3390%2Fen14072020)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-42ab88ccbc95"></a>
+**2021 · Experimental Study of Tornado-Induced Pressures**
+
+Aya Kassab · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ir.lib.uwo.ca/etd/7634) · [Open PDF](https://uwo.scholaris.ca/bitstreams/130dc837-9e5c-4cf6-86f7-5381113a7b49/download) · [Evidence](https://openalex.org/W3172709231)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -2332,6 +2442,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-7e67f4b6caf1"></a>
+**2021 · 大規模災害のリスクと評価例 : 竜巻飛来物 (特集 大規模災害時における災害レジリエンス評価研究)**
+
+別府 万寿博; 市野 宏嘉 et al. (author metadata incomplete) · *オペレーションズ・リサーチ : 経営の科学 · vol. 66 · no. 8 · pp. 499–506* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520009410126162048) · [Evidence](https://openalex.org/W3213174807)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2a8742c11a28"></a>
 **2020 · A framework to compare wind loads on low-rise buildings in tornadoes and atmospheric boundary layers**
 
@@ -2486,6 +2607,17 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8c2f9bb481a1"></a>
+**2020 · Internal Pressure Modelling for Low-Rise Buildings in Tornadic Winds**
+
+Aaron L. Jaffe · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/30167) · [Open PDF](https://uwo.scholaris.ca/bitstreams/3e1572e8-2dac-40d4-ae1a-ba64478cbe08/download) · [Evidence](https://openalex.org/W3041500596)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-196581f81882"></a>
 **2020 · Investigation of the flow structure of single- and dual-celled tornadoes and their wind effects on a dome structure**
 
@@ -2494,6 +2626,17 @@ Tiantian Li; Guirong Yan; Ruoqiang Feng; Xiaoyong Mao · *Engineering Structures
 [DOI](https://doi.org/10.1016/j.engstruct.2019.109999) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.engstruct.2019.109999)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6408ff0bd499"></a>
+**2020 · Investigation of Wind Effects on Bridges Induced by Tornadoes for Tornado-Resistance Design – Phase I**
+
+Guirong Yan; Zhi Li et al. (author metadata incomplete) · *ROSA P* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://rosap.ntl.bts.gov/view/dot/74523) · [Open PDF](https://rosap.ntl.bts.gov/view/dot/74523/dot_74523_DS1.pdf) · [Evidence](https://openalex.org/W7233626572)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -2585,6 +2728,17 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-15aa2345b996"></a>
+**2020 · Performance of Cross-Laminated Timber as a Residential Building Material Subject to Tornado Events**
+
+Michael Stoner · *TigerPrints (Clemson University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://open.clemson.edu/all_dissertations/2639) · [Evidence](https://openalex.org/W3032434009)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2885ecf04756"></a>
 **2020 · Prediction of long-range infrasound propagation from tornadoes based on new atmospheric boundary layer wind tunnel experiments**
 
@@ -2604,6 +2758,17 @@ Yongming Wang; Xuguang Wang · *Monthly Weather Review* · `journal` · `direct`
 [DOI](https://doi.org/10.1175/mwr-d-19-0179.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-19-0179.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b370f875df1e"></a>
+**2020 · Progressive Failure of Transmission Line Towers under Different Tornado Wind Fields**
+
+Wesam AbdElhamid Mohamed · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/29913) · [Open PDF](https://uwo.scholaris.ca/bitstreams/e4ae0287-3570-4a21-a4ab-652914329fd8/download) · [Evidence](https://openalex.org/W3013759006)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -2739,6 +2904,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-05e91d5a88f3"></a>
+**2019 · 20079 竜巻状の旋回流による突風荷重モデルに関する研究 その4 地表面粗度の影響を考慮した屋根の風力係数**
+
+喜々津 仁密; 奥田 泰雄 et al. (author metadata incomplete) · *CiNii Research · no. 2019 · pp. 157–158* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1573387452891282816) · [Evidence](https://openalex.org/W3043103398)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-cfe9b6569d3d"></a>
 **2019 · An analytical pattern-based method for estimation of a near-surface tornadic wind field**
 
@@ -2747,6 +2923,17 @@ Guangzhao Chen; Franklin T. Lombardo · *Journal of Wind Engineering and Industr
 [DOI](https://doi.org/10.1016/j.jweia.2019.103999) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.103999)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b3b852231cbe"></a>
+**2019 · An Exploration into Tornado Resistant Residential CLT Structures**
+
+Augustus L. Raymond · *TigerPrints (Clemson University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://tigerprints.clemson.edu/all_theses/3095) · [Evidence](https://openalex.org/W2946968898)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -2772,6 +2959,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-d61155f68949"></a>
+**2019 · Benchmark study of tornado wind loading on low-rise buildings with consideration of internal pressure**
+
+Liang Wu · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/85354) · [Evidence](https://openalex.org/W3172573852)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b41eca6a9f01"></a>
 **2019 · Design conditions of tornado hazard for nuclear power plants**
 
@@ -2780,6 +2978,17 @@ Yuzuru Eguchi · *Journal of the Atomic Energy Society of Japan* · `journal` ·
 [DOI](https://doi.org/10.3327/jaesjb.61.9_656) · [Open PDF](https://www.jstage.jst.go.jp/article/jaesjb/61/9/61_656/_pdf) · [Evidence](https://api.crossref.org/works/10.3327%2Fjaesjb.61.9_656)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-502d52034adc"></a>
+**2019 · Determination of design tornado wind speed based on damage probability**
+
+Yuzuru Eguchi et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2019f/subject/1O18/detail) · [Evidence](https://openalex.org/W2975666522)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -2794,6 +3003,39 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-905d6e1e7a89"></a>
+**2019 · Development of high strength lightweight net using aramid fiber for tornado missile**
+
+Masaru Ishimaru et al. (author metadata incomplete) · *Atomic Energy Society of Japan · 2G22* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2019f/subject/2G22/detail) · [Evidence](https://openalex.org/W2997553892)
+
+American spelling of a shared title at AESJ session 2G22, separate presenter and abstract from 2G21. Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-dbdce38fa2f3"></a>
+**2019 · Development of high strength lightweight net using aramid fiber for tornado missile**
+
+Kosuke Aizawa et al. (author metadata incomplete) · *Atomic Energy Society of Japan · 2G21* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2019f/subject/2G21/detail) · [Evidence](https://openalex.org/W2998957912)
+
+Different lead author and separate AESJ conference slot 2G21, distinct from 2G22. Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-38451ac0af3c"></a>
+**2019 · Dynamic impact induced by tornadoes through simulations based on two-way wind-structure interactions**
+
+Tiantian Li · *Missouri University of Science and Technology* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://scholarsmine.mst.edu/doctoral_dissertations/2808/) · [Evidence](https://openalex.org/W2974012521)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-0c6b16394264"></a>
 **2019 · Dynamic structural responses of long-span dome structures induced by tornadoes**
 
@@ -2802,6 +3044,17 @@ Tiantian Li; Guirong Yan; Fangping Yuan; Genda Chen · *Journal of Wind Engineer
 [DOI](https://doi.org/10.1016/j.jweia.2019.05.010) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.010)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-53f7318c7053"></a>
+**2019 · E VOCÊ, TEM PARA ONDE IR? Proposta para a construção de refúgios contra tornados nas residências unifamiliares de Xanxerê-SC**
+
+Gabriela Ceccon Carlesso; Cleber Coradi; Luciane Chaves Lopes Lemos et al. (author metadata incomplete) · *Seminário de Iniciação Científica e Seminário Integrado de Ensino, Pesquisa e Extensão (SIEPE) · p. e22910* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://periodicos.unoesc.edu.br/siepe/article/view/22910) · [Presentation materials](https://periodicos.unoesc.edu.br/siepe/article/download/22910/13270) · [Evidence](https://openalex.org/W7215247740)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -2838,6 +3091,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-4ef3c883d54c"></a>
+**2019 · Investigation of Structural Failure Modes Induced by Tornadoes through Post-Event Surveys**
+
+Ryan Honerkamp; Guirong Yan et al. (author metadata incomplete) · *Missouri University of Science and Technology · vol. 1 · p. 626* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholarsmine.mst.edu/civarc_enveng_facwork/1911/) · [Evidence](https://openalex.org/W3176693642)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9c69b6cd38f7"></a>
+**2019 · Key similarity parameters in physical simulation of tornado-induced wind loads on long-span bridges**
+
+Jinxin Cao; Shaolan Ren; Shuyang Cao; Yaojun Ge et al. (author metadata incomplete) · *Kongqi donglixue xuebao · vol. 37 · no. 1 · pp. 107–114* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902253905579013) · [Evidence](https://openalex.org/W3087929219)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-1029002660fd"></a>
 **2019 · Lessons Learned from Two Elementary School Collapses during the May 20, 2013 Moore Tornado**
 
@@ -2857,6 +3132,28 @@ Eigo Tochimoto; Sho Yokota; Hiroshi Niino; Wataru Yanase · *Monthly Weather Rev
 [DOI](https://doi.org/10.1175/mwr-d-18-0302.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0302.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8369252408e6"></a>
+**2019 · Methodology to evaluate tornado-generated missile protection for structures of Nuclear Power Plants**
+
+Koji Shirai et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2019s/subject/2K_PL02/detail) · [Evidence](https://openalex.org/W2952557960)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-71bcc48a05d0"></a>
+**2019 · NaTech risk in production plants in regions subjected to high seismicity, tornado or flooding hazard**
+
+Bernardino Chiaia; Valerio De Biagi; Luca Fiorentini et al. (author metadata incomplete) · *PORTO@Iris* · `chapter` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11583/2851431) · [Evidence](https://openalex.org/W3136377747)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -2926,6 +3223,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c5b776763fdc"></a>
+**2019 · Tornado Hazard Analysis for the United States using a Stochastic Track Simulation Model**
+
+Fanfu Fan · *TigerPrints (Clemson University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://open.clemson.edu/all_dissertations/2390) · [Evidence](https://openalex.org/W2947063374)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2adb999e0522"></a>
+**2019 · Tornado Safe Room Wood-Framed Redesign**
+
+C. Puttbach; Anthony Elliott; David Dittenber et al. (author metadata incomplete) · *DigitalCommons-Cedarville (Cedarville University)* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.cedarville.edu/engineering_and_computer_science_publications/441) · [Evidence](https://openalex.org/W3087783465)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e0cd324e00ab"></a>
 **2019 · Tornado-Resistant Residential Design Using Experimentally Obtained Characteristic Strength Values for Cement-Stabilized Earthen Masonry**
 
@@ -2970,6 +3289,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-30c391830826"></a>
+**2018 · A Case Study on the Design of Safe Spaces in Hospitals Vulnerable to Tornadoes in Central US**
+
+Lucy Owusua Ampaw-Asiedu et al. (author metadata incomplete) · *Lincoln (University of Nebraska)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.unl.edu/archengdiss/51) · [Evidence](https://openalex.org/W2807555004)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a658fdffecf2"></a>
 **2018 · A comparison of the forces on dome and prism for straight and tornadic wind using CFD model**
 
@@ -2989,6 +3319,17 @@ C.J. Baker; M. Sterling · *Journal of Wind Engineering and Industrial Aerodynam
 [DOI](https://doi.org/10.1016/j.jweia.2017.11.029) · [Open PDF](https://pure-oai.bham.ac.uk/ws/files/47605172/Tornado_loading_design_revision_cleaned.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2017.11.029)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-98462e419b81"></a>
+**2018 · An Analysis of Tornado Using Meteorological Model and Engineering LES: Wind Gust Structures in the Urban Area and Its Impact on the Buildings**
+
+Masaharu Kawaguchi; T. Tamura; W. Mashiko; Y. Cao; H. Kawai et al. (author metadata incomplete) · *Tokyo Tech Research Repository (Tokyo Institute of Technology)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100770079) · [Evidence](https://openalex.org/W7146623555)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3154,6 +3495,17 @@ Alireza Razavi; Partha P. Sarkar · *Wind and Structures* · `journal` · `direc
 [DOI](https://doi.org/10.12989/was.2018.26.3.179) · [Evidence](https://openalex.org/W3215864298)
 
 OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-376690d497df"></a>
+**2018 · Laboratory study of parameters influencing tornado flow field and tornado loading on low-rise buildings**
+
+Alireza Razavi · *Iowa State University Digital Repository (Iowa State University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://lib.dr.iastate.edu/etd/16660) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/7b798d6b-5685-4d5d-955a-f0f193eac81a/content) · [Evidence](https://openalex.org/W2910314601)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3344,6 +3696,28 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-62f61beb1147"></a>
+**2018 · Tornado and Hurricane Hazards: Reconnaissance, Structural Analysis and Vulnerability Modeling**
+
+Fernando Simon Plaz · *Florida Institute of Technology* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://repository.lib.fit.edu/handle/11141/2517) · [Evidence](https://openalex.org/W2901749063)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-57a711d777fa"></a>
+**2018 · Tornado Damage Estimation of Cities and Buildings Using Meteorological Model/LES Hybrid Method**
+
+Masaharu Kawaguchi; T. Tamura; H. Kawai; W. Mashiko et al. (author metadata incomplete) · *Tokyo Tech Research Repository (Tokyo Institute of Technology)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100777646) · [Evidence](https://openalex.org/W7146744092)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-cd632b21d227"></a>
 **2018 · Tornado Damage Mitigation: Homeowner Support for Enhanced Building Codes in Oklahoma**
 
@@ -3374,6 +3748,39 @@ Monika Varshney; Azad Kumar Shrivastava; Alok Aggarwal; Adarsh Kumar · *Interna
 [DOI](https://doi.org/10.26438/ijcse/v6i12.813817) · [Evidence](https://api.crossref.org/works/10.26438%2Fijcse%2Fv6i12.813817)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-cecfe33fa6be"></a>
+**2017 · 3D Tornado Wind Field Model and Risk Assessment of Tornado Damage**
+
+Wang Jin et al. (author metadata incomplete) · *TigerPrints (Clemson University)* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://tigerprints.clemson.edu/cgi/viewcontent.cgi?article=2995&context=all_dissertations) · [Evidence](https://openalex.org/W2767778239)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7cf6858a361f"></a>
+**2017 · A Comparison of Force and Pressure Coefficients on Dome, Cube and Prism Shaped Buildings due to Straight and Tornadic Wind Using Three Dimensional Computational Fluids Dynamics**
+
+Majdi A. A. Yousef · *Journal of the Arkansas Academy of Science* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://scholarworks.uark.edu/etd/1921) · [Evidence](https://openalex.org/W2711875930)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-cc35bc92703c"></a>
+**2017 · A framework for the aerodynamics of low-rise buildings in tornadoes: Can boundary layer wind tunnels give us everything we need?**
+
+Gregory A. Kopp; Chieh-Hsun Wu et al. (author metadata incomplete) · *Tamkang University Institutional Repository (TKUIR)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://tkuir.lib.tku.edu.tw/dspace/handle/987654321/120197) · [Evidence](https://openalex.org/W7137398896)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -3443,6 +3850,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-6ef94a24fe6f"></a>
+**2017 · Analysis of Aerodynamic Forces Acting on a Train Passing Through a Tornado**
+
+Masahiro Suzuki; Nobuyuki Okura et al. (author metadata incomplete) · *World Academy of Science, Engineering and Technology, International Journal of Mechanical and Mechatronics Engineering · vol. 4 · no. 1* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://waset.org/abstracts/mechanical-and-mechatronics-engineering/56105) · [Evidence](https://openalex.org/W2612743094)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-59654f3f94b3"></a>
 **2017 · Analysis of load characteristics and responses of low-rise building under tornado**
 
@@ -3473,6 +3891,17 @@ Mariano Angelo Zanini; Lorenzo Hofer; Flora Faleschini; Carlo Pellegrino · *Nat
 [DOI](https://doi.org/10.1007/s11069-017-2741-6) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-017-2741-6)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-efb6ac8bebd6"></a>
+**2017 · Calculation of wind borne debris impact in tornado event**
+
+Selam Mulugeta Gebru · *DSpace@MIT (Massachusetts Institute of Technology)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1721.1/111521) · [Evidence](https://openalex.org/W2755920595)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3542,6 +3971,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-9634f8ed830b"></a>
+**2017 · Evaluation of Annual Probability of Tornado Missile Strike on Arbitrary Horizontal and Vertical Plates**
+
+Yuzuru Eguchi et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2017f/subject/2C10/detail) · [Evidence](https://openalex.org/W2993285835)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-d0aa87f693e2"></a>
 **2017 · Extratropical Cyclones that Cause Multiple Tornadoes and Baiu Frontal Depressions**
 
@@ -3586,6 +4026,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3795ceccee5c"></a>
+**2017 · Generic Numerical Tornado Model for Common Interpretation of Existing Experimental Simulators**
+
+Anant Gairola · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ir.lib.uwo.ca/etd/4916) · [Open PDF](https://uwo.scholaris.ca/bitstreams/3726fe4f-0ed5-413f-954b-3767de0b2c51/download) · [Evidence](https://openalex.org/W2766596727)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-dbffabb3ec02"></a>
 **2017 · Modelling wind fields and debris flight in tornadoes**
 
@@ -3594,6 +4045,17 @@ C.J. Baker; M. Sterling · *Journal of Wind Engineering and Industrial Aerodynam
 [DOI](https://doi.org/10.1016/j.jweia.2017.06.017) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2017.06.017)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0b72228a8377"></a>
+**2017 · Numerical modeling of tornado-like vortex and its interaction with bluff- bodies**
+
+Zoheb Nasir · *Scholarship@Western (Western University)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://ir.lib.uwo.ca/etd/4451) · [Open PDF](https://uwo.scholaris.ca/bitstreams/45ecc54a-69cb-4796-ac5b-3bf2f4063b6e/download) · [Evidence](https://openalex.org/W2619129497)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3663,6 +4125,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-54e45958090c"></a>
+**2017 · Proposal for evaluation methodology on penetration resistance performance of steel ring net structure against tornado missiles**
+
+Kazutaka Shirai; Yuko Sakamoto; Kosuke Namba et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/35928) · [Evidence](https://openalex.org/W3198318772)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b79da14e7351"></a>
 **2017 · Quantification of performance, damage, and risk to light wood frame buildings subjected to tornadoes and expansive soils**
 
@@ -3707,6 +4180,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-902c3160f1e8"></a>
+**2017 · Thermoplastic syntactic foam-based composite tornado shelter: fabrication and characterization**
+
+Brian Pillay et al. (author metadata incomplete) · *Engineering Conferences International* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://dc.engconfintl.org/syntactic_composite_foams_v/12/) · [Evidence](https://openalex.org/W2741490953)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-ec2d7e40026b"></a>
 **2017 · Tornado Hazard Assessment for a Nuclear Power Plant in China**
 
@@ -3740,6 +4224,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-2dcc80076f75"></a>
+**2017 · 竜巻による飛散物の飛散速度及び飛散距離に着目したハザード評価手法の提案(その1:単管パイプの飛散速度及び飛散距離の分布モデルに関する考察)**
+
+足立高雄; 片岡浩人; 吉田伸一; 秋本高英 et al. (author metadata incomplete) · *日本建築学会大会学術講演梗概集・建築デザイン発表梗概集(CD-ROM) · vol. 2017 · p. 20077* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702289892019066) · [Evidence](https://openalex.org/W3203292418)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6940b0c985cd"></a>
+**2017 · 竜巻状の旋回流による突風荷重モデルに関する研究:その２ 竜巻の移動効果を考慮した内圧のシミュレーション**
+
+喜々津仁密; 奥田泰雄 et al. (author metadata incomplete) · *Wind Engineers, JAWE · vol. 2017 · no. 151 · pp. 151–152* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702239986277734) · [Evidence](https://openalex.org/W2742851114)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7225fddda6aa"></a>
+**2017 · 高張力鋼製ワイヤネットに対する竜巻飛来物の衝撃試験**
+
+尚宏 林; アツシ タニグチ; 淳司 伊泊; 広幸 梅沢; 梨沙 澤田; 利治 鈴木; 雅人 小室 et al. (author metadata incomplete) · *Muroran Institute of Technology Academic Resources Archieve (Muroran Institute of Technology) · vol. 63A · pp. 1047–1060* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://muroran-it.repo.nii.ac.jp/record/10114/files/JSE_63A_1047_1060.pdf) · [Evidence](https://openalex.org/W7208193112)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2853bc1e9cd0"></a>
+**2016 · Accuracy of pressure gradient numerically derived from a tornado wind field model**
+
+Yuzuru Eguchi et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2016f/subject/2L12/detail) · [Evidence](https://openalex.org/W2613975566)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-e943835c4d1c"></a>
 **2016 · An Engineering-Based Approach to Predict Tornado-Induced Damage**
 
@@ -3759,6 +4287,17 @@ Masahiro Suzuki; Kouhei Obara; Nobuyuki Okura · *EPJ Web of Conferences · vol.
 [DOI](https://doi.org/10.1051/epjconf/201611402116)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-b36a752512c7"></a>
+**2016 · Annual Probability of Tornado Missile Strike on Structure using Fujita Model**
+
+Yuzuru Eguchi et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2016s/subject/2P10/detail) · [Evidence](https://openalex.org/W2608949363)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3784,6 +4323,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-a19c0c9dbc99"></a>
+**2016 · Characteristics of Wind Flow around Dome Structures in Tornadic Wind Field**
+
+Yi Zhao; Guirong Yan; K. M. Isaac et al. (author metadata incomplete) · *Missouri University of Science and Technology* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholarsmine.mst.edu/civarc_enveng_facwork/1464/) · [Evidence](https://openalex.org/W3119554649)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-1fe427bc8597"></a>
 **2016 · Characteristics of Wind Pressures on a Cooling Tower Exposed to Stationary and Translating Tornadoes with Swirl Ratio 0.54**
 
@@ -3803,6 +4353,28 @@ James M. LaFave; Zhengboyang Gao; Donovan E. Holder; Michael J. Kuo; Larry A. Fa
 [DOI](https://doi.org/10.1061/%28asce%29cf.1943-5509.0000722) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%29cf.1943-5509.0000722)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-89d18ef0ec43"></a>
+**2016 · Comparison on Wind Effects of Tornadic and Straight-line Wind Fields on Spherical Dome Structures**
+
+Yi Zhao; Guirong Yan; Jiahao Zu; Fangping Yuan; K. M. Isaac et al. (author metadata incomplete) · *Missouri University of Science and Technology* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholarsmine.mst.edu/civarc_enveng_facwork/1465/) · [Evidence](https://openalex.org/W3116772625)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-762c192244ba"></a>
+**2016 · Current Status on Numerical Simulation Methods to Evaluate Tornado Missile Hazard**
+
+Yuzuru Eguchi et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2016f/subject/PL2L03/detail) · [Evidence](https://openalex.org/W3013806843)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3872,6 +4444,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-376ee0463ec4"></a>
+**2016 · EFFECTS OF SCALE OF TORNADO-LIKE VORTEX ON FLIGHT OF DEBRIS IN ITS FLOW**
+
+Minoru Noda et al. (author metadata incomplete) · *Confit conference proceedings* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jawe2016/subject/10-01/detail) · [Evidence](https://openalex.org/W3027494985)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-2db291810a1e"></a>
 **2016 · Enhanced Residential Building Code for Tornado Safety**
 
@@ -3910,7 +4493,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 M. Suzuki; K. Obara; N. Okura · *Civil-Comp Proceedings* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.4203/ccp.110.52) · [Evidence](https://api.crossref.org/works/10.4203%2Fccp.110.52) · [Evidence](https://openalex.org/W4249262566)
+[DOI](https://doi.org/10.4203/ccp.110.52) · [Evidence](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902210262239431) · [Evidence](https://openalex.org/W3037310350) · [Evidence](https://api.crossref.org/works/10.4203%2Fccp.110.52) · [Evidence](https://openalex.org/W4249262566)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
 
@@ -3927,6 +4510,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-40f4d2743b3b"></a>
+**2016 · Field Observations and Computer Modeling of Tornado-Terrain Interaction and its Effects on Tornado Damage and Path**
+
+Nawfal Shihab Ahmed · *Journal of the Arkansas Academy of Science* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://scholarworks.uark.edu/etd/1463) · [Evidence](https://openalex.org/W2521237498)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4ae45d225639"></a>
+**2016 · Investigation of Wind Effects of Tornadoes on Dome Structures**
+
+Yi Zhao; Guirong Yan; Xugang Hua et al. (author metadata incomplete) · *Missouri University of Science and Technology · vol. 41 · no. 4* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholarsmine.mst.edu/civarc_enveng_facwork/1475/) · [Evidence](https://openalex.org/W2903745292)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-fa0b913c6f59"></a>
 **2016 · Lidar-Based Methodology to Evaluate Fragility Models for Tornado-Induced Roof Damage**
 
@@ -3938,6 +4543,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-ec874ba70749"></a>
+**2016 · Literature review of tornado action and related issues of nuclear power plants under extreme wind load**
+
+Zhang Wen-na; Qian Jiang et al. (author metadata incomplete) · *Tumu Jianzhu yu Huanjing Gongcheng · vol. 38 · no. 6 · pp. 120–127* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702289831897026) · [Evidence](https://openalex.org/W3161874674)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-45a3930e4687"></a>
 **2016 · Natural Threat – Tornadoes**
 
@@ -3946,6 +4562,50 @@ Norbert Gebbeken; Theodor Krauthammer · *Bautechnik · vol. 93 · no. 4 · pp. 
 [DOI](https://doi.org/10.1002/bate.201600001)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-0a27196d1d9d"></a>
+**2016 · NDM-524: CASE STUDY TO ASSESS THE SENSITIVITY OF PRESTRESSED CONCRETE POLES TO TORNADOES**
+
+Ahmed M. Ibrahim; Ashraf A. El Damatty et al. (author metadata incomplete) · *Scholarship@Western (Western University)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ir.lib.uwo.ca/csce2016/London/NaturalDisasterMitigation/17) · [Open PDF](https://uwo.scholaris.ca/bitstreams/22289aa0-7f65-43e0-bd68-1086caceb9c1/download) · [Evidence](https://openalex.org/W2558860996)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-1ce773c35c4e"></a>
+**2016 · NDM-525: EFFECTS OF TORNADO WIND SPEEDS ON CONCRETE ROAD BARRIERS**
+
+Aaron L. Jaffe; Eric R. Lalonde; Gregory A. Kopp et al. (author metadata incomplete) · *Scholarship@Western (Western University)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/9627) · [Open PDF](https://uwo.scholaris.ca/bitstreams/c57bd0af-0ad6-4685-95f1-66cf098562bc/download) · [Evidence](https://openalex.org/W2565710994)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-293dd7657e88"></a>
+**2016 · NDM-557: COMPUTATIONAL MODELING OF HILL EFFECTS ON TORNADO LIKE VORTEX**
+
+Zoheb Nasir; Girma Bitsuamlak et al. (author metadata incomplete) · *Scholarship@Western (Western University)* · `report` · `context` · `bibliographic`
+
+[Primary source](https://ir.lib.uwo.ca/csce2016/London/NaturalDisasterMitigation/38) · [Open PDF](https://uwo.scholaris.ca/bitstreams/a98c5cd0-8598-4347-a381-883062f353f1/download) · [Evidence](https://openalex.org/W2533695877)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-8dd3b4b5538d"></a>
+**2016 · NDM-558: COMPUTATIONAL MODELING OF TORNADIC LOAD ON A TALL BUILDING**
+
+Zoheb Nasir; Girma Bitsuamlak et al. (author metadata incomplete) · *Scholarship@Western (Western University)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/9375) · [Open PDF](https://uwo.scholaris.ca/bitstreams/341f3964-7d9e-451e-ab24-24003d7e757a/download) · [Evidence](https://openalex.org/W2563455506)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3979,6 +4639,17 @@ Yuko Sakamoto; Koji Shirai; Toshiko Udagawa; Shunsuke Kondo · *Volume 1: Operat
 [DOI](https://doi.org/10.1115/icone24-60171) · [Evidence](https://asmedigitalcollection.asme.org/ICONE/proceedings/ICONE24/50015/Charlotte,%20North%20Carolina,%20USA/251479)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-2282e4546f8d"></a>
+**2016 · Proposal of a Rational Speed Evaluation Method and Protection Measure for Tornado Missiles**
+
+Koji Shirai; Yuzuru Eguchi et al. (author metadata incomplete) · *J-GLOBAL · vol. 2015 · pp. 16–17* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902225344803176) · [Evidence](https://openalex.org/W3210731899)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4048,6 +4719,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-ad1645feea15"></a>
+**2016 · Tornado Effect Assessment of nuclear power plant**
+
+shinya sato et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2016s/subject/2P11/detail) · [Evidence](https://openalex.org/W2618520440)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-710ef244bc7d"></a>
 **2016 · Tornado fragility and risk assessment of an archetype masonry school building**
 
@@ -4067,6 +4749,17 @@ Zhenhua Huang; Xingang Fan; Liping Cai; Sheldon Q. Shi · *Natural Hazards* · `
 [DOI](https://doi.org/10.1007/s11069-016-2392-z) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-016-2392-z)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-08b455993e94"></a>
+**2016 · Tornado Hazard Mapping for Tornado-Resistant Design of Buildings and Infrastructure**
+
+Long Phan; M. Levitan; L. A. Twisdale Jr. · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300998.html) · [Evidence](https://openalex.org/W2797971447)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4114,6 +4807,105 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-28b8d8f98aa4"></a>
+**2016 · WOODEN TORNADO SAFE ROOM WALLS MODELING AND DESIGN**
+
+Eric T. Heidebrecht · *Minds at UW (University of Wisconsin)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.wisc.edu/1793/75052) · [Evidence](https://openalex.org/W2904527225)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5ec16fcdb42f"></a>
+**2016 · 延岡市竜巻(2006)の突風による建物被害棟数と建物密度との関係**
+
+加藤 敢士; 友清 衣利子; 前田 潤滋 et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 55 · pp. 241–244* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1571698602427422464) · [Evidence](https://openalex.org/W2475800528)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f490142500d6"></a>
+**2016 · 柏崎刈羽原子力発電所の安全評価・対策について(1)柏崎刈羽原子力発電所に対する竜巻影響評価について**
+
+安藤隆史; 松中修平; 渡邊学; 伊藤努; 大山嘉博 et al. (author metadata incomplete) · *日本原子力学会秋の大会予稿集(CD-ROM) · vol. 2016 · p. 12* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201602271902840220) · [Evidence](https://openalex.org/W2751371012)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e337b4465fe7"></a>
+**2016 · 竜巻状流れの幾何学的スケールが飛散物の飛行特性に及ぼす影響**
+
+Minoru Noda; Minoru Hachiya; Fumiaki Nagao et al. (author metadata incomplete) · *第24回風工学シンポジウム論文集 · pp. 259–264* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://tokushima-u.repo.nii.ac.jp/records/2012345) · [DOI](https://doi.org/10.14887/kazekosymp.24.0_259) · [Open PDF](https://www.jstage.jst.go.jp/article/kazekosymp/24/0/24_259/_pdf/-char/ja) · [Evidence](https://www.jstage.jst.go.jp/article/kazekosymp/24/0/24_259/_article/-char/ja/) · [Evidence](https://openalex.org/W7146338775)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-666483c28436"></a>
+**2015 · 20070 竜巻通過時の急激な気圧降下による建物作用外力 : その1 急激な気圧降下実験システムの構築(竜巻・突風(1),構造I,学術講演会・建築デザイン発表会)**
+
+美並 浩成; 高橋 駿介; 大坪 和広; 鶴 則生; 前田 潤滋 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2015 · pp. 139–140* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570854177499700096) · [Evidence](https://openalex.org/W2409230053)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d624c8b51cb9"></a>
+**2015 · 20071 竜巻通過時の急激な気圧降下による建物作用外力 : その2 数値計算による実験内圧変動の検討(竜巻・突風(1),構造I,学術講演会・建築デザイン発表会)**
+
+高橋 駿介; 美並 浩成; 大坪 和広; 鶴 則生; 前田 潤滋 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2015 · pp. 141–142* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1574231877220214784) · [Evidence](https://openalex.org/W2341960445)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-687fb98338ac"></a>
+**2015 · 202 竜巻の移動に伴う風向変化を考慮した住家転倒風速の推定(建築構造)**
+
+高瀬 賢佑; 大坪 和広; 高橋 駿介; 鶴 則生; 前田 潤滋 et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 54 · pp. 217–220* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520290884703870464) · [Evidence](https://openalex.org/W1938177879)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a6752c29a9c6"></a>
+**2015 · 204 竜巻通過時の送電鉄塔に作用する風速分布と変位応答解析(建築構造)**
+
+石崎 翔; 田村 直哉; 竹村 明人; 石田 伸幸; 森本 康幸; 前田 潤滋 et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 54 · pp. 225–228* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520009409745703808) · [Evidence](https://openalex.org/W1895429442)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5d53a5850222"></a>
+**2015 · 207 竜巻通過時の急激な気圧降下による建物作用外力の解明 : その2 急激な気圧降下を受ける建物室内圧の非定常変動に及ぼす開口率の影響(建築構造)**
+
+高橋 駿介; 美並 浩成; 高瀬 賢佑; 大坪 和広; 鶴 則生; 前田 潤滋 et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 54 · pp. 237–240* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853834666620160) · [Evidence](https://openalex.org/W1945630086)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6ca83cb3fdd3"></a>
 **2015 · A rational method to evaluate tornado-borne missile speed in nuclear power plants (Validation of a numerical code based on Fujita's tornado model)**
 
@@ -4155,6 +4947,17 @@ David B. Roueche; David O. Prevatt; Fred L. Haan; Peter L. Datin · *Journal of 
 [DOI](https://doi.org/10.1016/j.jweia.2014.11.011) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2014.11.011)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5b44670885ad"></a>
+**2015 · Analysis of Tornado-Related Structural Damage using GIS Part 1 Relationship Between Structural Damage Degree and Distance from Tornado Center in Tsukuba, 2012**
+
+加藤 敢士; 友清 衣利子; 前田 潤滋 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2015 · pp. 151–152* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1572824502336659968) · [Evidence](https://openalex.org/W2339445325)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4235,6 +5038,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-9c596ae8fac4"></a>
+**2015 · Damage to Reinforced Concrete Walls due to Impact of Vehicles during Tornadoes**
+
+Manoj Madurapperuma; Kazukuni Niwa et al. (author metadata incomplete) · *計算工学講演会論文集 Proceedings of the Conference on Computational Engineering and Science · vol. 20* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520009407696056192) · [Evidence](https://openalex.org/W778049332)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6e6e2b2726d0"></a>
 **2015 · Design of a Tornado Missile Resistant Shield for the Angra Nuclear Plant**
 
@@ -4251,9 +5065,20 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 David B. Roueche; Franklin T. Lombardo; David O. Prevatt · *Proceedings of the Second International Conference on Performance-based and Life-cycle Structural Engineering (PLSE 2015)* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.14264/uql.2016.1199) · [Evidence](https://api.crossref.org/works/10.14264%2Fuql.2016.1199)
+[DOI](https://doi.org/10.14264/uql.2016.1199) · [Evidence](https://doi.org/10.1061/9780784479742.107) · [Evidence](https://openalex.org/W2561134535) · [Evidence](https://api.crossref.org/works/10.14264%2Fuql.2016.1199)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9981f1207ea2"></a>
+**2015 · El por qué de los entramados ligeros de madera frente a tornados y huracanes**
+
+J. Enrique Peraza et al. (author metadata incomplete) · *Boletín de información técnica [de] AITIM · no. 293 · pp. 16–23* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://dialnet.unirioja.es/servlet/articulo?codigo=6530024) · [Evidence](https://openalex.org/W2897563531)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4279,6 +5104,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-15faae84d07a"></a>
+**2015 · Exploring the Simulation of the Stochastic Response of a Tall Building in a Tornado-like Wind**
+
+Thai-Hoa Le; Luca Caracoglia et al. (author metadata incomplete) · *16th Asia Pacific Vibration Conference* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://www.researchgate.net/publication/283711497_Exploring_the_Simulation_of_the_Stochastic_Response_of_a_Tall_Building_in_a_Tornado-like_Wind) · [Evidence](https://openalex.org/W2904524917)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-20f5ac3074f4"></a>
 **2015 · Failure analysis of guyed transmission lines during F2 tornado event**
 
@@ -4287,6 +5123,28 @@ A. Hamada; A.A. El Damatty · *Engineering Structures* · `journal` · `direct` 
 [DOI](https://doi.org/10.1016/j.engstruct.2014.11.045) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.engstruct.2014.11.045)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f677f1c20be7"></a>
+**2015 · Loss of offsite power caused by tornado in Surry NPP : a case study**
+
+M. Borysiewicz; Aleksej Kaszko; Karol Kowal; S. Potempski et al. (author metadata incomplete) · *Journal of Polish Safety and Reliability Association* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://yadda.icm.edu.pl/yadda/element/bwmeta1.element.baztech-a91e3000-3101-4e8f-9444-968303567907) · [Evidence](https://openalex.org/W2979543923)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e4eef41800a3"></a>
+**2015 · Numerical simulations on pressure of gable roof of high-rise building under equivalent moving tornado**
+
+Wang Zhaoyon et al. (author metadata incomplete) · *Jianzhu jiegou xuebao · CNKI JZJB201501021* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2373007854)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -4323,6 +5181,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b393fdc0c13d"></a>
+**2015 · Protection of Steel Storage Tanks and Other At‐Risk Steel Structures from Tornado Generated Missiles Using Advanced Fiber Reinforced Polymer (FRP) Systems**
+
+Trevor J Gerard; Tomás Jiménez et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/34235) · [Evidence](https://openalex.org/W2904247066)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-4d307545964e"></a>
 **2015 · Reconstruction of a near-surface tornado wind field from observed building damage**
 
@@ -4334,6 +5203,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-389ac122861c"></a>
+**2015 · Research on Penetration Evaluation of Steel plate against Steel Missile by tornado : (Part 3) Results of Impact Tests due to missile by Square Steel Pipe**
+
+Minoru OGIHARA; Yoshihiro Ogasawara; Kyouhei Tsuchida; Masuhiro Beppu; Hiroki Wauchi; Tsutomu Matsuura; Tatsuya MASE et al. (author metadata incomplete) · *Summaries of technical papers of annual meeting · vol. 2015 · pp. 1111–1112* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1572261552382915712) · [Evidence](https://openalex.org/W2440787614)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-3742d54049db"></a>
 **2015 · STUDY ON FINITE ELEMENT ANALYSIS FOR THE BUILDING CLADDING USING TORNADO-LIKE WIND INDUCED PRESSURE AND STRENGTH DATA**
 
@@ -4342,6 +5222,39 @@ Hitomitsu KIKITSU; Kejian YANG; Masahiro SHOJI · *AIJ Journal of Technology and
 [DOI](https://doi.org/10.3130/aijt.21.943) · [Open PDF](https://www.jstage.jst.go.jp/article/aijt/21/49/21_943/_pdf) · [Evidence](https://api.crossref.org/works/10.3130%2Faijt.21.943)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6e4f1f5bd18d"></a>
+**2015 · The Aerodynamic and Dynamic Loading of a Slender Structure by an Impacting Tornado-Like Vortex: The Influence of Relative Vortex-to-Structure Size on Structural Loading**
+
+Matthew N. Strasser · *Journal of the Arkansas Academy of Science* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://scholarworks.uark.edu/etd/1371) · [Evidence](https://openalex.org/W2523656321)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5e4389262a09"></a>
+**2015 · Three Dimensional Simulations of Tornado Sheltering Effect of Man-made Structures**
+
+Piotr Gorecki · *Journal of the Arkansas Academy of Science* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://scholarworks.uark.edu/etd/1137) · [Evidence](https://openalex.org/W2519049011)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b7a4f8e6900b"></a>
+**2015 · Tornadic load affected by suddenly-dropped atmospheric pressure due to tornado : Part 1 an experimental system for generating suddenly-dropped pressure under calm condition**
+
+K. Minami; Shunsuke Takahashi; Kensuke Takase; Kazuhiro Otsubo; Norio Tsuru; Junji Maeda et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 54 · pp. 233–236* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853834674800384) · [Evidence](https://openalex.org/W2558852710)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4364,6 +5277,28 @@ Kevin M. Simmons; Paul Kovacs; Gregory A. Kopp · *Weather, Climate, and Society
 [DOI](https://doi.org/10.1175/wcas-d-14-00032.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-14-00032.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a47b1adbb700"></a>
+**2015 · Wind Response Analysis of a Suspension Transmission Tower during a Tornado Passing**
+
+Sho Ishizaki; Akito Takemura; Nobuyuki Ishida; Yasuyuki MORIMOTO; Junji Maeda et al. (author metadata incomplete) · *Summaries of technical papers of annual meeting · vol. 2015 · pp. 143–144* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570009752569560192) · [Evidence](https://openalex.org/W2439504330)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-f85ae7d541db"></a>
+**2014 · 20126 外装材の飛来物耐衝撃試験に関する研究 : その2 竜巻と台風で発生する飛来物(飛来物,構造I,2014年度日本建築学会大会(近畿)学術講演会・建築デザイン発表会)**
+
+益山 由佳; 中村 修; 佐々木 亮治; 河井 宏允; 奥田 泰雄 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2014 · no. 2014 · pp. 251–252* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1572543027790185088) · [Evidence](https://openalex.org/W416180443)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4422,6 +5357,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ecc0f9e92ca1"></a>
+**2014 · Development of TONBOS for simulation of liftoff and flight of objects driven by a tornado**
+
+江口 譲; 杉本 聡一郎; 服部 康男 et al. (author metadata incomplete) · *CiNii Research · no. 14002* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853834767324288) · [Evidence](https://openalex.org/W2579717606)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f1361a6e8a1a"></a>
 **2014 · Effect of low-rise building geometry on tornado-induced loads**
 
@@ -4444,6 +5390,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d4c71bad385c"></a>
+**2014 · Final Report, National Institute of Standards and Technology (NIST) Technical Investigation of the May 22, 2011, Tornado in Joplin, Missouri**
+
+Erica D. Kuligowski; Franklin T. Lombardo; Long T. Phan; Marc L. Levitan; David P. Jorgensen · *National Institute of Standards and Technology · NIST NCSTAR 3* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.nist.gov/publications/final-report-national-institute-standards-and-technology-nist-technical-investigation) · [DOI](https://doi.org/10.6028/nist.ncstar.3) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/NCSTAR/NIST.NCSTAR.3.pdf) · [Evidence](https://www.nist.gov/publications/draft-final-report-national-institute-standards-and-technology-nist-technical) · [Evidence](https://openalex.org/W2743680718) · [Evidence](https://openalex.org/W2733778325)
+
+Final March 2014 report. The DOI index retains the 2013 draft title.
+
+---
+
 <a id="ref-7983258487be"></a>
 **2014 · Finite element modelling of self-supported transmission lines under tornado loading**
 
@@ -4455,6 +5412,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-72ee9c48e6d2"></a>
+**2014 · Flight behavior of an object on ground with Fujita's DBT-77 tornado model**
+
+Yuzuru Eguchi et al. (author metadata incomplete) · *Atomic Energy Society of Japan* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/aesj2014s/subject/N37/detail) · [Evidence](https://openalex.org/W2618256733)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-ddb6f7090892"></a>
 **2014 · For the Tornado Disaster Reduction**
 
@@ -4463,6 +5431,28 @@ Yasushi UEMATSU · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliogra
 [DOI](https://doi.org/10.5359/jawe.39.117) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe/39/2/39_117/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.39.117)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-72cb6a5172ff"></a>
+**2014 · Forensics of the Duduza tornado in 2011 : sustainable housing**
+
+Fred Crofts et al. (author metadata incomplete) · *Civil Engineering = Siviele Ingenieurswese · vol. 2014* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://journals.co.za/content/civeng/22/2/EJC151963) · [Evidence](https://openalex.org/W2262920192)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-71b49671d418"></a>
+**2014 · Fujitaの竜巻風速場モデルを用いた物体浮上・飛散特性の評価(OS3 軽水炉・新型炉・原子力安全(4))**
+
+江口 譲; 杉本 聡一郎; 服部 康男; 平口 博丸 et al. (author metadata incomplete) · *Doryoku, Enerugi Gijutsu Shinpojiumu koen ronbunshu/Doryoku, enerugi gijutsu no saizensen koen ronbunshu · vol. 2014 · no. 19 · pp. 243–246* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1390001205885489920) · [Evidence](https://openalex.org/W2190173713)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4485,6 +5475,17 @@ Vincent F. Fratinardo; Scott A. Schroeder · *Structures Congress 2014* · `conf
 [DOI](https://doi.org/10.1061/9780784413357.122) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784413357.122)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-856ac69a1575"></a>
+**2014 · Numerical and Experimental Studies of Transmission Lines Subjected to Tornadoes**
+
+Ahmed A. Hamada · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/35360) · [Open PDF](https://uwo.scholaris.ca/bitstreams/f4628c30-1800-4240-aec2-3d07f120dfb4/download) · [Evidence](https://openalex.org/W184836339)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4543,6 +5544,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-132b4d4232f2"></a>
+**2014 · Respuesta estructural ante cargas de tornado**
+
+Juan Carlos González Pastor · *Tesis Digitales, Dirección General de Bibliotecas (Universidad Nacional Autónoma de México)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ru.dgb.unam.mx/handle/DGB_UNAM/TES01000717935) · [Evidence](https://openalex.org/W1542312908)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fadb7e8a2e97"></a>
+**2014 · S0540203 構造物群に影響を与える移動竜巻状旋回流の数値シミュレーション([S054-02]渦流れのダイナミクス(2))**
+
+渡辺 守 et al. (author metadata incomplete) · *The Proceedings of Mechanical Engineering Congress, Japan · vol. 2014* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1390001205844063872) · [Evidence](https://openalex.org/W1775934018)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-1472d956e90f"></a>
 **2014 · Safe Room Wall Design for Tornado Survival**
 
@@ -4551,6 +5574,17 @@ Melisa A. Blahnik; Emrah Gumus; Bobby G. McPeak; Atila Ertas · *Transdisciplina
 [DOI](https://doi.org/10.22545/2014/00048) · [Evidence](https://api.crossref.org/works/10.22545%2F2014%2F00048)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7725b6d4c434"></a>
+**2014 · Stochastic response and structure reliability of nuclear power plant main house under tornado loads**
+
+Song Tu et al. (author metadata incomplete) · *Jianzhu jiegou xuebao · CNKI JZJB201405021* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2351512260)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -4576,6 +5610,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-44e139b7f4c1"></a>
+**2014 · Tornado Vulnerability Analysis of Schools in Alabama**
+
+Michelle E. Saunders; Jason C. Senkbeil et al. (author metadata incomplete) · *Digital Commons - University of South Florida (University of South Florida)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.usf.edu/geo_studpub/56) · [Evidence](https://openalex.org/W2989687787)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-2f00957572f5"></a>
 **2014 · Tornado-borne debris impact performance of an innovative storm safe room system protected by a carbon fiber reinforced hybrid polymeric-matrix composite**
 
@@ -4587,6 +5632,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c5d2d15dd4b3"></a>
+**2014 · 電力土木技術者のための数値流体解析講座(第3回)竜巻影響評価関係の数値解析技術**
+
+江口 譲 et al. (author metadata incomplete) · *Electric power civil engineering = 電力土木 · no. 369 · pp. 85–88* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853832073454592) · [Evidence](https://openalex.org/W617040207)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-000610d59dae"></a>
+**2013 · 20054 竜巻等による大型飛来物に対する破壊防護に必要な壁厚の目安(竜巻・ダウンバースト,構造I,2013年度日本建築学会大会(北海道)学術講演会・建築デザイン発表会)**
+
+山田 和彦; 高橋 容之; 橋本 尚之 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2013 · no. 2013 · pp. 107–108* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/naid/110009683086) · [Evidence](https://openalex.org/W318535411)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3b61d6e0c301"></a>
+**2013 · 22171 2012年5月6日つくば市で発生した建築物の竜巻被害 :その1 被害概要と被害分布(被害調査,構造III,2013年度日本建築学会大会(北海道)学術講演会・建築デザイン発表会)**
+
+石井 儀光; 奥田 泰雄; 喜々津 仁密; 槌本 敬大; 深井 敦夫; 中川 貴文; 荒木 康弘; 壁谷澤 寿一 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2013 · no. 2013 · pp. 341–342* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573105977681071104) · [Evidence](https://openalex.org/W216332183)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-dfdcb961d364"></a>
+**2013 · 22172 2012年5月6日つくば市で発生した建築物の竜巻被害 : その2 木造建築物の被害(被害調査,構造III,2013年度日本建築学会大会(北海道)学術講演会・建築デザイン発表会)**
+
+槌本 敬大; 中川 貴文; 荒木 康弘; 奥田 泰雄; 喜々津 仁密; 深井 敦夫; 壁谷澤 寿一; 石井 儀光 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2013 · no. 2013 · pp. 343–344* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570291227913980544) · [Evidence](https://openalex.org/W371315610)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ade62380305b"></a>
+**2013 · 22173 2012年5月6日つくば市で発生した建築物の竜巻被害 : その3.被害に基づく風速推定と過去被害との比較(被害調査,構造III,2013年度日本建築学会大会(北海道)学術講演会・建築デザイン発表会)**
+
+奥田 泰雄; 壁谷澤 寿一; 中川 貴文; 喜々津 仁密; 深井 敦夫; 槌本 敬大; 石井 儀光; 荒木 康弘 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2013 · pp. 345–346* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571417127820805120) · [Evidence](https://openalex.org/W89454023)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-65155daf45f7"></a>
 **2013 · Accuracy of EF Ratings Following a Tornado Event: An Engineer's Perspective**
 
@@ -4595,6 +5695,17 @@ Vincent F. Fratinardo; Scott A. Schroeder · *Structures Congress 2013* · `conf
 [DOI](https://doi.org/10.1061/9780784412848.087) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784412848.087)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-22afe36e0539"></a>
+**2013 · Analysis of tilt-up building design and industry standard practices in tornado-prone regions**
+
+Desiderio Maldonado et al. (author metadata incomplete) · *Florida State University* · `report` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W193896639)
+
+Index entry only. A working publication page was not confirmed. Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -4653,14 +5764,14 @@ Crossref + OpenAlex metadata. Study design, results and code execution remain un
 
 ---
 
-<a id="ref-d4c71bad385c"></a>
-**2013 · Draft final report, National Institute of Standards and Technology (NIST) Technical investigation of the May 22, 2011 tornado in Joplin, Missouri**
+<a id="ref-22017bd9fb1c"></a>
+**2013 · Experimental study on pressure distribution of gable roof to tornado**
 
-Erica D. Kuligowski; Franklin T. Lombardo; Long T. Phan; Marc L. Levitan; David P. Jorgensen · *National Institute of Standards and Technology* · `report` · `direct` · `bibliographic`
+Zhuo Tang; Zhaoyong Wang; Zhuo Shimei; LU Ling-yi et al. (author metadata incomplete) · *Jianzhu jiegou xuebao · vol. 34 · no. 9 · pp. 112–117* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.6028/nist.ncstar.3) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/NCSTAR/NIST.NCSTAR.3.pdf)
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201602272157264873) · [Evidence](https://openalex.org/W2370433744)
 
-Metadata and topic checked. Results and code execution remain unverified.
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4697,6 +5808,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3c95f1195abb"></a>
+**2013 · Internal pressure dynamics during tornadoes**
+
+Ben Levitz; CW Letchford; Darryl James et al. (author metadata incomplete) · *Texas Tech University* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholars.ttu.edu/en/publications/internal-pressure-dynamics-during-tornadoes-5) · [Evidence](https://openalex.org/W3025248450)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a0e9b4716b85"></a>
 **2013 · LES Modeling of the Effects of Ground Roughness and Translation on Tornado-Like Vortices**
 
@@ -4705,6 +5827,17 @@ Zhenqing Liu; Takeshi Ishihara · *Proceedings of the Eighth Asia-Pacific Confer
 [DOI](https://doi.org/10.3850/978-981-07-8012-8_070) · [Evidence](https://api.crossref.org/works/10.3850%2F978-981-07-8012-8_070)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7e0c0352071f"></a>
+**2013 · Numerical study of tornado-induced aerodynamic forces for a gable-roof building by using les model**
+
+Zhenqing Liu; Takeshi Ishihara et al. (author metadata incomplete) · *J-GLOBAL* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902216747321037) · [Evidence](https://openalex.org/W3085191284)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4727,6 +5860,17 @@ D. W. Werth; A. H. Weber; E. P. Shine · *U.S. Department of Energy, Office of S
 [DOI](https://doi.org/10.2172/1108733) · [Open PDF](https://www.osti.gov/servlets/purl/1108733) · [Evidence](https://www.osti.gov/biblio/1108733)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-407623829ef0"></a>
+**2013 · Retrofitting unreinforced concrete masonry to resist tornado loading**
+
+Evan G. Dorshorst · *DSpace@MIT (Massachusetts Institute of Technology)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1721.1/82710) · [Evidence](https://openalex.org/W1545174204)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4760,6 +5904,17 @@ Tadeusz Chmielewski; Henryk Nowak; Krystian Walkowiak · *Journal of Wind Engine
 [DOI](https://doi.org/10.1016/j.jweia.2013.04.007) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2013.04.007)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1c48fc2baa0e"></a>
+**2013 · Tornado vs. Hurricane, Which is More Detrimental to the Safety of the US Nuclear Power Plants**
+
+Javad Moslemian; Sara Dirks; Matthew Mathien et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/32894) · [Evidence](https://openalex.org/W2804394066)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4807,6 +5962,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-f5b932ade72a"></a>
+**2012 · Characteristics of Temporal Distribution and Design Basis of the Tornado around Wan'an Nuclear Power Plant in Jiangxi**
+
+Kong Xin-hong et al. (author metadata incomplete) · *Energy Research and Management · CNKI HXLY201203016* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2359487312)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-37a9b45c554e"></a>
 **2012 · Comments on “Tornado Risk Analysis: Is Dixie Alley an Extension of Tornado Alley?”**
 
@@ -4818,6 +5984,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-dd339eead275"></a>
+**2012 · Computer Modeling of the Influence of Structure Plan Areas on Tornado Forces**
+
+Nashmi Hassan M Alrasheedi · *Journal of the Arkansas Academy of Science* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://scholarworks.uark.edu/etd/317) · [Evidence](https://openalex.org/W2527418948)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-695de1473d42"></a>
 **2012 · Dependence of surface pressures on a cubic building in tornado like flow on building location and ground roughness**
 
@@ -4826,6 +6003,17 @@ Geetha Rajasekharan Sabareesh; Masahiro Matsui; Yukio Tamura · *Journal of Wind
 [DOI](https://doi.org/10.1016/j.jweia.2012.02.011) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2012.02.011)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-34e1b4aaee3b"></a>
+**2012 · Determination of rational tornado design wind speed for residential woodframe structures**
+
+Mohammad Omar Amini · *W. S. Hoole Special Collections Library Manuscript Collections* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://purl.lib.ua.edu/81677) · [Evidence](https://openalex.org/W2341049153)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4893,6 +6081,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-adc1c11803ac"></a>
+**2012 · Influence of Three-Dimensional Wind Direction and Velocity of Tornados on Failure Mode of Pipe-Framed Greenhouses**
+
+Hideki Moriyama; L. Okushima; S. Sase; Masahisa Ishii et al. (author metadata incomplete) · *農業施設 · vol. 43 · no. 4 · pp. 152–159* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1390297372150114432) · [Evidence](https://openalex.org/W2564878781)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b88672ec4bcc"></a>
 **2012 · Making the Case for Improved Structural Design: Tornado Outbreaks of 2011**
 
@@ -4931,7 +6130,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Erica Kuligowski; Franklin T. Lombardo; Long T. Phan; Marc L. Levitan; David P. Jorgensen · *National Institute of Standards and Technology* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.6028/nist.sp.1139) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1139.pdf)
+[DOI](https://doi.org/10.6028/nist.sp.1139) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1139.pdf) · [Evidence](https://www.hsdl.org/?abstract&did=726438) · [Evidence](https://openalex.org/W2735185852)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -4970,6 +6169,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-a3656a75fb83"></a>
+**2012 · TFC: VBA Code for Estimating Target Fragility to Tornado Generated Missiles**
+
+Nataliya Povroznyk et al. (author metadata incomplete) · *Rensselaer Polytechnic Institute* · `report` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2590178370)
+
+Index entry only. A working publication page was not confirmed. Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-34177e6e8793"></a>
 **2012 · Three-dimensional instabilities in tornado-like vortices with secondary circulations**
 
@@ -5003,6 +6213,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-467ea235c86b"></a>
+**2012 · 複数ファン風洞による竜巻を想定した非定常気流の作成と基本断面への非定常作用 : 竜巻を考慮した耐風設計に関する基礎的研究**
+
+良之 帶刀 · *Institutional Repositories DataBase (IRDB)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://repository.dl.itc.u-tokyo.ac.jp/records/3561) · [Evidence](https://openalex.org/W7145850883)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e0baebe09b6c"></a>
+**2012 · 龙卷风风场模型及风荷载研究**
+
+汤卓; 张源; 吕令毅 · *建筑结构学报 · vol. 33 · no. 3 · pp. 104–110 · CNKI JZJB201203018* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.oalib.com/research/4216448) · [Evidence](https://pubs.cstam.org.cn/data/article/kqdlxxb/preview/pdf/2021-5-catalog.pdf#page=137) · [Evidence](https://openalex.org/W2383485780)
+
+English index title: Study on tornado model and tornado-induced wind loads.
+
+---
+
+<a id="ref-73ef38fc9a01"></a>
+**2011 · 20050 被害分布と強風域との整合性を考慮した建築設計用仮想竜巻モデルの提案(流入変動風・竜巻,構造I)**
+
+帶刀 良之; 神田 順 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2011 · no. 2011 · pp. 99–100* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573668927638261760) · [Evidence](https://openalex.org/W410360978)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fc00518995b7"></a>
+**2011 · 2095 日本における建築設計用仮想竜巻モデルの提案(構造)**
+
+帶刀 良之; 神田 順 et al. (author metadata incomplete) · *日本建築学会関東支部研究報告集 · vol. 81 · no. 81 · pp. 473–476* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1572824501883292544) · [Evidence](https://openalex.org/W304198829)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-33b3d03dc311"></a>
+**2011 · 228 竜巻通過時の風力を受ける送電鉄塔の応答分析の試算(建築構造)**
+
+竹内 真弓; 友清 衣利子; 前田 潤滋 et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 50 · pp. 309–312* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1571980076962161280) · [Evidence](https://openalex.org/W568075322)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-541023d3f39a"></a>
 **2011 · An experimental study of a high-rise building model in tornado-like winds**
 
@@ -5022,6 +6287,17 @@ A. Hamada; A.A. El Damatty · *Computers & Structures* · `journal` · `direct` 
 [DOI](https://doi.org/10.1016/j.compstruc.2011.01.015) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.compstruc.2011.01.015)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-a4dd10d92066"></a>
+**2011 · BEHAVIOUR OF SELF-SUPPORTED TRANSMISSION LINES UNDER TORNADO LOADING**
+
+Ahmed Altalmas · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ir.lib.uwo.ca/digitizedtheses/3266) · [Open PDF](https://uwo.scholaris.ca/bitstreams/93a7f8ea-5571-459a-8985-f98252ad0692/download) · [Evidence](https://openalex.org/W3190437124)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5047,6 +6323,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-abde623aca81"></a>
+**2011 · Discussion of “Tornado-Induced Wind Loads on a Low-Rise Building” by F. L. Haan Jr., Vasanth Kumar Balaramudu, and P. P. Sarkar**
+
+G. A. Kopp; M. J. Morrison · *Journal of Structural Engineering · vol. 137 · no. 12* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1061/%28asce%29st.1943-541x.0000309) · [Evidence](https://research.birmingham.ac.uk/en/publications/discussion-of-tornado-induced-wind-loads-on-a-low-rise-building-b/) · [Evidence](https://openalex.org/W2187764670)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-8f997bafb9b3"></a>
 ### 2011 · Effect of building geometry on wind loads on low-rise buildings in a laboratory-simulated tornado with a high swirl ratio
 
@@ -5067,6 +6354,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-ac01d50eaeca"></a>
+**2011 · Experimental investigation of external and internal pressures acting on building models in tornado-like flow**
+
+Sabareesh Geetha Rajasekharan · *CiNii Research* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1920865335140721280) · [Evidence](https://openalex.org/W2345313722)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-5f8bd9dea7ad"></a>
 **2011 · Finite element analysis of interaction of tornados with a low-rise timber building**
 
@@ -5075,6 +6373,50 @@ Hephzibah Thampi; Vinay Dayal; Partha P. Sarkar · *Journal of Wind Engineering 
 [DOI](https://doi.org/10.1016/j.jweia.2011.01.004) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2011.01.004)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e03f90fd725f"></a>
+**2011 · Force Analysis of Space Truss Subjected to Tornado Loads**
+
+Cong Zeng et al. (author metadata incomplete) · *Journal of Northeast Dianli University · CNKI DBDL2011* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2365803403)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-562ccaec295c"></a>
+**2011 · Infuluence of Near-Ground Translational Gradient on the Tornado-Induced Wind-field Around a Low-rise Building**
+
+Tong Xiao-long et al. (author metadata incomplete) · *Journal of Zhengzhou University · CNKI ZZGY201104005* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2356376988)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-7f68f957eea8"></a>
+**2011 · Introduction of experimental studies using tornado-like wind simulator for evaluation of tornado-induced hazard on structures**
+
+喜々津 仁密; 奥田 泰雄; 神田 順 et al. (author metadata incomplete) · *GBRC · vol. 36 · no. 1 · pp. 2–11* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1522543654579316864) · [Evidence](https://openalex.org/W2570036026)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0f0fa62ba427"></a>
+**2011 · Numerical Simulation of Tornado-like Vortices**
+
+Diwakar Natarajan · *University of Western Ontario* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/32488) · [Open PDF](https://uwo.scholaris.ca/bitstreams/9aae22fa-5235-424d-ad53-99d36bdc7e9e/download) · [Evidence](https://ir.lib.uwo.ca/etd/89/) · [Evidence](https://openalex.org/W51485858)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5119,6 +6461,28 @@ P. Grady Dixon; Andrew E. Mercer; Jinmu Choi; Jared S. Allen · *Bulletin of the
 [DOI](https://doi.org/10.1175/2010bams3102.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2010bams3102.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-fbba9a92275b"></a>
+**2010 · 20056 竜巻通過時に屋根に作用する風力のモデル化に関する一考察(竜巻と突風,構造I)**
+
+喜々津 仁密; パーサ サーカー et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2010 · no. 2010 · pp. 111–112* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571698601983555200) · [Evidence](https://openalex.org/W430328120)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6458a5d835a9"></a>
+**2010 · Analysis on house tornado load under transitional model of funnel structure**
+
+Gang Qin-gu et al. (author metadata incomplete) · *Shanxi Architecture · CNKI JZSX201035000* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2383749457)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -5188,6 +6552,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-f5950dc59e7f"></a>
+**2010 · LESによる移動竜巻状旋回流中の立方体に作用する風圧力の変化(竜巻と突風,構造I)**
+
+バン フック ファム; 野津 剛; 野澤 剛二郎; 菊池 浩利 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2010 · pp. 109–110* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570291227099998208) · [Evidence](https://openalex.org/W165594329)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-2157cb578d0d"></a>
 **2010 · Pass of Flying Objects Destroyed by a Tornado**
 
@@ -5196,6 +6571,17 @@ Hiromasa KAWAI · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliograp
 [DOI](https://doi.org/10.5359/jawe.35.16) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe/35/1/35_1_16/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.35.16)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-13a954bc0567"></a>
+**2010 · Preliminary evaluation of tornado loads effects**
+
+G. Forasassi; R. Lo Frano et al. (author metadata incomplete) · *ENEA Open Archive (National Agency for New Technologies, Energy and Sustainable Economic Development)* · `report` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W1571406938)
+
+Index entry only. A working publication page was not confirmed. Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -5265,6 +6651,28 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d27ebbeb8723"></a>
+**2009 · 20052 竜巻荷重による建物応答の検討(強風被害・耐風性能,構造I)**
+
+武田 慈史; 河西 良幸 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2009 · pp. 103–104* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571698602517735936) · [Evidence](https://openalex.org/W279122118)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-721577abba8f"></a>
+**2009 · Analysis of tornado forces on low-rise buildings according to the model of transmitting Rankine vortex**
+
+Yibin He et al. (author metadata incomplete) · *Sichuan Building Science · CNKI ACZJ200901022* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2376338518)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-2ac5f0b3d779"></a>
 **2009 · Dynamics of smoke transfer from a localized source by a tornado-like vortex**
 
@@ -5284,6 +6692,28 @@ Zifeng Yang; Partha Sarkar; Hui Hu · *47th AIAA Aerospace Sciences Meeting incl
 [DOI](https://doi.org/10.2514/6.2009-749)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-dd88cd6b5ac9"></a>
+**2009 · Influence of incident flow conditions on generation of tornado-like flow**
+
+Masahiro Matsui; Yukio Tamura et al. (author metadata incomplete) · *J-GLOBAL* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902216760108750) · [Evidence](https://openalex.org/W3041166944)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-13d1581fcbf2"></a>
+**2009 · LS-DYNA Impact Analyses of Nuclear Power Plant Structures for Tornado Missile Risk Analysis**
+
+Robert T. Bocchieri; Lawrence A. Twisdale; Claudia Northrup; G. Gauthier; Steven W. Kirkpatrick et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/23730) · [Evidence](https://openalex.org/W2587948785)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5320,6 +6750,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-63d282036514"></a>
+**2009 · 湖北大畈核电站周边地区龙卷风参数的计算与分析**
+
+陈正洪; 刘来林; 袁业畅 · *南京气象学院学报 · vol. 32 · no. 2 · pp. 333–337 · CNKI NJQX200902022* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2385454795) · [Evidence](https://gzqx.ijournals.cn/gzqx/article/html/230320071)
+
+Index entry only. A working publication page was not confirmed. English index title: Calculation and Analysis of Tornado Parameters around Dafan Nuclear Power Plant in Tongshan,Hubei.
+
+---
+
 <a id="ref-7140447c372a"></a>
 **2009 · 行政および個人を対象とした竜巻災害対応マニュアルに関する研究―２００６年１１月７日北海道佐呂間町で発生した竜巻災害を事例として―**
 
@@ -5339,6 +6780,17 @@ Takuya TSUTSUMI; Akihiro TAKAHASHI; Sin-ichi MINAMI; Yasushi UEMATSU · *Journal
 [DOI](https://doi.org/10.5359/jwe.34.75) · [Open PDF](https://www.jstage.jst.go.jp/article/jwe/34/3/34_3_75/_pdf) · [Evidence](https://openalex.org/W2519466100)
 
 OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-18b3c4c36818"></a>
+**2008 · 7.風工学から視た竜巻等への防災対策の課題 : 竜巻時の物体の飛散と構造物に作用する風力について(第29回メソ気象研究会報告 竜巻-その実態の理解はどこまで進んだのか-,研究会報告)**
+
+河井 宏允 et al. (author metadata incomplete) · *天気 · vol. 55 · no. 9 · pp. 774–775* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2051996266887274880) · [Evidence](https://openalex.org/W421397680)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5372,6 +6824,17 @@ Fred L. Haan Jr.; Partha P. Sarkar; William A. Gallus · *Engineering Structures
 [DOI](https://doi.org/10.1016/j.engstruct.2007.07.010) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.engstruct.2007.07.010)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-c586110bc7b7"></a>
+**2008 · Estudo da utilização de betão geopolimérico para a concepção de um saferoom anti-tornado**
+
+Paulo Dias Lopes Osório; Benjamin Varela; Amândio Teixeira Pinto; Saíd Jalali et al. (author metadata incomplete) · *Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://repositorium.uminho.pt/handle/1822/8906) · [Evidence](https://openalex.org/W202169253)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5430,6 +6893,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-e4ab7fda93b9"></a>
+**2008 · RISK OPTIMIZATION OF A STEEL FRAME COMMUNICATIONS TOWER SUBJECT TO TORNADO WINDS**
+
+André T. Beck; Camila Cardozo Verzenhassi et al. (author metadata incomplete) · *Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT) · vol. 5 · no. 3 · pp. 187–203* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://producao.usp.br/handle/BDPI/14643) · [Evidence](https://openalex.org/W1576390254)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-41dac96f5d13"></a>
 **2008 · Stress analysis of wood-framed low-rise buildings under wind loads due to tornados**
 
@@ -5452,12 +6926,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-fe9049aa6b3f"></a>
+**2008 · The Discussion on Design Basis Tornado for NPP**
+
+Tianzhu Zhang et al. (author metadata incomplete) · *Nuclear safety · CNKI HAQY200803009* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2359088274)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-0490048b6965"></a>
 **2008 · Transient loads on buildings in microburst and tornado winds**
 
 Anindya Sengupta; Fred L. Haan; Partha P. Sarkar; Vasanth Balaramudu · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.jweia.2008.02.050) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2008.02.050)
+[DOI](https://doi.org/10.1016/j.jweia.2008.02.050) · [Evidence](https://cir.nii.ac.jp/crid/1520572359168971264) · [Evidence](https://openalex.org/W2173749680) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2008.02.050)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -5479,7 +6964,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 William L. Coulbourne · *Structures Congress 2008* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1061/41016%28314%29160) · [Evidence](https://api.crossref.org/works/10.1061%2F41016%28314%29160)
+[DOI](https://doi.org/10.1061/41016%28314%29160) · [Evidence](https://ascelibrary.org/doi/pdf/10.1061/41016(314)160) · [Evidence](https://openalex.org/W2186304761) · [Evidence](https://api.crossref.org/works/10.1061%2F41016%28314%29160)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5529,12 +7014,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-362f8f0b6972"></a>
+**2007 · Concepção de um saferoom anti-tornado em betão geopolimérico**
+
+Paulo Dias Lopes Osório · *Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://repositorium.uminho.pt/handle/1822/6668) · [Open PDF](https://repositorium.sdum.uminho.pt/bitstreams/30215f18-7c3d-4864-b248-33fd4852774f/download) · [Evidence](https://openalex.org/W1569857509)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e67d764f8811"></a>
 **2007 · Dual-Plane Stereo-PIV Study on Tornado-Like Vortex in Water**
 
 Toshihide Hanari; Jun Sakakibara · *Volume 1: Symposia, Parts A and B* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1115/fedsm2007-37097) · [Evidence](https://api.crossref.org/works/10.1115%2Ffedsm2007-37097)
+[DOI](https://doi.org/10.1115/fedsm2007-37097) · [Evidence](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902280661859088) · [Evidence](https://openalex.org/W37785818) · [Evidence](https://doi.org/10.3154/jvs.27.supplement1_157) · [Evidence](https://openalex.org/W2333777847) · [Evidence](https://api.crossref.org/works/10.1115%2Ffedsm2007-37097)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5615,12 +7111,23 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-b2154f1ae43d"></a>
+**2006 · 20062 竜巻通過に伴う建物周りの流れ場の解析(強風災害, 構造I)**
+
+河井 宏允 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2006 · no. 2006 · pp. 123–124* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571698602258038912) · [Evidence](https://openalex.org/W607188363)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-2de0449e9ec0"></a>
 **2006 · AVALIAÇÃO DAS AÇÕES MECÂNICAS DE TORNADOS SOBRE ESTRUTURAS APORTICADAS FLEXÍVEIS**
 
 THIAGO GALINDO PECIN · *PONTIFÍCIA UNIVERSIDADE CATÓLICA DO RIO DE JANEIRO* · `thesis` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.17771/pucrio.acad.8952) · [Evidence](https://www.maxwell.vrac.puc-rio.br/8952/8952_1.PDF)
+[DOI](https://doi.org/10.17771/pucrio.acad.8952) · [Evidence](https://www.maxwell.vrac.puc-rio.br/8952/8952_1.PDF) · [Evidence](https://openalex.org/W2607465674)
 
 Metadata and topic checked. Results and code execution remain unverified. The linked PDF contains the first part of the dissertation. See the university catalog for other sections.
 
@@ -5659,6 +7166,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b7c6bff8309b"></a>
+**2005 · Comparison of pressure distribution on a cubical model in boundary layer and tornado-like flow fields**
+
+AR Mishra; DL James; CW Letchford et al. (author metadata incomplete) · *UTAS Research Repository · vol. 2005 · p. 5* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ecite.utas.edu.au/47790) · [Evidence](https://openalex.org/W2528667321)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-fdc6a32e668e"></a>
 **2005 · Earthquake Airbags, New Devices to Save Lives in Earthquakes, Tornados and Similar Disasters Resulting from Building Crashes**
 
@@ -5678,6 +7196,17 @@ R. Panneer Selvam; Paul C. Millett · *Wind and Structures* · `journal` · `dir
 [DOI](https://doi.org/10.12989/was.2005.8.1.049) · [Evidence](https://api.crossref.org/works/10.12989%2Fwas.2005.8.1.049)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c83f7328f4e5"></a>
+**2005 · Tornado Effects on Large Span Cable-Stayed Bridges**
+
+Zhiyong Zhou et al. (author metadata incomplete) · *Journal of Tongji University · CNKI TJDZ200505001* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2379102184)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -5703,6 +7232,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-11123720e612"></a>
+**2004 · A translating tornado simulator for engineering tests: comparison of radar, numerical model, and simulator winds**
+
+William A. Gallus Jr.; P. Sarkar; F. L. Haan; K. Le; R. Kardell; J. Wurman · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81394.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81394.pdf) · [Evidence](https://openalex.org/W2789443449)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-600d8548c65f"></a>
 **2004 · Disaster Investigation Report: Tornado and Severe Storm Damage in Tennessee, November 10, 2002 Behavior of Brick Veneer Structures**
 
@@ -5711,6 +7251,17 @@ Jim Bryja; Richard M. Bennett · *The Masonry Society Journal* · `journal` · `
 [DOI](https://doi.org/10.70803/001c.138874) · [Evidence](https://api.crossref.org/works/10.70803%2F001c.138874)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3c415837fde9"></a>
+**2003 · 20054 群馬県境町で発生した竜巻による建築物の被害及び推定風速について(強風被害・設計法,構造I)**
+
+喜々津 仁密; 奥田 泰雄; 伊藤 弘 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2003 · pp. 107–108* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573950402021403776) · [Evidence](https://openalex.org/W426680550)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5736,6 +7287,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d9718e35a1cb"></a>
+**2003 · Flow visualization and fluid-structure interaction of tornado-like vortices**
+
+John Lyle Fouts · *ThinkTech (Texas Tech University)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/19397) · [Evidence](https://openalex.org/W2260451148)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0e4f73596422"></a>
+**2003 · Pressure Distribution on a Cubical Model in Tornado-Like Flow**
+
+JL Fouts; DL James; CW Letchford et al. (author metadata incomplete) · *UTAS Research Repository* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ecite.utas.edu.au/47592) · [Evidence](https://openalex.org/W2564118879)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-aa9792542c01"></a>
 **2003 · Reports on Tornado Damages at Kumagaya City in Saitama Prefecture on August 8, 2003**
 
@@ -5744,6 +7317,39 @@ Akihito YOSHIDA; Yukio TAMURA · *Wind Engineers, JAWE* · `journal` · `direct`
 [DOI](https://doi.org/10.5359/jawe.2003.97_61) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.2003.97_61)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c29c9af2c00a"></a>
+**2003 · 提高农房质量 科学防御自然灾害——关于农民住房遭受龙卷风灾害的启示**
+
+刘长华; 陶小云 et al. (author metadata incomplete) · *小城镇建设 · no. 9 · pp. 74–75* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2883471392)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-7de0a13dcb2c"></a>
+**2002 · Cladding performance during the Fort Worth Tornado**
+
+CW Letchford; H. Scott Norville; J. C. Bilello et al. (author metadata incomplete) · *UTAS Research Repository · pp. 325–329* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ecite.utas.edu.au/47851) · [Evidence](https://openalex.org/W2599030533)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1ea9f685c7f3"></a>
+**2002 · Destruction mechanism of Oklahoma Tornadoes in 1999**
+
+Junji Katsura; Harold W. Conner et al. (author metadata incomplete) · *Journal of Natural Disaster Science · vol. 24 · no. 2 · pp. 61–71* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://www.jsnds.org/jnds/24_2_3.pdf) · [Evidence](https://openalex.org/W355257550)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5769,6 +7375,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-7a1f9a5d8d9a"></a>
+**2002 · Fluid-structure interaction of a tornado-like vortex with low-rise structures**
+
+Hailei Wang · *ThinkTech (Texas Tech University)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/12877) · [Evidence](https://openalex.org/W2309165847)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e73fc35b737f"></a>
 **2002 · Occurrence of tornado‐like vortices in a rotating fluid under forced inertial oscillations of large amplitude**
 
@@ -5785,7 +7402,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 B. A. Lugovtsov · *Journal of Applied Mechanics and Technical Physics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1023/a%3A1014797408397) · [Evidence](https://api.crossref.org/works/10.1023%2Fa%3A1014797408397)
+[DOI](https://doi.org/10.1023/a%3A1014797408397) · [Evidence](https://zbmath.org/1755199) · [Evidence](https://openalex.org/W7247900162) · [Evidence](https://api.crossref.org/works/10.1023%2Fa%3A1014797408397)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -5807,7 +7424,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Michael A Riley · *National Institute of Standards and Technology* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.6028/nist.ir.6899) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6899.pdf)
+[DOI](https://doi.org/10.6028/nist.ir.6899) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir6899.pdf) · [Evidence](https://www.nist.gov/publications/reconnaissance-report-damage-engineered-structures-during-may-1999-oklahoma-city) · [Evidence](https://openalex.org/W2737166937)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -5824,6 +7441,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-060efbee316f"></a>
+**2001 · Development of a prototype tornado simulator for the assessment of fluid-structure interaction**
+
+H Wang; DL James; CW Letchford; R. S. Peterson; JT Snow et al. (author metadata incomplete) · *UTAS Research Repository* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ecite.utas.edu.au/47863) · [Evidence](https://openalex.org/W2249946274)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-7e357fa7b476"></a>
 **2001 · Modelling of tornado and microburst-induced wind loading and failure of a lattice transmission tower**
 
@@ -5835,6 +7463,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-12c34aabfe61"></a>
+**2001 · The Use of Precast Concrete in the Construction of Tornado Shelters**
+
+David F. Impson · *TigerPrints (Clemson University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://open.clemson.edu/arv_theses/4282) · [Evidence](https://openalex.org/W2948347871)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-99af176b7b6b"></a>
 **2001 · Tornado, Wind, and Water Protection: Preparing for the Expected**
 
@@ -5843,6 +7482,17 @@ James Waller · *EDPACS · vol. 28 · no. 12 · pp. 12–16* · `journal` · `di
 [DOI](https://doi.org/10.1201/1079/43269.28.12.20010601/30400.2)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-b4a6294b52f2"></a>
+**2001 · Window glass damage in the Fort Worth tornado**
+
+H. Scott Norville; CW Letchford et al. (author metadata incomplete) · *UTAS Research Repository · pp. 795–798* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ecite.utas.edu.au/47847) · [Evidence](https://openalex.org/W941014818)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5879,6 +7529,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3059736a6d24"></a>
+**2000 · The quantitative estimation of influence of some dynamic tornado effects on ecologic dangerous objects such as Chornobyl NPP**
+
+O. O. Goroshko; V. P. Legeza et al. (author metadata incomplete) · *zbMATH Open · vol. 2000 · no. 1 · pp. 80–87* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/1645207) · [Evidence](https://openalex.org/W7247861933)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-57dc7dd0929d"></a>
 **1999 · (1)1998年9月16日宮城県名取市に発生した竜巻と建物被害**
 
@@ -5898,6 +7559,17 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 [DOI](https://doi.org/10.3130/aijt.5.277_2) · [Evidence](https://openalex.org/W4234799201)
 
 OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-151611493235"></a>
+**1999 · A probabilistic tornado wind hazard model for the continental United States**
+
+Q Hossain; J Kimball; R Mensing; J Savy et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/8856) · [Open PDF](https://www.osti.gov/servlets/purl/8856) · [Evidence](https://openalex.org/W1576498319)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5934,6 +7606,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-59a01ddc9024"></a>
+**1999 · Probabilistic Hazard Curves for Tornadic Winds, Wind Gusts, and Extreme Rainfall Events**
+
+A H Weber et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/9304) · [Open PDF](https://www.osti.gov/servlets/purl/9304) · [Evidence](https://openalex.org/W1993223485)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6323bd148117"></a>
 **1998 · Behavior of Vehicles during Tornado Winds**
 
@@ -5945,6 +7628,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5e575f97dd0b"></a>
+**1998 · DESIGN BASIS TORNADO FOR NUCLEAR SAFETY STRUCTURES OF 200 MW NUCLEAR HEATING REACTOR IN DAQING**
+
+吴中旺; 朱瑞兆 et al. (author metadata incomplete) · *Chinese Journal of Nuclear Science and Engineering · vol. 18 · no. 3 · pp. 285–288* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W1253429646)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-50d2e30827c2"></a>
 **1998 · Extent Of Structural Damage Due To Tornadic Winds**
 
@@ -5953,6 +7647,28 @@ John H. Lawrence · *Journal of the National Academy of Forensic Engineers* · `
 [DOI](https://doi.org/10.51501/jotnafe.v15i2.555) · [Evidence](https://api.crossref.org/works/10.51501%2Fjotnafe.v15i2.555)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1e2c0702295a"></a>
+**1998 · Tornado Aftermath: Questioning the Tools (Available Structural Engineering Special Issue Only)**
+
+Long T. Phan; Emil Simiu et al. (author metadata incomplete) · *Civil engineering · vol. 68 · no. 12* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2286829349)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-ef7f19665956"></a>
+**1998 · Tornado-Induced Extreme Waves in an Offshore Basin Revisited**
+
+Yong Kwon Chung et al. (author metadata incomplete) · *한국해안·해양공학회논문집 · vol. 10 · no. 3 · pp. 120–124* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.dbpia.co.kr/Article/NODE06219648) · [Evidence](https://openalex.org/W2523986160)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6000,6 +7716,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-c694e8041650"></a>
+**1996 · Modern tornado design of nuclear and other potentially hazardous facilities**
+
+J D Stevenson; Y Zhao et al. (author metadata incomplete) · *Nuclear Safety · vol. 37 · no. 1* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/405371) · [Evidence](https://openalex.org/W164052081)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6fd164526e43"></a>
 **1996 · On Turbulization of the Tornado-Like Vortices and Transition to a System of Vortices**
 
@@ -6044,12 +7771,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ac627df42c50"></a>
+**1995 · Probabilistic wind/tornado/missile analyses for hazard and fragility evaluations**
+
+Y.J. Park; M. Reich et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc623477/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc623477/m2/1/high_res_d/110764.pdf) · [Evidence](https://openalex.org/W1520351466)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-db9317d41a46"></a>
 **1994 · Effect of tornado loads on transmission lines**
 
 M.F. Ishac; H.B. White · *Proceedings of IEEE/PES Transmission and Distribution Conference* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1109/tdc.1994.328419) · [Evidence](https://api.crossref.org/works/10.1109%2Ftdc.1994.328419) · [Evidence](https://openalex.org/W3022098890)
+[DOI](https://doi.org/10.1109/tdc.1994.328419) · [Evidence](https://doi.org/10.1109/61.368368) · [Evidence](https://openalex.org/W2098591879) · [Evidence](https://api.crossref.org/works/10.1109%2Ftdc.1994.328419) · [Evidence](https://openalex.org/W3022098890)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
 
@@ -6074,6 +7812,50 @@ Brian H. Fiedler · *Atmosphere-Ocean* · `journal` · `direct` · `bibliographi
 [DOI](https://doi.org/10.1080/07055900.1994.9649501) · [Evidence](https://api.crossref.org/works/10.1080%2F07055900.1994.9649501)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0d5fa759668d"></a>
+**1993 · 2809 不確定性を考慮した原子炉格納容器の信頼性解析 : 竜巻時の信頼性**
+
+趙 衍剛; 小野 徹郎 et al. (author metadata incomplete) · *学術講演梗概集. B, 構造I · vol. 1993 · pp. 1617–1618* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573105976827684736) · [Evidence](https://openalex.org/W344488734)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-eb2a3ec35741"></a>
+**1993 · Evaluation of wind/tornado-generated missile impact**
+
+Mohit Singhal; J. C. Walls et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc1394465/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc1394465/m2/1/high_res_d/10186431.pdf) · [Evidence](https://openalex.org/W1559049865)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-86b468306f09"></a>
+**1993 · Experimental basis for tornado-generated missile impact resistance criteria**
+
+N. Blair Nevins · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/60086) · [Evidence](https://openalex.org/W2284409060)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3a6d1da3b6ff"></a>
+**1993 · Finite Element Modeling of Tornado Missile Impact on Reinforced Concrete Wall Panels**
+
+Yuming Zhang · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/61415) · [Evidence](https://openalex.org/W1529969703)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6143,12 +7925,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ce110d87cad6"></a>
+**1992 · Taming Tornado Alley**
+
+Harold W. Harris; Kishor C. Mehta; James R. McDonald et al. (author metadata incomplete) · *Civil engineering · vol. 62 · no. 6 · pp. 77–78* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W1565462361)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-98f0174550f9"></a>
 **1992 · Tornado wind-loading requirements based on risk assessment techniques (For specific reactor safety Class 1 coolant system features)**
 
 Theodore L. Deobald; Garill A. Coles; Gary L. Smith · *AIP Conference Proceedings* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1063/1.41840) · [Evidence](https://api.crossref.org/works/10.1063%2F1.41840)
+[DOI](https://doi.org/10.1063/1.41840) · [Evidence](https://www.osti.gov/biblio/5573194) · [Evidence](https://openalex.org/W80979939) · [Evidence](https://api.crossref.org/works/10.1063%2F1.41840)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6198,12 +7991,34 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ea340184d098"></a>
+**1991 · Wind/Tornado Guidelines Study**
+
+D S Ng; G S Holman et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5763964) · [Evidence](https://openalex.org/W1551749584)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-28f7c83d5555"></a>
+**1990 · 2046 竜巻状の気流中における風荷重 : その1 装置概要および気流性状**
+
+棚木 勇悟; 中山 昌尚; 山本 浩二; 寺岡 勝 et al. (author metadata incomplete) · *学術講演梗概集. B, 構造I · vol. 1990 · no. 1990 · pp. 91–92* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571698601938328576) · [Evidence](https://openalex.org/W53960955)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-0c7e1c5dd84e"></a>
 **1990 · Impact resistance of common building materials to tornado missiles**
 
 James R. McDonald · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/0167-6105%2890%2990069-o) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2890%2990069-o)
+[DOI](https://doi.org/10.1016/0167-6105%2890%2990069-o) · [Evidence](https://doi.org/10.1016/0167-6105%2890%2990414-8) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2890%2990069-o)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6214,7 +8029,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Thomas P. Grazulis · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/0167-6105%2890%2990299-r) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2890%2990299-r)
+[DOI](https://doi.org/10.1016/0167-6105%2890%2990299-r) · [Evidence](https://doi.org/10.1016/0167-6105%2890%2990361-f) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2890%2990299-r)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6231,6 +8046,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3c3dce1f7578"></a>
+**1989 · Seismic, high wind, tornado, and probabilistic risk assessments of the High Flux Isotope Reactor**
+
+Steven P. Harris; R.L. Stover; Philip S. Hashimoto; J.O. Dizon et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc1091535/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc1091535/m2/1/high_res_d/5687691.pdf) · [Evidence](https://openalex.org/W1552887283)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-40e9d58bbeef"></a>
+**1989 · The High Flux Isotope Reactor Oak Ridge National Laboratory Seismic, High Wind, Tornado, and Probabilistic Risk Assessments**
+
+Steven P. Harris; R.L. Stover; Philip S. Hashimoto et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/29709) · [Evidence](https://openalex.org/W2613639214)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c0a127b0e040"></a>
+**1988 · Analytical and experimental studies of ventilation systems subjected to simulated tornado conditions: Verification of the TVENT computer code**
+
+R A Martin; W S Gregory; C I Ricketts; P R Smith; P E Littleton; D V Talbott et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `context` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5045221) · [Evidence](https://openalex.org/W324730765)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-37ca6712a03a"></a>
 **1987 · Effect of Boundary Conditions on Numerically Simulated Tornado-like Vortices**
 
@@ -6239,6 +8087,61 @@ David R. Smith · *Journal of the Atmospheric Sciences* · `journal` · `direct`
 [DOI](https://doi.org/10.1175/1520-0469%281987%29044%3C0648%3Aeobcon%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281987%29044%3C0648%3Aeobcon%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cc6201780bbc"></a>
+**1987 · Estimates of missile speeds in tornadoes**
+
+Peng-hsiang Luan · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/16694) · [Evidence](https://openalex.org/W2287739020)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e0a628966e14"></a>
+**1987 · Tornado protection by venting**
+
+C A Cavanagh et al. (author metadata incomplete) · *Trans. Am. Nucl. Soc.; (United States) · vol. 54* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5534754) · [Evidence](https://openalex.org/W22160722)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c29f8b22dbf3"></a>
+**1986 · Application of boundary element method to tornado-structure interaction problem**
+
+Janet McDonald; R. Panneer Selvam et al. (author metadata incomplete) · *Taylor & Francis/Hemisphere eBooks · pp. 359–367* · `book` · `direct` · `bibliographic`
+
+[Primary source](https://dl.acm.org/citation.cfm?id=24011) · [Evidence](https://openalex.org/W2484927211)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c3dd99e121de"></a>
+**1986 · Impact resistance of concrete masonry walls to tornado-generated missiles**
+
+Bradford L. White · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/59478) · [Evidence](https://openalex.org/W2564306482)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-88416840c9d8"></a>
+**1986 · Structural Dynamics in Hurricanes and Tornadoes**
+
+Kishor C. Mehta; James R. McDonald et al. (author metadata incomplete) · *Dynamic Response of Structures · pp. 28–43* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2740912344)
+
+Index entry only. A working publication page was not confirmed. ASCE index record. Confirm the proceedings volume before citation.
 
 ---
 
@@ -6275,6 +8178,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-4e9dab736101"></a>
+**1985 · Summary of Efficiency Testing of Standard and High-Capacity High-EfficiencyParticulate Air Filters Subjected to Simulated Tornado Depressurization and Explosive Shock Waves**
+
+P.R. Smith; W.S. Gregory et al. (author metadata incomplete) · *Los Alamos National Laboratory · LA-10401-MS* · `report` · `context` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2155280855)
+
+Index entry only. A working publication page was not confirmed. Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-7485c5d98c23"></a>
+**1985 · TORAC User's Manual. A computer code for analyzing tornado-induced flow and material transport in nuclear facilities**
+
+R.W. Andrae; P.K. Tang; Rich Martin; W.S. Gregory et al. (author metadata incomplete) · *International Nuclear Information System* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://inis.iaea.org/Search/search.aspx?orig_q=RN:17009512) · [Evidence](https://openalex.org/W286698695)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f3641f794b7a"></a>
 **1985 · Windspeed Analyses of Tornadoes Based on Structural Damage**
 
@@ -6297,6 +8222,50 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-a5da2349763a"></a>
+**1984 · Experimental investigation of unsteady tornadic wind loads on structures**
+
+M C Jischke; F Moslehi et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/6670828) · [Evidence](https://openalex.org/W108405054)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-081f70c9ab64"></a>
+**1984 · The probability of exceeding threshold tornado wind speed at a nuclear plant site**
+
+J Goodman; J E Koch et al. (author metadata incomplete) · *Trans. Am. Nucl. Soc.; (United States) · vol. 46* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/6624140) · [Evidence](https://openalex.org/W60805228)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1b71f30ba804"></a>
+**1984 · TVENT1P user's manual, a computer code for analyzing tornado-induced gas-dynamic transients in flow networks**
+
+R.W. Andrae; P.K. Tang; W.S. Gregory et al. (author metadata incomplete) · *NASA STI/Recon Technical Report N · vol. 85 · p. 19379* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1984STIN...8519379A/abstract) · [Evidence](https://openalex.org/W1556567574)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-cad36c564022"></a>
+**1984 · Upgrading Existing Facilities for Tornado Hazard**
+
+J.R. McDonald; K.C. Mehta et al. (author metadata incomplete) · *Engineering Mechanics in Civil Engineering · pp. 1212–1215* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2901029650)
+
+Index entry only. A working publication page was not confirmed. ASCE index record. Confirm the proceedings volume before citation.
+
+---
+
 <a id="ref-eb040be5a69d"></a>
 **1984 · Velocity and Pressure Distributions in Tornado-Like Vortices**
 
@@ -6308,12 +8277,34 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-7ce786c5e087"></a>
+**1984 · Wall barrier resistance to the impact of tornado-generated missiles**
+
+James R. Bailey · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/19047) · [Evidence](https://openalex.org/W2244986026)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6d2c725143e3"></a>
+**1984 · ZUR GROESSE DES WINDWIDERSTANDES BEI SEHR HOHEN WINDGESCHWINDIGKEITEN - TORNADOS**
+
+H Cabjolski; R Saul; Gottfried Schwarz et al. (author metadata incomplete) · *Bauingenieur · vol. 59 · no. 7* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://trid.trb.org/view.aspx?id=1034603) · [Evidence](https://openalex.org/W624866643)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-7663436ba86a"></a>
 **1983 · Laboratory simulation of tornadic wind loads on a rectangular model structure**
 
 M.C. Jischke; B.D. Light · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/0167-6105%2883%2990157-5) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2883%2990157-5)
+[DOI](https://doi.org/10.1016/0167-6105%2883%2990157-5) · [Evidence](https://doi.org/10.1016/b978-0-444-42340-5.50044-0) · [Evidence](https://openalex.org/W4233746648) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2883%2990157-5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -6363,6 +8354,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-e40ae1390570"></a>
+**1983 · The Effect of a Tornado on Nuclear Power Plant Structures**
+
+D. J. Barrett; Ravi Agarwal; D. Persinko et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/25895) · [Evidence](https://openalex.org/W2610793362)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-eba1367b834a"></a>
 **1983 · The probability of a tornado missile hitting a target**
 
@@ -6385,6 +8387,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-22cb5399d598"></a>
+**1983 · TVENT1: a computer code for analyzing tornado-induced flow in ventilation systems**
+
+R W Andrae; P K Tang; W S Gregory et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5521214) · [Evidence](https://openalex.org/W11095358)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2306ef69ed12"></a>
 **1983 · Wind Loading Risks from Multivortex Tornadoes**
 
@@ -6393,6 +8406,17 @@ Lawrence A. Twisdale; William L. Dunn · *Journal of Structural Engineering* · 
 [DOI](https://doi.org/10.1061/%28asce%290733-9445%281983%29109%3A8%282016%29) · [Evidence](https://api.crossref.org/works/10.1061%2F%28asce%290733-9445%281983%29109%3A8%282016%29)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-eaae47aacce1"></a>
+**1983 · Windfield and trajectory models for tornado-propelled objects. Final report**
+
+G H Redmann; J R Radbill; J E Marte; P Dergarabedian; F E Fendell et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/6487879) · [Evidence](https://openalex.org/W41474474)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6440,6 +8464,39 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-75d871c410c6"></a>
+**1982 · Response of standard and high-capacity HEPA filters to simulated tornado and explosive transients**
+
+W.S. Gregory; P.R. Smith et al. (author metadata incomplete) · *Los Alamos National Laboratory · LA-9210-M* · `report` · `context` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W22796233)
+
+Index entry only. A working publication page was not confirmed. Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-c1d2401cf70e"></a>
+**1982 · Structural performance of HEPA filters under simulated tornado conditions**
+
+H.L. Horak; W.S. Gregory; C.I. Ricketts; P.R. Smith et al. (author metadata incomplete) · *Scientific and Technical Aerospace Reports · vol. 83 · p. 21299* · `report` · `context` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1982STIN...8321299H/abstract) · [Evidence](https://openalex.org/W168936345)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c8478498972a"></a>
+**1982 · Tornado damage risk assessment**
+
+T A Reinhold; B Ellingwood et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/6458639) · [Evidence](https://openalex.org/W1582548489)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-8bbbcab0a9a6"></a>
 **1982 · Tornado Technology and Professional Practice**
 
@@ -6462,6 +8519,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-1c1f0f072b89"></a>
+**1981 · Planning for Tornados**
+
+Erv Napier; Janet L. Pritchard et al. (author metadata incomplete) · *American School and University · vol. 53 · no. 6 · pp. 64–65* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=EJ242269) · [Evidence](https://openalex.org/W317774745)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-89cb4ed6a61c"></a>
 **1981 · Potential radiological impact of tornadoes on the safety of Nuclear Fuel Services' West Valley Fuel Reprocessing Plant. 2. Reentrainment and discharge of radioactive materials**
 
@@ -6470,6 +8538,61 @@ W Jr Davis · *U.S. Department of Energy, Office of Scientific and Technical Inf
 [DOI](https://doi.org/10.2172/5146799) · [Open PDF](https://www.osti.gov/servlets/purl/5146799)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-e3183d7514c4"></a>
+**1981 · Potential radiological impact of tornadoes on the safety of Nuclear Fuel Services' West Valley Fuel Reprocessing Plant. Volume I. Tornado effects on head-end cell airflow**
+
+L J Holloway; R W Andrae et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5502013) · [Evidence](https://openalex.org/W252060964)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-da03353ed8c8"></a>
+**1981 · Tornado missile simulation and design methodology. Volume 1: simulation methodology, design applications, and TORMIS computer code. Final report**
+
+Lawrence A. Twisdale; William L. Dunn et al. (author metadata incomplete) · *NASA ADS* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1981rti..reptQ....T/abstract) · [Evidence](https://openalex.org/W1640333912)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a4ab8c1439f4"></a>
+**1981 · Tornado missile simulation and design methodology. Volume 2: model verification and data base updates. Final report**
+
+L A Twisdale; W L Dunn et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5906664) · [Evidence](https://ui.adsabs.harvard.edu/abs/1981rti..reptR....T/abstract) · [Evidence](https://openalex.org/W3090013938) · [Evidence](https://openalex.org/W286906924)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7c7c921830c4"></a>
+**1981 · Tornado Wind Effects on the Grand Gulf Cooling Tower**
+
+T. T. Fujita · *2nd Conference on Dynamic Response of Structures · pp. 555–566* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2576931383) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-a45443975d01"></a>
+**1980 · Building Response To Extreme Wind And Tornadoes**
+
+James R. McDonald; Kishor C. Mehta et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 547–554* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2493830184)
+
+Index entry only. A working publication page was not confirmed. ASCE index record. Confirm the proceedings volume before citation.
 
 ---
 
@@ -6511,9 +8634,31 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Emil Simiu; Martin R Cordes · *National Bureau of Standards* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.6028/nbs.ir.80-2117) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir80-2117.pdf)
+[DOI](https://doi.org/10.6028/nbs.ir.80-2117) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir80-2117.pdf) · [Evidence](https://www.osti.gov/biblio/6307557) · [Evidence](https://openalex.org/W5734262)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-a57b5e9cb7fc"></a>
+**1980 · Simulation of Tornado-Generated Missiles**
+
+Dia A. Malaeb · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/59025) · [Evidence](https://openalex.org/W2788462674)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-355ef5c0b10b"></a>
+**1980 · Tornado Protection: Selecting and Designing Safe Areas in Buildings**
+
+James J. Abernethy et al. (author metadata incomplete) · *OakTrust (Texas A&M University Libraries)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1969.3/27553) · [Evidence](https://openalex.org/W1518072960)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6525,6 +8670,17 @@ J.T. SCHAEFER; D.L. KELLY; R.F. ABBEY Jr · *Wind Engineering* · `chapter` · `
 [DOI](https://doi.org/10.1016/b978-1-4832-8367-8.50015-2) · [Evidence](https://api.crossref.org/works/10.1016%2Fb978-1-4832-8367-8.50015-2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fc9a3dbaa2d4"></a>
+**1980 · Tornadoes and transmission reliability planning**
+
+J E Teles; S W Anderson; G L Landgren et al. (author metadata incomplete) · *Proc. Am. Power Conf.; (United States) · vol. 42* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5390325) · [Evidence](https://openalex.org/W33185118)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6547,6 +8703,17 @@ George E. Ramey; Roy C. Johnson Jr. · *Journal of the Structural Division* · `
 [DOI](https://doi.org/10.1061/jsdeag.0005514) · [Evidence](https://api.crossref.org/works/10.1061%2Fjsdeag.0005514)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bdd33264db9f"></a>
+**1979 · A Site-specific Evaluation of Tornado and High Wind Risks at West Valley Site, New York**
+
+T. Theodore Fujita; Jaime J. Tecson; Neil J. Levine et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 178* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261981) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2895179731)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6594,6 +8761,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-748f00d9c7c4"></a>
+**1979 · Impactive Load Definition and Design of Structures to Resist Tornado, Turbine, High Energy System Rupture, Missile Impact, Aircraft Impact and Pipe Whip**
+
+R. Broman; Jorge Daniel Riera; Gene A. Esswein; James McDonald; James O’Brien; G.E. Sliter; G. Berriaud; M. A. H. G. Alderson; P. Godbout; O. Kellerman; Alexander Pfeiffer et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 185–212* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2533440594)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-0221eef4ca54"></a>
 **1979 · Loading time history for tornado-generated missiles**
 
@@ -6602,6 +8780,17 @@ Anil K. Kar · *Nuclear Engineering and Design* · `journal` · `direct` · `bib
 [DOI](https://doi.org/10.1016/0029-5493%2879%2990135-3) · [Evidence](https://api.crossref.org/works/10.1016%2F0029-5493%2879%2990135-3)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-9c18d15939bf"></a>
+**1979 · Probability and Risk Assessment of Loads and Structural Behavior Including Anticipated Fluid Systems Transients (I. E. Steam and Water Hammer, Relief Valve Discharge), Tornado Missiles, High Energy System Rupture, Aircraft Crash, Flood, and Storm Surge**
+
+R.P. Kennedy; W O’Connell; G.I. Schuëller; M.K. Ravindra; Lawrence A. Twisdale; Dorothy Maxwell Shaffer et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 113–164* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2740244112)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -6624,6 +8813,17 @@ L.A. Twisdale; W.L. Dunn; T.L. Davis · *Nuclear Engineering and Design* · `jou
 [DOI](https://doi.org/10.1016/0029-5493%2879%2990096-7) · [Evidence](https://api.crossref.org/works/10.1016%2F0029-5493%2879%2990096-7)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-e0b0e1d0a75c"></a>
+**1978 · Air cleaning systems analysis and HEPA filter response to simulated tornado loadings. [TVENT]**
+
+W S Gregory; R W Andrae; K H Duerre; H L Horak; P R Smith; C I Ricketts; W Gill et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `context` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/6698882) · [Open PDF](https://www.osti.gov/servlets/purl/6698882) · [Evidence](https://openalex.org/W1580375263)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6715,6 +8915,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-9a78be19222a"></a>
+**1978 · Tornado missile risk analysis: probability modeling, simulation methodology, and case studies. Final report. [TORMIS code]**
+
+L A Twisdale; W L Dunn; J Chu et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/6938898) · [Evidence](https://openalex.org/W228173607)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b28f73a1aedc"></a>
 **1978 · Tornadoes: State of Knowledge**
 
@@ -6737,6 +8948,50 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-c7150c663c32"></a>
+**1978 · Wind Field and Trajectory Models for Tornado-Propelled Objects**
+
+G. H. Redmann; J. R. Radbill; J. E. Marte; P. Dergarabedian; F. E. Fendell et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ntrs.nasa.gov/citations/19790018920) · [Evidence](https://openalex.org/W800120999)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a0f0f9e0a96b"></a>
+**1978 · Workbook of Tornados and High Winds for Engineering Applications**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 165* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://swco-ir.tdl.org/swco-ir/handle/10605/261969) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2750870952)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ece35a7513fe"></a>
+**1977 · Assessment of the bases for selecting criteria for protection against tornado-entrained debris**
+
+J B.J. Read; L W Bell et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/7144465) · [Evidence](https://openalex.org/W21392340)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4038cd6a861b"></a>
+**1977 · Barrier Design for Tornado-Generated Missiles**
+
+A. N. Kar et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/27798) · [Evidence](https://openalex.org/W3199323979)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-0d32ed19c9b6"></a>
 **1977 · Differential pressures on building walls during tornadoes**
 
@@ -6745,6 +9000,50 @@ G.C.K. Yeh · *Nuclear Engineering and Design* · `journal` · `direct` · `bibl
 [DOI](https://doi.org/10.1016/0029-5493%2877%2990093-0) · [Evidence](https://api.crossref.org/works/10.1016%2F0029-5493%2877%2990093-0)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d0972b27c657"></a>
+**1977 · Inelastic response of multistory buildings to tornadoes**
+
+Muangsangop Seniwongse · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/17623) · [Evidence](https://openalex.org/W2301991075)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-88f33c016d51"></a>
+**1977 · Investigation of HEPA filters subjected to tornado pressure pulses. [High-efficiency particulate air filters]**
+
+W S Gregory; H L Horak; P R Smith; C Ricketts et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/7308658) · [Evidence](https://openalex.org/W350466140)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6aba721c8851"></a>
+**1977 · Response of an Offshore Nuclear Reactor Building to Simulated Tornadic Forces**
+
+M. Arockiasamy; D. V. Reddy; P. S. Cheema et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/27813) · [Evidence](https://openalex.org/W2613880274)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4781bbe18114"></a>
+**1977 · The Behavior of Reinforced Concrete Barriers Subjected to the Impact of Tornado Generated Deformable Missiles**
+
+Peter M. McMahon; Bernard L. Meyers; Kenneth P. Buchert et al. (author metadata incomplete) · *North Carolina State University* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.lib.ncsu.edu/handle/1840.20/27797) · [Evidence](https://openalex.org/W3197377958)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -6786,7 +9085,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Joseph E. Minor; James R. McDonald; Kishor C. Mehta · *U.S. Department of Energy, Office of Scientific and Technical Information* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.2172/6624980) · [Open PDF](https://www.osti.gov/servlets/purl/6624980) · [Evidence](https://www.osti.gov/biblio/6624980)
+[DOI](https://doi.org/10.2172/6624980) · [Open PDF](https://www.osti.gov/servlets/purl/6624980) · [Evidence](https://repository.library.noaa.gov/view/noaa/19281) · [Evidence](https://openalex.org/W3111679118) · [Evidence](https://www.osti.gov/biblio/6624980)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -6803,6 +9102,61 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-0d2f24df580e"></a>
+**1976 · A Consistent Method of Determining Effects of Tornado Missiles on Nuclear Power Plant Design**
+
+A. Bhattacharyya; R. C. Bortiz; Partha Niyogi et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 562–596* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2737928768)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-c510a24be9b7"></a>
+**1976 · Full Scale Tornado-Missile Impact Tests using a Rocket Launcher**
+
+A. Stephenson; G.E. Sliter; Edwin G. Burdette et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 611–636* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2737008443)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-c2de66e74bc1"></a>
+**1976 · Generation of Missiles by Tornadoes**
+
+Robert A. James; Edwin G. Burdette; Changning Sun et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 474–498* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2733105683)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-17aaea0fa1f6"></a>
+**1976 · Non-Composite and Composite Steel Panels for Tornado Missile Barrier Walls**
+
+Raymond M. L. Ting et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 663–687* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2414538408)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-631894c6ab4f"></a>
+**1976 · Numerical simulation of tornado wind loading on structures**
+
+D E Maiden et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/7124791) · [Open PDF](https://www.osti.gov/servlets/purl/7124791) · [Evidence](https://openalex.org/W2085708305)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e8fbb77e35db"></a>
 **1976 · STRUCTURAL DESIGN AND AUSTRALIAN TORNADOES**
 
@@ -6814,6 +9168,72 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-aaf3d786d55b"></a>
+**1976 · Tornadic resistance of 105 building disassembly areas**
+
+W W.F. Yau; C W Zeh et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5243817) · [Evidence](https://openalex.org/W118208982)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bd768ea2773b"></a>
+**1976 · Tornado depressurization and air cleaning systems**
+
+W S Gregory; K H Duerre; P R Smith; R W Andrae et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/7338388) · [Open PDF](https://www.osti.gov/servlets/purl/7338388) · [Evidence](https://openalex.org/W1588718635)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5513113587fd"></a>
+**1976 · Tornado Generated Missiles**
+
+Wen Huang; Joseph M. McLaughlin et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 524–540* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2734343682)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-0a12c6ba6650"></a>
+**1976 · Tornado missile risk analysis**
+
+R D Beeth; S H Hobbs et al. (author metadata incomplete) · *Trans. Am. Nucl. Soc.; (United States) · vol. 23* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/7264213) · [Evidence](https://openalex.org/W6753599)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-605834a45bc4"></a>
+**1976 · Tornado missile risk analysis. Topical report No. 1**
+
+W L Dunn; S T Lew; R L Davis; J C Hsu; B S McConnell et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/7294171) · [Evidence](https://openalex.org/W139689500)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0a33c93e6b67"></a>
+**1976 · Tornado Wind Forces on Structures**
+
+Chen‐Nan Sun; Edwin G. Burdette; N. H. L. Perry et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 427–473* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2428005500)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-8782591e897b"></a>
 **1976 · Tornado-borne missile speeds**
 
@@ -6822,6 +9242,28 @@ Emil Simiu; Martin Cordes · *National Bureau of Standards* · `report` · `dire
 [DOI](https://doi.org/10.6028/nbs.ir.76-1050) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir76-1050.pdf)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-49921a3deada"></a>
+**1976 · Tornado-borne missile speeds. Final report. [Nuclear power plant protection]**
+
+E Simiu; M Cordes et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/7123220) · [Evidence](https://openalex.org/W92273375)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e260c43ccbc3"></a>
+**1976 · Trajectory of Tornado Missiles and The Design Parameters**
+
+A. J. H. Lee et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 499–523* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2474261290)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -6844,6 +9286,39 @@ Kishor C. Mehta; Joseph E. Minor; James R. McDonald · *Journal of the Structura
 [DOI](https://doi.org/10.1061/jsdeag.0004425) · [Evidence](https://api.crossref.org/works/10.1061%2Fjsdeag.0004425)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0660a8f312ad"></a>
+**1975 · Analysis of tornado generated missiles**
+
+D R Beeth; Hobbs, Jr, S H et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4194355) · [Evidence](https://openalex.org/W28517065)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-aa7971e607be"></a>
+**1975 · Characteristics of tornado generated missiles**
+
+A. Bhattacharyya; R.C. Boritz; Partha Niyogi et al. (author metadata incomplete) · *International Nuclear Information System* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://inis.iaea.org/search/search.aspx?orig_q=RN%3A7237079) · [Evidence](https://openalex.org/W44875548)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a5fd429c6537"></a>
+**1975 · Design basis velocities of tornado-generated missiles**
+
+R C Iotti et al. (author metadata incomplete) · *Trans. Am. Nucl. Soc., v. 21, pp. 351-353* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4214780) · [Evidence](https://openalex.org/W203472283)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6935,6 +9410,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-9d05c12a2e78"></a>
+**1975 · Tornado-Induced Waves in a Basin**
+
+Yong Kwun Chung; Herman Bomze et al. (author metadata incomplete) · *American Society of Civil Engineers · pp. 96–116* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2747608006)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-b92c3bba65eb"></a>
 **1975 · Ventilation systems analysis during tornado conditions, July through December 1974**
 
@@ -6979,6 +9465,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-700cf0d91f3c"></a>
+**1974 · Selection of Design Basis Tornado**
+
+M. A. Suarez et al. (author metadata incomplete) · *American Society of Civil Engineers · p. 597* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2740003758)
+
+Index entry only. A working publication page was not confirmed. ASCE index record. Confirm the proceedings volume before citation.
+
+---
+
 <a id="ref-53ada87ef45f"></a>
 **1974 · Structural Analysis of Tornado-Like Vortices**
 
@@ -6990,6 +9487,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c1751029ae48"></a>
+**1974 · Technical basis for interim regional tornado criteria**
+
+E.H. Markee; J.G. Beckerley; K.E. Sanders et al. (author metadata incomplete) · *University of Michigan Library Repository* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2027/mdp.39015095075308) · [Evidence](https://openalex.org/W108523727)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-8df89e72f9e5"></a>
 **1974 · Tornado and extreme wind design criteria for nuclear power plants**
 
@@ -6998,6 +9506,50 @@ J V Rotz; G C.K. Yeh; W Bertwell · *U.S. Department of Energy, Office of Scient
 [DOI](https://doi.org/10.2172/4250154) · [Open PDF](https://www.osti.gov/servlets/purl/4250154) · [Evidence](https://www.osti.gov/biblio/4250154)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-372f2444a42f"></a>
+**1974 · Tornado Generated Missiles**
+
+James R. McDonald; Joseph E. Minor; Kishor C. Mehta · *Specialty Conference on Structural Design of Nuclear Power Plant Facilities (ASCE) · pp. 543–556* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://scholars.ttu.edu/en/publications/tornado-generated-mi-ssiles) · [Evidence](https://www.depts.ttu.edu/ceweb/faculty/kishor_c._mehta/mehta_CV_feb.pdf#page=15) · [Evidence](https://openalex.org/W2592594369)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a7e65cfd9a32"></a>
+**1974 · TORNADO-RESISTANT DESIGN OF NUCLEAR POWER-PLANT STRUCTURES**
+
+J.R. McDonald; K.C. Mehta; Joseph E. Minor et al. (author metadata incomplete) · *Nuclear safety · vol. 15 · no. 4 · pp. 432–439* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholars.ttu.edu/en/publications/tornado-resistant-design-of-nuclear-power-plant-structures) · [Evidence](https://openalex.org/W30474641)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1be0a337dcb5"></a>
+**1974 · Wall Panel Resistance to Tornado-Borne Debris**
+
+Elke Bergmann; R. E. Welch; A. Longinow et al. (author metadata incomplete) · *American Society of Civil Engineers · p. 425* · `conference` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2744348331)
+
+Index entry only. A working publication page was not confirmed. ASCE index record. Confirm the proceedings volume before citation.
+
+---
+
+<a id="ref-4881378fe52d"></a>
+**1973 · Barnwell Nuclear Fuel Plant. Effect of a tornado on absolute filters**
+
+Allied-Gulf Nuclear Services et al. (author metadata incomplete) · *International Nuclear Information System* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://inis.iaea.org/Search/search.aspx?orig_q=RN:5105380) · [Evidence](https://openalex.org/W3197523022)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7023,6 +9575,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b8060b0bbbf8"></a>
+**1973 · Schools in Kansas with Tornado Protection. Shawnee Mission Public Schools--District No. 512**
+
+Delbert B. Ward et al. (author metadata incomplete) · *ERIC (Education Resources Information Center)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=ED083670) · [Open PDF](https://files.eric.ed.gov/fulltext/ED083670.pdf) · [Evidence](https://openalex.org/W59566878)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bf21cb091905"></a>
+**1973 · Tornado resistant design**
+
+T. L. Anderson et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc1033994/) · [Evidence](https://openalex.org/W2284738887)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-78639defbe4c"></a>
 **1973 · Tornado Risks and Design Wind Speed**
 
@@ -7034,12 +9608,56 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-f8d843b19e36"></a>
+**1973 · 竜巻による建築物の被害と対策 (防災のビルコン(特集)) -- (風の被害と対策)**
+
+藤本 盛久 et al. (author metadata incomplete) · *建築界 · vol. 22 · no. 11 · pp. 79–86* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1522825128317584000) · [Evidence](https://openalex.org/W429569682)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4d622efe08eb"></a>
+**1972 · Analysis of building structures for tornado, jet load, missile penetration, and impact effects**
+
+G A Kanakaris; J I Abrams; J D Stevenson et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4387552) · [Evidence](https://openalex.org/W1607517483)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4688cac28ca6"></a>
+**1972 · Tornado and missile problems**
+
+H Alexander; J I Abrams; J D Stevenson et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4380239) · [Evidence](https://openalex.org/W195341104)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5deaf7046962"></a>
+**1972 · Tornado design of Class I structures for nuclear power plants**
+
+J D Stevenson; J I Abrams et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4374913) · [Evidence](https://openalex.org/W2266995201)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e67e1f7d21c3"></a>
 **1971 · Lubbock tornado: a survey of building damage in an urban area**
 
 N F Somes · *National Bureau of Standards* · `report` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.6028/nbs.tn.558) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote558.pdf)
+[DOI](https://doi.org/10.6028/nbs.tn.558) · [Open PDF](https://nvlpubs.nist.gov/nistpubs/Legacy/TN/nbstechnicalnote558.pdf) · [Evidence](https://hdl.handle.net/2027/mdp.39015077288630) · [Evidence](https://openalex.org/W2625473837)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -7067,6 +9685,50 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-059f523d7441"></a>
+**1970 · Report on the Lubbock tornado, a**
+
+James H. Granberry et al. (author metadata incomplete) · *ThinkTech (Texas Tech University)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/48464) · [Evidence](https://openalex.org/W2270789077)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-603ff7cfc245"></a>
+**1970 · TORNADO CONSIDERATIONS FOR NUCLEAR POWER-PLANT STRUCTURES.**
+
+P L Doan et al. (author metadata incomplete) · *Nucl. Safety 11: 296-308 (Jul-Aug 1970).* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4134820) · [Evidence](https://openalex.org/W2298111778)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-66301dd28210"></a>
+**1970 · 竜巻(昭和44年12月7日)による建築物の被害**
+
+横尾 義貫 et al. (author metadata incomplete) · *名城大学理工学部研究報告 · no. 11 · pp. 249–275* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853833937718272) · [Evidence](https://openalex.org/W563320422)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8ad1faebe695"></a>
+**1969 · TORNADO CONSIDERATIONS FOR THE SPENT-FUEL STORAGE POOLS OF LWR POWER PLANTS.**
+
+P L Doan et al. (author metadata incomplete) · *Trans. Amer. Nucl. Soc., 12: 167-8(June 1969).* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4776000) · [Evidence](https://openalex.org/W2272511898)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-4705a30d4723"></a>
 **1969 · TORNADO DESIGN CONSIDERATIONS FOR NUCLEAR POWER PLANTS.**
 
@@ -7075,6 +9737,17 @@ F C Bates; A E Swanson · *U.S. Department of Energy, Office of Scientific and T
 [DOI](https://doi.org/10.2172/4785265) · [Open PDF](https://www.osti.gov/servlets/purl/4785265) · [Evidence](https://www.osti.gov/biblio/4785265)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-ebb9963ed165"></a>
+**1968 · TORNADO PROTECTION FOR THE SPENT FUEL STORAGE POOL.**
+
+D R Miller; W A Williams et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/4790837) · [Evidence](https://openalex.org/W12223071)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7166,6 +9839,94 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-ff1c9a8cce13"></a>
+**1897 · Discussion of "Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings"**
+
+Julius Baier et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · pp. 304–307* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2229997737)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-c2bbcb24b1d4"></a>
+**1897 · Discussion of "Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings"**
+
+H. A. Hazen et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · pp. 298–299* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2298251645)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-8df7d49db4c0"></a>
+**1897 · Discussion of "Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings"**
+
+Ann Stuart et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · p. 295* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2300447357)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-ad6acf7835ea"></a>
+**1897 · Discussion of "Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings"**
+
+Francis E. Nipher et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · pp. 300–303* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2303138660)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-6e58792c6f9b"></a>
+**1897 · Discussion of "Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings"**
+
+J. M. Knap et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · p. 290* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2307494605)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-ffbc3ce9aa55"></a>
+**1897 · Discussion of "Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings"**
+
+George S. Morison et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · p. 292* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2309627065)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-aa2ca097fe63"></a>
+**1897 · Discussion of Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings by Julius Baier**
+
+N. W. Eayrs et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · pp. 292–294* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2524696426)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-3114ae6dafeb"></a>
+**1897 · Discussion of Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings by Julius Baier**
+
+Howard C. Baird et al. (author metadata incomplete) · *Transactions of the American Society of Civil Engineers · no. 1 · pp. 296–297* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2569334662)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-22d0f067a8c8"></a>
 **1897 · Wind Pressure in the St. Louis Tornado, with Special Reference to the Necessity of Wind Bracing for High Buildings**
 
@@ -7174,3 +9935,14 @@ Julius Baier · *Transactions of the American Society of Civil Engineers* · `jo
 [DOI](https://doi.org/10.1061/taceat.0001268) · [Evidence](https://api.crossref.org/works/10.1061%2Ftaceat.0001268)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-a8c08fc74330"></a>
+**1897 · Wind Pressures in the St. Louis Tornado**
+
+Julius Baier et al. (author metadata incomplete) · *Proceedings of the American Society of Civil Engineers · vol. 23 · no. 1 · pp. 55–123* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2745158336)
+
+Index entry only. A working publication page was not confirmed.

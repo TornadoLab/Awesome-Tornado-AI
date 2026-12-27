@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0 — 2026-12-27
+
+- Screened [4,325 additional records](data/curation/2026-12-27-screen.csv) from the same discovery snapshot. Added 2,754, linked 155 versions and 126 companions, and excluded 1,290. The collection reached 7,546 entries.
+- Added [533 open PDFs and 84 supporting files](data/curation/2026-12-27-pdf-checks.csv), four paper-code links and a revised repository for the tornado power study. Recorded release scope and separated related implementations from author-linked code.
+- Added 16 bilingual annotations. Labeled meeting abstracts, whole books and OpenAlex fallback links. The website can filter by publication type, exact catalog ID, GitHub and the update in which an entry appeared.
+- Preserved earlier ledgers and category links. Added checks for version history, PDF provenance, repository attribution, filtered exports and browser behavior.
+
 ## 0.4.0 — 2026-12-26
 
 - Screened all [1,742 deferred identifiers](data/curation/2026-12-26-r2-screen.csv). Added [1,021 records](papers/NEW_PAPERS.csv), linked 63 versions and 34 companion items, and recorded 624 exclusions. Retired two earlier homonyms and updated 664 records, including 91 category corrections. The catalog now holds 4,792 records.

@@ -210,6 +210,71 @@ def main() -> None:
             assert page.evaluate("[...document.querySelectorAll('.paper-card')].every(e=>TORNADO_CATALOG.papers.find(p=>p.id===e.dataset.id).publication_status==='thesis')")
             record('Thesis filter persists after reload')
             page.locator('#clear-filters').click()
+            for status in ('abstract','book','nonabstract'):
+                page.locator('#status').select_option(status)
+                matches = [p for p in papers if (p['publication_status']!='abstract' if status=='nonabstract' else p['publication_status']==status)]
+                assert matches and page.locator('#result-count').inner_text().startswith(f'{len(matches)} ')
+                visible = set(page.locator('.paper-card').evaluate_all("cards=>cards.map(e=>e.dataset.id)"))
+                assert visible and visible <= {p['id'] for p in matches}
+            page.reload(wait_until='networkidle')
+            assert page.locator('#status').input_value() == 'nonabstract'
+            page.locator('#clear-filters').click()
+            record('Meeting abstracts, books and exclusion of meeting abstracts match source types')
+            editions = {p['added_in'] for p in papers if p.get('added_in')}
+            assert config['edition'] in editions
+            assert page.locator('.edition').first.inner_text().endswith(config['edition'])
+            for edition in editions:
+                page.locator('#edition').select_option(edition)
+                n = sum(p.get('added_in')==edition for p in papers)
+                assert page.locator('#result-count').inner_text().startswith(f'{n} ')
+                assert page.locator('.paper-card').count() and f'edition={edition}' in page.url
+            page.reload(wait_until='networkidle')
+            assert page.locator('#edition').input_value()==edition
+            assert page.locator('#result-count').inner_text().startswith(f'{n} ')
+            page.locator('#recent-only').check()
+            assert page.locator('#edition').input_value()==''
+            page.locator('#edition').select_option('earlier')
+            assert not page.locator('#recent-only').is_checked()
+            assert page.locator('#result-count').inner_text().startswith(f"{sum('added_in' not in p for p in papers)} ")
+            page.locator('#clear-filters').click()
+            record('Archived editions are searchable independently of New this update')
+            page.locator('#github-only').check()
+            github = [p for p in papers if (p['code_url'] or '').startswith('https://github.com/')]
+            assert github and page.locator('#result-count').inner_text().startswith(f'{len(github)} ')
+            page.locator('#recent-only').check()
+            new_github = [p for p in github if p.get('added_in') == config['edition']]
+            assert page.locator('#result-count').inner_text().startswith(f'{len(new_github)} ')
+            page.reload(wait_until='networkidle')
+            assert page.locator('#github-only').is_checked() and page.locator('#recent-only').is_checked()
+            assert page.locator('#result-count').inner_text().startswith(f'{len(new_github)} ')
+            page.locator('#clear-filters').click()
+            assert not page.locator('#github-only').is_checked()
+            record('GitHub filter counts only author-linked code and persists with the edition')
+            related = next(p for p in papers if p.get('related_code_url') and not p['code_url'])
+            page.locator('#search').fill(related['id'])
+            page.locator('#papers [data-open]').first.click()
+            assert page.locator('.dialog-links a').filter(has_text='Related software').get_attribute('href')==related['related_code_url']
+            assert page.locator('.dialog-links a').filter(has_text='Author-linked code').count()==0
+            page.locator('#close-dialog').click()
+            page.locator('#github-only').check()
+            assert page.locator('.paper-card').count()==0
+            page.locator('#clear-filters').click()
+            record('Software used or discussed is separate from author-linked code')
+            abstract = next(p for p in papers if p['publication_status']=='abstract' and p.get('materials_url'))
+            page.locator('#search').fill(abstract['id'])
+            page.locator('#papers [data-open]').first.click()
+            assert page.locator('.dialog-links a').filter(has_text='Presentation materials').get_attribute('href')==abstract['materials_url']
+            assert page.locator('.dialog-links a').filter(has_text='Open PDF').count()==0
+            page.locator('#close-dialog').click()
+            page.locator('#clear-filters').click()
+            record('Presentation materials remain distinct from open manuscripts')
+            index = next(p for p in papers if p.get('index_only'))
+            page.locator('#search').fill(index['id'])
+            page.locator('#papers [data-open]').first.click()
+            assert page.locator('.dialog-links a').filter(has_text='Bibliographic index').get_attribute('href')==index['url']
+            page.locator('#close-dialog').click()
+            page.locator('#clear-filters').click()
+            record('Index-only sources are disclosed in the dialog')
             for term,expected in [('10.2307/1005202','perkins1786'),('2611.31435','zhu2026tornado4d'),('crumeike/TORAL','tornadonet2026')]:
                 page.locator('#search').fill(term)
                 page.wait_for_selector(f'.paper-card[data-id="{expected}"]')
@@ -232,6 +297,19 @@ def main() -> None:
             page.locator('#clear-filters').click()
             assert not page.locator('#pdf-only').is_checked() and not page.locator('#recent-only').is_checked()
             record('Edition and PDF filters intersect, restore on reload and reset')
+            only_pdf = next(p for p in papers if p['url']==p.get('open_pdf_url'))
+            page.locator('#clear-filters').click()
+            page.locator('#search').fill(only_pdf['id'])
+            links = page.locator('.paper-links a')
+            assert links.evaluate_all('(ls,url)=>ls.filter(a=>a.getAttribute("href")===url).length',only_pdf['url'])==1
+            assert links.filter(has_text='PDF').count()==1
+            page.locator('#papers [data-open]').first.click()
+            links = page.locator('.dialog-links a')
+            assert links.evaluate_all('(ls,url)=>ls.filter(a=>a.getAttribute("href")===url).length',only_pdf['url'])==1
+            assert links.filter(has_text='Open PDF').count()==1
+            page.locator('#close-dialog').click()
+            page.locator('#clear-filters').click()
+            record('One PDF action when the paper link is itself the document')
             page.locator('#search').fill('10.3878/j.issn.1006-9585.2014.14127')
             assert page.locator('.paper-card').count()==1
             page.locator('#search').fill('10.13016/m2gglo-btj5')

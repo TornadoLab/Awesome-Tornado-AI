@@ -1,6 +1,6 @@
 # Datasets & benchmarks
 
-数据集与基准 · 33 records · snapshot 2026-12-26
+数据集与基准 · 53 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -245,6 +245,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e4fcb3a00509"></a>
+**2020 · The Northern Tornadoes Project - Mapping Canada's Tornadoes, Lightning Talk (7 min)**
+
+Aaron L. Jaffe et al. (author metadata incomplete) · *Scholarship@Western (Western University)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/15952) · [Evidence](https://hdl.handle.net/20.500.14721/16030) · [Evidence](https://openalex.org/W7205294921) · [Evidence](https://openalex.org/W7206661369)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="weatherbench2020"></a>
 ### 2020 · WeatherBench: A benchmark data set for data-driven weather forecasting
 
@@ -287,6 +298,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-64b5879a8d99"></a>
+**2018 · Modeling and Correcting Reporting Biases in the SPC Tornado Database**
+
+Corey K. Potvin; C. Broyles; P. S. Skinner; H. E. Brooks · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper330613.html) · [Evidence](https://openalex.org/W2793420736)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-0f1f8f0f1ad3"></a>
 **2018 · Northern Tornadoes Project. Northern Tornadoes Flyover Project: Summary Technical Report of the Year 1 Pilot Study**
 
@@ -298,6 +320,61 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-9507123a0118"></a>
+**2017 · Mapping a Tornado Tragedy: A Crowdsourcing Case Study**
+
+Melody H Dworak et al. (author metadata incomplete) · *HIMALAYA* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.macalester.edu/libtech_conf/2017/sessions/46) · [Evidence](https://openalex.org/W2606312117)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fa286e4b6351"></a>
+**2017 · Quantifying Reporting Biases in the SPC Tornado Database**
+
+Corey K. Potvin; C. Broyles; P. S. Skinner; H. E. Brooks · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper313018.html) · [Presentation materials](https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper313018/poster_torclimo.pdf) · [Evidence](https://openalex.org/W2794750367)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-dd17802fb624"></a>
+**2017 · The use of ZFP lossy floating point data compression in tornado-resolving thunderstorm simulations**
+
+Leigh Orf et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2017* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2017AGUFMIN11B0039O/abstract) · [Evidence](https://openalex.org/W3115170260)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9c93231fc477"></a>
+**2016 · NIST Disaster and Failure Studies Data Repository: The Joplin Tornado Database - Reconnaissance Data and Disaster Analysis from the 2011 Tornado - User Manual**
+
+Long T. Phan; Ann Christine Catlin · *National Institute of Standards and Technology* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.nist.gov/publications/nist-disaster-and-failure-studies-data-repository-joplin-tornado-database) · [Evidence](https://openalex.org/W2736015773)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-8fa1c19b6f37"></a>
+**2016 · Tornado Database Cleansing and Augmentation for Use in Tornado Risk Modeling**
+
+Melissa K. Faletra; L. A. Twisdale Jr.; M. B. Hardy; M. Levitan; L. Phan · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300990.html) · [Evidence](https://openalex.org/W2795125140)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-3b64454bb3be"></a>
 **2016 · Tornadoes in Europe: Synthesis of the Observational Datasets**
 
@@ -306,6 +383,72 @@ Bogdan Antonescu; David M. Schultz; Fiona Lomas; Thilo Kühne · *Monthly Weathe
 [DOI](https://doi.org/10.1175/mwr-d-15-0298.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-15-0298.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-078b8751a2c0"></a>
+**2016 · Using Google Earth Satellite Imagery to Improve Official Tornado Databases**
+
+Sam Shamburger · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301090.html) · [Evidence](https://openalex.org/W2806438464)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8b563b33c6db"></a>
+**2014 · An overview of volumetric datasets collected during tornadogenesis using a mobile, rapid-scan, polarimetric Doppler radar: 2012–2014**
+
+Howard Bluestein; J. C. Snyder; J. Houser; K. J. Thiem; Z. B. Wienhoff · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254306.html) · [Evidence](https://openalex.org/W2886163520)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7d4050a3ef22"></a>
+**2014 · The Art of Storm Surveying: Leveraging New Datasets to Document the 12 June 2013 Tornadoes**
+
+Kevin Skow · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254329.html) · [Presentation materials](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254329/Skow%20-%20The%20Art%20of%20Storm%20Surveying%20AMS%20SLS%20Ex%20Abstract.pdf) · [Evidence](https://openalex.org/W2796375345)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-44653e225d6f"></a>
+**2014 · The El Reno Survey Project: Crowd-sourced Database Development, Synchronous Photogrammetric Observations and 3-D Mapping of the Largest Documented Tornado**
+
+Anton Seimon; J. T. Allen; T. Seimon; E. Edwards; S. Talbot; D. Hoadley · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254094.html) · [Evidence](https://openalex.org/W2785889189)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-59be340d04b5"></a>
+**2014 · The Storm Prediction Center Tornadic Storm and Environment Database: Development and Application**
+
+Bryan T. Smith; R. L. Thompson; A. R. Dean · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper254666.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254666/SPC_tornadic_storm_environment_database.pdf) · [Evidence](https://openalex.org/W2800701622)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-02e89332ad50"></a>
+**2012 · Creation of a Spatial Decision Support System as a Risk Assessment Tool Based on Kentucky Tornado Climatology**
+
+Christopher Michael Blinn · *TopSCHOLAR (Western Kentucky University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.wku.edu/theses/1153) · [Evidence](https://openalex.org/W176977772)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -321,11 +464,22 @@ Documents the VORTEX2 campaign design and its coordinated observations of tornad
 - **Method / input:** Multi-platform field-campaign overview / Mobile radars, mesonets, soundings, photography and damage surveys.
 - **Target & horizon:** Observation of tornado formation, maintenance and decay.
 - **Reading caution:** A field-campaign overview is not a single harmonized machine-learning dataset. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/bams-d-11-00010.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-11-00010.1)
+[DOI](https://doi.org/10.1175/bams-d-11-00010.1) · [Evidence](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-11-00010.1) · [Evidence](https://openalex.org/W2799070350) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-11-00010.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-cece356ddd94"></a>
+**2012 · Tornado publications : a selective bibliography**
+
+Christie Wiley; Linda Pikula et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/1307) · [Open PDF](https://repository.library.noaa.gov/view/noaa/1307/noaa_1307_DS1.pdf) · [Evidence](https://openalex.org/W2791801100)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -337,6 +491,28 @@ Susan Cobb · *Weatherwise · vol. 63 · no. 1 · pp. 42–47* · `journal` · `
 [DOI](https://doi.org/10.1080/00431670903459419)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-1976e51c4a3b"></a>
+**2009 · A database about the tornadic activity in Catalonia (NE Spain) since 1994**
+
+Mariah Morales; Joan Arús; M. C. Llasat; Salvador Castán et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/5981) · [Evidence](https://openalex.org/W3021348906)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bac07f20b75e"></a>
+**2008 · On the relationship between preliminary and final tornado counts in the SPC database**
+
+Harold E. Brooks; G. W. Carbin · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141621.html) · [Evidence](https://openalex.org/W2796547115)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -359,6 +535,39 @@ Indra Adrianto; Theodore B. Trafalis; Michael B. Richman; S. Lakshmivarahan; Jin
 [DOI](https://doi.org/10.1115/1.802566.paper101) · [Evidence](https://api.crossref.org/works/10.1115%2F1.802566.paper101) · [Evidence](https://openalex.org/W890350091)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-45c62805bb2b"></a>
+**2006 · SVRGIS: Geographic Information System (GIS) Graphical Database of Tornado, Large Hail, and Damaging Wind Reports in the United States (1950-2005)**
+
+Bryan T. Smith · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115381.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115381.pdf) · [Evidence](https://openalex.org/W2805406444)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-824fbee9ce6c"></a>
+**2001 · Corrections to the historic tornado database**
+
+Doug Speheger et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6487) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6487/noaa_6487_DS1.pdf) · [Evidence](https://openalex.org/W2914581658)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2150e48d8962"></a>
+**1997 · ... Annual Summaries: Flood/Flash Flood, Lightning, Tornado, Hurricane**
+
+National Climatic Data Center (U.S.); Rhonda Herndon et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc2639388/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc2639388/m2/1/high_res_d/2010-13_v52-n13_annual.pdf) · [Evidence](https://openalex.org/W7171340839)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -390,6 +599,17 @@ Describes the original VORTEX experiment and the measurements needed to investig
 [DOI](https://doi.org/10.1175/1520-0477%281994%29075%3C0995%3Avotoor%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281994%29075%3C0995%3Avotoor%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-c833a7ed5543"></a>
+**1953 · Establishment of a Tornado Detection Laboratory in Oklahoma City, Oklahoma**
+
+Frank Glenn Smith · *Open Research Oklahoma* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14446/42321) · [Open PDF](https://openresearch.okstate.edu/bitstreams/8037814b-dab9-4a2f-8d6d-ed81c128eb7e/download) · [Evidence](https://openalex.org/W2941670595)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 

@@ -1,8 +1,19 @@
 # Intensity & damage-based rating
 
-强度估计与灾损分级 · 74 records · snapshot 2026-12-26
+强度估计与灾损分级 · 149 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
+
+<a id="ref-07d42fc81cc7"></a>
+**2026 · A methodology for tornado wind speed estimation using progressive failure fragility analysis of industrial buildings**
+
+Jiachen Xin · *Scholarship@Western (Western University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://uwo.scholaris.ca/bitstreams/d4a3857f-9220-4ac9-9421-1177fc15968a/download) · [Evidence](https://openalex.org/W7240127573)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
 
 <a id="joplin2026winds"></a>
 ### 2026 · A physics-based framework for constraining near-surface tornadic winds from windborne-debris endpoints
@@ -66,6 +77,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ae8510d269d0"></a>
+**2026 · Project G.L.E.N. (Enhancing Tornado Research: A Foundation for Transistioning the Enhanced Fujita Scale)**
+
+Alexis Peshehonoff; Makaylei Huggins; Bernard Muich; Nicholas Fazzolari; Liam John; Harris Meyer; Jakob Graudons; Nicholas Krasznavolgyi; Stephen Syvertson; Aditya Bhattacharya; Kai Hong; Augustine Balish; Zachary Ort; Erin Rhoden et al. (author metadata incomplete) · *Scholarly Commons (Embry–Riddle Aeronautical University)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://commons.erau.edu/db-srs/2025/poster-session/30) · [Evidence](https://openalex.org/W7128885699)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e506ed655a88"></a>
 ### 2026 · Reclassification of the Piracicaba Tornado (January 31, 2025): Retrospective Analysis of the Track Based on Meteorological, Botanical, Geological Evidence and Physical Modelling
 
@@ -125,6 +147,17 @@ David T. Roegner; Franklin T. Lombardo; Daniel M. Rhee · *Monthly Weather Revie
 [DOI](https://doi.org/10.1175/mwr-d-25-0042.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-25-0042.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-386b8a1ba313"></a>
+**2025 · Avaliação de danos de tornados ocorridos no estado do Paraná utilizando a Escala Fujita Melhorada**
+
+Thiago Mej · *LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://tede2.uepg.br/jspui/handle/prefix/4548) · [Evidence](https://openalex.org/W7240142174)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -318,6 +351,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-c5d18d21c0bf"></a>
+**2020 · The observed relationship between tornado intensity and pretornadic mesocyclone characteristics and environments**
+
+Michael F. Sessa · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/107983) · [Evidence](https://openalex.org/W3212505638)
+
+Thesis record with environmental analysis. The published Weather and Forecasting article is cataloged separately.
+
+---
+
 <a id="ref-640c5a7eee9a"></a>
 **2020 · WSR-88D Tornado Intensity Estimates. Part I: Real-Time Probabilities of Peak Tornado Wind Speeds**
 
@@ -337,6 +381,17 @@ Bryan T. Smith; Richard L. Thompson; Douglas A. Speheger; Andrew R. Dean; Christ
 [DOI](https://doi.org/10.1175/waf-d-20-0011.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0011.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-9172b63b2a5c"></a>
+**2019 · The Probability of an EF-5 Tornado Being an EF-5 Torando: A Quantified Comparison of Damage Indicator Availability**
+
+Doug Speheger · *99th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2019Annual/webprogram/Paper351861.html) · [Evidence](https://openalex.org/W3030411379)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -362,6 +417,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ea360f6112b9"></a>
+**2018 · Advances in Development of the ASCE/SEI/AMS Standard for Wind Speed Estimation in Tornadoes and Other Windstorms**
+
+J. G. LaDue; J. Wurman; M. Levitan; F. T. Lombardo; C. D. Karstens; J. Robinson; W. Coulbourne · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348726.html) · [Evidence](https://openalex.org/W2967755919)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-2ebddfb5007d"></a>
 **2018 · Comments on “The Regulation of Tornado Intensity by Updraft Width”**
 
@@ -370,6 +436,28 @@ Brice E. Coffer; Paul M. Markowski · *Journal of the Atmospheric Sciences* · `
 [DOI](https://doi.org/10.1175/jas-d-18-0170.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-18-0170.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-f23125f2cc76"></a>
+**2018 · Downburst ou tornado : construções do evento atmosférico de 29 de janeiro de 2016 em Porto Alegre/RS**
+
+Felipe Schifino Burd · *Lume (Universidade Federal do Rio Grande do Sul)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10183/189136) · [Evidence](https://openalex.org/W2917185758)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ccdc73c2b7f1"></a>
+**2018 · Incorporating Dual-Polarization Signatures into the Tornado Warning Process: ZDR/KDP Separation Signals, ZDR Arc Considerations, and Initial Results of Hook Echo Investigations**
+
+Michael L. Jurewicz Sr.; C. M. Gitro · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper330719.html) · [Evidence](https://openalex.org/W2787457982)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -395,6 +483,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c60eb94663ee"></a>
+**2018 · The International Fujita Scale: A Globally Applicable Scale for Tornado and Wind Damage Classification**
+
+Pieter Groenemeijer; A. M. Holzer · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348695.html) · [Evidence](https://openalex.org/W3214929267)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-a0923d5b0698"></a>
 **2018 · Using High-Resolution Simulations to Quantify Errors in Radar Estimates of Tornado Intensity**
 
@@ -403,6 +502,50 @@ Nathan A. Dahl; David S. Nolan · *Monthly Weather Review* · `journal` · `dire
 [DOI](https://doi.org/10.1175/mwr-d-17-0333.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-17-0333.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-2158cb33b278"></a>
+**2018 · Wind Velocity Estimation Based on Degree of Timber Structural Damage for Rating Tornado Intensity**
+
+Hitomitsu Kikitsu; 貴文 中川; Yasuo Okuda; Yotai Wakiyama; 弘安 坂田 et al. (author metadata incomplete) · *Institutional Repositories DataBase (IRDB)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100790722) · [Evidence](https://openalex.org/W7207926868)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-02e6595c2ed6"></a>
+**2017 · Analyzing Tornado Debris Signature and Damage Path Characteristics by Integrating Aerial Imagery and Polarimetric Radar Data in GIS**
+
+Angela Rose Burke; R. Wade · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper317017.html) · [Evidence](https://openalex.org/W2797562458)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-967bcd0874c5"></a>
+**2017 · Correlations between Topography and Land Cover with Tornado Intensity using Rapid-Scan Mobile Radar Observations and Geographic Information System Data**
+
+Jana B. Houser; H. B. Bluestein; N. McGinnis · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper310860.html) · [Evidence](https://openalex.org/W2788610584)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2351d41f419a"></a>
+**2017 · Estudio de los rastros de un tornado**
+
+Antonio Soliño et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency) · no. 17 · pp. 59–75* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/12026) · [Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/12026/1/Estudio_rastros_tornado.pdf) · [Evidence](https://openalex.org/W3034569798)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -417,6 +560,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-63be06d5d9ce"></a>
+**2017 · Meteorología forense: siguiendo los pasos de un tornado**
+
+Rosa Delia García; Juan de Dios Soriano Romero et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency) · pp. 50–58* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/11632) · [Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/11632/2/Forense_DGutierrez_blog_AEMET_2016_50_58.pdf) · [Evidence](https://openalex.org/W3025163359)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-e422f444fad2"></a>
 **2017 · The Regulation of Tornado Intensity by Updraft Width**
 
@@ -425,6 +579,28 @@ Robert J. Trapp; Geoffrey R. Marion; Stephen W. Nesbitt · *Journal of the Atmos
 [DOI](https://doi.org/10.1175/jas-d-16-0331.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0331.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-be54e82348a5"></a>
+**2017 · The Utility of Incorporating ZDR and KDP Signatures into the Tornado Warning Process: ZDR/KDP Separation and ZDR Arc Considerations in Supercells**
+
+Michael L. Jurewicz Sr.; C. M. Gitro · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper310794.html) · [Evidence](https://openalex.org/W2791185253)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d5aefcdf3fd2"></a>
+**2017 · Tornado Damage Assessment: Reconstructing the Wind Through Debris Tracking and Treefall Pattern Analysis**
+
+Christopher M. Godfrey; Chris J. Peterson; Franklin T. Lombardo et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2017* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2017AGUFM.H41K..04G/abstract) · [Evidence](https://openalex.org/W3012342053)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -450,6 +626,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-86087564eea0"></a>
+**2017 · 竜巻等突風の強さの評定に資する木造建築物の被害状態に基づく推定風速の検討**
+
+HIROYASU SAKATA et al. (author metadata incomplete) · *Institutional Repositories DataBase (IRDB) · vol. 23 · no. 53 · pp. 325–330* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100791276) · [Evidence](https://openalex.org/W7145003350)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bd56e412910f"></a>
+**2016 · A Methodology for Improving Tornado Damage-Based Intensity Ratings**
+
+Lawrence A. Twisdale Jr.; S. S. Banik; P. J. Vickery; L. Phan; M. Levitan · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300992.html) · [Evidence](https://openalex.org/W2793010454)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0e94e1bc69de"></a>
+**2016 · About the ASCE Tornado Wind Speed Estimation Standards Committee**
+
+James G. LaDue · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300684.html) · [Evidence](https://openalex.org/W2788356351)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-65d214971a40"></a>
 **2016 · Action for Wind Velocity Estimation of Tornado Implementation of Japanese Enhanced Fujita Scale**
 
@@ -461,6 +670,83 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-943b4be5e87f"></a>
+**2016 · Examining Uncertainty in Tornado Intensity Estimates Using Observing System Tests with High-Resolution Simulations**
+
+Nathan A. Dahl; D. S. Nolan; G. H. Bryan; R. Rotunno · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300148.html) · [Evidence](https://openalex.org/W2803543094)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-32873f1c3ad1"></a>
+**2016 · Frequency Analysis of EF-Scale Tornado Damage Indicators**
+
+Melissa K. Faletra; L. A. Twisdale Jr. · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300987.html) · [Presentation materials](https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper300987/28SLS%20Poster1B_20_Faletra_Twisdale.pdf) · [Evidence](https://openalex.org/W2786330873)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b2dd139e45b6"></a>
+**2016 · NDM-504: MULTI-PLATFORM TORNADO DAMAGE SCENE PRESERVATION**
+
+J. Arn Womble; Richard L. Wood; Elizabeth I. Louden; Mohammad Ebrahim Mohammadi; Douglas A. Smith; Kenneth Leitch et al. (author metadata incomplete) · *Scholarship@Western (Western University)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ir.lib.uwo.ca/csce2016/London/NaturalDisasterMitigation/4) · [Presentation materials](https://uwo.scholaris.ca/bitstreams/211c52e0-0a04-43e9-9811-44e0b304385b/download) · [Evidence](https://openalex.org/W2567623049)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-90075b4fbe71"></a>
+**2016 · NDM-505: DEVELOPMENT OF THE ASCE/SEI STANDARD FOR THE ESTIMATION OF TORNADO WIND SPEEDS**
+
+J. Arn Womble; James G. LaDue; Marc L. Levitan; Tanya Brown-Giammanco; Bill Coulbourne; Franklin T. Lombardo; Gregory A. Kopp et al. (author metadata incomplete) · *Scholarship@Western (Western University)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://hdl.handle.net/20.500.14721/9382) · [Presentation materials](https://uwo.scholaris.ca/bitstreams/342106a9-1e7d-469a-a2b9-a6c61c58249b/download) · [Evidence](https://openalex.org/W2559458113)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6ce112d74797"></a>
+**2016 · Probabilistic Modeling of Tornado Path Length Intensity Variation Using F/EF-Scale Damage Data**
+
+Melissa K. Faletra; L. A. Twisdale Jr.; S. S. Banik · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300966.html) · [Presentation materials](https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper300966/28SLS%20Poster1B_19_Faletra_Twisdale_Banik_Final.pdf) · [Evidence](https://openalex.org/W2785739614)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-01b05bc3bdca"></a>
+**2016 · Wind Speed Scales and Rating of the Intensity of the 23 June 2016 Tornado in Funing County, Jiangsu Province**
+
+Yongguang Zheng; Wenjian Zhu; Yao Dan; Meng Zhiyong; Xue Ming; Zhao Kun; Zhifang Wu; Wang Xiaohua; Zheng Yuanyuan et al. (author metadata incomplete) · *气象 · vol. 42 · no. 11 · p. 1303* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702243190074454) · [Evidence](https://openalex.org/W2749417039)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ec4c2832d16b"></a>
+**2015 · 20073 住家の転倒風速推定に及ぼす竜巻渦モデルと風向変化の影響(竜巻・突風(1),構造I,学術講演会・建築デザイン発表会)**
+
+高瀬 賢佑; 大坪 和広; 前田 潤滋 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2015 · pp. 145–146* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571698602429832576) · [Evidence](https://openalex.org/W2318966621)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-f8941ffaa457"></a>
 **2015 · A climatology of tornado intensity assessments**
 
@@ -469,6 +755,17 @@ Stephen M. Strader; Walker Ashley; Ashley Irizarry; Sarah Hall · *Meteorologica
 [DOI](https://doi.org/10.1002/met.1482) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.1482)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-377d6352f6b2"></a>
+**2015 · Correlation of Tornado Intensity with Dual-Polarization Radar Information**
+
+John R. Banghoff et al. (author metadata incomplete) · *The Knowledge Bank (The Ohio State University)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1811/67904) · [Evidence](https://openalex.org/W814567705)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -492,6 +789,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-f288e17079e0"></a>
+**2015 · Estimating Kinetic Energy of U.S. Tornadoes**
+
+Tyler Fricker · *Florida State University* · `thesis` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2521108540)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
 <a id="ref-1f2bd51137ae"></a>
 **2015 · The contribution of TT Fujita to the understanding of tornado suction marks, spots, swaths, and vortices**
 
@@ -500,6 +808,28 @@ Paul Zunkel · *Progress in Physical Geography: Earth and Environment* · `journ
 [DOI](https://doi.org/10.1177/0309133315616575) · [Evidence](https://api.crossref.org/works/10.1177%2F0309133315616575)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-8e8f908dcdfd"></a>
+**2015 · 建物等構造要素毎の被害評価による竜巻等の突風風速推定指標の策定**
+
+前田 潤滋 et al. (author metadata incomplete) · *京都大学防災研究所 eBooks* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/ncid/BB21248581) · [Evidence](https://repository.kulib.kyoto-u.ac.jp/bitstreams/194afdcb-33cf-4155-88ab-03d579ea0de1/download) · [Evidence](https://openalex.org/W7208157202) · [Evidence](https://openalex.org/W2460992085)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c651891ab751"></a>
+**2014 · 20068 建物の転倒風速推定に及ぼす竜巻気圧降下の影響(竜巻・台風,構造I,2014年度日本建築学会大会(近畿)学術講演会・建築デザイン発表会)**
+
+高瀬 賢佑; 大坪 和広; 前田 潤滋 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2014 · no. 2014 · pp. 135–136* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570572702953208320) · [Evidence](https://openalex.org/W360880146)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -539,9 +869,31 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 T. Fricker; J. B. Elsner; P. Camp; T. H. Jagger · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/2014gl060441) · [Evidence](https://api.crossref.org/works/10.1002%2F2014gl060441)
+[DOI](https://doi.org/10.1002/2014gl060441) · [Open PDF](https://www.ulm.edu/employee/tfricker/pdf/1.pdf) · [Evidence](https://www.ulm.edu/employee/tfricker/publication.html) · [Evidence](https://api.crossref.org/works/10.1002%2F2014gl060441)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7cfb9c90f66a"></a>
+**2014 · Estimation of Damage Wind Velocity against a Structure in Consideration of Rapid Barometric Depression due to Tornado**
+
+Kensuke Takase; Kazuhiro Otsubo; Junji Maeda et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 53 · pp. 285–288* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/naid/110009817488/en/) · [Evidence](https://openalex.org/W289731420)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0c6b6b88ab24"></a>
+**2014 · Formulation of Damage Indicators for Estimating Gust Wind Speed of Tornado etc. by Damage Evaluation of each Construction's Element**
+
+前田 潤滋; 丸山 敬; 奥田 泰雄; 小林 文明; 松井 正宏; 林 泰一; 野田 稔; 西嶋 一欽; 友清 衣利子; 竹内 崇 et al. (author metadata incomplete) · *京都大学防災研究所年報 · no. 58 · pp. 211–220* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520290884529893248) · [Evidence](https://openalex.org/W2586109591)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -567,6 +919,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-182a47929765"></a>
+**2013 · A154 画像によるつくば竜巻の評価(降水システムI,口頭発表)**
+
+佐々 浩司; 宮城 弘守 et al. (author metadata incomplete) · *大会講演予講集 · vol. 103 · p. 118* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366978729600) · [Evidence](https://openalex.org/W568980691)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-d975f619f7bc"></a>
 **2013 · Comparison of Mobile-Radar Measurements of Tornado Intensity with Corresponding WSR-88D Measurements**
 
@@ -589,6 +952,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-f507105d70ac"></a>
+**2013 · EFスケールに基づく構造物安全性検討用竜巻の風速評価(竜巻・ダウンバースト,構造I,2013年度日本建築学会大会(北海道)学術講演会・建築デザイン発表会)**
+
+鈴木 雅靖; 山田 和彦; 橋本 尚之 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2013 · pp. 103–104* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573668927635178752) · [Evidence](https://openalex.org/W421756709)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9c669f5f08a4"></a>
+**2013 · Estimation of wind speed from road damage by a tornado**
+
+Minoru Noda; Kazuhiro Masai; Megumi Ninomiya; Fumiaki NAGAO et al. (author metadata incomplete) · *J-GLOBAL · vol. 2 · pp. 1215–1228* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902208848891540) · [Evidence](https://openalex.org/W3041673827)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-560c967d515f"></a>
 **2013 · Fujita Tornado Scale**
 
@@ -605,7 +990,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Joshua Wurman; Karen Kosiba; Paul Robinson · *Bulletin of the American Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/bams-d-12-00114.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-12-00114.1)
+[DOI](https://doi.org/10.1175/bams-d-12-00114.1) · [Evidence](https://doi.org/10.1175/bams-d-12-00114) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-12-00114.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -623,9 +1008,9 @@ An essential reference on the evidence and uncertainty behind tornado ratings.
 - **Method / input:** Intensity-rating review / Damage surveys and wind observations.
 - **Target & horizon:** Tornado intensity estimation; retrospective.
 - **Reading caution:** Damage-based EF ratings are not instantaneous radar wind measurements. A classifier of EF labels is not automatically a direct wind-speed estimator.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://journals.ametsoc.org/view/journals/bams/94/5/bams-d-11-00006.1.xml) · [DOI](https://doi.org/10.1175/BAMS-D-11-00006.1)
+[Primary source](https://journals.ametsoc.org/view/journals/bams/94/5/bams-d-11-00006.1.xml) · [DOI](https://doi.org/10.1175/BAMS-D-11-00006.1) · [Evidence](https://journals.ametsoc.org/doi/pdf/10.1175/BAMS-D-11-00006.1) · [Evidence](https://openalex.org/W2186725118) · [Evidence](https://doi.org/10.1175/bams-d-11-00006)
 
 Code availability: not verified in this snapshot.
 
@@ -650,6 +1035,61 @@ Minoru Noda; The University of Tokushima, 2-1 Minami-Josanjima, Tokushima 770-85
 [DOI](https://doi.org/10.20965/jdr.2013.p1090) · [Evidence](https://api.crossref.org/works/10.20965%2Fjdr.2013.p1090)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-05511df06236"></a>
+**2013 · 竜巻漏斗雲画像による風速の推定 (特集 注目研究in年会2013)**
+
+宮城 弘守; 鈴木 修; 佐々 浩司 et al. (author metadata incomplete) · *ながれ : 日本流体力学会誌 · vol. 32 · no. 6 · pp. 477–480* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853833576400896) · [Evidence](https://openalex.org/W2986140126)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1f35924b403c"></a>
+**2012 · An Evaluation of Tornado Intensity Using Velocity and Strength Attributes from the WSR-88D Mesocyclone Detection Algorithm**
+
+Darrel M. Kingfield; J. G. LaDue; K. L. Ortega · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper211488.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper211488/Kingfield-etal-SLS2012-Peak_MDA_and_Tornado_Intensity.pdf) · [Evidence](https://openalex.org/W2801790533)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-77acaffbd760"></a>
+**2012 · B308 統計力学の正しい認識に基づく気象学への応用(その1) : 竜巻強度分布はマクスウェルボルツマン分布よりもグランドカノニカル分布が近い(降水システムII,一般口頭発表)**
+
+西垣 語人 et al. (author metadata incomplete) · *大会講演予講集 · vol. 101 · p. 307* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791908664448) · [Evidence](https://openalex.org/W640144239)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-778814cba785"></a>
+**2012 · Improving tornado intensity estimates using operational Doppler weather radar**
+
+Mallie Toth; R. J. Trapp; K. A. Kosiba; J. Wurman · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211947.html) · [Evidence](https://openalex.org/W2797256842)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-90f8a286c79d"></a>
+**2012 · Supplemental Damage Indicators Discovered in Recent Strong Tornadoes**
+
+Christopher D. Karstens; W. A. Gallus Jr.; P. Sarkar; T. P. Marshall · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211981.html) · [Evidence](https://openalex.org/W2793220818)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -684,6 +1124,105 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-e2b8e33bab7e"></a>
+**2011 · 235 竜巻の風観測記録との比較による竜巻風速場モデル妥当性の検証 : 2006年に延岡で発生した竜巻の事例(建築構造)**
+
+友清 衣利子; 竹内 真弓; 前田 潤滋 et al. (author metadata incomplete) · *日本建築学会研究報告. 九州支部. 1, 構造系 · no. 50 · pp. 337–340* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/naid/110008594795) · [Evidence](https://openalex.org/W183877465)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-941548fcbf8d"></a>
+**2011 · Enhancing tornado intensity estimates with Doppler radar**
+
+Mallie Toth; R. J. Trapp; J. Wurman; K. A. Kosiba · *35th Conference on Radar Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/35Radar/webprogram/Paper191315.html) · [Evidence](https://openalex.org/W2811198902)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-79141ee115c7"></a>
+**2011 · Estimation of Near Surface Tornadic Wind Speeds**
+
+Sean Crowell et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/319185) · [Evidence](https://openalex.org/W2276140988)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0dae41122120"></a>
+**2011 · Simulated tornado debris tracks: implications for inferring corner flow structure**
+
+M. I. Zimmerman; D. C. Lewellen et al. (author metadata incomplete) · *Bulletin of the American Physical Society · vol. 64* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://meetings-archive.aps.org/dfd/2011/l25/1/) · [Evidence](https://openalex.org/W2599914539)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2e7ae0d9ca20"></a>
+**2010 · (Formerly P10.1) Possible impacts of the Enhanced Fujita Scale on United States tornado data**
+
+Roger Edwards; H. E. Brooks · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper175398.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/175398.pdf) · [Evidence](https://openalex.org/W2795554829)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a1e76b7e4ab2"></a>
+**2010 · A401 統計力学に基づく竜巻強度分布の推定(降水システムIII,一般口頭発表)**
+
+中里 真久; 鈴木 修; 楠 研一; 山内 洋; 猪上 華子; 高谷 美正 et al. (author metadata incomplete) · *大会講演予講集 · vol. 97 · p. 62* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366978071168) · [Evidence](https://openalex.org/W307049290)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2e9b14565fa7"></a>
+**2010 · An operational approach for integrating multiple high resolution model solutions during a high impact event: the 22 May 2010 EF4 Bowdle tornado**
+
+Michael A. Fowle · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176070.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176070.pdf) · [Evidence](https://openalex.org/W2795695273)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d343db95e627"></a>
+**2010 · Inferring Near-Surface Tornado Wind Fields from Simulated Surface Marks**
+
+M. I. Zimmerman; D. C. Lewellen et al. (author metadata incomplete) · *Bulletin of the American Physical Society · vol. 2010* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://meetings-archive.aps.org/apr/2010/k10/6/) · [Evidence](https://openalex.org/W1516766309)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0ffbcf0521ec"></a>
+**2009 · A comparison of radar observations to real data simulations of axisymmetric tornadoes**
+
+Karen Kosiba · *Purdue e-Pubs (Purdue University System)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://docs.lib.purdue.edu/dissertations/AAI3378782) · [Evidence](https://openalex.org/W1532502817)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="doswell2009"></a>
 ### 2009 · On the implementation of the enhanced Fujita scale in the USA
 
@@ -715,6 +1254,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-9635952d7100"></a>
+**2009 · 一次超级单体风暴中龙卷的天气过程分析及龙卷强度判定**
+
+方丽娟; 姬菊枝; 陶国辉 et al. (author metadata incomplete) · *自然灾害学报 · vol. 18 · no. 2 · pp. 167–172 · CNKI ZRZH200902026* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2381212865) · [Evidence](https://cjournal.hep.com.cn/1004-4574/CN/10.13577/j.jnd.2026.0314)
+
+Index entry only. A working publication page was not confirmed. The title, year, issue, page range and Chinese citation agree. The byline in the discovery record conflicts with the citation and remains marked incomplete. English index title: Weather analysis and grade determination of a tornado occurring in a single super-storm.
+
+---
+
+<a id="ref-5e36e6d4f245"></a>
+**2008 · Determination of tornado intensity from forest damage**
+
+V. Beck; Nikolai Dotzek; R. Sausen et al. (author metadata incomplete) · *elib (German Aerospace Center)* · `conference` · `direct` · `bibliographic`
+
+[Open PDF](https://elib.dlr.de/56006/1/141809.pdf) · [Evidence](https://openalex.org/W1831370116)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-da8e55a1357a"></a>
+**2008 · Near-surface tornado wind field reconstruction from forest damage**
+
+V. Beck · *elib (German Aerospace Center)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://elib.dlr.de/57287/) · [Evidence](https://openalex.org/W68065420)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-7f29f1390053"></a>
 **2008 · Swirl ratio effects on tornado vortices in relation to the Fujita scale**
 
@@ -723,6 +1295,28 @@ H. Hangan; J.D. Kim · *Wind and Structures* · `journal` · `direct` · `biblio
 [DOI](https://doi.org/10.12989/was.2008.11.4.291) · [Evidence](https://api.crossref.org/works/10.12989%2Fwas.2008.11.4.291)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-22189795af80"></a>
+**2007 · 20049 竜巻時の被害分布と飛散物体の方向について(強風災害,構造I)**
+
+河井 宏允 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2007 · pp. 97–98* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573105977080441600) · [Evidence](https://openalex.org/W577006722)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9e5fac301be9"></a>
+**2007 · C256 竜巻風速パラメータ : スーパーセル型竜巻の発生の可能性と接線風速の推定(降水システムIII)**
+
+中里 真久; 鈴木 修; 山内 洋; 高谷 美正 et al. (author metadata incomplete) · *大会講演予講集 · vol. 92 · p. 227* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266884392704) · [Evidence](https://openalex.org/W622462942)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -745,6 +1339,28 @@ Sarah Zielinski · *Eos, Transactions American Geophysical Union · vol. 88 · n
 [DOI](https://doi.org/10.1029/2007eo080005)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-eac6aaabc935"></a>
+**2006 · Analysis of Velocity Data to Determine the Structure of Tornado-like Vortices**
+
+Christopher Patrick Beer · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=miami1144219424) · [Evidence](https://openalex.org/W2599159076)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0a306a61042f"></a>
+**2006 · Quantifying near-surface winds in tornadoes: A combined DOW-LES approach**
+
+Karen Kosiba; Robert J. Trapp et al. (author metadata incomplete) · *University of Illinois Urbana-Champaign* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://experts.illinois.edu/en/publications/quantifying-near-surface-winds-in-tornadoes-a-combined-dow-les-ap) · [Evidence](https://openalex.org/W2606132662)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -781,6 +1397,39 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-df9a839352a4"></a>
+**2003 · Statistische Modellierung der Intensitätsverteilung von Tornados**
+
+Jürgen Grieser; Nikolai Dotzek; Harold E. Brooks et al. (author metadata incomplete) · *elib (German Aerospace Center)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://elib.dlr.de/49710/) · [Evidence](https://openalex.org/W318150532)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-94a0f2e979f5"></a>
+**2003 · Statistische Modellierung von Tornado-Intensitätsverteilungen**
+
+Nikolai Dotzek; Jürgen Grieser; Harold E. Brooks et al. (author metadata incomplete) · *elib (German Aerospace Center)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://elib.dlr.de/49733/) · [Evidence](https://openalex.org/W1596318090)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6c93f8a04699"></a>
+**2003 · Tornado-Intensitätsverteilungen - Was kann Skywarn beitragen?**
+
+Nikolai Dotzek et al. (author metadata incomplete) · *elib (German Aerospace Center)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://elib.dlr.de/49764/) · [Evidence](https://openalex.org/W176185003)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b1b1279a547d"></a>
 **2001 · T. Theodore Fujita: His Contribution to Tornado Knowledge through Damage Documentation and the Fujita Scale**
 
@@ -789,6 +1438,50 @@ James R. McDonald · *Bulletin of the American Meteorological Society* · `journ
 [DOI](https://doi.org/10.1175/1520-0477%282001%29000%3C0063%3Attfhct%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%282001%29000%3C0063%3Attfhct%3E2.3.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-08869131ed77"></a>
+**2000 · Doppler Radar Data Related to F-Scale for the May 3rd Oklahoma City Tornado**
+
+Donald W. Burgess; M. A. Magsig · *80th AMS Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/annual2000/webprogram/Paper11502.html) · [Evidence](https://openalex.org/W2808152027)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c52a221814ef"></a>
+**1999 · The Fujita Tornado Intensity Scale: A Reassessment From Structural Engineering Perspective**
+
+Long T. Phan; Emil Simiu · *Proceedings of the 31st U.S./Japan Panel on Wind and Seismic Effects* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.nist.gov/publications/fujita-tornado-intensity-scale-reassessment-structural-engineering-perspective) · [Open PDF](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=860192) · [Evidence](https://openalex.org/W2733313757)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c39f73a1997e"></a>
+**1999 · 付録1 竜巻・ダウンバーストの現地調査の実際 (つくば域降雨観測実験)**
+
+中村 一; 鈴木 修; 楠 研一 et al. (author metadata incomplete) · *気象研究ノ-ト · no. 193 · pp. 249–259* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853832858437120) · [Evidence](https://openalex.org/W423984359)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-06d2661dfa69"></a>
+**1999 · 龙卷风风灾的调查与评估**
+
+陈家宜; 杨慧燕; 朱玉秋 et al. (author metadata incomplete) · *自然灾害学报 · vol. 8 · no. 4 · pp. 111–117 · CNKI ZRZH199904016* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2347658366) · [Evidence](https://hnsl.cbpt.cnki.net/portal/journal/portal/client/paper/4acda0d8bb8eba7ecbf93bd556154da7)
+
+Index entry only. A working publication page was not confirmed. English index title: THE SURVEY AND EVALUATION OF TORNADOES.
 
 ---
 
@@ -820,6 +1513,17 @@ Brian H. Fiedler · *Atmosphere-Ocean* · `journal` · `direct` · `bibliographi
 [DOI](https://doi.org/10.1080/07055900.1997.9649586) · [Evidence](https://api.crossref.org/works/10.1080%2F07055900.1997.9649586)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-28b9e346fe4c"></a>
+**1996 · La Escala Fujita. Medida indirecta de la velocidad del viento en tornados: descripción y utilización en el reconocimiento de campo**
+
+Antonio Soliño; Miguel Gayá et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency) · pp. 13–18* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/3878) · [Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/3878/1/3Simp_Pred_2.pdf) · [Evidence](https://openalex.org/W2958162853)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -900,6 +1604,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-fe95d354c7d7"></a>
+**1978 · Simulated tornado wind fields and damage patterns**
+
+Dean Richard Metcalf · *ThinkTech (Texas Tech University)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://ttu-ir.tdl.org/bitstreams/1c55c8ed-f933-44bb-ac43-99a918d0c0d0/download) · [Evidence](https://openalex.org/W2785869554)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ae5047504231"></a>
 **1978 · Tornado Data Characterization and Windspeed Risk**
 
@@ -908,6 +1623,83 @@ Lawrence A. Twisdale Jr. · *Journal of the Structural Division* · `journal` ·
 [DOI](https://doi.org/10.1061/jsdeag.0005009) · [Evidence](https://api.crossref.org/works/10.1061%2Fjsdeag.0005009)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-985330e75279"></a>
+**1976 · Normalized indices of destruction and deaths by tornadoes**
+
+Edwin Kessler; J. T. Lee et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/17629) · [Open PDF](https://repository.library.noaa.gov/view/noaa/17629/noaa_17629_DS1.pdf) · [Evidence](https://openalex.org/W2920177507)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fce9c15d4c4e"></a>
+**1975 · Use of Tornado Path Lengths and Gradations of Damage to Assess Tornado Intensity Probabilities**
+
+Robert F. Abbey Jr.; T. Theodore Fujita et al. (author metadata incomplete) · *9th Conference on Severe Local Storms (American Meteorological Society) · pp. 286–293* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261946) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2795516287)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0aca136526cd"></a>
+**1973 · Experimental Classification of Tornadoes in FPP Scale**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 98* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://swco-ir.tdl.org/swco-ir/handle/10605/261885) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2620923167)
+
+The National Wind Institute lists the 1973 research paper. The archive label is dated 1971.
+
+---
+
+<a id="ref-f92851e94f99"></a>
+**1973 · Results of FPP Classification of 1971 and 1972 Tornadoes**
+
+T. Theodore Fujita; Allen D. Pearson et al. (author metadata incomplete) · *8th Conference on Severe Local Storms (American Meteorological Society) · pp. 142–145* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261906) · [Evidence](https://hdl.handle.net/10605/262131) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2789094046) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php) · [Evidence](https://openalex.org/W3167526245)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d62e268e067e"></a>
+**1972 · Characterization of 1965 Tornadoes by Their Area and Intensity**
+
+Jaime J. Tecson et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 94* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261880) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2620881825)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-823f6993501a"></a>
+**1972 · Estimate of Windspeeds of Tornadoes in Southernmost Rockies**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 105* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261892) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2727878419)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0eee47f6f12b"></a>
+**1972 · F-Scale Classification of 1971 Tornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 100* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://swco-ir.tdl.org/swco-ir/handle/10605/261887) · [Evidence](https://hdl.handle.net/10605/261888) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2621069809) · [Evidence](https://openalex.org/W2620733263)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -923,11 +1715,44 @@ The historical starting point for the Fujita-scale lineage.
 - **Method / input:** Historical damage/intensity scale / Damage and event observations.
 - **Target & horizon:** Event characterization; retrospective.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://ntrs.nasa.gov/citations/19720008829)
+[Primary source](https://ntrs.nasa.gov/citations/19720008829) · [Evidence](https://hdl.handle.net/10605/261876) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2729118231) · [Evidence](https://hdl.handle.net/10605/261875) · [Evidence](https://openalex.org/W2624569494) · [Evidence](https://hdl.handle.net/2060/19720008829) · [Evidence](https://openalex.org/W2754272414)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b233978cda96"></a>
+**1970 · On Estimation of Maximum Wind Speeds in Tornadoes and Hurricanes**
+
+P. Dergarabedian; F. E. Fendell et al. (author metadata incomplete) · *Journal of the Astronautical Sciences · vol. 17 · pp. 218–236* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1970JAnSc..17..218D/abstract) · [Evidence](https://openalex.org/W3014748164)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9dcd2c9d524b"></a>
+**1967 · Estimated Wind Speeds of the Palm Sunday Tornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 53* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261835) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2792466286)
+
+Citation checked against the National Wind Institute bibliography and the archive record.
+
+---
+
+<a id="ref-38a5f142cc31"></a>
+**1961 · Quantitative Investigation of the Destructive Energy in Tornadoes**
+
+Gordon Elbert Martin · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/57576) · [Evidence](https://openalex.org/W2290043778)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 

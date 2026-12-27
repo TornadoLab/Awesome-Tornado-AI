@@ -1,6 +1,6 @@
 # Statistical & classical ML
 
-统计学习与传统机器学习 · 55 records · snapshot 2026-12-26
+统计学习与传统机器学习 · 77 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -108,17 +108,6 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
-<a id="ref-9980dd5c6295"></a>
-**2025 · Feature Selection with Support Vector Machines Applied on Tornado Detection**
-
-Budi Santosa · *IPTEK The Journal for Technology and Science* · `journal` · `direct` · `bibliographic`
-
-[DOI](https://doi.org/10.12962/j20882033.v18i1.5938) · [Evidence](https://api.crossref.org/works/10.12962%2Fj20882033.v18i1.5938)
-
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
-
----
-
 <a id="ref-1da72b294652"></a>
 **2025 · Prediction of possible tornado strike using complex m-polar fuzzy information based on Dombi operators**
 
@@ -157,7 +146,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 O. V. Kalmykova · *Russian Meteorology and Hydrology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3103/s1068373924040101) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373924040101)
+[DOI](https://doi.org/10.3103/s1068373924040101) · [Evidence](https://doi.org/10.52002/0130-2906-2024-4-116-125) · [Evidence](https://openalex.org/W4400085245) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373924040101)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -216,10 +205,10 @@ A direct probabilistic tornado-circulation detector, distinct from long-lead env
 
 - **Method / input:** Random forest / Single-radar circulation features.
 - **Target & horizon:** Tornadic circulation probability.
-- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The linked NOAA TORP examples describe an unofficial implementation.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/48189) · [DOI](https://doi.org/10.1175/WAF-D-22-0123.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48189/noaa_48189_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0123.1)
+[Primary source](https://repository.library.noaa.gov/view/noaa/48189) · [DOI](https://doi.org/10.1175/WAF-D-22-0123.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48189/noaa_48189_DS1.pdf) · [Related software](https://github.com/NOAA-National-Severe-Storms-Laboratory/torp) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0123.1)
 
 Code availability: not verified in this snapshot.
 
@@ -336,6 +325,26 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c49f7dc93f22"></a>
+### 2020 · A New Machine Learning–Based Tornado Detection Algorithm for the WSR-88D Network
+
+Thea Sandmael; K. L. Elmore; B. R. Smith · *100th American Meteorological Society Annual Meeting* · **abstract** · `direct` · `annotated`
+
+This update to the New Tornado Detection Algorithm describes training on events from 2011–2016 and specifies a later 2017–2018 evaluation period. The targeted negatives include severe hail and wind cases.
+
+新龙卷检测算法用 2011 至 2016 年的单雷达资料训练随机森林，负样本包括强风和冰雹事件。摘要将 2017 至 2018 年列为后续评估时段。
+
+- **Method / input:** Random forest classification and tracking of radar rotation signatures / Single-radar WSR-88D velocity, dual-polarization and derived products.
+- **Target & horizon:** Tornado detection and short-term evolution of radar signatures.
+- **Reading caution:** The abstract describes planned testing and preliminary results. It does not provide a completed evaluation over the full test period. Meeting abstract or presentation. A full proceedings paper was not established.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://ams.confex.com/ams/2020Annual/webprogram/Paper363586.html) · [Evidence](https://openalex.org/W3135189217)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-921a6a7c01b0"></a>
 **2020 · An Artificially Intelligent System for the Automated Issuance of Tornado Warnings in Simulated Convective Storms**
 
@@ -355,6 +364,17 @@ Fuad Aleskerov; Sergey Demin; Michael B. Richman; Sergey Shvydun; Theodore B. Tr
 [DOI](https://doi.org/10.1142/s0219622020500261) · [arXiv](https://arxiv.org/abs/1806.05857) · [Open PDF](https://arxiv.org/pdf/1806.05857) · [Evidence](https://api.crossref.org/works/10.1142%2Fs0219622020500261)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-6b083f639454"></a>
+**2020 · The Observed Relationship Between Pretornadic Mesocyclone Characteristics and Tornado Intensity with Machine Learning Applications**
+
+Michael F. Sessa; Robert J. Trapp et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2020* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2020AGUFMA122.0005S/abstract) · [Evidence](https://openalex.org/W3199449294)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -378,6 +398,26 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-53f1bfe1ac53"></a>
+### 2020 · Using statistical learning approaches to understand trends and variability of tornadoes across the continental United States
+
+Niloufar Nouri · *CUNY Academic Works (City University of New York)* · **thesis** · `direct` · `annotated`
+
+The thesis separates changes in reporting from climate variability. It compares how the same predictors relate to reported tornado frequency across US regions.
+
+论文用分层贝叶斯模型分析各州的年度龙卷报告数，同时考虑人口密度、多普勒雷达部署和气候振荡。不同地区的报告趋势可能有不同成因。
+
+- **Method / input:** Hierarchical Bayesian models with partial pooling across groups of states / Annual tornado reports, population, detection-system changes and climate indices.
+- **Target & horizon:** Annual counts across US states from 1950 to 2018.
+- **Reading caution:** The outcome is a report count that depends on observing practices. Interpret associations in light of that observation process.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://academicworks.cuny.edu/cc_etds_theses/940) · [Evidence](https://openalex.org/W3200901835)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-d72874ee5ff6"></a>
 **2020 · What matters the most? Understanding individual tornado preparedness using machine learning**
 
@@ -386,6 +426,17 @@ Junghwa Choi; Scott Robinson; Romit Maulik; Wesley Wehde · *Natural Hazards* ·
 [DOI](https://doi.org/10.1007/s11069-020-04029-1) · [Open PDF](https://www.osti.gov/servlets/purl/1658916) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-020-04029-1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a38117b92bd2"></a>
+**2019 · Using Machine Learning to Predict Tornadoes Based on Sounding and Reanalysis Data**
+
+Maria Geogdzhayeva; Irina Repina et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2019* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2019AGUFM.A31O2785G/abstract) · [Evidence](https://openalex.org/W3164651093)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -400,14 +451,78 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e0417c154637"></a>
+**2018 · A machine learning informed algorithm for the identification of tornadic severe storms**
+
+L. Munchak et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2018* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2018AGUFMIN13C0678M/abstract) · [Evidence](https://openalex.org/W2998938621)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-88bd923c6b1f"></a>
 **2018 · A Research Framework for Supervised Image Classification For Tornado Chaos Phenomena**
 
 W Wanayumini; O S Sitompul; M Zarlis; Saib Suwilo; A M H Pardede · *International Journal of Engineering & Technology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.14419/ijet.v7i4.15.25254) · [Evidence](https://api.crossref.org/works/10.14419%2Fijet.v7i4.15.25254)
+[DOI](https://doi.org/10.14419/ijet.v7i4.15.25254) · [Evidence](https://repository.una.ac.id/122/) · [Evidence](https://openalex.org/W3164159526) · [Evidence](https://api.crossref.org/works/10.14419%2Fijet.v7i4.15.25254)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5d25b48d0d45"></a>
+**2018 · APLIKASI JARINGAN SYARAF TIRUAN BACKPROPAGATION UNTUK MEMPREDIKSI KORBAN JIWA PADA KEJADIAN TORNADO DI AMERIKA SERIKAT (Studi Kasus: Data Tornado Di Amerika Serikat Tahun 2016)**
+
+Nadya Amalia · *Universitas Islam Indonesia* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://dspace.uii.ac.id/handle/123456789/7811) · [Evidence](https://openalex.org/W3158526405)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-70535b8f7c2b"></a>
+**2018 · Blending datasets through Machine Learning for Probabilistic Forecasts and Warnings of Hazardous Weather including Lightning, Hail, and Tornadoes**
+
+Kristin M. Calhoun et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2018* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2018AGUFMNH24A..05C/abstract) · [Evidence](https://openalex.org/W3027112580)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b1fb214f6600"></a>
+### 2018 · Development of a Machine Learning-Based Tornado Detection Algorithm for the WSR-88D Network
+
+Matthew C. Mahalik; K. L. Elmore; B. R. Smith · *29th Conference on Severe Local Storms* · **abstract** · `direct` · `annotated`
+
+The prototype first locates rotation using velocity fields, then distinguishes tornadic from other rotation objects. This separates candidate generation from the classification decision.
+
+原型系统先从单雷达速度场和方位切变找出旋转目标，再按切变直径、相邻距离库速度差等属性，用随机森林判断是否与龙卷相关。
+
+- **Method / input:** Rotation candidate generation followed by random forest classification / Single-radar azimuthal shear, shear diameter, gate-to-gate velocity differences and related features.
+- **Target & horizon:** Real-time classification of rotation objects.
+- **Reading caution:** Classification is conditional on the initial rotation search. The presentation describes a prototype. Meeting abstract or presentation. A full proceedings paper was not established.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348679.html) · [Evidence](https://openalex.org/W2918030208)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-1ce00eb4fa14"></a>
+**2018 · Forecasting Tornadoes with Machine Learning**
+
+Michael J. Stroud; Daniel Q. Duffy; John H. Thompson et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2018* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2018AGUFMED13E0796S/abstract) · [Evidence](https://openalex.org/W3165915119)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -419,6 +534,46 @@ Ariel E. Cohen; Joel B. Cohen; Richard L. Thompson; Bryan T. Smith · *Weather a
 [DOI](https://doi.org/10.1175/waf-d-17-0170.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0170.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-895783a85074"></a>
+### 2018 · Tornado Path Prediction Using Data Driven Techniques
+
+Madiha Ahmed · *University of Illinois Chicago* · **thesis** · `direct` · `annotated`
+
+The thesis compares two ways of extending a tornado track. Updating from earlier observations reduces the reported position error compared with repeatedly using model predictions.
+
+论文以 2013 年埃尔里诺龙卷为例，按 1 分钟和 2 分钟间隔外推位置。作者比较了连续使用预测位置和每步用观测位置更新两种做法。
+
+- **Method / input:** Iterative location prediction versus updates from observed positions / One- and two-minute position sequences for the 31 May 2013 El Reno tornado.
+- **Target & horizon:** Short-step track positions during a single tornado.
+- **Reading caution:** This is a single-event trajectory study. The sampling interval alone does not measure operational warning lead time.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://indigo.uic.edu/articles/thesis/Tornado_Path_Prediction_Using_Data_Driven_Techniques/10954805) · [Evidence](https://api.figshare.com/v2/articles/10954805) · [Evidence](https://openalex.org/W3004027326)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-27a30d06b742"></a>
+### 2018 · Using Random Forests to Assess Environmental Modulation of Mesocyclone Intensity in the NSSL Experimental Warn-on-Forecast System for Ensembles
+
+Patrick S. Skinner; C. K. Potvin; D. M. Wheatley; K. H. Knopfmeier; L. J. Wicker · *98th American Meteorological Society Annual Meeting* · **abstract** · `context` · `annotated`
+
+The authors pair simulated storms with observed radar objects. Their proposed feature analysis focuses on which upstream conditions accompany strong rotation and better matches.
+
+研究先在时间和空间上匹配集合预报与雷达观测中的风暴，再用随机森林分析入流环境对模拟中气旋强度及匹配结果的影响。
+
+- **Method / input:** Object matching and proposed random forest importance analysis / NEWS-e ensemble thunderstorm tracks, inflow environments and Doppler radar objects.
+- **Target & horizon:** Environmental modulation of simulated mesocyclone intensity and forecast matches.
+- **Reading caution:** The targets are simulated rotation and storm matches. The abstract does not establish tornado occurrence skill. Meeting abstract or presentation. A full proceedings paper was not established.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper334650.html) · [Evidence](https://openalex.org/W2786124377)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -464,6 +619,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c276a546b37c"></a>
+**2016 · Self-Organizing Maps: Probing Spatial Patterns in Tornadic Near-Storm Environments**
+
+Alexandra Anderson-Frey; Y. Richardson; A. R. Dean; R. L. Thompson; B. T. Smith · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301665.html) · [Evidence](https://openalex.org/W2790916390)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-442e5dba2008"></a>
 ### 2016 · Time series forecasting and data mining of tornadoes in the United States
 
@@ -481,6 +647,17 @@ The thesis separates Oklahoma time-series forecasts from statistical modeling of
 [DOI](https://doi.org/10.17760/d20239505) · [Research materials](https://github.com/DataScientist248/Master-s-Thesis---Time-Series-Forecasting-and-Data-Mining-of-Tornadoes)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-e73cacc122b1"></a>
+**2016 · Tornado Detection with Kernel-Based Classifiers from WSR-88D Radar Data**
+
+Theodore B. Trafali̇s; Budi Santosa; Michael B. Richman et al. (author metadata incomplete) · *Dynamics of Disasters—Key Concepts, Models, Algorithms, and Insights · pp. 329–344* · `chapter` · `direct` · `bibliographic`
+
+[Primary source](https://link.springer.com/book/10.1007/978-3-319-43709-5) · [Evidence](https://openalex.org/W2571846882)
+
+Identifier from source metadata without a confirmed usable target: 10.1007/978-3-319-43709-5_16. Link opens the collected volume.
 
 ---
 
@@ -503,6 +680,17 @@ Vincent Y.S. Cheng; George B. Arhonditsis; David M.L. Sills; William A. Gough; H
 [DOI](https://doi.org/10.1038/ncomms7599) · [Evidence](https://api.crossref.org/works/10.1038%2Fncomms7599)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6699f3cc7ea5"></a>
+**2015 · Applications of Data Mining to Predict Mesoscale Weather Events (Tornadoes and Cloudbursts)**
+
+Gurbrinder Kaur · *International Journal of Computer Engineering & Technology · vol. 6 · no. 7 · pp. 20–26* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://iaeme.com/MasterAdmin/Journal_uploads/IJCET/VOLUME_6_ISSUE_7/IJCET_06_07_003.pdf) · [Evidence](https://openalex.org/W2556615359)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -537,6 +725,46 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-29471c0875ed"></a>
+### 2014 · Multinomial Logistic Regression Model for Predicting Tornado Intensity Based on Path Length and Width
+
+Caleb Michael Akers; Nathaniel John Smith; Naima Shifa · *World Environment · vol. 4 · no. 2 · pp. 61–66* · **journal** · `direct` · `annotated`
+
+The model estimates how the distribution of Fujita ratings changes with reported track geometry. It provides a statistical baseline for retrospective intensity classification.
+
+模型根据已报告的路径长度和宽度估算藤田等级 F1 至 F5 的相对可能性，可用作灾后强度分类的统计基线。
+
+- **Method / input:** Multinomial logistic regression / Reported damage-path length and width.
+- **Target & horizon:** Conditional odds of F1 through F5 damage ratings.
+- **Reading caution:** The dimensions describe a measured path. They cannot be assumed available before the event. Identifier from source metadata without a confirmed usable target: 10.5923/j.env.20140402.02.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://article.sapub.org/pdf/10.5923.j.env.20140402.02.pdf) · [Evidence](https://openalex.org/W117149313)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-8b3dfdf103b5"></a>
+### 2013 · Applications of Data Mining to Supercell Tornadogenesis
+
+Brittany Anne Dahl; B. T. Katona; B. Pirtle; A. McGovern; R. A. Brown; L. J. Wicker · *93rd American Meteorological Society Annual Meeting* · **abstract** · `direct` · `annotated`
+
+The authors outline a way to search across many simulated storms for conditions associated with strong, long-lived vortices. This is an early proposal for using simulations to study tornadogenesis.
+
+研究用不同探空廓线驱动 CM1 超级单体模拟，计划从多组试验中寻找环境条件与涡旋强度、持续时间之间的联系。
+
+- **Method / input:** Exploratory data mining of simulated storms / CM1 supercell simulations initialized with different soundings.
+- **Target & horizon:** Relations between sounding characteristics, vortex strength and duration.
+- **Reading caution:** The abstract describes a planned analysis of simulated vortices. Observed-event warning performance is outside its scope. Meeting abstract or presentation. A full proceedings paper was not established.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper223459.html) · [Evidence](https://openalex.org/W2792931150)
+
+Code availability: not verified in this snapshot.
+
+---
+
 <a id="ref-c825a87276bf"></a>
 **2011 · Linear classification tikhonov regularization knowledge-based support vector machine for tornado forecasting**
 
@@ -556,6 +784,37 @@ Indra Adrianto; Michael B. Richman; Theodore B. Trafalis · *Intelligent Enginee
 [DOI](https://doi.org/10.1115/1.859599.paper63) · [Evidence](https://api.crossref.org/works/10.1115%2F1.859599.paper63) · [Evidence](https://openalex.org/W238739458)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1b8d8bcfea81"></a>
+**2010 · Simultaneous analysis of impacts of human abundance and quasi-cyclic climate conditions in tornado counts with hierarchical Bayesian models**
+
+Christopher J. Anderson; C. K. Wikle; A. Arab · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper175829.html) · [Evidence](https://openalex.org/W2785373109)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3403ebeab183"></a>
+### 2009 · On the use of support vector machines to evaluate the capability of the WRF to discriminate tornadic and nontornadic outbreaks
+
+Chad M. Shafer; L. M. Leslie; M. Richman; C. A. Doswell III · *23rd Conference on Weather Analysis and Forecasting/19th Conference on Numerical Weather Prediction (1-5 June 2009)* · **abstract** · `direct` · `annotated`
+
+The study tests whether model-derived synoptic and mesoscale fields discriminate two types of severe-weather outbreaks. It evaluates predictors at several forecast ranges.
+
+研究选取 50 次龙卷爆发和 50 次以非龙卷天气为主的强对流过程，用 WRF 环境变量、主成分分析与支持向量机区分两类过程，预报时效为 1 至 3 天。
+
+- **Method / input:** Principal component analysis and support vector classification with resampled evaluation / WRF diagnostics for 50 tornadic and 50 predominantly nontornadic outbreaks.
+- **Target & horizon:** Outbreak type at one, two and three days.
+- **Reading caution:** The target is the type of outbreak. WRF does not directly resolve individual tornadoes in this experiment. Meeting abstract or presentation. A full proceedings paper was not established.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Meeting record](https://ams.confex.com/ams/23WAF19NWP/webprogram/Paper152762.html) · [Evidence](https://openalex.org/W2804912430)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -587,6 +846,17 @@ Indra Adrianto; Michael Richman; Theodore Trafalis · *Intelligent Engineering S
 [DOI](https://doi.org/10.1115/1.802823.paper17) · [Evidence](https://api.crossref.org/works/10.1115%2F1.802823.paper17) · [Evidence](https://openalex.org/W2218481567) · [Evidence](https://ou.edu/oscer/research/publications)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. The University of Oklahoma bibliography dates the chapter to 2008. OpenAlex assigns 2010 to the DOI record.
+
+---
+
+<a id="ref-5620a64e5821"></a>
+**2008 · The utility of severe weather parameters in the discrimination of tornadic and nontornadic outbreaks when analyzing reanalysis data: Emphasis on support vector machines**
+
+Chad M. Shafer; A. E. Mercer; C. A. Doswell III; M. Richman; L. M. Leslie · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141878.html) · [Evidence](https://openalex.org/W2801202136)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -638,6 +908,17 @@ Combines candidate-region motion uncertainty with fuzzy tornado potential to con
 [Primary source](https://ams.confex.com/ams/87ANNUAL/techprogram/paper_119456.htm)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-9980dd5c6295"></a>
+**2007 · Feature Selection with Support Vector Machines Applied on Tornado Detection**
+
+Budi Santosa · *IPTEK The Journal for Technology and Science · vol. 18 · no. 1* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://iptek.its.ac.id/index.php/jts/article/view/178) · [DOI](https://doi.org/10.12962/j20882033.v18i1.178) · [Evidence](https://iptek.its.ac.id/index.php/jts/article/download/178/158) · [Evidence](https://doi.org/10.12962/j20882033.v18i1.5938) · [Evidence](https://api.crossref.org/works/10.12962%2Fj20882033.v18i1.5938)
+
+The original IPTEK issue gives volume 18, no. 1 (2007). The later registration had been indexed as 2025. Keep the original DOI and year.
 
 ---
 
@@ -693,6 +974,46 @@ Hyung-Jin Son; T.B. Trafalis; M.B. Richman · *Proceedings. 2005 IEEE Internatio
 [DOI](https://doi.org/10.1109/ijcnn.2005.1556352) · [Evidence](https://api.crossref.org/works/10.1109%2Fijcnn.2005.1556352) · [Evidence](https://openalex.org/W1597503112)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
+
+---
+
+<a id="ref-b2e87940d0c7"></a>
+### 2005 · Learning networks for tornado forecasting: a Bayesian perspective
+
+Theodore B. Trafalis; Budi Santosa; Michael B. Richman · *Data Mining VI · vol. 35* · **conference** · `direct` · `annotated`
+
+The paper compares conventional neural and kernel classifiers with Bayesian variants on the same radar-based forecasting problem. It provides an early baseline for uncertainty-aware learning.
+
+论文把雷达速度特征和月份作为输入，对照神经网络、支持向量机及其贝叶斯版本，展示早期龙卷发生分类中的模型比较。
+
+- **Method / input:** Neural networks, support vector machines and Bayesian variants / Radar-derived velocity predictors and calendar month.
+- **Target & horizon:** Tornado occurrence classification.
+- **Reading caution:** Compare the event definition and evaluation protocol before using these results as a modern benchmark. Identifier from source metadata without a confirmed usable target: 10.2495/DATA050011.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://www.witpress.com/Secure/elibrary/papers/DATA05/DATA05001FU.pdf) · [Evidence](https://openalex.org/W2211188216)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-8bde6cc15414"></a>
+### 2005 · Tornado detection using a neuro-fuzzy method
+
+Yadong Wang; T. Y. Yu; M. Yeary; A. Shapiro; D. S. Zrnic; M. Foster; D. L. Andra Jr. · *32nd Conference on Radar Meteorology/11th Conference on Mesoscale Processes* · **conference** · `direct` · `annotated`
+
+Wang and colleagues use spectral shape as an additional clue when radar sampling smooths the velocity gradient of a small or distant vortex. They compare detections with the existing radar algorithm.
+
+雷达波束较宽时，小尺度或远距离涡旋的速度切变容易被平滑。作者结合多普勒谱形、速度和反射率，用神经模糊方法识别龙卷，并与原有检测算法对照。
+
+- **Method / input:** Neuro-fuzzy classification of candidate vortices / Doppler spectra, radar velocities and reflectivity.
+- **Target & horizon:** Tornado detection at radar scan time.
+- **Reading caution:** The comparison is based on a small case study. A weak tornado was missed in the example discussed.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper96292.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/96292.pdf) · [Evidence](https://openalex.org/W2886709765)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -757,6 +1078,17 @@ Examines how the choice of a local minimum during network training affects archi
 [DOI](https://doi.org/10.1007/s005210070024) · [Open PDF](https://faculty.washington.edu/marzban/tda.pdf)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-900a9bd74a53"></a>
+**1997 · Affine scaling neural network training algorithm for prediction of tornados**
+
+Nicolas Couellan; Theodore B. Trafalis; I., P., Li; Greg Stumpf; Andy White et al. (author metadata incomplete) · *Intelligent Engineering Systems Through Artificial Neural Networks · pp. 213–218* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hal.science/hal-01922705) · [Evidence](https://openalex.org/W4319449642)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 

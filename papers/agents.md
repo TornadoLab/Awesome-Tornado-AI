@@ -1,6 +1,6 @@
 # Multimodal reasoning & agents
 
-多模态推理与智能体 · 7 records · snapshot 2026-12-26
+多模态推理与智能体 · 7 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 

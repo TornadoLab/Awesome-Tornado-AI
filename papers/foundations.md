@@ -1,6 +1,6 @@
 # Foundations & dynamics
 
-物理基础与龙卷动力学 · 1462 records · snapshot 2026-12-26
+物理基础与龙卷动力学 · 2352 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -286,6 +286,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-32b6e0af8a7c"></a>
+**2026 · Determining the Influence of the Brown Ocean Effect on Shifting Tornadogenesis within Landfalling Tropical Systems in the Southeastern United States**
+
+Jonathan M Russell · *LSU Scholarly Repository (Louisiana State University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://repository.lsu.edu/honors_etd/2035) · [Evidence](https://openalex.org/W7254032542)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-91816c87b966"></a>
 **2026 · Diagnosing Model Errors for the 20 May 2019 Oklahoma Tornado Outbreak**
 
@@ -305,6 +316,17 @@ Yuri Mita; Tsubasa Kohyama; Hiroshi Niino · *Journal of the Meteorological Soci
 [DOI](https://doi.org/10.1007/s44394-026-00032-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs44394-026-00032-5)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-fc04cdf95afb"></a>
+**2026 · Effects Of A Rear-Flank Storm Interaction On Supercell Behavior And Tornado-Like Vortex Development In Idealized Simulations**
+
+Kyle Joseph Gillett · *UND Scholarly Commons (University of North Dakota)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://commons.und.edu/theses/13873) · [Evidence](https://openalex.org/W7222381404)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -484,6 +506,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-bee9d7ffc502"></a>
+**2026 · NUMERICAL SIMULATION AND DYNAMICS OF NON-AXISYMMETRIC TORNADO-TYPE OF FLOW**
+
+Afifah Maya Iknaningrum · *学位論文 要旨Abstract/本文Full* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://kanazawa-u.repo.nii.ac.jp/records/2004780) · [Evidence](https://openalex.org/W7208019621)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-7cbc6d2614d8"></a>
 **2026 · Numerical Simulations of Tornado-Like Vortices Translating toward Rough Surfaces**
 
@@ -658,6 +691,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-0ca9409a1a2d"></a>
+**2026 · Tornados: una perspectiva física**
+
+Antonio Muñoz Rodríguez · *Deposito de Investigacion Universidad de Sevilla (University of Seville)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11441/190933) · [Evidence](https://openalex.org/W7224982849)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a2581d45d1da"></a>
 **2026 · Vorticity Stretching in the 1999 Bridge Creek Tornado: Exponential Spin-Up Timescales Beneath a Supercell Updraft**
 
@@ -666,6 +710,17 @@ William Alexander Aldred · *Zenodo* · `preprint` · `direct` · `bibliographic
 [DOI](https://doi.org/10.5281/zenodo.24237891) · [Open PDF](https://zenodo.org/records/24237892/files/paper.pdf) · [Evidence](https://openalex.org/W7233569754)
 
 An illustrative calculation under model assumptions. Do not treat the computed quantities as observations. Repository manuscript. No peer-reviewed edition verified.
+
+---
+
+<a id="ref-da6a72ae96c5"></a>
+**2026 · Waterspout in Kobuleti (Georgia) and Pensacola (Florida, USA) on September 07, 2026**
+
+A. Amiranashvili; V. Chikhladze; N. Jamrishvili; Kh. Tavidashvili et al. (author metadata incomplete) · *Georgia Integrated Library Information System Consortium's Digital Repositary (Tbilisi State University) · pp. 62–65* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://openlibrary.ge/handle/123456789/11731) · [Evidence](https://openalex.org/W7250279077)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -885,6 +940,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-01084b0afe45"></a>
+**2025 · Impacts of cold pool strength on tornado production in quasi-linear convective systems**
+
+Garrett Statum · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/132649) · [Evidence](https://openalex.org/W7220828614)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f6c93b45aa02"></a>
 **2025 · Influence of swirl ratio on the structure and dynamics of tornado-like vortices**
 
@@ -915,6 +981,17 @@ Martin A. Satrio; Michael C. Coniglio; Erik N. Rasmussen; Conrad L. Ziegler; Dan
 [DOI](https://doi.org/10.1175/mwr-d-24-0051.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-24-0051.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-71f3d791a49a"></a>
+**2025 · Multiscale environmental flow dynamics: particle settling, turbulence modulation, and tornadic vortices**
+
+Soohyeon Kang · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/132645) · [Evidence](https://openalex.org/W7220789807)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1006,6 +1083,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-317d9945da86"></a>
+**2025 · Supercell-like Storm-Scale and Tornado-Scale Processes in Simulated and Observed Quasi-Linear Convective Systems**
+
+Morgan Schneider et al. (author metadata incomplete) · *SHAREOK (University of Oklahoma; University of Central Oklahoma)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://shareok.org//handle/11244/341616) · [Evidence](https://openalex.org/W7137633086)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-1fa6eaf95796"></a>
 **2025 · Surface Cold Pool Observations near Tornadic and Nontornadic QLCS Mesovortices during PERiLS**
 
@@ -1025,6 +1113,17 @@ Robert Schrader Robert Hogan-Schrader · *Zenodo* · `preprint` · `direct` · `
 [DOI](https://doi.org/10.5281/zenodo.16335763) · [Open PDF](https://zenodo.org/records/16335764/files/Surface_Cooling_Induced_Vortex_Descent_and_Reactive_Drift__A_New_Framework_for_Tornado_Touchdown_and_Motion.pdf) · [Evidence](https://openalex.org/W7235034090)
 
 A proposed mechanism in a repository deposit. No independent validation established. Repository manuscript. No peer-reviewed edition verified.
+
+---
+
+<a id="ref-289bd9c736af"></a>
+**2025 · The Impacts Of Hydrometeor Centrifuging On Numerical Simulations Of Supercells And Tornado-Like Vortices**
+
+Ronald Stenz · *UND Scholarly Commons (University of North Dakota)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://commons.und.edu/theses/8248) · [Evidence](https://openalex.org/W7128654243)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1488,6 +1587,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c0208154009a"></a>
+**2024 · 黄土高原一次疑似龙卷天气的中尺度特征**
+
+徐娟娟; 刘慧敏; 刘勇; 冯典; 肖贻青 et al. (author metadata incomplete) · *沙漠与绿洲气象 · vol. 18 · no. 3* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cjournal.hep.com.cn/1002-0799/CN/1160179639353270465) · [Evidence](https://smylzqx.alljournals.cn/smylz/article/html/20220812002) · [Evidence](https://openalex.org/W7252515981)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-3f5b744c4b54"></a>
 **2023 · A Comparative Analysis of Two Mediterranean Tornado Hotspots**
 
@@ -1592,7 +1702,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 G. S. Golitsyn; A. V. Chernokulsky; N. V. Vazaeva · *Doklady Earth Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1134/s1028334x23601554) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1028334x23601554)
+[DOI](https://doi.org/10.1134/s1028334x23601554) · [Evidence](https://doi.org/10.31857/s2686739723601400) · [Evidence](https://openalex.org/W4394829852) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1028334x23601554)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1606,6 +1716,17 @@ Pavel Bělík; Douglas P. Dokken; Mikhail M. Shvartsman; Eric Bibelnieks; Robert
 [DOI](https://doi.org/10.4236/ojfd.2023.133012) · [Open PDF](https://www.scirp.org/journal/PaperDownload.aspx?paperID=125828) · [Evidence](https://api.crossref.org/works/10.4236%2Fojfd.2023.133012)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-93563e14da83"></a>
+**2023 · Examining the role of deep convective updrafts in QLCS tornadogenesis using observations and real-world modeling**
+
+Edward Clarence Wolff · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/121529) · [Evidence](https://openalex.org/W7220752142)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1642,6 +1763,17 @@ Crossref metadata. Study design, results and code execution remain unverified. V
 
 ---
 
+<a id="ref-c11eea575ea2"></a>
+**2023 · Mathematical modeling of the movement of gas particles inside a tornado**
+
+Yuriĭ Aleksandrovich Chirkunov; Elena Olegovna Pikmullina et al. (author metadata incomplete) · *zbMATH Open · vol. 2023 · no. 3 · pp. 18–31* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/8092007) · [Evidence](https://openalex.org/W7252367592)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6c07282026a4"></a>
 **2023 · Modeling Near-Surface Turbulence in Large-Eddy Simulations of a Tornado: An Application of Thin Boundary Layer Equations**
 
@@ -1661,6 +1793,17 @@ Giuseppe Di Labbio; Hamid Ait Abderrahmane; Mohamed Fayed; Hoi Dick Ng · *Physi
 [DOI](https://doi.org/10.1103/physrevfluids.8.110504) · [Evidence](https://doi.org/10.1103/aps.dfd.2022.gfm.p0005) · [Evidence](https://api.crossref.org/works/10.1103%2Faps.dfd.2022.gfm.p0005)
 
 The journal article accompanies a fluid dynamics poster. The bucket experiment is a physical analogy.
+
+---
+
+<a id="ref-467fe59f4942"></a>
+**2023 · Numerical analysis of tornado flows using Taylor-Galerkin and CBS methods with mesh adaptation**
+
+Miguel Angel Aguirre · *Lume (Universidade Federal do Rio Grande do Sul)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10183/271825) · [Evidence](https://openalex.org/W7119370092)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1760,6 +1903,17 @@ Ning Jiang; Boqi Liu; Congwen Zhu; Yanying Chen · *Environmental Research Lette
 [DOI](https://doi.org/10.1088/1748-9326/acc880) · [Open PDF](https://iopscience.iop.org/article/10.1088/1748-9326/acc880/pdf) · [Evidence](https://api.crossref.org/works/10.1088%2F1748-9326%2Facc880)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-61b17de7fe3b"></a>
+**2023 · Severe weather and tornado formation in Taquarituba/SP: an application of the WRF model as an analysis tool**
+
+Dayana Rabelo. TOLEDO · *Repositório Institucional da UFCG (Universidade Federal de Campina Grande)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://dspace.sti.ufcg.edu.br:8080/jspui/handle/riufcg/32336) · [Open PDF](https://dspace.sti.ufcg.edu.br/bitstream/riufcg/32336/1/DAYANA%20RABELO%20TOLEDO%20-%20TESE%20%28PPGMet%29%202023.pdf) · [Evidence](https://openalex.org/W7120762089)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -1953,7 +2107,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Todd A. Murphy; Tessa M. Stetzer; Lauren Walker; Tyler Fricker; Brad Bryant; Charles Woodrum · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2022.1004) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2022.1004)
+[DOI](https://doi.org/10.15191/nwajom.2022.1004) · [Open PDF](https://www.ulm.edu/employee/tfricker/pdf/17.pdf) · [Evidence](https://www.ulm.edu/employee/tfricker/publication.html) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2022.1004)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2011,6 +2165,17 @@ Trevor J. Hughes · *Catastrophic Incidents* · `chapter` · `direct` · `biblio
 [DOI](https://doi.org/10.1201/9781003360759-40) · [Evidence](https://api.crossref.org/works/10.1201%2F9781003360759-40)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-faa8663df9f3"></a>
+**2022 · Investigating the longevity of significant-tornado producing supercells**
+
+Rylan J Housenga · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/115443) · [Evidence](https://openalex.org/W7220814703)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -2562,6 +2727,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-42954e3ef65e"></a>
+**2021 · Novel Tornado-Like Vortex Generator with Intelligent Controller**
+
+Xin Liu · *UWSpace (University of Waterloo)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10012/16765) · [Open PDF](https://uwspace.uwaterloo.ca/bitstreams/70ae7411-cb0f-4906-952c-7cc5ec2ac8c1/download) · [Evidence](https://openalex.org/W3135876468)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-27ac9d5186ef"></a>
 **2021 · Numerical simulation of a violent supercell tornado over Vienna airport initialized and initiated with a cloud model**
 
@@ -2570,6 +2746,17 @@ Vlado Spiridonov; Mladjen Ćurić; Goran Velinov; Boro Jakimovski · *Atmospheri
 [DOI](https://doi.org/10.1016/j.atmosres.2021.105758) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2021.105758)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-f8a07af06367"></a>
+**2021 · Numerical simulation of tornado flows using anisotropic mesh adaptation**
+
+Miguel Angel Aguirre; Renato Vaz Linn; Alexandre Luis Braun et al. (author metadata incomplete) · *Lume (Universidade Federal do Rio Grande do Sul)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10183/299301) · [Evidence](https://openalex.org/W7113553103)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -2636,6 +2823,17 @@ Julio C. Marín; Bradford S. Barrett; Diana Pozo · *Atmospheric Research* · `j
 [DOI](https://doi.org/10.1016/j.atmosres.2020.105301) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2020.105301)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-08d404570506"></a>
+**2021 · Thunderstorms and Tornadoes**
+
+Gregory J. Hakim; Jérôme Patoux · *Weather · pp. 209–225* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1017/9781108963688.013) · [Evidence](https://doi.org/10.1017/9781108264983.013) · [Evidence](https://openalex.org/W3198269748) · [Evidence](https://openalex.org/W4206167830)
+
+Weather, second edition, by Hakim and Patoux. A different book from the earlier AMS Weather Book chapter.
 
 ---
 
@@ -2716,6 +2914,50 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-833eedc7fa03"></a>
+**2020 · 1999年9月24日に東海地方で発生した竜巻の観測と数値実験 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)**
+
+坪木 和久 et al. (author metadata incomplete) · *気象研究ノート · no. 243 · pp. 166–179* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853833441827584) · [Evidence](https://openalex.org/W3097675509)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2a2074869b42"></a>
+**2020 · 2006年11月7日に発生した佐呂間竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)**
+
+加藤 輝之 et al. (author metadata incomplete) · *気象研究ノート · no. 243 · pp. 135–147* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853832249576704) · [Evidence](https://openalex.org/W3097088255)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9ede1efa40fb"></a>
+**2020 · 2006年台風第13号に伴って発生した延岡竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)**
+
+益子 渉 et al. (author metadata incomplete) · *気象研究ノート · no. 243 · pp. 148–156* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520009408735911424) · [Evidence](https://openalex.org/W3096128637)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-879f03c12686"></a>
+**2020 · 2012年5月6日に発生したつくば竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)**
+
+益子 渉 et al. (author metadata incomplete) · *気象研究ノート · no. 243 · pp. 157–165* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520009408546351360) · [Evidence](https://openalex.org/W3096744686)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e83e8abb29df"></a>
 **2020 · A multiscale analysis of the tornadoes of 30–31 May 2019 in south-central Chile**
 
@@ -2741,9 +2983,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-27cb53edbd76"></a>
 **2020 · An Antisymmetric Solution of the 3D Incompressible Navier–Stokes Equations with “Tornado-Like” Behavior**
 
-C. Boldrighini; S. Frigio; P. Maponi; A. Pellegrinotti; Ya. G. Sinai · *Journal of Experimental and Theoretical Physics* · `journal` · `direct` · `bibliographic`
+C. Boldrighini; S. Frigio; P. Maponi; A. Pellegrinotti; Ya. G. Sinai · *Journal of Experimental and Theoretical Physics* · `journal` · `context` · `bibliographic`
 
-[DOI](https://doi.org/10.1134/s1063776120060023) · [Open PDF](https://arxiv.org/pdf/1910.13833) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1063776120060023)
+[DOI](https://doi.org/10.1134/s1063776120060023) · [Open PDF](https://arxiv.org/pdf/1910.13833) · [Evidence](https://doi.org/10.31857/s0044451020080167) · [Evidence](https://openalex.org/W4234011957) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1063776120060023)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2760,6 +3002,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ec7c2b2bf17a"></a>
+**2020 · Analysis of the Impact of Frontal Boundaries on the Ingredients Needed for Tropical Cyclone Tornadogenesis**
+
+Lawrence E. Armstrong; Y.-L. Lin et al. (author metadata incomplete) · *North Carolina A&T State University* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.ncat.edu/cgi/viewcontent.cgi?article=1002&context=gradresearchsymposium20) · [Evidence](https://openalex.org/W3046626567)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-1b817b61083f"></a>
 **2020 · ANÁLISE DE POSSÍVEL TORNADO NA CIDADE DE TAPEJARA, RIO GRANDE DO SUL**
 
@@ -2768,6 +3021,28 @@ Jessica Zanivan; Rafaela Pollon; Pedro Germano Murara · *REVISTA GEONORTE · vo
 [DOI](https://doi.org/10.21170/geonorte.2020.v.11.n.37.22.38)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-7085c9f94b3b"></a>
+**2020 · April 13, 2020 South Carolina Tornado Outbreak - Open File Report**
+
+South Carolina Department of Natural Resources et al. (author metadata incomplete) · *South Carolina State Climatology Office* · `report` · `direct` · `bibliographic`
+
+[Open PDF](https://dnr.sc.gov/climate/sco/Publications/April13Tornadoes_Final.pdf) · [Evidence](https://dc.statelibrary.sc.gov/handle/10827/58251) · [Evidence](https://openalex.org/W7200584398) · [Evidence](https://openalex.org/W7199304213)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-cd748af21cae"></a>
+**2020 · Cape Cod: No Tornadoes since 1977, Then Five within a Year**
+
+Matthew Cappucci · *100th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2020Annual/webprogram/Paper370141.html) · [Evidence](https://openalex.org/W3034205367)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -2835,6 +3110,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8119b74f62a2"></a>
+**2020 · Examining Environmental Conditions, Storm-scale Characteristics, and Tornado Potential in Observed and Simulated Supercell Thunderstorms**
+
+Matthew D. Flournoy et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/325303) · [Evidence](https://openalex.org/W3167993712)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6aec694ae768"></a>
 ### 2020 · Examining Terrain Effects on Upstate New York Tornado Events Utilizing High-Resolution Model Simulations
 
@@ -2852,6 +3138,17 @@ Uses a Mechanicville tornado case to study how the Hudson and Mohawk valleys cou
 [DOI](https://doi.org/10.54014/2ng3-e87z) · [Evidence](https://scholarsarchive.library.albany.edu/honorscollege_daes/19)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-f2170942dcf7"></a>
+**2020 · Formation Process of a Tornado that Formed in a Quasi Linear Convective System Over Kanto Plain, Japan**
+
+Eigo Tochimoto; Hiroshi Niino et al. (author metadata incomplete) · *Japan Geoscience Union* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jpgu2020/subject/AAS01-03/detail) · [Evidence](https://openalex.org/W3119697129)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -2908,6 +3205,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4bdb82acdf23"></a>
+**2020 · Mesoscale Modelling of Waterspouts: An Offshore Wind Energy Perspective**
+
+Qing Yu · *Research Repository (Delft University of Technology)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://resolver.tudelft.nl/a8d1c209-358e-486e-a6de-8ed52f5cfef2) · [Evidence](https://openalex.org/W3098477243)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d7e872f6872a"></a>
+**2020 · Numerical simlation of tornado occured at Nobeoka accompanied by TC1917**
+
+Junshi Ito; Hiroshi Niino et al. (author metadata incomplete) · *Japan Geoscience Union* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jpgu2020/subject/AAS15-P05/detail) · [Evidence](https://openalex.org/W3152239285)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-36ee32c0deac"></a>
 **2020 · Numerical study of debris flight in a tornado-like vortex**
 
@@ -2952,6 +3271,17 @@ Crossref metadata. Study design, results and code execution remain unverified. P
 
 ---
 
+<a id="ref-55135e03ef09"></a>
+**2020 · Sensitivity of a Winter Tornado Outbreak to Upstream SSTs**
+
+Maria J. Molina; J. T. Allen; A. F. Prein · *100th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2020Annual/webprogram/Paper365429.html) · [Evidence](https://openalex.org/W2997023459)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-c6afdc8672a9"></a>
 **2020 · Students of Purdue Observing Tornadic Thunderstorms for Research (SPOTTR) A Severe Storms Field Work Course at Purdue University**
 
@@ -2963,6 +3293,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-767fe698110c"></a>
+**2020 · Synoptic analysis and modeling of tornadoes events by using ground-based remote sensing systems in the Mediterranean region**
+
+Ramazan Özgenç · *Istanbul Technical University Academic Open Archive (Istanbul Technical University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11527/20091) · [Open PDF](https://polen.itu.edu.tr/bitstreams/d00624c9-987c-4503-a465-f7d8f1712ac3/download) · [Evidence](https://openalex.org/W7117399699)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-41a31acd0871"></a>
 **2020 · The Effect of Surface Drag Strength on Mesocyclone Intensification and Tornadogenesis in Idealized Supercell Simulations**
 
@@ -2971,6 +3312,17 @@ Brett Roberts; Ming Xue; Daniel T. Dawson · *Journal of the Atmospheric Science
 [DOI](https://doi.org/10.1175/jas-d-19-0109.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-19-0109.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1c7e308f7ce8"></a>
+**2020 · The impact of surface drag on the low-level structure of tornadic storms in idealized simulations**
+
+Qin Jiang; Daniel T. Dawson et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2020* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2020AGUFMA134...04J/abstract) · [Evidence](https://openalex.org/W3206179376)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3016,6 +3368,39 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-6a53cdbd10e4"></a>
+**2020 · Tornado Formation by Rotating Plumes**
+
+Bruce Sutherland; Yongxing Ma; M. R. Flynn; D. Frank; P. F. Linden; Daphné Lemasquerier; Michaël Le Bars; Corentin Pacary; Timothée Jamin; Thierry Dauxois; Sylvain Joubaud et al. (author metadata incomplete) · *APS Division of Fluid Dynamics Meeting Abstracts* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2020APS..DFDH13004S/abstract) · [Evidence](https://openalex.org/W3194340878)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-907cc9a71bbe"></a>
+**2020 · Tornado's en zware windstoten in Oost-Nederland op 4 juni 2019**
+
+Nadia Bloemendaal; Bram van 't Veen; Jordi Huirne; Reinout van den Born; Michiel Baatsen et al. (author metadata incomplete) · *VU Research Portal · vol. 29 · no. 1 · pp. 4–9* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://research.vu.nl/en/publications/21bc11aa-99c8-4be7-8d11-839dece742d8) · [Evidence](https://openalex.org/W3021090197)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-276284aa84cd"></a>
+**2020 · Tornados de fuego**
+
+Jason Forthofer et al. (author metadata incomplete) · *Dialnet (Universidad de la Rioja) · no. 525 · pp. 66–73* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://dialnet.unirioja.es/servlet/articulo?codigo=7509899) · [Evidence](https://openalex.org/W3082796641)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-466dbc196f29"></a>
 **2020 · Tornado’s Compressibility**
 
@@ -3038,6 +3423,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3297d27e5a66"></a>
+**2020 · “山竹”（1822）台风外围佛山强龙卷天气过程观测分析**
+
+植江玲; 张伟强; 黄先香 et al. (author metadata incomplete) · *气象与减灾研究 · vol. 42 · no. 4 · pp. 251–260* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://journal.weather.cn/ch/reader/view_abstract.aspx?flag=1&file_no=qxyjzyj-2019-04-02&journal_id=qxyjzyj) · [Evidence](https://openalex.org/W3018580788)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6a09e25a62af"></a>
+**2020 · メソβスケール渦に伴う海上の竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)**
+
+栃本 英伍 et al. (author metadata incomplete) · *気象研究ノート · no. 243 · pp. 185–192* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520009408822962432) · [Evidence](https://openalex.org/W3095973682)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e894b3407b1f"></a>
 **2020 · 中国热带气旋龙卷的气候统计特征(2006~2018)**
 
@@ -3046,6 +3453,17 @@ SUEKI Kenta; 瑞琳 周; 兰强 白; 智勇 孟; 桂兴 陈 · *SCIENTIA SINICA 
 [DOI](https://doi.org/10.1360/sste-2020-0041) · [Open PDF](https://www.sciengine.com/doi/pdf/C86577C1B06B4E18AE1D750668EAC7DA) · [Evidence](https://api.crossref.org/works/10.1360%2Fsste-2020-0041)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-3ca24e89cfc2"></a>
+**2020 · 冬季日本海の竜巻 (竜巻を識る) -- (数値実験による竜巻の再現性と問題点)**
+
+下瀬 健一 et al. (author metadata incomplete) · *気象研究ノート · no. 243 · pp. 129–134* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520290882020404096) · [Evidence](https://openalex.org/W3095024841)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3082,6 +3500,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-0ae75ada92bb"></a>
+**2019 · A Numerical Case Study on a Tornado that Formed in a Quasi Linear Convective System**
+
+Eigo Tochimoto; Hiroshi Niino et al. (author metadata incomplete) · *Japan Geoscience Union* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jpgu2019/subject/AAS01-03/detail) · [Evidence](https://openalex.org/W3042668840)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-b37738816e2e"></a>
 **2019 · A Violently Tornadic Supercell Thunderstorm Simulation Spanning a Quarter-Trillion Grid Volumes: Computational Challenges, I/O Framework, and Visualizations of Tornadogenesis**
 
@@ -3104,6 +3533,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-6ff1fe1aa91b"></a>
+**2019 · An investigation concerning the simulation of tornado-like vortices**
+
+Stefanie Gillmeier · *University of Birmingham Institutional Research Archive (University of Birmingham)* · `thesis` · `context` · `bibliographic`
+
+[Open PDF](https://etheses.bham.ac.uk//id/eprint/9202/1/Gillmeier2019PhD.pdf) · [Evidence](https://openalex.org/W2969236292)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9264a2c8608f"></a>
+**2019 · An Observation and Modeling Analysis of the April 16, 2011 North Carolina Tornado Outbreak**
+
+Christopher S Kelly et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2019* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2019AGUFMGC43L1435K/abstract) · [Evidence](https://openalex.org/W3169938389)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2c773bd42635"></a>
+**2019 · Analyzing the Role of a Long-Lived Mesoscale Convective Vortex in Mesoscale Ensemble Analyses of the 24 August 2016 Indiana-Ohio-Ontatio Tornado Outbreak**
+
+John Cole; M. Asel; S. Harrel; D. T. Dawson II; M. E. Baldwin · *99th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2019Annual/webprogram/Paper356160.html) · [Evidence](https://openalex.org/W2972255380)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-d59b3b55d478"></a>
 **2019 · Are Tornado Vortex Generators fit for purpose?**
 
@@ -3112,6 +3574,28 @@ Chris Baker; Mark Sterling · *Journal of Wind Engineering and Industrial Aerody
 [DOI](https://doi.org/10.1016/j.jweia.2019.05.011) · [Open PDF](https://pure-oai.bham.ac.uk/ws/files/61498930/Tornado_scaling_spaper_for_PURE_update.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2019.05.011)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-00481ab1db92"></a>
+**2019 · Calculation of the kinetic energy in the bottom part of the tornado in the stationary case**
+
+Olga V. Opryshko; I. Yu. Krutova et al. (author metadata incomplete) · *International Nuclear Information System* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://inis.iaea.org/Search/search.aspx?orig_q=RN:52045105) · [Evidence](https://openalex.org/W3191486672)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-93cfee4a142e"></a>
+**2019 · Coherent structures in tornado-like vortices**
+
+M. Karami; H. Hangan; L. Carassale; H. Peerhossaini · *Physics of Fluids · vol. 31 · no. 8* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1063/1.5111530) · [Evidence](https://openalex.org/W2970566598)
+
+Journal experiments involve an expanded author list and modal analysis, separate from the earlier conference proceedings.
 
 ---
 
@@ -3181,6 +3665,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-070ac39b750c"></a>
+**2019 · La energía del entorno donde se desarrolló el tornado del 27 de enero de 2019 en La Habana**
+
+Mario Carnesoltas-Calvo; Marlin Gutiérrez-Rivera et al. (author metadata incomplete) · *Revista Cubana de Meteorología · vol. 25 · no. 3* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rcm.insmet.cu/index.php/rcm/article/download/489/753) · [Evidence](https://openalex.org/W2978840524)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b0e48c800fc3"></a>
 **2019 · Large Eddy Simulation of a Tornado Flow Around a Train**
 
@@ -3189,6 +3684,39 @@ K. Obara; S. Krajnovic; G. Minelli; B. Basara; N. Okura; M. Suzuki · *ERCOFTAC 
 [DOI](https://doi.org/10.1007/978-3-030-04915-7_77) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-04915-7_77)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ec7c60da1997"></a>
+**2019 · Mid-South Tornado Pattern Classification, Synoptic Scale**
+
+Anna Wanless · *99th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2019Annual/webprogram/Paper355843.html) · [Evidence](https://openalex.org/W3028417343)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2e9d798fce18"></a>
+**2019 · Modal Analysis And Analytical Modeling Of Tornado-Like Vortices**
+
+Mohammad Amin Karami · *Scholarship@Western (Western University)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.14721/29596) · [Open PDF](https://uwo.scholaris.ca/bitstreams/c72d94b9-c5f8-442e-b8c2-4f6467f7d617/download) · [Evidence](https://openalex.org/W2982510207)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-024640066379"></a>
+**2019 · New Insights on the Role of the Forward-Flank Downdraft in Tornado Evolution from Very High-Resolution Simulations**
+
+Catherine A. Finley et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2019* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2019AGUFM.A51G..05F/abstract) · [Evidence](https://openalex.org/W3023451125)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3291,6 +3819,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-02c4d17ab772"></a>
+**2019 · Review of the 2010 Northern Arizona Tornado Outbreak**
+
+Paige Swenson et al. (author metadata incomplete) · *Scholarly Commons (Embry–Riddle Aeronautical University)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://commons.erau.edu/pr-discovery-day/2019/posters-and-presentations-demonstrations/22) · [Evidence](https://openalex.org/W3047353828)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-6800d1564b4f"></a>
 **2019 · Role of giant dielectric permittivity effect during tornado generation process**
 
@@ -3310,6 +3849,50 @@ Mikhail Borisovich Gavrikov; Aleksei Aleksandrovich Tayurskiy · *Keldysh Instit
 [DOI](https://doi.org/10.20948/prepr-2019-42)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-4dc34b014927"></a>
+**2019 · Study on surface roughness effect to flow characteristics in tornado**
+
+David Bodine et al. (author metadata incomplete) · *京都大学防災研究所年報 · vol. 62 · no. A · pp. 148–151* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://repository.kulib.kyoto-u.ac.jp/bitstreams/652e263d-bb79-4069-a115-f7f8e6afb631/download) · [Open PDF](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/652e263d-bb79-4069-a115-f7f8e6afb631/content) · [Evidence](https://openalex.org/W7208481812)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-19af584678b9"></a>
+**2019 · Synoptic and Orographic Influences on The 2010 Northern Arizona Tornado Outbreak**
+
+Paige Swenson et al. (author metadata incomplete) · *Scholarly Commons (Embry–Riddle Aeronautical University)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://commons.erau.edu/pr-undergraduate-research-symposium/2019/presentations/6) · [Evidence](https://openalex.org/W3019704152)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a1a6668f8846"></a>
+**2019 · The 2018 Greensboro Tornado: Complications and Challenges of Surveying and Providing Relief in an Urban Environment**
+
+Ryan T. Ellis; N. M. Petro; D. Campbell · *99th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/2019Annual/webprogram/Paper349371.html) · [Evidence](https://openalex.org/W3029528928)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9c53245bfb05"></a>
+**2019 · The Effects of Terrain on an Idealized Tornado using a Large-Eddy Simulation**
+
+Martin A. Satrio et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/321081) · [Evidence](https://openalex.org/W2996093593)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3346,6 +3929,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-63065c0bf410"></a>
+**2019 · The Potential Role of a Downslope Windstorm and Associated Hydraulic Jump in the Formation of a Fire Tornado during the 2018 Carr Fire in Redding, CA**
+
+N. S. Wagenbrenner; Jason Forthofer et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2019* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2019AGUFM.A21R2687W/abstract) · [Evidence](https://openalex.org/W3165816307)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-9f7746a65e51"></a>
 **2019 · Theories on Tornado and Waterspout Formation in Ancient Greece and Rome**
 
@@ -3365,6 +3959,28 @@ Alan W. Black; John A. Knox; Jared A. Rackley; Nicholas S. Grondin · *Bulletin 
 [DOI](https://doi.org/10.1175/bams-d-17-0176.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-17-0176.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-b1f7066187f8"></a>
+**2019 · Tornado que afectó La Habana el 27 de enero de 2019**
+
+Mario Carnesoltas-Calvo; Alis Varela-de la Rosa; Maibys Sierra-Lorenzo; Miriam T. Llanes-Monteagudo; Orlando Rodríguez-González; Armando Caymares-Ortiz; Elier Pila-Fariñas; Rafael Valdés-Alberto; Marlin Gutiérrez-Rivera; Luis E. Ramos-Guadalupe et al. (author metadata incomplete) · *DOAJ (DOAJ: Directory of Open Access Journals) · vol. 25 · no. 3* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://doaj.org/article/94eb5ba26d1c4b3cbd42789cff683c6b) · [Evidence](https://openalex.org/W2977494783)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-224d9c459f9d"></a>
+**2019 · Tornado v Mahničih**
+
+Klemen Bandelj et al. (author metadata incomplete) · *University of Ljubljana* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repozitorij.uni-lj.si/IzpisGradiva.php?id=111328&lang=slv) · [Evidence](https://openalex.org/W3190726476)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -3445,6 +4061,17 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-53304feeb1b2"></a>
+**2019 · 竜巻を生ずる温帯低気圧 (総特集 大気・海洋の渦・対流・シア流とその相互作用 : 新野宏教授退職記念号) -- (低気圧)**
+
+栃本 英伍 et al. (author metadata incomplete) · *号外海洋 · no. 62 · pp. 49–54* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520573330729288448) · [Evidence](https://openalex.org/W3093683044)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b2b35f21595b"></a>
 **2018 · 1984 Ivanovo tornado outbreak: Determination of actual tornado tracks with satellite data**
 
@@ -3453,6 +4080,17 @@ Alexander Chernokulsky; Andrey Shikhov · *Atmospheric Research* · `journal` ·
 [DOI](https://doi.org/10.1016/j.atmosres.2018.02.011) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2018.02.011)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-af4f303bd710"></a>
+**2018 · A Case of Prolific QLCS Tornado Production: The Lower Mississippi River Valley Tornado Outbreak of 30 April, 2017**
+
+Chad Entremont; A. E. Cohen; N. Fenner; S. K. Hefferan; J. D. Lamb; T. Winesett · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper337455.html) · [Evidence](https://openalex.org/W2787868234)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3467,6 +4105,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e535ba104f8c"></a>
+**2018 · A Glimpse into the Future of IDSS with Probabilistic Hazard Information (PHI) for Tornadoes**
+
+James Correia Jr.; D. LaDue; C. Karstens · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper335549.html) · [Evidence](https://openalex.org/W2787482338)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-41c4fd2a87de"></a>
+**2018 · A LAGRANGIAN PERSPECTIVE OF MESOCYCLONES AND DOWNDRAFTS IN OBSERVED AND NUMERICALLY SIMULATED SUPERCELLS**
+
+Daniel Betten et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/299851) · [Evidence](https://openalex.org/W3170071763)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-839644751071"></a>
 **2018 · A Mathematical Model Governing Tornado Dynamics: An Exact Solution of a Generalized Model**
 
@@ -3475,6 +4135,28 @@ Sanjay Kumar Pandey; Jagdish Prasad Maurya · *Zeitschrift für Naturforschung A
 [DOI](https://doi.org/10.1515/zna-2018-0206)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-62e3e2135f9b"></a>
+**2018 · A Mesoscale Analysis of the Development of Storms and Transition to Supercells during the Indiana and Ohio Tornado Outbreak of 24 August 2016**
+
+Jeffrey W. Frame; K. T. Gray · *29th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/29SLS/webprogram/Paper348222.html) · [Open PDF](https://studio.m-anage.com/ams/29SLS/webprogram/Manuscript/Paper348222/August24.pdf) · [Research materials](https://studio.m-anage.com/ams/29SLS/webprogram/Handout/Paper348222/SLS_2018_Poster.pdf) · [Evidence](https://openalex.org/W3160471851)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0eb4a9ef00b9"></a>
+**2018 · A Rare Clockwise Tornado in Tennessee**
+
+Davis Nolan · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper333763.html) · [Evidence](https://openalex.org/W2883074977)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3489,6 +4171,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-5017faf18385"></a>
+**2018 · A Statistical Examination of Severe Tornadic and Nontornadic Quasi-Linear Convective Systems**
+
+Devin Chehak; J. W. Frame · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper338496.html) · [Evidence](https://openalex.org/W2889453723)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e91e0111ad6e"></a>
+**2018 · A tornadic supercell in the Mediterranean: sensitivity experiments to orography and sea surface temperature**
+
+MARIO MIGLIETTA et al. (author metadata incomplete) · *CNR ExploRA* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://iris.cnr.it/handle/20.500.14243/356187) · [Evidence](https://openalex.org/W7250779546)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-9e10b237d774"></a>
 **2018 · An Immersed-Boundary (Ib)-Based 3D Tornado Model And Its Application**
 
@@ -3497,6 +4201,50 @@ Xixiong Guo; Jun Cao · *Progress in Canadian Mechanical Engineering* · `confer
 [DOI](https://doi.org/10.25071/10315/35306)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-06edb02556b4"></a>
+**2018 · An investigation of the development of supercells in the Indiana and Ohio tornado outbreak of 24 August 2016 using a WRF model simulation**
+
+Kevin T. Gray · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/101619) · [Evidence](https://openalex.org/W2893408243)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e873ba0ede0e"></a>
+**2018 · An Unmanned Aerial Vehicle (UAV) Site Investigation of the 29 April 2017 Canton, Texas, Tornado**
+
+Melissa A. Wagner; R. Doe · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper335583.html) · [Evidence](https://openalex.org/W2793195474)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-350e871ab747"></a>
+**2018 · An Unusual Line of Tornadic Supercells**
+
+Donald W. Burgess; A. E. Reinhart · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348473.html) · [Evidence](https://openalex.org/W2914917950)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bd3af0f18bb6"></a>
+**2018 · Analyses of a Severe MCS and Tornadic Mesovortex Observed by PECAN on 5–6 July 2015**
+
+Matthew D. Flournoy; M. C. Coniglio; C. L. Ziegler · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper332524.html) · [Evidence](https://openalex.org/W2786367320)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3511,6 +4259,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-afc8a33827a0"></a>
+**2018 · Case Study of Thunderstorm Rotation Patterns in a Tornadic and Non-Tornadic Supercell near Scranton, PA on Feb 25 2017**
+
+Michael Hosek · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper338271.html) · [Evidence](https://openalex.org/W2786457446)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-b9e4e95505c7"></a>
 **2018 · Characteristics of Tornado-Like Vortices Simulated in a Large-Scale Ward-Type Simulator**
 
@@ -3519,6 +4278,83 @@ Zhuo Tang; Changda Feng; Liang Wu; Delong Zuo; Darryl L. James · *Boundary-Laye
 [DOI](https://doi.org/10.1007/s10546-017-0305-7) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10546-017-0305-7)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-6a9c5de8f8db"></a>
+**2018 · Cold Pool Horizontal Streamwise Vorticity During Tornadogenesis and Maintenance in a Simulated Supercell Thunderstorm**
+
+Kelton T. Halbert; L. Orf; A. W. Dixon · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348513.html) · [Evidence](https://openalex.org/W2999629915)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8e1bd3e7dfb5"></a>
+**2018 · Comparing Observations and Simulations of the Streamwise Vorticity Current in a Tornadic Supercell Storm**
+
+Alex Schueth · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/74411) · [Evidence](https://openalex.org/W2962936909)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4e935852974b"></a>
+**2018 · Comparison of Tornadic and Nontornadic Convective Cells in Hurricane Harvey**
+
+Christopher J. Nowotarski; R. Cheatham; S. Overpeck; R. Edwards · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348418.html) · [Evidence](https://openalex.org/W2977955955)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-df800d057925"></a>
+**2018 · Confirming Bottom-up Tornadogenesis in the 31 May 2013 El Reno Tornado**
+
+Jana B. Houser; A. Seimon; K. J. Thiem; H. B. Bluestein; S. Talbot; J. C. Snyder; J. Allen · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348256.html) · [Presentation materials](https://studio.m-anage.com/ams/29SLS/webprogram/Manuscript/Paper348256/2018%20SLS%20El%20Reno%20extended%20abstract.pdf) · [Evidence](https://openalex.org/W2970219798)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-532b116366b8"></a>
+**2018 · Creation and Evaluation of Calibrated Tornado Intensity Guidance Using the Significant Tornado Parameter**
+
+Caleb Grunzke; I. L. Jirak; B. T. Smith · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper328756.html) · [Evidence](https://openalex.org/W2794694396)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8a347f5ed181"></a>
+**2018 · December 26 2015 North Texas Tornado Outbreak**
+
+Greg Fields · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper334946.html) · [Evidence](https://openalex.org/W2807847264)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-558d0f836743"></a>
+**2018 · Determining Favorable Atmospheric Conditions for Waterspout Development in South Florida**
+
+Ian R. Lee; S. Konarik · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper333570.html) · [Presentation materials](https://studio.m-anage.com/ams/98Annual/webprogram/Handout/Paper333570/Waterspout_Poster_IRL.pdf) · [Evidence](https://openalex.org/W2788259435)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3533,6 +4369,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-f2f161d369cf"></a>
+**2018 · Electrohydrodynamic Model of Forming Tornado and Downburst from the Thundercloud**
+
+S. А. Маslov; V. L. Natyaganov et al. (author metadata incomplete) · *Mechanics, Material Science and Engineering Journal · vol. 19 · no. 1 · pp. 1–10* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://istina.msu.ru/publications/article/168180105/) · [Evidence](https://openalex.org/W2971715083)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-753a10f6061d"></a>
+**2018 · Environment and Evolution of the 3 April 2018 Tornadic QLCS across North Alabama during VORTEX-SE**
+
+Anthony W. Lyza; K. R. Knupp; M. I. Biggerstaff; A. A. Alford · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348654.html) · [Evidence](https://openalex.org/W3129559016)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-c9f825543e98"></a>
 **2018 · Estudio de evento de tornado en San Cristóbal de Las Casas, Chiapas, México**
 
@@ -3544,6 +4402,39 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-5f504089d0be"></a>
+**2018 · Evidence of Tornadoes Reaching the Countries of Rio Branco do Ivai and Rosario de Ivai, Southern Brazil on June 6, 2017**
+
+Ricardo Gobato; Marcia Regina Risso Gobato et al. (author metadata incomplete) · *viXra · vol. 6 · no. 4 · pp. 1–6* · `preprint` · `direct` · `bibliographic`
+
+[Open PDF](https://vixra.org/pdf/1909.0110v1.pdf) · [Evidence](https://openalex.org/W2948094974)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e351730b65c0"></a>
+**2018 · Evolution of the Tornadic 13-14 April 2018 Quasi-Linear Convective System (QLCS) Observed During VORTEX-SE 2018**
+
+Michael I. Biggerstaff; A. A. Alford; G. D. Carrie; C. King; T. A. Murphy; N. R. Slaughter; C. L. Ziegler; E. N. Rasmussen · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348391.html) · [Evidence](https://openalex.org/W2986762734)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6faa9bf2b50e"></a>
+**2018 · Examining Terrain Effects on the 31 May 1998 Mechanicville, New York Supercell and Tornado**
+
+Luke Justin LeBel; B. H. Tang; R. A. Lazear · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348446.html) · [Evidence](https://openalex.org/W2964641563)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-d5c2dfc6369a"></a>
 **2018 · Exploration of tornado maintenance features**
 
@@ -3552,6 +4443,39 @@ DI Haoyu; XU Jinglei; Gao Ge · *Beijing Hangkong Hangtian Daxue xuebao* · `jou
 [DOI](https://doi.org/10.13700/j.bh.1001-5965.2017.0387) · [Evidence](https://openalex.org/W3007293696)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-6ef9488bf0d1"></a>
+**2018 · Fine-scale Structures of Meso- β -scale Vortices that Cause Tornado-like Vortices**
+
+Eigo Tochimoto; Sho Yokota; Hiroshi Niino; Wataru Yanase et al. (author metadata incomplete) · *Japan Geoscience Union* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jpgu2018/subject/AAS01-03/detail) · [Evidence](https://openalex.org/W2950781374)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0cf5e47c11d5"></a>
+**2018 · Genesis and Structure of the 2013 El Reno, Oklahoma Tornado: Comparison of Cloud Model Simulations and Ground-Truth Observations**
+
+Anton Seimon; L. Orf; J. B. Houser; J. T. Allen; S. Talbot; J. C. Snyder; H. B. Bluestein · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348572.html) · [Evidence](https://openalex.org/W3017962094)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9d123413f35e"></a>
+**2018 · High-Resolution Simulation of a Violent Tornado in the 27 April 2011 Outbreak Environment**
+
+Catherine A. Finley; L. Orf; B. D. Lee; R. B. Wilhelmson · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348812.html) · [Evidence](https://openalex.org/W2906526433)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3577,6 +4501,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a1f751ac4545"></a>
+**2018 · Kinematics, Thermodynamics, and Microphysics of the Tornadic 13-14 April 2018 Calhoun, La Supercell during VORTEX-SE**
+
+Conrad L. Ziegler; T. A. Murphy; K. L. Elmore; M. I. Biggerstaff; Z. Wang; E. N. Rasmussen; D. P. Jorgensen; A. A. Alford · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348224.html) · [Evidence](https://openalex.org/W3112947952)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-0e0edfc34424"></a>
 **2018 · Laboratory Study of Topographic Effects on the Near-surface Tornado Flow Field**
 
@@ -3585,6 +4520,28 @@ Alireza Razavi; Partha P. Sarkar · *Boundary-Layer Meteorology* · `journal` ·
 [DOI](https://doi.org/10.1007/s10546-018-0347-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10546-018-0347-5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-7bcb3fcc0936"></a>
+**2018 · Lessons We Must Learn—Deadly Tornadoes in Central Texas**
+
+Lon Curtis · *98th American Meteorological Society Annual Meeting* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/98Annual/webprogram/Paper334545.html) · [Open PDF](https://studio.m-anage.com/ams/98Annual/webprogram/Manuscript/Paper334545/ExtAbs_2%20col.pdf) · [Evidence](https://openalex.org/W2785400900)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ecc6cb73d667"></a>
+**2018 · Low-Level Tornado Wind Structure**
+
+Karen Kosiba; J. Wurman · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348806.html) · [Evidence](https://openalex.org/W3002913994)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3708,6 +4665,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-90bb29689550"></a>
+**2018 · Research and Operational Challenges Posed by the 18 November 2017 High-Shear/Low-CAPE QLCS Tornado Outbreak in North Alabama**
+
+Anthony W. Lyza; K. Knupp · *29th Conference on Weather Analysis and Forecasting/25th Conference on Numerical Weather Prediction* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29WAF25NWP/webprogram/Paper345704.html) · [Evidence](https://openalex.org/W2916256598)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-48d4f470eb62"></a>
 **2018 · Restoration and functionality assessment of a community subjected to tornado hazard**
 
@@ -3716,6 +4684,28 @@ Hassan Masoomi; John W. van de Lindt · *Structure and Infrastructure Engineerin
 [DOI](https://doi.org/10.1080/15732479.2017.1354030) · [Evidence](https://api.crossref.org/works/10.1080%2F15732479.2017.1354030)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-6111d11454d6"></a>
+**2018 · Sensitivity of Tornado Evolution to Changes in 0-500 m Wind Shear in High-Resolution Simulations**
+
+Michelle A Elmore; C. A. Finley; L. Orf; B. D. Lee; R. B. Wilhelmson · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348354.html) · [Evidence](https://openalex.org/W3157904301)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-5b9db2a557ed"></a>
+**2018 · Study of The Tornadic Event in The Plain of Caserta (Campania Region, Italy) On March 12, 2018: Radar-Observations And Numerical Simulations**
+
+Capozzi V; Mazzarella V; Maiello I; Cotroneo Y; Miglietta M; Ferretti R; Budillon G et al. (author metadata incomplete) · *CNR ExploRA* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://iris.cnr.it/handle/20.500.14243/357912) · [Evidence](https://openalex.org/W7250820814)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3730,6 +4720,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-b48695c950fa"></a>
+**2018 · Testing New Environmental Proxies for Supercell Tornadogenesis Using HRRR Analyses**
+
+Brice E. Coffer; M. D. Parker; H. P. Taylor · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348555.html) · [Presentation materials](https://studio.m-anage.com/ams/29SLS/webprogram/Handout/Paper348555/SLS18poster.pdf) · [Evidence](https://openalex.org/W2939715879)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fc51060ae373"></a>
+**2018 · The 2017 Tornado and Severe Weather Season (Invited Presentation)**
+
+Russell Schneider; P. Marsh · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper340139.html) · [Evidence](https://openalex.org/W2797550626)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-c7427a492fd4"></a>
 **2018 · The Deadliest Tornado (EF4) in the Past 40 Years in China**
 
@@ -3741,6 +4753,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-aa6785808f2d"></a>
+**2018 · The Effects of Translation and Surface Roughness on Tornado Structure and Flow**
+
+Martin A Satrio; D. J. Bodine; A. Rinehart; T. Maruyama · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper338460.html) · [Evidence](https://openalex.org/W2795148147)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1b40936e054e"></a>
+**2018 · The Effects of Varying Surface Roughness, Translational Velocity and Swirl Ratio on an Idealized Tornado**
+
+Martin A. Satrio; D. J. Bodine; A. E. Reinhart; T. Maruyama · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348604.html) · [Presentation materials](https://studio.m-anage.com/ams/29SLS/webprogram/Manuscript/Paper348604/ExtAbstract.pdf) · [Evidence](https://openalex.org/W3201018845)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-875f12c0c423"></a>
 **2018 · The Multiple-Vortex Structure of the El Reno, Oklahoma, Tornado on 31 May 2013**
 
@@ -3749,6 +4783,28 @@ Howard B. Bluestein; Kyle J. Thiem; Jeffrey C. Snyder; Jana B. Houser · *Monthl
 [DOI](https://doi.org/10.1175/mwr-d-18-0073.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0073.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-20da361c5e66"></a>
+**2018 · The Occurrences of Significant Tornadoes Across the High Plains Under Favorable Synoptic Conditions**
+
+Sam Ng; T. K. Croan · *29th Conference on Weather Analysis and Forecasting/25th Conference on Numerical Weather Prediction* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29WAF25NWP/webprogram/Paper345728.html) · [Evidence](https://openalex.org/W2883350162)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-54b59804ad41"></a>
+**2018 · The Role of the Streamwise Vorticity Current in Tornado Genesis and Maintenance**
+
+Leigh Orf; A. Dixon; K. T. Halbert · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348295.html) · [Evidence](https://openalex.org/W3000135020)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3785,6 +4841,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-05f577878e65"></a>
+**2018 · Tornadoes in a Flash Flood Emergency, a Messaging Challenge (Invited Presentation)**
+
+Jeffry S. Evans; L. Wood; T. Johnstone · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper329514.html) · [Evidence](https://openalex.org/W2799433138)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4e59e2226a70"></a>
+**2018 · Tornadoes in Hurricane Harvey: Documentation and Environmental Analysis**
+
+Roger Edwards; S. Overpeck; G. R. Woodall; C. J. Nowotarski · *29th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/29SLS/webprogram/Paper348127.html) · [Open PDF](https://studio.m-anage.com/ams/29SLS/webprogram/Manuscript/Paper348127/sls-harvey.pdf) · [Evidence](https://openalex.org/W3111399941)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-712ee3b462a6"></a>
+**2018 · Tornadoes, Hail, and Wind associated with Warm-Season Stationary Fronts East of the Rocky Mountains**
+
+Darby Johnson; S. Bartlett; N. D. Metz · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper338293.html) · [Evidence](https://openalex.org/W2785663526)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-68631d9d3560"></a>
 **2018 · Tornadogenesis in the 12 May 2010 Supercell Thunderstorm Intercepted by VORTEX2 near Clinton, Oklahoma**
 
@@ -3804,6 +4893,72 @@ D. Elsaesser; K. Fedorowicz; S. Utyuzhnikov · *AIP Advances* · `journal` · `d
 [DOI](https://doi.org/10.1063/1.5055391) · [Evidence](https://api.crossref.org/works/10.1063%2F1.5055391)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-740d22468eaa"></a>
+**2018 · U.S. Violent Tornadoes Relative to the Position of the 850 mb Jet**
+
+Chris Broyles; C. K. Potvin; C. C. Crosbie; R. M. Rabin; P. S. Skinner · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348395.html) · [Evidence](https://openalex.org/W3163938577)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-07edc47eb806"></a>
+**2018 · Using GIS to Investigate Land–Atmosphere Interactions Involved in Tornadogenesis**
+
+Amanda M. Weigel; R. Griffin; K. Knupp; A. L. Molthan; T. A. Coleman · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper337078.html) · [Evidence](https://openalex.org/W2787732102)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c034de28d997"></a>
+**2018 · Utilizing Multiple Platforms to Assess the Role of Wave Features in the 30 June–1 July 2014 Midwestern QLCS Tornado Outbreak**
+
+Anthony W. Lyza; E. Lenning; M. Friedlein; R. Castro; K. R. Knupp · *98th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper336271.html) · [Evidence](https://openalex.org/W2788873724)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-69629e43efa3"></a>
+**2018 · When Supercells Move Right, but Tornadoes Move Left: Observations from Two Episodes of Tornadogenesis after the Occlusion of their Parent Mesocyclone during the Alabama-Georgia Tornado Event of 19 March 2017**
+
+Kyle J. Thiem; S. E. Nelson · *29th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29SLS/webprogram/Paper348376.html) · [Evidence](https://openalex.org/W2982425617)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-31734b6ab62f"></a>
+**2018 · 気象モデルシミュレーションに基づく竜巻と実建物の力学的相互作用に関するLES**
+
+真晴 川口; 哲郎 田村; 英徳 河合 et al. (author metadata incomplete) · *Tokyo Tech Research Repository (Tokyo Institute of Technology) · pp. 99–100* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100777637) · [Evidence](https://openalex.org/W7207956130)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7953d220a4d3"></a>
+**2017 · 100 Years after Alfred Wegener's Opus on Tornadoes in Europe**
+
+Bogdan Antonescu; D. M. Schultz; H. Ricketts · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper304209.html) · [Presentation materials](https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper304209/3-Wegener-reduced.pptx.pdf) · [Evidence](https://openalex.org/W2798110317)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3829,6 +4984,17 @@ publisher metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c44453932518"></a>
+**2017 · A Case Study of Tornado Occured at Dashu in Kaohsiung, 2013**
+
+張怡蕙; 劉清煌 et al. (author metadata incomplete) · *氣象預報與分析,232 2017.09[民106.09] · pp. 27–45* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://irlib.pccu.edu.tw/handle/987654321/49037) · [Evidence](https://openalex.org/W7112728007)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6a9ffcb5a4fa"></a>
 **2017 · A long-lived tornado on 7 December 2010 in mainland Portugal**
 
@@ -3837,6 +5003,28 @@ Margarida Belo-Pereira; Cristina Andrade; Paulo Pinto · *Atmospheric Research* 
 [DOI](https://doi.org/10.1016/j.atmosres.2016.11.002) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2016.11.002)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1ab7219e8be9"></a>
+**2017 · A Numerical Study on a Tornadic Convective Storm and Effects of Land Use Type**
+
+이승연 · *Ewha Womans University* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://dspace.ewha.ac.kr/handle/2015.oak/236530) · [Evidence](https://openalex.org/W2915219014)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-48b908bc740d"></a>
+**2017 · A Study of Tornadic Severe Convection Systems in Taiwan**
+
+張怡蕙 · *Chinese Culture University Repository* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://irlib.pccu.edu.tw/handle/987654321/37294) · [Evidence](https://openalex.org/W7113271110)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -3860,6 +5048,28 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-dec5ff7ad4ad"></a>
+**2017 · A Tale of Two Mergers: Comparing Examples of Tornado-producing and Non-tornado-producing QLCS-Supercell Mergers in Western South Dakota**
+
+Adam J. French · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper312636.html) · [Presentation materials](https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper312636/French_AMS_Poster_BlackHills_MergerCases.pdf) · [Evidence](https://openalex.org/W2787487984)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-cae21dddb205"></a>
+**2017 · An Analysis of the Evolution and Structure of a Multiple-Tornado-Producing Supercell Near Dodge City, KS, on 24 May 2016**
+
+Zachary B. Wienhoff; H. B. Bluestein; L. J. Wicker; J. C. Snyder; A. Shapiro; C. K. Potvin; D. W. Reif · *38th Conference on Radar Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/38RADAR/webprogram/Paper320832.html) · [Evidence](https://openalex.org/W2887098638)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-368e878879c7"></a>
 **2017 · Analysis of a non-supercell tornado in Sombor on July 10, 2014**
 
@@ -3879,6 +5089,17 @@ A. V. Chernokulsky; M. V. Kurgansky; I. I. Mokhov · *Doklady Earth Sciences* ·
 [DOI](https://doi.org/10.1134/s1028334x17120236) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1028334x17120236)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f75df74f1d1d"></a>
+**2017 · Analysis of the Observed Niles to Chapman, Kansas EF-4 Tornado on May 25, 2016**
+
+Thomas Dolan · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper316438.html) · [Presentation materials](https://studio.m-anage.com/ams/97Annual/webprogram/Handout/Paper316438/NilesToChapmanKSTornado_Handout.pdf) · [Evidence](https://openalex.org/W2792822477)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -3913,6 +5134,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-5741601c76be"></a>
+**2017 · Analyzing the Atmospheric Conditions that Caused Two Unexpected Tornado Events**
+
+Daniel J. Gonzalez; Scott Landolt; Jennifer Shepard et al. (author metadata incomplete) · *DigitalCommons - CalPoly (California State Polytechnic University)* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.calpoly.edu/star/479) · [Evidence](https://openalex.org/W2766826326)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-1482367b4144"></a>
 **2017 · Applications of Vortex Gas Models to Tornadogenesis and Maintenance**
 
@@ -3932,6 +5164,39 @@ Brian Fiedler · *Fluids* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.3390/fluids2040068) · [Evidence](https://api.crossref.org/works/10.3390%2Ffluids2040068)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-676079b66f2e"></a>
+**2017 · Calculations of gas-dynamic parameters in the bottom part of tornado**
+
+Irina Yu. Krutova et al. (author metadata incomplete) · *zbMATH Open · vol. 22 · no. 1 · pp. 17–24* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/6734992) · [Evidence](https://openalex.org/W7252355236)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b94d4e374504"></a>
+**2017 · Controls of updraft size, cold pool characteristics, and potential tornado intensity in supercell thunderstorms**
+
+Geoffrey R. Marion · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/97792) · [Evidence](https://openalex.org/W2760458929)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-54e02b498be0"></a>
+**2017 · Diseño y construcción de un módulo generador de tornados de agua para el estudio de la cinética del fluido en cause vorticial con ayuda de programas de análisis de movimiento de partículas (Tracker)**
+
+Niño Carreño; Segundo David et al. (author metadata incomplete) · *Universidad Distrital Francisco José de Caldas* · `report` · `context` · `bibliographic`
+
+[Open PDF](https://repository.udistrital.edu.co/bitstream/11349/6606/1/Ni%c3%b1oCarre%c3%b1oSegundoDavid2017.pdf) · [Evidence](https://openalex.org/W2883842923)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -3968,12 +5233,34 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-3303f8419810"></a>
+**2017 · Ensemble Sensitivity Analysis of Controls on Updraft Rotation for Two Southeastern U.S. Tornado Events**
+
+Christopher C. Weiss; D. C. Dowell; A. J. Hill; N. Yussouf · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper309814.html) · [Evidence](https://openalex.org/W2801065762)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c6244544a964"></a>
+**2017 · Environmental Controls on Tornadogenesis**
+
+Sean W. Freeman; S. C. van den Heever · *17th Conference on Mesoscale Processes* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/17MESO/webprogram/Paper320114.html) · [Evidence](https://openalex.org/W2806620460)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-bb45ef69fa19"></a>
 **2017 · Evidências de um tornado em Campinas em junho de 2016: considerações preliminares**
 
 Lucí Hidalgo Nunes; Ana Maria Gomes; Gerhard Held; Kleber Naccarato; Laura De Bona; Raul Reis Amorim; Jeferson Prietsch Machado · *Os Desafios da Geografia Física na Fronteira do Conhecimento* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.20396/sbgfa.v1i2017.2408) · [Open PDF](https://meetingorganizer.copernicus.org/EGU2014/EGU2014-11437.pdf) · [Evidence](https://api.crossref.org/works/10.20396%2Fsbgfa.v1i2017.2408)
+[DOI](https://doi.org/10.20396/sbgfa.v1i2017.2408) · [Open PDF](https://meetingorganizer.copernicus.org/EGU2014/EGU2014-11437.pdf) · [Evidence](https://urlib.net/sid.inpe.br/mtc-m21b/2017/11.30.15.54) · [Evidence](https://openalex.org/W7252801147) · [Evidence](https://ocs.ige.unicamp.br/ojs/sbgfa/pt_BR/article/view/2408) · [Evidence](https://api.crossref.org/works/10.20396%2Fsbgfa.v1i2017.2408)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -4010,6 +5297,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-8b15edc8ffff"></a>
+**2017 · Fizika tornada**
+
+Maja Kerošević · *PHYRI Repository* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://urn.nsk.hr/urn:nbn:hr:194:201150) · [Evidence](https://openalex.org/W7254057690)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5a05a670dce2"></a>
+**2017 · Formación de tornados no asociados a superceldas en la Región Occidental de Cuba**
+
+Alis Varela de la Rosa; Mario Carnesoltas Calvo et al. (author metadata incomplete) · *Repositorio de información de medio ambiente de Cuba* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repositorio.geotech.cu/jspui/bitstream/1234/2345/1/Formaci%c3%b3n%20de%20tornados%20no%20asociados%20a%20superceldas%20en%20la%20Regi%c3%b3n%20Occidental%20de%20Cuba.pdf) · [Evidence](https://openalex.org/W3207119291)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-5de1cfe7b200"></a>
 **2017 · FunnelCloud: a cloud-based system for exploring tornado events**
 
@@ -4018,6 +5327,39 @@ Jie Lian; Michael P. McGuire; Todd W. Moore · *International Journal of Digital
 [DOI](https://doi.org/10.1080/17538947.2017.1279235) · [Evidence](https://api.crossref.org/works/10.1080%2F17538947.2017.1279235)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fd3bb6649294"></a>
+**2017 · High Temporal Resolution Profiles of the Near Storm Environment During the 13 July 2015 Nickerson, Kansas, Tornado**
+
+Timothy J. Wagner; K. R. Cook; W. G. Blumberg · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper314506.html) · [Evidence](https://openalex.org/W2787822304)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4d4fa897c083"></a>
+**2017 · Improvement of Tornado Simulation by Adjusting Boundary Conditions**
+
+Yi Zhao; Guirong Yan; Ruoqiang Feng et al. (author metadata incomplete) · *Missouri University of Science and Technology · p. 343* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholarsmine.mst.edu/civarc_enveng_facwork/1473/) · [Evidence](https://openalex.org/W2905185012)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-beca7214ed92"></a>
+**2017 · Investigating the Environment of the Indiana and Ohio Tornado Outbreak of 24 August 2016 Using WRF Model Simulation**
+
+Kevin T. Gray; J. W. Frame · *17th Conference on Mesoscale Processes* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/17MESO/webprogram/Paper319760.html) · [Open PDF](https://studio.m-anage.com/ams/17MESO/webprogram/Manuscript/Paper319760/Kevin_Gray_Paper.pdf) · [Research materials](https://studio.m-anage.com/ams/17MESO/webprogram/Handout/Paper319760/Kevin_Gray_Poster.pdf) · [Evidence](https://openalex.org/W2808516536)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4032,6 +5374,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-eb6251b493be"></a>
+**2017 · Mechanism of Tornadogenesis**
+
+Wataru MASHIKO · *Wind Engineers, JAWE · vol. 42 · no. 1 · pp. 31–38* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5359/jawe.42.31) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe/42/1/42_31/_pdf) · [Evidence](https://openalex.org/W2617613314)
+
+By Wataru Mashiko, distinct from the 2008 contribution by Hiroshi Niino.
+
+---
+
 <a id="ref-d69a4947e58b"></a>
 **2017 · Meteorological analysis of the tornado in Ciudad Acuña, Coahuila State, Mexico, on May 25, 2015**
 
@@ -4043,6 +5396,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-39fd1c038135"></a>
+**2017 · Modelling Translating Tornado-Like Wind Flow using CFD Simulations**
+
+Fangping Yuan; Guirong Yan; Ryan Honerkamp; K. M. Isaac et al. (author metadata incomplete) · *Missouri University of Science and Technology · pp. 968–976* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://scholarsmine.mst.edu/civarc_enveng_facwork/1481/) · [Evidence](https://openalex.org/W2979599482)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-d7e93b4d5e42"></a>
 **2017 · Movement of heavy particles in tornadoes**
 
@@ -4051,6 +5415,17 @@ L. Kh. Ingel · *Izvestiya, Atmospheric and Oceanic Physics* · `journal` · `di
 [DOI](https://doi.org/10.1134/s0001433817040065) · [Evidence](https://api.crossref.org/works/10.1134%2Fs0001433817040065)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8ff695f72da1"></a>
+**2017 · Multi-scale Structure between Cut off Upper Low and Tornados**
+
+Kasuga Satoru; Meiji Honda; Jinro Ukita; Iwamoto Katsushi et al. (author metadata incomplete) · *Proceedings of the International Symposium on Okhotsk Sea & Sea Ice · p. 86* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702289698766439) · [Evidence](https://openalex.org/W2748744149)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4087,6 +5462,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a8f923263da5"></a>
+**2017 · Numerical Solution of a Mathematical Model of Vortex Using Projection Method: Applications to Tornado Dynamics**
+
+Jagdish Prasad Maurya; Sanjay Kumar Pandey et al. (author metadata incomplete) · *World Academy of Science, Engineering and Technology, International Journal of Mechanical and Mechatronics Engineering · vol. 4 · no. 10* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.waset.org/abstracts/67257) · [Evidence](https://openalex.org/W2606126981)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8e04f5dee232"></a>
+**2017 · Observational Investigation of a Tornadic HP Supercell Storm in Eastern China**
+
+Xiaoding Yu · *17th Conference on Mesoscale Processes* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/17MESO/webprogram/Paper317935.html) · [Evidence](https://openalex.org/W2804636271)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-11e226b85e70"></a>
 **2017 · Observations of the Intensity and Structure Changes within a Winter Tornadic Storm during Landfall over the Japan Sea Area**
 
@@ -4098,6 +5495,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1394000f886e"></a>
+**2017 · Observed zone of increasing wind speeds and tornado events in Tasmania, Australia**
+
+A Kole et al. (author metadata incomplete) · *UTAS Research Repository · vol. 30 · no. 4 · pp. 30–35* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ecite.utas.edu.au/123251) · [Evidence](https://openalex.org/W2782269081)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-98914f6d3123"></a>
 **2017 · On atmospheric vortices of tornado type in the axial convection model with moist air**
 
@@ -4106,6 +5514,17 @@ P.B. Rutkevich; B.P. Rutkevych; N.Yu. Komarova et al. (author metadata incomplet
 [DOI](https://doi.org/10.21046/2070-7401-2017-14-2-221-229) · [Evidence](https://api.crossref.org/works/10.21046%2F2070-7401-2017-14-2-221-229)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0fe26aa17bfe"></a>
+**2017 · Sensitivity of Physical Parameterization Schemes to Stochastic Initial Conditions in WRF Tornado Outbreak Simulations**
+
+Michelle Anne Elmore; A. E. Mercer; J. L. Dyer; C. Fuhrmann; M. E. Brown · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper297514.html) · [Evidence](https://openalex.org/W2552295963)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4126,6 +5545,17 @@ Uses observed composite environments to investigate why superficially similar su
 [DOI](https://doi.org/10.1175/mwr-d-16-0226.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0226.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-5b4215a2df8c"></a>
+**2017 · Simulação numérica de tornados usando o método dos elementos finitos**
+
+M. A. Aguirre · *Lume (Universidade Federal do Rio Grande do Sul)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10183/174397) · [Evidence](https://openalex.org/W2805843656)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4151,6 +5581,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1cb61b905a39"></a>
+**2017 · Super High-Resolution Simulation of Tornado-Vortex Structure**
+
+Wataru Mashiko · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper309098.html) · [Evidence](https://openalex.org/W2787161237)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-45a7caadad54"></a>
+**2017 · THE DESCRIPTION OF ATMOSPHERIC PARAMETERS DUE TO WATERSPOUT IN TARAKAN AUGUST 26th 2015 (NORTH KALIMANTAN-INDONESIA)**
+
+Ambinari Rachmi Putri; Rizka Erwin Lestari; Ejha Larasati Siadari et al. (author metadata incomplete) · *ISSH proceedings, Indonesian Institute of Sciences · pp. 64–69* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.biomaterial.lipi.go.id/epub/index.php/procissh/article/download/60/35) · [Evidence](https://openalex.org/W2613964776)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9560e045ec0b"></a>
+**2017 · The Impact of a Violent Tornado in Norman, Oklahoma**
+
+Karen M. Montes-Berríos; A. R. Cook; A. Cannon Davis; M. Shafer; S. A. Erickson · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper315231.html) · [Evidence](https://openalex.org/W2787030190)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0edb222f3779"></a>
+**2017 · The Observational Analysis of A Tornado Associated With Typhoon Mujigae**
+
+Zhaohui Li · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper312971.html) · [Evidence](https://openalex.org/W2789327144)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-425d17cce869"></a>
 **2017 · The Role of Surface Drag in Mesocyclone Intensification Leading to Tornadogenesis within an Idealized Supercell Simulation**
 
@@ -4159,6 +5633,17 @@ Brett Roberts; Ming Xue · *Journal of the Atmospheric Sciences* · `journal` ·
 [DOI](https://doi.org/10.1175/jas-d-16-0364.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0364.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-549683e1e6aa"></a>
+**2017 · The Role of Surface Drag in Supercell Tornadogenesis and Mesocyclogenesis: Studies Based on Idealized Numerical Simulations**
+
+Brett Roberts et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/50736) · [Evidence](https://openalex.org/W3166899190)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4181,6 +5666,17 @@ Hai-Min Lyu; Guo-Fu Wang; Wen-Chieh Cheng; Shui-Long Shen · *Natural Hazards* �
 [DOI](https://doi.org/10.1007/s11069-016-2588-2) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-016-2588-2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-d452c68a1497"></a>
+**2017 · Tornado Observational Analysis**
+
+Zhaohui Li · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper300475.html) · [Evidence](https://openalex.org/W2800304239)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4217,6 +5713,28 @@ Author credit follows the book byline as a whole. No separate chapter author was
 
 ---
 
+<a id="ref-2a36726baffa"></a>
+**2017 · Tornadogenesis as revealed by high-resolution ensemble forecasts for the Tsukuba city supercell tornado on 6 May 2012**
+
+Sho Yokota; Hiromu Seko; Masaru Kunii; Hiroshi Yamauchi; Hiroshi Niino et al. (author metadata incomplete) · *Japan Geoscience Union* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jpguagu2017/subject/AAS12-02/date) · [Evidence](https://openalex.org/W2625304195)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8201310956a7"></a>
+**2017 · Tornadogenesis in Simulated Supercells from VORTEX2 Environments**
+
+Brice E. Coffer et al. (author metadata incomplete) · *NCSU Libraries Repository (North Carolina State University Libraries)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.lib.ncsu.edu/resolver/1840.20/34757) · [Evidence](https://openalex.org/W2768543079)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-d15f253309f5"></a>
 **2017 · Two-phase flows in the formed tornado funnel**
 
@@ -4225,6 +5743,39 @@ O A Sinkevich; A A Bortsova · *Journal of Physics: Conference Series · vol. 89
 [DOI](https://doi.org/10.1088/1742-6596/891/1/012027) · [Evidence](https://iopscience.iop.org/article/10.1088/1742-6596/891/1/012027)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-af7fd3694253"></a>
+**2017 · West Central Florida Warm Season Waterspouts**
+
+Charles H. Paxton; B. A. Mroczka; A. McKaughan; C. Kryston · *97th American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper311822.html) · [Evidence](https://openalex.org/W2797105538)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-cd97d107ab0a"></a>
+**2017 · WRFによる竜巻地表近傍風の特性に関する研究**
+
+Tao Tao; Tetsuro Tamura; Hidenori Kawai et al. (author metadata incomplete) · *Tokyo Tech Research Repository (Tokyo Institute of Technology)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100757926) · [Evidence](https://openalex.org/W7144740951)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a6db5e35e203"></a>
+**2017 · メソスケール擾乱を考慮した竜巻のLES ―建物群への突風作用の推定―**
+
+川口真晴; 田村哲郎; Cao Yong; 益子 渉; Tao Tao; 河合英徳 et al. (author metadata incomplete) · *Tokyo Tech Research Repository (Tokyo Institute of Technology)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100757923) · [Evidence](https://openalex.org/W7208129768)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4244,7 +5795,7 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 李彩玲; 炎利军; 李兆慧; 麦雪湖; 黄先香 · *热带气象学报* · `journal` · `direct` · `bibliographic`
 
-[Primary source](https://rdqxxb.itmm.org.cn/article/id/20160313?st=alljournals)
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/20160313?st=alljournals) · [Evidence](https://openalex.org/W2539630035)
 
 publisher metadata. Study design, results and code execution remain unverified.
 
@@ -4269,6 +5820,72 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 [Primary source](https://html.rhhz.net/yyqxxb/html/20160308.htm) · [DOI](https://doi.org/10.11898/1001-7313.20160308)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a8fae8dbed60"></a>
+**2016 · A Case Study of Tornado Occurred at Hsin-Hua in Tainan on 20 July, 2015**
+
+張怡蕙; 劉清煌 et al. (author metadata incomplete) · *大氣科學,44:3 2016.09[民105.09] · pp. 237–263* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://irlib.pccu.edu.tw/handle/987654321/49041) · [Evidence](https://openalex.org/W7111651033)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f322a8112a24"></a>
+**2016 · A Closer Look at Concurrent, Collocated Tornado and Flash Flood Events Observed during the First Year of VORTEX-SE**
+
+Erik R. Nielsen; G. R. Herman; R. S. Schumacher · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301590.html) · [Evidence](https://openalex.org/W2786336556)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-73ee0f9011e4"></a>
+**2016 · A Comparison of the Vertical Mesocyclone Structure in Classic and High Precipitation Supercell Thunderstorms**
+
+Kate-Lynn Anne Walsh; R. M. Frazier; M. E. Kleinwechter; D. P. Betten; M. C. Mahalik · *28th Conference on Severe Local Storms* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300715.html) · [Evidence](https://openalex.org/W2797049606)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e9cebb91deda"></a>
+**2016 · A Detailed Analysis of Tornado Events across Northeastern Alabama's Southern Cumberland System**
+
+Anthony W. Lyza; K. R. Knupp · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301625.html) · [Evidence](https://openalex.org/W2795056052)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6377cdbfab9e"></a>
+**2016 · A dynamical systems approach to mathematical modeling of tornadoes**
+
+Evelyn Lunasin; Reza Malek-Madani; Marshall Slemrod et al. (author metadata incomplete) · *zbMATH Open · vol. 11 · no. 1 · pp. 145–161* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/6562118) · [Evidence](https://openalex.org/W7252380568)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e59564c9e8cc"></a>
+**2016 · A History of Tornadoes in Europe from Aristotle to Alfred Wegener**
+
+Bogdan Antonescu; H. Ricketts; D. M. Schultz · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300861.html) · [Evidence](https://openalex.org/W2795237217)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4316,6 +5933,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4eeb9fa04d28"></a>
+**2016 · A Possible Case of Mistaken Identity: An Anticyclonic Tornado That (Probably) Never Was**
+
+Jeffrey C. Snyder; Z. B. Wienhoff; L. J. Wicker; H. B. Bluestein; D. W. Reif · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301797.html) · [Evidence](https://openalex.org/W2787238034)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-aaf0f08879f0"></a>
 **2016 · A Possible Mechanism of Tornadogenesis Associated with the Interaction between a Supercell and an Outflow Boundary without Horizontal Shear**
 
@@ -4327,6 +5955,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-7f6799e236ab"></a>
+**2016 · A Significant Tornado Near a Frontogenetical Boundary During VORTEX-SE**
+
+Timothy A. Coleman; A. W. Lyza; R. Wade; K. Knupp; W. Wyatt · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301864.html) · [Evidence](https://openalex.org/W2788623176)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-8eeb0ac3a51f"></a>
 **2016 · A technology of waterspout monitoring over the Russian part of the Black Sea**
 
@@ -4335,6 +5974,28 @@ O. V. Kalmykova; V. M. Shershakov · *Russian Meteorology and Hydrology* · `jou
 [DOI](https://doi.org/10.3103/s1068373916100095) · [Evidence](https://api.crossref.org/works/10.3103%2Fs1068373916100095)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-3870c04f994d"></a>
+**2016 · A Tornado in South China in May 2015**
+
+Yuanzhao Chen; Yu Xiaoding; Xunlai Chen; Shuxin Wang; Luo Ming et al. (author metadata incomplete) · *Yingyong Qixiang Xuebao · vol. 27 · no. 3 · p. 341* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702237111393952) · [Evidence](https://openalex.org/W2746712513)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b961cd446a85"></a>
+**2016 · An Examination of Tornado-Production Tendencies of Southern-Most Supercells Compared to Adjacent Linearly Oriented Supercells**
+
+Jana B. Houser; S. R. Marzola · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300501.html) · [Evidence](https://openalex.org/W2805234128)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4355,6 +6016,28 @@ Investigates how surface drag changes the relative contributions of imported, ba
 [DOI](https://doi.org/10.1175/jas-d-16-0150.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-16-0150.1)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-fc2b14d0fe7d"></a>
+**2016 · An Outbreak of Violent European Tornadoes from 1967: Model Reconstruction at Fine Grid Spacing**
+
+Jonathan G. Fairman Jr.; B. Antonescu; D. M. Schultz · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300748.html) · [Evidence](https://openalex.org/W2785743565)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-35e6da0e1ca0"></a>
+**2016 · Analysis of the EF4 Tornado in Funing County, Jiangsu Province on 23 June 2016**
+
+Zhang Xiaoling; Bo Yang; Zhu Wenjian; Fang Chong; Xinhua Liu; Kanghui Zhou; Lan Yu; Fuyou Tian et al. (author metadata incomplete) · *气象 · vol. 42 · no. 11 · p. 1314* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201702276522016361) · [Evidence](https://openalex.org/W2751562430)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4391,6 +6074,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d9ce29e6387e"></a>
+**2016 · CHARACTERISTICS OF TORNADO-LIKE VORTICES CONSIDERING THE INTERATCTION WITH THE FOREST CANOPY**
+
+Keisuke Nakao et al. (author metadata incomplete) · *Confit conference proceedings* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jawe2016/subject/2-03/detail) · [Evidence](https://openalex.org/W3030385804)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-882f7cc9060a"></a>
 **2016 · Characterization of tornado-like flow fields in a new model scale wind testing chamber**
 
@@ -4399,6 +6093,17 @@ Maryam Refan; Horia Hangan · *Journal of Wind Engineering and Industrial Aerody
 [DOI](https://doi.org/10.1016/j.jweia.2016.02.002) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2016.02.002)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-ce198ee7d43d"></a>
+**2016 · Comparison of analytical vortex models to experimentally modeled tornado-like vortices**
+
+Stefanie Gillmeier Hassan Hemida; Mark Sterling et al. (author metadata incomplete) · *Journal of Applied Mechanical Engineering* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://www.omicsonline.org/proceedings/comparison-of-analytical-vortex-models-to-experimentally-modeled-tornadolike-vortices-50352.html) · [Evidence](https://openalex.org/W2600533431)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4424,6 +6129,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-11c9ea04ec50"></a>
+**2016 · Dissipation Characteristics of Long-Duration Tornadoes**
+
+Michael M. French; D. M. Kingfield · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301484.html) · [Evidence](https://openalex.org/W2798146991)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-ee54b5ea0b65"></a>
 **2016 · Dynamics and thermodynamics of a tornado: Rotation effects**
 
@@ -4432,6 +6148,39 @@ N. Ben-Amots · *Atmospheric Research* · `journal` · `direct` · `bibliographi
 [DOI](https://doi.org/10.1016/j.atmosres.2016.03.025) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2016.03.025)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-b1c0a43bbb24"></a>
+**2016 · Ensemble Sensitivity Analysis of Controls on Updraft Rotation for the 27 April 2011 Tornado Outbreak**
+
+Christopher C. Weiss; D. C. Dowell; A. J. Hill; N. Yussouf · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301637.html) · [Evidence](https://openalex.org/W2785799000)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7f9af527a035"></a>
+**2016 · Environmental Evolution and Storm-Scale Observations of the 31 March 2016 Northern Alabama Tornado Event during VORTEX-SE**
+
+Anthony W. Lyza; T. A. Murphy; D. M. Conrad; K. R. Knupp · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301630.html) · [Evidence](https://openalex.org/W2794563561)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c4b05502863f"></a>
+**2016 · Environmental Factors in the Varying Length of Time between First Echo and First Tornado**
+
+Joshua M. Boustead; K. L. R. Gross · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300651.html) · [Evidence](https://openalex.org/W2883833630)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4446,6 +6195,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-55dcd20ec573"></a>
+**2016 · Experiment of Environment of Tornadogenesis in Multifan Wind Tunnel**
+
+Hiromori Miyagi et al. (author metadata incomplete) · *Confit conference proceedings* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jawe2016/subject/5-06/detail) · [Evidence](https://openalex.org/W3032528428)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ed25d5122ca9"></a>
+**2016 · Exploring the Influence of Outflow Surges on Developing and Mature Tornadoes using a Toy Model**
+
+Valérian Jewtoukoff; P. Markowski; Y. Richardson · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301265.html) · [Evidence](https://openalex.org/W2804443359)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3bf42d4473d0"></a>
+**2016 · External Controls on Tornadogenesis and Evolution: Potential Significance and Current State of Knowledge**
+
+Kevin Knupp; T. A. Coleman; A. W. Lyza · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300803.html) · [Evidence](https://openalex.org/W2806205086)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-5c2f883fb92a"></a>
+**2016 · Factors that Influence the Growth of Tornadic Supercells into MCSs after Sunset**
+
+John M. Peters; K. C. Eure · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301972.html) · [Evidence](https://openalex.org/W2996009533)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-144199504b01"></a>
+**2016 · Fenómenos extremos de vento em Portugal : análise do tornado de 2012 em Lagoa - Silves**
+
+Marta Isabel Amaro Augusto · *Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10316/36950) · [Evidence](https://openalex.org/W2592708376)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2a762d8a7126"></a>
 **2016 · Flows’ Similarities between Tornadoes or Cyclones Kinematics and Motions Resulting from Weather Phenomena Coupling Geostrophic Wind with Passive Convection**
 
@@ -4454,6 +6258,72 @@ César Mbane Biouele · *Atmospheric and Climate Sciences* · `journal` · `dire
 [DOI](https://doi.org/10.4236/acs.2016.63032) · [Open PDF](https://www.scirp.org/journal/PaperDownload.aspx?paperID=67563) · [Evidence](https://api.crossref.org/works/10.4236%2Facs.2016.63032)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-c823dd79fd69"></a>
+**2016 · Growth and Maintenance of a Tornado Vortex by Upscale Inertial Production of Turbulence**
+
+Gregory J. Tripoli · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301842.html) · [Evidence](https://openalex.org/W2793197598)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-03c63050647a"></a>
+**2016 · High-resolution Ensemble Experiments for the Tsukuba City Supercell Tornado in Japan on 6 May 2012**
+
+Sho Yokota; H. Seko; M. Kunii; H. Yamauchi; H. Niino · *28th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/28SLS/webprogram/Paper300749.html) · [Open PDF](https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper300749/extended_abstract_rev3.pdf) · [Research materials](https://studio.m-anage.com/ams/28SLS/webprogram/Handout/Paper300749/20161109_Yokota_poster.pdf) · [Evidence](https://openalex.org/W2794849498)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a5d5d3aeb403"></a>
+**2016 · Insights into Tornadoes and Hurricanes from High-Resolution Numerical Simulations**
+
+George H. Bryan; Joseph J. Cione; Nathan A. Dahl; Evan A. Kalina; Julie K. Lundquist; David S. Nolan; Richard Rotunno; Daniel P. Stern; Rochelle P. Worsnop et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2016* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2016AGUFMIN31F..07B/abstract) · [Evidence](https://openalex.org/W2994927308)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-31d4e22df764"></a>
+**2016 · Intensification of the Low-Level Updraft in Supercells Preceding Tornadogenesis**
+
+Shelby Robertson · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/73182) · [Evidence](https://openalex.org/W2785253538)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b5a4083ded07"></a>
+**2016 · Low-Level Vorticity Budget Analysis of a Simulated Long-Lived Violent Tornado**
+
+Yue Yin; C. A. Finley; L. Orf; B. D. Lee; R. Wilhelmson · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300872.html) · [Evidence](https://openalex.org/W2806837358)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3bf4fd755c88"></a>
+**2016 · Numerical study of the effects of rotating forced downdraft in reproducing tornado-like vortices**
+
+Jinwei Zhu; Shuyang Cao; Tetsuro Tamura et al. (author metadata incomplete) · *Bulletin of the American Physical Society* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://meetings-archive.aps.org/dfd/2016/d3/7/) · [Evidence](https://openalex.org/W2588898064)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4468,6 +6338,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-62ed0b97b382"></a>
+**2016 · Peculiar Supercell Tornadoes caused by Typhoon ‘Neogri'**
+
+Soichiro Yuasa; K. Sassa · *28th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/28SLS/webprogram/Paper300868.html) · [Open PDF](https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper300868/SLS2016_Extend_Abstract_yuasa_ver3.3.pdf) · [Evidence](https://openalex.org/W2796208877)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-bbabb5366d20"></a>
 **2016 · Rapid Mesoscale Environmental Changes Accompanying Genesis of an Unusual Tornado**
 
@@ -4476,6 +6357,17 @@ Steven E. Koch; Randolph Ware; Hongli Jiang; Yuanfu Xie · *Weather and Forecast
 [DOI](https://doi.org/10.1175/waf-d-15-0105.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0105.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f4e3d5fed9e8"></a>
+**2016 · Relation between Shape of Funnel Clouds and Tornado Characteristics**
+
+Minoru Noda et al. (author metadata incomplete) · *Confit conference proceedings* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jawe2016/subject/5-04/detail) · [Evidence](https://openalex.org/W3027222763)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4512,6 +6404,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a4ca4d64f644"></a>
+**2016 · Simulations of Violently Tornadic Supercells**
+
+Leigh Orf; B. D. Lee; C. A. Finley; R. B. Wilhelmson; A. L. Houston · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300675.html) · [Evidence](https://openalex.org/W2790093420)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6c6d0b6e36e6"></a>
+**2016 · Sobre un tornado en Fuentes de Ágreda el 18 de junio de 1768**
+
+Eugenio Sanz et al. (author metadata incomplete) · *Boletín informativo del Centro de Estudios de la Tierra de Ágreda y el Moncayo soriano · no. 7 · pp. 16–18* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://dialnet.unirioja.es/servlet/articulo?codigo=7150453) · [Evidence](https://openalex.org/W2994819602)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-dbc5b509f289"></a>
+**2016 · SPC Perspectives on the 24 August 2016 Tornado Outbreak in Indiana and Ohio**
+
+Jared L. Guyer; I. L. Jirak; S. J. Weiss · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301760.html) · [Evidence](https://openalex.org/W2795445033)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-763f822db119"></a>
 **2016 · Study of the effects of translation and roughness on tornado-like vortices by large-eddy simulations**
 
@@ -4534,6 +6459,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ccbf9cac8402"></a>
+**2016 · Terrain Influences on Tornado Hazard in the Southeast across 25 years (1990-2014)**
+
+Chris J. Peterson; J. Hepinstall-Cymerman · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301006.html) · [Evidence](https://openalex.org/W2785617913)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-174ff920b27b"></a>
+**2016 · The 24 May 2016 Dodge City, KS, Supercell: Just How Many Tornadoes Were There?**
+
+Zachary B. Wienhoff; H. B. Bluestein; D. W. Reif; K. J. Thiem · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300673.html) · [Evidence](https://openalex.org/W2785640627)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-5778fdd30b60"></a>
 **2016 · The Cause of Internal Outflow Surges in a High-Resolution Simulation of the 8 May 2003 Oklahoma City Tornadic Supercell**
 
@@ -4542,6 +6489,39 @@ Alexander D. Schenkman; Ming Xue; Daniel T. Dawson II · *Journal of the Atmosph
 [DOI](https://doi.org/10.1175/jas-d-15-0112.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-15-0112.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1acae1e56a45"></a>
+**2016 · The Effects of Differential Friction on PBL Kinematics and Possible Influences on Mesocyclones and Tornadoes**
+
+Timothy Coleman; A. M. Weigel · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301859.html) · [Evidence](https://openalex.org/W2784930231)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e16b3dd0f276"></a>
+**2016 · The Origins of Rotation within High-Shear, Low-CAPE Mesovortices and Mesocyclones**
+
+Keith D. Sherburn; M. D. Parker · *28th Conference on Severe Local Storms* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/28SLS/webprogram/Paper300640.html) · [Open PDF](https://studio.m-anage.com/ams/28SLS/webprogram/Manuscript/Paper300640/sherburnparker_sls_sims_preprint_120516.pdf) · [Evidence](https://openalex.org/W2784441629)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3fc744891707"></a>
+**2016 · The Regulation of Tornado Intensity by Updraft Characteristics. Part I: Theoretical Background and Supporting Observations**
+
+Robert Trapp; G. Marion; S. W. Nesbitt · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301764.html) · [Evidence](https://openalex.org/W2794517586)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4567,6 +6547,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e579965a9f19"></a>
+**2016 · Topography and Land-Cover Effects on Tornado Intensity using Rapid-Scan Mobile Radar Observations and Geographic Information Systems**
+
+Nathaniel McGinnis · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=ohiou1471459517) · [Evidence](https://openalex.org/W2582513311)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e3cf4214dd32"></a>
+**2016 · Tornado de Xanxerê - 2015: Análise Sinótica e Caraceterização das Condições Atmosféricas Usando o Modelo WRF**
+
+Roseli de Oliveira et al. (author metadata incomplete) · *Universidade Federal de Santa Catarina* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repositorio.ufsc.br/handle/123456789/173906) · [Evidence](https://openalex.org/W2591998633)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-987bbf26ce75"></a>
+**2016 · Tornado del 11 de noviembre de 2014 en el Bajo Guadalquivir**
+
+Juan de Dios Soriano Romero; Delia Gutiérrez Rubio et al. (author metadata incomplete) · *Acta de las Jornadas Científicas de la Asociación Meteorológica Española · no. 34* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/6156/1/xxxivjornadasame-tornado_11nov14.pdf) · [Evidence](https://openalex.org/W2753379542)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-7929fab5d9e8"></a>
 **2016 · Tornado outbreak variability follows Taylor’s power law of fluctuation scaling and increases dramatically with severity**
 
@@ -4578,6 +6591,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-2f9ea5eddf5a"></a>
+**2016 · Tornadoes and the Nocturnal Transition: Will they Persist?**
+
+Gregory R. Herman; J. M. Peters; E. R. Nielsen; R. S. Schumacher · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301771.html) · [Evidence](https://openalex.org/W2911970762)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-5248bf1e1919"></a>
+**2016 · Tornadoes occurred in the outer rainband of Typhoon 1408**
+
+Soichiro Yuasa et al. (author metadata incomplete) · *Confit conference proceedings* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jawe2016/subject/5-02/detail) · [Evidence](https://openalex.org/W2794199291)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-e528f650aa1f"></a>
 **2016 · Toward Development of the Tornado Impact-Community Vulnerability Index**
 
@@ -4586,6 +6621,17 @@ Stimers MJ; Paul BK · *Journal of Geography & Natural Disasters* · `journal` �
 [DOI](https://doi.org/10.4172/2167-0587.1000161) · [Evidence](https://api.crossref.org/works/10.4172%2F2167-0587.1000161)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-b3351c5fd3b9"></a>
+**2016 · Transition process of parent cloud causing tornadoes accompanied by Typhoon, 'Neoguri'**
+
+Soichiro Yuasa; Koji Sassa et al. (author metadata incomplete) · *Japan Geoscience Union* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jpgu2016/subject/MIS26-05/detail) · [Evidence](https://openalex.org/W2616113725)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4611,6 +6657,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1505dedb0c5b"></a>
+**2016 · Waterspout Signatures in a Large-eddy Simulation (LES) of Tropical Oceanic Deep Convection**
+
+Steven K. Krueger · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper301612.html) · [Evidence](https://openalex.org/W2816294906)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-657d77ce185f"></a>
 **2016 · Waterspouts in the Eastern Adriatic from 2001 to 2013**
 
@@ -4619,6 +6676,50 @@ Tanja Renko; Josipa Kuzmić; Vinko Šoljan; Nataša Strelec Mahović · *Natural
 [DOI](https://doi.org/10.1007/s11069-016-2192-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-016-2192-5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cc76df7433d3"></a>
+**2016 · Why tornado-like vortices are persistent?**
+
+A. Y. Klimenko et al. (author metadata incomplete) · *University of Queensland* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://espace.library.uq.edu.au/view/UQ:489848) · [Evidence](https://openalex.org/W2602548276)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3bda52b0af08"></a>
+**2016 · ZDR Column Altitudinal Extent in Isolated Tornado-producing Supercells**
+
+Adrianne J. Engel; M. S. Van Den Broeke · *28th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28SLS/webprogram/Paper300842.html) · [Evidence](https://openalex.org/W2786062368)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a4f21e297e03"></a>
+**2015 · 1522号强台风“彩虹”环流中的龙卷风过程分析**
+
+李丽云; 张锦华; 谌志刚; 区建峰; 何启华; 杨宏建 et al. (author metadata incomplete) · *Guangdong Meteorology · vol. 37 · no. 6 · pp. 1–5* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2340704692)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-b2015173df90"></a>
+**2015 · 22aJPS-34 竜巻の渦の再現(ポスター発表,日本物理学会第11回Jr.セッション)**
+
+飛弾野 壮真; 引地 茉奈; 及川 大輔; 阿部 真宙; 野呂瀬 陽己 et al. (author metadata incomplete) · *日本物理學會誌 · vol. 70 · no. 3 · p. 152* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1571135652860218624) · [Evidence](https://openalex.org/W1443201798)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4686,6 +6787,72 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-6eef5d53cc38"></a>
+**2015 · An Examination of Significant Tornadoes Across the High Plains**
+
+Sam Ng; T. Croan · *27th Conference On Weather Analysis And Forecasting/23rd Conference On Numerical Weather Prediction* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27WAF23NWP/webprogram/Paper273820.html) · [Evidence](https://openalex.org/W2808343327)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3069adaed7e2"></a>
+**2015 · An Observational Study of a Complex Tornadic Storm in South Dakota on 18 June 2014**
+
+Scott F. Blair; P. N. Schumacher · *27th Conference On Weather Analysis And Forecasting/23rd Conference On Numerical Weather Prediction* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27WAF23NWP/webprogram/Paper273722.html) · [Evidence](https://openalex.org/W2885135473)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0bdc46820cc8"></a>
+**2015 · Analysis and Evaluation of the Non-Supercell Tornado Parameter within the WRF Model over the Green Bay Area**
+
+Adam T. Hirsch; P. S. Market · *27th Conference On Weather Analysis And Forecasting/23rd Conference On Numerical Weather Prediction* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27WAF23NWP/webprogram/Paper273753.html) · [Evidence](https://openalex.org/W2793097644)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-be4914f6259f"></a>
+**2015 · Análisis de las condiciones meteorológicas de mesoescala en la incidencia de tornados en México**
+
+José Francisco León Cruz · *Instituto Potosino de Investigación Científica y Tecnológica* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://repositorio.ipicyt.edu.mx/handle/11627/3014) · [Open PDF](https://repositorio.ipicyt.edu.mx/bitstream/handle/11627/3014/TMIPICYTL4A62015.pdf?isAllowed=y&sequence=1) · [Evidence](https://openalex.org/W2737546563)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a928b8989d4f"></a>
+**2015 · B453 台風201408号に伴い同時発生した二つの竜巻のレーダー解析(降水システムII,一般口頭発表)**
+
+湯浅 惣一郎; 佐々 浩司; 村田 文絵 et al. (author metadata incomplete) · *大会講演予講集 · vol. 107 · p. 445* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266886099328) · [Evidence](https://openalex.org/W2285970078)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d9b54cfaef7d"></a>
+**2015 · C311 非静力学圧縮性気象モデルによる竜巻様渦に関する数値実験(気象予報,一般口頭発表)**
+
+林 悠平; 竹見 哲也 et al. (author metadata incomplete) · *大会講演予講集 · vol. 107 · p. 305* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841955935488) · [Evidence](https://openalex.org/W2292643399)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-99832b5875e8"></a>
 **2015 · Central American biomass burning smoke can increase tornado severity in the U.S.**
 
@@ -4697,6 +6864,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-b4443759f5ab"></a>
+**2015 · CReSS 재현실험을 통한 2014년 6월 10일 고양 용오름 구조 및 특징 분석**
+
+인소라; 정승필; 심재관; 민경석; 최병철 et al. (author metadata incomplete) · *한국기상학회 학술대회 논문집 · pp. 719–720* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.dbpia.co.kr/Journal/ArticleDetail/NODE06546299?q=%5B%EC%9A%A9%EC%98%A4%EB%A6%84%C2%A7coldb%C2%A72%C2%A751%C2%A73%5D&Multimedia=0&SearchAll=%EC%9A%A9%EC%98%A4%EB%A6%84&isFullText=0&specificParam=0&SearchMethod=0&Sort=1&SortType=desc) · [Evidence](https://openalex.org/W2323614412)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-462eb8ecaf68"></a>
+**2015 · CReSS를 활용한 2014년 6월 10일 고양 용오름 사례 분석**
+
+인소라; 정승필; 민경석; 최병철; 심재관; 김청식 et al. (author metadata incomplete) · *한국기상학회 학술대회 논문집 · pp. 102–103* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.dbpia.co.kr/Article/NODE06290803) · [Evidence](https://openalex.org/W2239779753)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6ddf74d1f1cb"></a>
 **2015 · Documenting a Rare Tornado Merger Observed in the 24 May 2011 El Reno–Piedmont, Oklahoma, Supercell**
 
@@ -4705,6 +6894,17 @@ Michael M. French; Patrick S. Skinner; Louis J. Wicker; Howard B. Bluestein · *
 [DOI](https://doi.org/10.1175/mwr-d-14-00349.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00349.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2a3f39a979ef"></a>
+**2015 · El tornado de Ojos Negros (Teruel) de 1986**
+
+Benito Fuentes López et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency) · pp. 235–240* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/5467) · [Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/5467/1/tornado_ojos_cal2016.pdf) · [Evidence](https://openalex.org/W3175884346)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -4741,6 +6941,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4baea5098d1d"></a>
+**2015 · Experimental Investigation of Factors Influencing Tornado Occurrence and Development of Artificial Tornado Instrument**
+
+Hyonyong Lee; Ji-Hun Kim; 박민성; 박상준; 이재혁; 정병훈; Jaedon Jeon et al. (author metadata incomplete) · *Journal of Science Education for the Gifted · vol. 7 · no. 3 · pp. 165–183* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002159124) · [Evidence](https://openalex.org/W2950003182)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-77d73ad7a3aa"></a>
 **2015 · Impacts of a Storm Merger on the 24 May 2011 El Reno, Oklahoma, Tornadic Supercell**
 
@@ -4752,6 +6963,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-58abe50eee7a"></a>
+**2015 · Impacts of urban heat islands on strong tornadoes**
+
+Kacie Nicole Shourd · *Cardinal Scholar (Ball State University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://cardinalscholar.bsu.edu/handle/123456789/199736) · [Open PDF](https://cardinalscholar.bsu.edu/server/api/core/bitstreams/b8f161dd-30a5-418d-9091-5ffaadaf45a2/content) · [Evidence](https://openalex.org/W2797477093)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-869530e8c614"></a>
 **2015 · Internal Pressure Dynamics in Simulated Tornadoes**
 
@@ -4760,6 +6982,28 @@ Chris Letchford; Benjamin Levitz; Darryl James · *Structures Congress 2015* · 
 [DOI](https://doi.org/10.1061/9780784479117.233) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784479117.233)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2a6d2d1df70c"></a>
+**2015 · LESを用いた竜巻状流れ場の水平シアによる生成と漏斗雲による可視化に関する研究(竜巻・突風(1),構造I,学術講演会・建築デザイン発表会)**
+
+野田 稔 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2015 · pp. 147–148* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571980077406532864) · [Evidence](https://openalex.org/W2274110022)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7000c80adbce"></a>
+**2015 · Mathematical Model of Electric Tornado \\ Математическая модель электрического торнадо**
+
+Solomon Khmelnik et al. (author metadata incomplete) · *viXra* · `preprint` · `direct` · `bibliographic`
+
+[Open PDF](https://vixra.org/pdf/1504.0088v1.pdf) · [Evidence](https://openalex.org/W1033288993)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4785,6 +7029,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-64f22bce602c"></a>
+**2015 · Observations of an Unusual Nonsupercellular Tornado**
+
+Anthony W. Lyza; K. R. Knupp · *37th Conference on Radar Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/37RADAR/webprogram/Paper276043.html) · [Evidence](https://openalex.org/W2805544443)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-936a77b19f52"></a>
+**2015 · Origin of Vertical Vorticity in Misocyclones along a Tornadic Narrow Cold Frontal Rainband in the United Kingdom**
+
+Kelsey Mulder; D. M. Schultz · *27th Conference On Weather Analysis And Forecasting/23rd Conference On Numerical Weather Prediction* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27WAF23NWP/webprogram/Paper273428.html) · [Evidence](https://openalex.org/W2796184440)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-454288e4dd84"></a>
+**2015 · P126 2013年9月16日群馬県みどり市で発生した竜巻の地上稠密観測データを用いた解析(2)(ポスター・セッション)**
+
+木村 孝承; 小林 文明; 野呂瀬 敬子; 呉 宏堯; 矢田 拓也; 佐藤 香枝 et al. (author metadata incomplete) · *大会講演予講集 · vol. 107 · p. 206* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791909383168) · [Evidence](https://openalex.org/W2294629156)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ac1b4c4a58ca"></a>
+**2015 · P325 台風201408号に伴う竜巻の高知大MPレーダーによる解析(ポスター・セッション)**
+
+湯浅 惣一郎; 佐々 浩司; 村田 文絵 et al. (author metadata incomplete) · *大会講演予講集 · vol. 108 · p. 405* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791909494528) · [Evidence](https://openalex.org/W2345804149)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-5167a82b5c9f"></a>
 **2015 · Safety Measures after the 2011 Joplin, Missouri, Tornado**
 
@@ -4807,6 +7095,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b597d8b8602e"></a>
+**2015 · Structures and Environment of Extratropical Cyclones that Cause a Tornado Outbreak**
+
+Eigo Tochimoto; H. Niino · *16th Conference on Mesoscale Processes* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/16Meso/webprogram/Paper274505.html) · [Evidence](https://openalex.org/W2793057889)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c807b9697186"></a>
+**2015 · Super high-resolution simulation of the 6 May 2012 Tsukuba Supercell Tornado (2012)**
+
+Wataru Mashiko et al. (author metadata incomplete) · *Japan Geoscience Union* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://confit.atlas.jp/guide/event/jpgu2015/subject/00952/detail) · [Evidence](https://openalex.org/W2732948619)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-d9ed8d5bcf4b"></a>
 **2015 · Supercell Low-Level Mesocyclones in Simulations with a Sheared Convective Boundary Layer**
 
@@ -4823,9 +7133,31 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Ülkü Eser Ünaldi · *Cambridge Scholars Publishing eBooks · pp. 241–253* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5848/csp.1087.00016)
+[DOI](https://doi.org/10.5848/csp.1087.00016) · [Evidence](https://avesis.gazi.edu.tr/publication/details/21e034e5-d94a-4e13-9f87-73cd8cec3f88/oai) · [Evidence](https://openalex.org/W7241382553)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-08760d09c213"></a>
+**2015 · The dynamics of pyro-tornadogenesis using a coupled fire-atmosphere model**
+
+David C. Kinniburgh; M. J. Reeder; T. P. Lane · *11th Symposium on Fire and Forest Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/11FIRE/webprogram/Paper271915.html) · [Evidence](https://openalex.org/W2801025167)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7e3b86d44f11"></a>
+**2015 · The effect of thundercloud electric structure on tornado and downburst formation//Современные проблемы электрофизики и электрогидродинамики**
+
+V. L. Natyaganov; S. А. Маslov; V.E. Sytov et al. (author metadata incomplete) · *ISTINA, Lomonosov Moscow State University · pp. 85–88* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://istina.msu.ru/publications/article/12280052/) · [Evidence](https://openalex.org/W2294454521)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4837,6 +7169,50 @@ James B. Elsner; Svetoslava C. Elsner; Thomas H. Jagger · *Climate Dynamics* ·
 [DOI](https://doi.org/10.1007/s00382-014-2277-3) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00382-014-2277-3)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-17161c435927"></a>
+**2015 · The Influence of Electromagnetic Factors on Forming Intensive Atmospheric Vortices: Typhoons, Tornadoes and Downbursts**
+
+V. L. Natyaganov; С. В. Киселева; S. А. Маslov; V.E. Sytov et al. (author metadata incomplete) · *Волны и вихри в сложных средах 6-я Международная научная школа молодых ученых; 21-23 июня 2015 г., Калининград: Сборник материалов школы. М.:МАКС Пресс · pp. 19–22* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://istina.msu.ru/publications/article/12279989/) · [Evidence](https://openalex.org/W2293053869)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9a6fe2ef71c1"></a>
+**2015 · Tornadogenesis Versus Newton's Third Law of Motion**
+
+Ronald Hardwig et al. (author metadata incomplete) · *2015 AGU Fall Meeting · vol. 2015* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://agu.confex.com/agu/fm15/webprogram/Paper58904.html) · [Evidence](https://openalex.org/W2940154986)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bee4c91052a2"></a>
+**2015 · Tornádo F2 v Krnově dne 18. června 2013 =F2 Tornado in Krnov - 18 June 2013**
+
+Roman Volný; Pavel Lipina; Dušan Židek et al. (author metadata incomplete) · *Charles University* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://dspace.cuni.cz/handle/20.500.11956/146489) · [Evidence](https://openalex.org/W3200264985)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f48b76c942a6"></a>
+**2015 · Using 3D Reconstruction Technology to Obtain Range and Motion Information of Tornado Debris Objects**
+
+Hong Jiang; B. L. Cheong; T. Y. Yu · *37th Conference on Radar Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/37RADAR/webprogram/Paper276038.html) · [Evidence](https://openalex.org/W2787044041)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4862,6 +7238,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e4690ae7aa9c"></a>
+**2015 · WRFによる2012年5月6日に発生した竜巻の再現解析(降水システムIII,一般口頭発表)**
+
+Phuc Van Pham; 長谷部 雅伸; 菊池 浩利 et al. (author metadata incomplete) · *大会講演予講集 · vol. 108 · p. 378* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932777856) · [Evidence](https://openalex.org/W2502962538)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-28aa9dd79dbd"></a>
 ### 2015 · “7·21”北京特大暴雨过程龙卷形成可能性探究
 
@@ -4882,6 +7269,50 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-3c9f34d9ec08"></a>
+**2015 · スーパーセルストームと冷気外出流境界との相互作用に伴う竜巻発生の数値的研究**
+
+匠 本田 · *Kyushu University Institutional Repository (QIR) (Kyushu University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2324/1500506) · [Evidence](https://openalex.org/W7146034054)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d8dac7a46149"></a>
+**2015 · 强台风“山神”外围超级单体引发的龙卷分析**
+
+吴俞; 薛谌彬; 郝丽清; 冯文 · *热带气象学报 · vol. 31 · no. 2 · pp. 213–222* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rdqxxb.itmm.org.cn/article/id/20150208) · [Evidence](https://openalex.org/W1486876743)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0d99183f748a"></a>
+**2015 · 数値シミュレーションによる竜巻状旋回気流がもたらす風力の評価 (特集 防災・減災)**
+
+片岡 浩人 et al. (author metadata incomplete) · *大林組技術研究所報 · no. 79 · pp. 1–10* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1523388080184394368) · [Evidence](https://openalex.org/W2340618954)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-181d152b81db"></a>
+**2015 · 桐乡“7.12”飑线和局地龙卷风过程的诊断分析**
+
+范玉芬; 陈政豫; 杨冬晨; 潘士雄 et al. (author metadata incomplete) · *气象科技进展 · no. 6 · pp. 13–16* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cmalibrary.cn/amst/2015/201506/yjlw/fmbd/201609/t20160918_64079.htm) · [Open PDF](https://cmalibrary.cn/amst/2015/201506/yjlw/fmbd/201609/P020160918382679536875.pdf) · [Evidence](https://openalex.org/W2415672878)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-20ccce034bd5"></a>
 **2014 · 11A1-3 小中学校の机上で竜巻様の渦を簡単に発生させる装置の製作と教材化に向けて(原著講演(I),大会テーマ「物理をどう教えるか-基礎概念の定着を目指して-」)**
 
@@ -4890,6 +7321,39 @@ Code availability: not verified in this snapshot.
 [DOI](https://doi.org/10.20653/pesjtaikai.31.0_21) · [Open PDF](https://www.jstage.jst.go.jp/article/pesjtaikai/31/0/31_21/_pdf) · [Evidence](https://www.jstage.jst.go.jp/article/pesjtaikai/31/0/31_21/_article/-char/ja/) · [Evidence](https://openalex.org/W623980719)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-91ad86882183"></a>
+**2014 · 2013年9月2日埼玉・千葉・茨城をおそった竜巻 : さいたま市〜越谷市の被害調査報告**
+
+足立 久男; 佐藤 和平; 平社 定夫 et al. (author metadata incomplete) · *地学教育と科学運動 · vol. 72 · no. 72 · pp. 49–58* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1390282679442757888) · [Evidence](https://openalex.org/W357247971)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8edb707e409e"></a>
+**2014 · 2014년 6월 고양(10일), 광주(12일) 용오름 발생 메커니즘 분석**
+
+추성호; 김기훈; 김연희; 조천호 et al. (author metadata incomplete) · *한국기상학회 학술대회 논문집 · pp. 117–118* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.dbpia.co.kr/Journal/ArticleDetail/NODE02490801?q=%5Bproduct%20sound%C2%A7coldb%C2%A72%C2%A751%C2%A73%5D&Multimedia=0&isFullText=0&specificParam=0&SearchMethod=0) · [Evidence](https://openalex.org/W2204423162)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6ef1d604747c"></a>
+**2014 · 28aJPS-10 温度差による空気の動きについて : 竜巻発生装置の製作を目指して第3報(ポスター発表,日本物理学会第10回Jr.セッション)**
+
+湊 健吾; 久恵 桃子; 鈴木 瑠位子; 根本 匠; 佐藤 諒; 飛弾野 壮真; 久袮田 駿太郎; 星野 泰我; 引地 茉奈; 牧野 嵩也; 船水 健汰; 川島 栞; 三谷 日姫 et al. (author metadata incomplete) · *日本物理學會誌 · vol. 69 · no. 3 · p. 141* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1572261552831793280) · [Evidence](https://openalex.org/W631614800)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -4926,6 +7390,61 @@ Speculative energy-source interpretation. No independent confirmation establishe
 
 ---
 
+<a id="ref-6952d1966c67"></a>
+**2014 · A Numerical SImulation of the Goshen Tornado Observed During Vortex 2: An Orogenic Convective System**
+
+Gregory J. Tripoli; S. T. Trevorrow; Marcus L. Büker et al. (author metadata incomplete) · *2014 AGU Fall Meeting · vol. 2014* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://agu.confex.com/agu/fm14/webprogram/Paper27942.html) · [Evidence](https://openalex.org/W2556895519)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ae1546408c0e"></a>
+**2014 · A Preliminary Study of the 16 June 2014 Tornadoes in Northeast Nebraska**
+
+Brian E. Smith; D. Nietfeld · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255942.html) · [Presentation materials](https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255942/14slssmith.pdf) · [Evidence](https://openalex.org/W2803554974)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-de003bf6b533"></a>
+**2014 · A Storm-Scale Analysis of the 29 May 2013 Tornado Event across East-Central New York**
+
+Thomas A. Wasula; B. J. Frugis; I. R. Lee · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper253395.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper253395/wasula_SLS14_May29_2013_preprint_final.pdf) · [Research materials](https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper253395/Wasula_29May2013_AMS_SLS.pdf) · [Evidence](https://openalex.org/W2886572080)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-eb9efb7efab0"></a>
+**2014 · A215 何もない平面上に竜巻を再現する工夫(室内実験で気象学,スペシャル・セッション)**
+
+佐々 浩司 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 309* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892002385536) · [Evidence](https://openalex.org/W623871250)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8cbe72d593b2"></a>
+**2014 · An Analysis of the 27 April 2014 Severe Weather event: The Mayflower-Vilonia-El Paso tornadic storm**
+
+Christopher C. Buonanno; J. A. Lewis III; W. Gilmore; B. D. Smith; C. Rickard; C. Dalton; S. Clarke · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254466.html) · [Evidence](https://openalex.org/W2789064705)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-ce53789fbb39"></a>
 **2014 · An Analysis of the 7 July 2004 Rockwell Pass, California, Tornado: Highest-Elevation Tornado Documented in the United States**
 
@@ -4934,6 +7453,215 @@ John P. Monteverdi; Roger Edwards; Gregory J. Stumpf · *Monthly Weather Review*
 [DOI](https://doi.org/10.1175/mwr-d-14-00222.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-14-00222.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0a2fb1e0b182"></a>
+**2014 · An Evaluation of Normalized Rotation Vorticity Couplets to Assess Tornadic Mesocyclone Potential**
+
+T. J. Turnage · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254857.html) · [Evidence](https://openalex.org/W2785992332)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-26328fb6c12a"></a>
+**2014 · An Examination of the 22 May 2014 Duanesburg, New York, Unexpected Tornadic Supercell**
+
+Brian Tang; M. Vaughan; K. L. Corbosiero; R. A. Lazear; L. F. Bosart · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254533.html) · [Evidence](https://openalex.org/W2803870610)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-42d6ef7b81d8"></a>
+**2014 · An Observational Study of the Wessington Springs, South Dakota Tornadic Storm of 18 June 2014**
+
+Scott F. Blair; P. N. Schumacher · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255699.html) · [Evidence](https://openalex.org/W2785580072)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-18aa531c033d"></a>
+**2014 · Analysis of vertical momentum forcing in real data numerical simulations of tornado-like vortices: sensitivity to microphysics and outflow thermodynamics**
+
+Daniel Dawson; M. Xue; A. M. Shapiro; J. A. Milbrandt · *27th Conference on Severe Local Storms* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255919.html) · [Evidence](https://openalex.org/W2804276071)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3bc5a80c45a3"></a>
+**2014 · B102 2013年9月2日に埼玉県・千葉県で発生した竜巻の親雲のXバンドMPレーダによる観測(高速スキャンレーダーによる激しい大気現象の観測:現状と将来展望,スペシャル・セッション)**
+
+鈴木 真一; ゆかり 出世; 清水 慎吾; 前坂 剛; 櫻井 南海子; 岩波 越 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 64* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841955745152) · [Evidence](https://openalex.org/W655528966)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2c4b5a4e371d"></a>
+**2014 · B216 竜巻大発生を伴う温帯低気圧の構造と環境場 : コンポジットした環境場における理想化実験(降水システム,口頭発表)**
+
+栃本 英伍; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 327* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366979100288) · [Evidence](https://openalex.org/W621441492)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6c897e22d435"></a>
+**2014 · B217 新潟市で竜巻が発生した2010年12月3日の総観場の解析(降水システム,口頭発表)**
+
+藤田 彬; 本田 明治; 岩本 勉之; 浮田 甚郎 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 328* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266885943040) · [Evidence](https://openalex.org/W599329107)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b080f70ba65e"></a>
+**2014 · B451 つくば竜巻に伴う渦と飛散物の時間・高度変化(竜巻,一般口頭発表)**
+
+山内 洋; 新野 宏; 鈴木 修; 小司 禎教; 佐藤 英一; アホロ 足立; 益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 407* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892002309888) · [Evidence](https://openalex.org/W421588814)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b8e9bf76614d"></a>
+**2014 · B452 2012年5月6日につくば市に被害をもたらしたスーパーセル竜巻の発生機構(第2報)(竜巻,一般口頭発表)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 408* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791909152512) · [Evidence](https://openalex.org/W193960648)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3ea4955dac9c"></a>
+**2014 · B453 つくば竜巻をもたらしたスーパーセル近傍環境場の高頻度観測・解析(竜巻,一般口頭発表)**
+
+荒木 健太郎; 石元 裕史; 村上 正隆; 田尻 拓也 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 409* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366979020928) · [Evidence](https://openalex.org/W136899383)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7e3b1c38b76c"></a>
+**2014 · B455 竜巻の親雲の構造解析 : 越谷・野田竜巻のケース(竜巻,一般口頭発表)**
+
+佐藤 英一; 山内 洋; 益子 渉; 小司 禎教; 鈴木 修 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 411* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932442624) · [Evidence](https://openalex.org/W376376478)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b1be0f66a124"></a>
+**2014 · B456 平成25年9月2日越谷・野田竜巻の発生要因(竜巻,一般口頭発表)**
+
+加藤 輝之; 隅田 康彦; 田中 恵信 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 412* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942048889344) · [Evidence](https://openalex.org/W102196775)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0b7dd1458d04"></a>
+**2014 · B457 多点型地上観測システムでとらえた下層渦 : 地上付近の水平構造(竜巻,一般口頭発表)**
+
+加藤 亮平; 楠 研一; 益子 渉; 佐藤 英一; 藤原 忠誠; 猪上 華子; 新井 健一郎; 西橋 政秀; 斉藤 貞夫; 林 修吾; 鈴木 博人 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 413* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791909153664) · [Evidence](https://openalex.org/W298695901)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a77652761962"></a>
+**2014 · B458 進行方向に沿って並んだ時計回り/反時計回り回転の下層渦のドップラーレーダー観測(竜巻,一般口頭発表)**
+
+新井 健一郎; 楠 研一; 加藤 亮平; 猪上 華子; 斉藤 貞夫; 西橋 政秀; 益子 渉; 佐藤 英一; 林 修吾; 藤原 忠誠; 鈴木 博人 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 414* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892002311680) · [Evidence](https://openalex.org/W349474306)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c058e20597e8"></a>
+**2014 · B459 冬季雷と突風渦を伴う線状降水帯の高頻度高層ゾンデ観測(竜巻,一般口頭発表)**
+
+西橋 政秀; 楠 研一; 猪上 華子; 斉藤 貞夫; 新井 健一郎; 吉田 智; 加藤 亮平; 益子 渉; 藤原 忠誠; 佐藤 英一; 林 修吾; 鈴木 博人 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 415* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841955732992) · [Evidence](https://openalex.org/W299817258)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-34df303a1d70"></a>
+**2014 · B460 2013年9月に関東地方で発生した竜巻事例の解析(竜巻,一般口頭発表)**
+
+本田 匠; 川野 哲也 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 416* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366979022464) · [Evidence](https://openalex.org/W431558067)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e4d7188cbbd5"></a>
+**2014 · B461 三重県いなべ市で竜巻をもたらしたマイソサイクロンの形成過程(竜巻,一般口頭発表)**
+
+小林 哲也; 上田 博 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 417* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266885865088) · [Evidence](https://openalex.org/W356394256)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b637c4cbfbac"></a>
+**2014 · B462 竜巻を発生させる台風の構造的特徴(竜巻,一般口頭発表)**
+
+末木 健太; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 418* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932444288) · [Evidence](https://openalex.org/W104463580)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6e90606176ce"></a>
+**2014 · Central American biomass burning smoke impacts on tornado severity in the US: Mechanism and multiple episode analysis**
+
+Pablo E. Saide; S. N. Spak; B. Pierce; J. Otkin; T. K. Schaack; A. Heidinger; A. Da Silva; M. Kacenelenbogen; G. Carmichael · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254669.html) · [Evidence](https://openalex.org/W2797862848)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -4979,6 +7707,83 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-025c96adf4ff"></a>
+**2014 · D115 つくば竜巻をもたらした下層水蒸気の蓄積過程における黒潮の影響(日本の豪雨・豪雪と黒潮,スペシャル・セッション)**
+
+加藤 輝之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 102* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417025622016) · [Evidence](https://openalex.org/W604493957)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-40b29bc5ab63"></a>
+**2014 · D164 台風に伴う竜巻の雲解像モデルを用いた直接計算による予測の試み(ハイパフォーマンスコンピューティングによる超高精度メソスケール気象予測,スペシャル・セッション)**
+
+坪木 和久; 榊原 篤志 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 177* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791909196160) · [Evidence](https://openalex.org/W602372867)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-89d836b5587d"></a>
+**2014 · D167 超高解像度数値シミュレーションによる竜巻の詳細構造の解析(第2報)(ハイパフォーマンスコンピューティングによる超高精度メソスケール気象予測,スペシャル・セッション)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 180* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791909197440) · [Evidence](https://openalex.org/W618373041)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fb03f1dbbe49"></a>
+**2014 · DNS of tornado type of vertical vortex under convective condition**
+
+悠人 佐久間; 哲郎 田村 et al. (author metadata incomplete) · *Tokyo Tech Research Repository (Tokyo Institute of Technology)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100675842) · [Evidence](https://openalex.org/W7208099102)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8d35e39e497f"></a>
+**2014 · Do We Need a Tornado Watch Scale?**
+
+Jason C. Senkbeil; J. B. Mason · *20th International Congress of Biometeorology (28 September–2 October 2014)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/ICB2014/webprogram/Paper252552.html) · [Evidence](https://openalex.org/W2808047059)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-afe397f2ca2a"></a>
+**2014 · Dynamical Downscaling of Major U.S. Tornado Outbreaks**
+
+Kimberly Hoogewind; V. A. Gensini · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255893.html) · [Evidence](https://openalex.org/W2803979663)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a074413f2edb"></a>
+**2014 · El tornado de Málaga del 1 de Febrero de 2009**
+
+José María Sánchez-Laulhe Ollero et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency) · vol. 5 · no. 24 · pp. 34–36* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/2724) · [Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/2724/1/TyC_2009_24_03.pdf) · [Evidence](https://openalex.org/W2567311698)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-de5eccabd277"></a>
 **2014 · Eliminating the major tornado threat in Tornado Alley**
 
@@ -5001,6 +7806,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-9e54036d6c20"></a>
+**2014 · Evaluation of the Relationship between NSSL MRMS Rotational Tracks and Tornadoes in Iowa**
+
+Ray A. Wolf; G. J. Stumpf · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper253832.html) · [Presentation materials](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper253832/wolf-SLS-extabstract.pdf) · [Evidence](https://openalex.org/W2787684194)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bf70fde6a877"></a>
+**2014 · Evolution of angular momentum within observed tornadic mesocyclones**
+
+James Marquis; P. Markowski; Y. Richardson; J. Wurman; K. Kosiba · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255809.html) · [Evidence](https://openalex.org/W2784862524)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-5f09230dfdff"></a>
+**2014 · Exploring Tornado Maintenance with Observations and Idealized Simulations**
+
+Yvette P. Richardson; P. M. Markowski; J. N. Marquis; J. M. Wurman · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255801.html) · [Evidence](https://openalex.org/W2800735885)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-46f7fba30093"></a>
 **2014 · Factors contributing to tornadogenesis in landfalling Gulf of Mexico tropical cyclones**
 
@@ -5009,6 +7847,39 @@ Cory L. Rhodes; Jason C. Senkbeil · *Meteorological Applications* · `journal` 
 [DOI](https://doi.org/10.1002/met.1437) · [Evidence](https://api.crossref.org/works/10.1002%2Fmet.1437)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ad2358cd519e"></a>
+**2014 · Formation of intense vortical circulations through a vortex sheet roll-up process: applications to surface tornadogenesis**
+
+Scott T. Trevorrow; G. J. Tripoli; L. Odell; M. L. Buker · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255887.html) · [Evidence](https://openalex.org/W2804285489)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-826fe0a19307"></a>
+**2014 · Genesis and maintenance of a long-track EF5 tornado embedded within a simulated supercell**
+
+Leigh Orf; R. B. Wilhelmson; L. J. Wicker; B. D. Lee; C. A. Finley · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255451.html) · [Evidence](https://openalex.org/W2795185357)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fd06d461bbd4"></a>
+**2014 · High-resolution simulations of the tornado core using the Fiedler-chamber configuration with turbulence parameterizations**
+
+David S. Nolan; N. A. Dahl; G. H. Bryan · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper255715.html) · [Evidence](https://openalex.org/W2785871738)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5032,6 +7903,50 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-02cc602d6115"></a>
+**2014 · Informe sobre el episodio múltiple de tornados del día 20 de abril de 2014 en Andalucía Occidental**
+
+Soriano Romero; Juán de Dios et al. (author metadata incomplete) · *Agencia Estatal de Meteorología* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/1332/1/Tornado-Andalucia.pdf) · [Evidence](https://openalex.org/W2461683690)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9f0cb63b8714"></a>
+**2014 · Internal storm dynamical processes leading to tornado genesis as revealed by numerical investigations**
+
+Gregory J. Tripoli; S. Trevorow; L. Odell; M. L. Buker · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper256005.html) · [Evidence](https://openalex.org/W2883433512)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b443d4aeae69"></a>
+**2014 · Investigation of a cell merger accompanying cyclic tornado production**
+
+Robin L. Tanamachi; P. L. Heinselman; L. J. Wicker · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper255429.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper255429/8A.5_Tanamachi.pdf) · [Evidence](https://openalex.org/W2793764434)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2428a4aec54a"></a>
+**2014 · Local roughness effects on tornado dynamics**
+
+David C. Lewellen · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper254357.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254357/SLS14_pap_submit.pdf) · [Evidence](https://openalex.org/W2797159118)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="buker2014"></a>
 **2014 · Localized vorticity enhancement through superhelical coherent structure in observed tornadic supercells**
 
@@ -5043,6 +7958,28 @@ arXiv metadata. Study design, results and code execution remain unverified. This
 
 ---
 
+<a id="ref-bb7487dabd55"></a>
+**2014 · Low-level vertical wind structure in tornadoes**
+
+Karen A. Kosiba; J. Wurman · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper256040.html) · [Evidence](https://openalex.org/W2785715109)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-635d13d45d66"></a>
+**2014 · Measurement of Tsukuba tornado with particle image velocimetry**
+
+Koji Sassa; H. Miyagi; H. Yamauchi · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254635.html) · [Presentation materials](https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper254635/SLS27sassa.pdf) · [Evidence](https://openalex.org/W2886233411)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-ca0ea0db560a"></a>
 **2014 · Meteorological Overview of the Devastating 27 April 2011 Tornado Outbreak**
 
@@ -5051,6 +7988,28 @@ Kevin R. Knupp; Todd A. Murphy; Timothy A. Coleman; Ryan A. Wade; Stephanie A. M
 [DOI](https://doi.org/10.1175/bams-d-11-00229.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fbams-d-11-00229.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-2eada29867c4"></a>
+**2014 · Mexican Plateau Air and Winter/Spring Tornado Outbreaks**
+
+Richard N. Berler · *42nd Conference on Broadcast Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/42Broadcast/webprogram/Paper247098.html) · [Evidence](https://openalex.org/W2941035286)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-be7338d9236c"></a>
+**2014 · Moving beyond “Have you experienced a tornado?”: Improving how we measure people's past tornado experiences**
+
+Julie L. Demuth · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254662.html) · [Evidence](https://openalex.org/W2807577783)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5076,6 +8035,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-046b21e51f3e"></a>
+**2014 · Numerical simulation of tornadoes' meteorological conditions over Greece: A case study of tornadic activity over NW Peloponnese on March 25, 2009**
+
+I. T. Matsangouras; P. T. Nastos; Ioannis Pytharoulis et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 8776* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2014EGUGA..16.8776M/abstract) · [Evidence](https://openalex.org/W2987694176)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-aa0cf0dcdcda"></a>
+**2014 · Observations from VORTEX2: The intensification of the Goshen County, Wyoming tornado (05 June 2009)**
+
+Joshua Wurman; K. A. Kosiba; Y. P. Richardson; P. M. Markowski; P. Robinson; J. Marquis · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper256041.html) · [Evidence](https://openalex.org/W2789781581)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-5e7acf394348"></a>
 **2014 · On the Mesoscale Structure of Surface Wind and Pressure Fields near Tornadic and Nontornadic Cold Fronts**
 
@@ -5084,6 +8065,61 @@ Matthew R. Clark; Douglas J. Parker · *Monthly Weather Review* · `journal` · 
 [DOI](https://doi.org/10.1175/mwr-d-13-00395.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-13-00395.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-190e135e53bb"></a>
+**2014 · On the Role of Urban and Vegetative Land Cover in the Identification of Tornado Damage Using Dual-Resolution Multispectral Satellite Imagery**
+
+Darrel M. Kingfield; Kirsten M. de Beurs et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2014* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2014AGUFMNH11B3701K/abstract) · [Evidence](https://openalex.org/W3013373690)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2e8127c1650b"></a>
+**2014 · Overview of the 28-29 April 2014 Tennessee Valley Tornado Outbreak**
+
+Anthony W. Lyza; T. A. Murphy; K. Knupp · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper255846.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper255846/28April_preprint.pdf) · [Research materials](https://studio.m-anage.com/ams/27SLS/webprogram/Handout/Paper255846/28April_poster.pdf) · [Evidence](https://openalex.org/W2789093562)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-519ca0610072"></a>
+**2014 · P142 親雲と冷気境界との相互作用による竜巻発生過程 : 冷気摂動振幅への依存性(ポスター・セッション)**
+
+本田 匠; 川野 哲也 et al. (author metadata incomplete) · *大会講演予講集 · vol. 106 · p. 224* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266885919488) · [Evidence](https://openalex.org/W562992965)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bbb1489f27f4"></a>
+**2014 · P316 高密度地上観測による2013年9月2日の越谷竜巻の発生環境について(ポスターセッション)**
+
+宮島 亜希子; 古田 泰子; 坪谷 寿一; 江原 正彦; 佐々 浩司 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 292* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841955707392) · [Evidence](https://openalex.org/W71153951)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-f3b0ae9d9a47"></a>
+**2014 · P317 竜巻大発生を伴う温帯低気圧構造と環境場(2)(ポスターセッション)**
+
+栃本 英伍; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 105 · p. 293* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932418176) · [Evidence](https://openalex.org/W86944622)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5131,6 +8167,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b96855afb44d"></a>
+**2014 · Simulations of Tornadoes, Tropical Cyclones, MJOs, and QBOs, using GFDL's multi-scale global climate modeling system**
+
+Shian‐Jiann Lin; Lucas Harris; Jan‐Huey Chen; Ming Zhao et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 8781* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2014EGUGA..16.8781L/abstract) · [Evidence](https://openalex.org/W3035163634)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-dda744b2a346"></a>
+**2014 · Structure and Environment of Tornado-spawning Tropical Cyclones: Composite Analyses and Idealized Numerical Experiments**
+
+Kenta Sueki; H. Niino · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254460.html) · [Evidence](https://openalex.org/W2784669642)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-336de48d3fa9"></a>
+**2014 · Super High-Resolution Simulation of the Fine-Scale Tornado Structure**
+
+Wataru Mashiko · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254745.html) · [Evidence](https://openalex.org/W2807389994)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-34c706c931d0"></a>
+**2014 · Surface wind, pressure and temperature fields near tornadic and non-tornadic narrow cold-frontal rainbands**
+
+Matthew R. Clark; Douglas J. Parker et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 11700* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2014EGUGA..1611700C/abstract) · [Evidence](https://openalex.org/W3093295401)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-5e4fb1947897"></a>
 **2014 · The 5 June 2012 central Montana tornado event**
 
@@ -5139,6 +8219,17 @@ Ariel Cohen; Megan VanDenHeuvel; Gregory Carbin; David Bernhardt · *Journal of 
 [DOI](https://doi.org/10.15191/nwajom.2014.0202) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2014.0202)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bdcd8c63f885"></a>
+**2014 · The Electromagnetic Nature of Tornadic Supercell Thunderstorms**
+
+Charles L. Chandler et al. (author metadata incomplete) · *viXra* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://vixra.org/pdf/1401.0133v1.pdf) · [Evidence](https://openalex.org/W69915136)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5162,6 +8253,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-ec6d0e51bfc7"></a>
+**2014 · The Invisible Variable behind Tornadic Events? Sensing Water Vapor from Space**
+
+Jessica M. Gartzke; R. Knuteson · *42nd Conference on Broadcast Meteorology* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/42Broadcast/webprogram/Paper246986.html) · [Open PDF](https://studio.m-anage.com/ams/42Broadcast/webprogram/Manuscript/Paper246986/Gartkze_AMS%20_BroadcastMet_extendedabstract_8July2014.pdf) · [Evidence](https://openalex.org/W2977447892)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-644ce24ae828"></a>
 **2014 · Tornado folk science in Alabama and Mississippi in the 27 April 2011 tornado outbreak**
 
@@ -5170,6 +8272,17 @@ Kimberly E. Klockow; Randy A. Peppler; Renee A. McPherson · *GeoJournal* · `jo
 [DOI](https://doi.org/10.1007/s10708-013-9518-6) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10708-013-9518-6)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-b82ee6bd05c3"></a>
+**2014 · Tornado-like flows driven by magnetic body forces**
+
+G. Gerbeth; I. Grants; Tobias Vogt; Sven Eckert et al. (author metadata incomplete) · *Bulletin of the American Physical Society* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://meetings-archive.aps.org/dfd/2014/m23/1/) · [Evidence](https://openalex.org/W2246969486)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5184,6 +8297,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8439ca46da12"></a>
+**2014 · Tornadogenesis and Tornadogenesis Failure in Simulated Supercells**
+
+Jason Naylor; M. S. Gilmore · *27th Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/27SLS/webprogram/Paper254242.html) · [Open PDF](https://studio.m-anage.com/ams/27SLS/webprogram/Manuscript/Paper254242/naylor_and_gilmore_ea.pdf) · [Evidence](https://openalex.org/W2884303117)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-daf6ac5d6966"></a>
 **2014 · Tornadogenesis in a High-Resolution Simulation of the 8 May 2003 Oklahoma City Supercell**
 
@@ -5192,6 +8316,28 @@ Alexander D. Schenkman; Ming Xue; Ming Hu · *Journal of the Atmospheric Science
 [DOI](https://doi.org/10.1175/jas-d-13-073.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-13-073.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2a8104f32185"></a>
+**2014 · Toward understanding the role of shear instability in tornadogenesis: The origins of vortex sheets along supercell gust fronts that precede low-level mesocyclogenesis**
+
+Paul Markowski; Y. Richardson; G. Bryan · *27th Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/27SLS/webprogram/Paper254561.html) · [Evidence](https://openalex.org/W2787057285)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-819f9a0ecd65"></a>
+**2014 · VAMA VECHE WATERSPOUTS OF 16 JULY, 2013**
+
+C. MARINESCU; V. ARGHIUȘ; L. O. MUNTEAN et al. (author metadata incomplete) · *Risks and Catastrophes Journal · vol. 14 · no. 1/2014 · pp. 87–98* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://doaj.org/article/21fd65afaf79488f81e2e8def85d9fd7) · [Evidence](https://openalex.org/W2724549206)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5228,6 +8374,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-2f81b1392818"></a>
+**2014 · マルチファン・マルチベーンを備えた竜巻シミュレータの開発 (日本風工学会論文集)**
+
+野田 稔; めぐみ 二宮; 長尾 文明 et al. (author metadata incomplete) · *CiNii Research · vol. 39 · no. 1 · pp. 13–16* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853832090610560) · [Evidence](https://openalex.org/W182595009)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-4c2c0e251e84"></a>
 **2014 · 东北冷涡背景下一次龙卷过程的观测分析**
 
@@ -5236,6 +8393,105 @@ Crossref metadata. Study design, results and code execution remain unverified.
 [Primary source](https://html.rhhz.net/yyqxxb/html/20140409.htm)
 
 publisher metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-525a333ba6ec"></a>
+**2014 · 龙卷风风场的试验模拟**
+
+王锦; 周强; 曹曙阳; 操金鑫 · *同济大学学报（自然科学版） · vol. 42 · no. 11 · pp. 1654–1659 · CNKI TJDZ201411004* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://tjdz.cbpt.cnki.net/WKE3/WebPublication/wkTextContent.aspx?colType=4&contentID=&st=11&yt=2014) · [Evidence](https://kqdlxxb.xml-journal.net/cn/article/doi/10.7638/kqdlxxb-2018.0246?viewType=HTML) · [Evidence](https://openalex.org/W2391697919)
+
+English index title: Physical Study on Tornado-like Flow Based on Tornado Vortex Simulator.
+
+---
+
+<a id="ref-0226620f108c"></a>
+**2013 · 20053 数値流体計算による狭隘地形が竜巻状旋回気流に与える影響の評価(竜巻・ダウンバースト,構造I,2013年度日本建築学会大会(北海道)学術講演会・建築デザイン発表会)**
+
+片岡 浩人; 足立 高雄; 吉田 伸一; 橋本 尚之 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2013 · pp. 105–106* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1572824502705052544) · [Evidence](https://openalex.org/W344248750)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fb9dddf3ff1d"></a>
+**2013 · 2013年3月20日广东东莞罕见龙卷冰雹特征及成因分析**
+
+张劲梅; 莫伟强 · *暴雨灾害 · vol. 32 · no. 4 · pp. 330–337 · CNKI HBQX201304005* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1004-9045.2013.04.005) · [Evidence](https://html.rhhz.net/BYZH/html/2324.htm) · [Evidence](https://openalex.org/W2381133914)
+
+English index title: Analysis of a rare hail-producing tornado event on 20 March 2013 in Dongguan,Guangdong Province.
+
+---
+
+<a id="ref-124258572641"></a>
+**2013 · 27PS-25 竜巻発生装置の製作と実験(ポスター発表,日本物理学会第9回Jr.セッション)**
+
+湊 健吾; 木村 祥太郎; 中村 昂生; 日端 羽衣音; 後藤 空; 丹野 椋子; 久恵 桃子; 藤巻 日菜子; 鈴木 瑠位子; 根本 匠 et al. (author metadata incomplete) · *日本物理學會誌 · vol. 68 · no. 3 · p. 153* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1573387452676358400) · [Evidence](https://openalex.org/W281704271)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0ee869939893"></a>
+**2013 · A Case Study of a Rare Long-Track EF-3 Tornado in Eastern Kentucky**
+
+John L. Thomas; A. C. Dockery; T. R. Binkley; R. J. Difani; Q. A. Walker; J. D. Durkee · *93rd American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper224594.html) · [Evidence](https://openalex.org/W2797904004)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-112e1a6565b1"></a>
+**2013 · A Tale of Two Schools: A Case Study of Two Oklahoma School Districts during Tornado Events**
+
+Virginia G. Silvis; M. A. Shafer · *93rd American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper222801.html) · [Presentation materials](https://studio.m-anage.com/ams/93Annual/webprogram/Handout/Paper222801/AMS_2013_schools_poster.pdf) · [Evidence](https://openalex.org/W2784421436)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bfa22fe54a6d"></a>
+**2013 · A151 2012年5月6日北関東竜巻に関する気象状況と竜巻(降水システムI,口頭発表)**
+
+石原 正仁; 林 泰一; 山根 悠介; 小林 文明; 山路 実加; 佐々 浩司; 宮城 弘守; 若月 泰孝; 清水 慎吾; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 103 · p. 115* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266885571584) · [Evidence](https://openalex.org/W586633837)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0ce2631729cf"></a>
+**2013 · A152 2012年5月6日につくば市に被害をもたらしたスーパーセル竜巻の発生機構(降水システムI,口頭発表)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 103 · p. 116* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932150528) · [Evidence](https://openalex.org/W636420665)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6a35c56cdbbd"></a>
+**2013 · A155 新潟市で発生した竜巻の事例解析(降水システムI,口頭発表)**
+
+藤田 彬; 本田 明治; 岩本 勉之; 浮田 甚郎 et al. (author metadata incomplete) · *大会講演予講集 · vol. 103 · p. 119* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892002019072) · [Evidence](https://openalex.org/W433063462)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5270,6 +8526,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-72894b22f11b"></a>
+**2013 · Analysis of Surface Thermodynamic Characteristics within the Rear-Flank Downdraft of the Wichita, Kansas, Tornadic Supercell of 14 April 2012**
+
+Kyle Yaffe; A. Gordon; J. Frame · *93rd American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper224731.html) · [Evidence](https://openalex.org/W2791420799)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-4f101506018e"></a>
 **2013 · Analysis of the 18 July 2005 Tornadic Supercell over the Lake Geneva Region**
 
@@ -5278,6 +8545,116 @@ Lionel Peyraud · *Weather and Forecasting* · `journal` · `direct` · `bibliog
 [DOI](https://doi.org/10.1175/waf-d-13-00022.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-13-00022.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-36affd294443"></a>
+**2013 · B102 竜巻大発生を伴う温帯低気圧構造と環境場(竜巻・雷,口頭発表)**
+
+栃本 英伍; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 63* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266885657344) · [Evidence](https://openalex.org/W651818608)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2286cfde28de"></a>
+**2013 · B103 竜巻を発生させた台風の構造的特徴(竜巻・雷,口頭発表)**
+
+末木 健太; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 64* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417025393792) · [Evidence](https://openalex.org/W366393264)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-998f8ca2dd62"></a>
+**2013 · B104 超高解像度数値シミュレーションによる竜巻の詳細構造の解析(竜巻・雷,口頭発表)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 65* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841955525760) · [Evidence](https://openalex.org/W423177859)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c1adc3de12a6"></a>
+**2013 · B105 2012年5月6日につくば市に被害をもたらした竜巻の発生環境場のLETKFネストシステムを用いた同化実験(竜巻・雷,口頭発表)**
+
+横田 祥; 国井 勝; 瀬古 弘 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 66* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932236672) · [Evidence](https://openalex.org/W345968427)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1419aa135b23"></a>
+**2013 · B106 先行するOutflow境界との相互作用による竜巻likeな渦の強化過程(竜巻・雷,口頭発表)**
+
+本田 匠; 川野 哲也 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 67* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892002104960) · [Evidence](https://openalex.org/W282740813)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-162f9e5dc841"></a>
+**2013 · B107 2012年12月11日庄内平野に突風被害をもたらした気象じょう乱(竜巻・雷,口頭発表)**
+
+楠 研一; 新井 健一郎; 加藤 亮平; 佐藤 英一; 藤原 忠誠; 鈴本 博人 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 68* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942048683776) · [Evidence](https://openalex.org/W380833312)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e0aaa31f3b26"></a>
+**2013 · B108 2011年12月22日庄内で観測された突風における地上風の特徴(竜巻・雷,口頭発表)**
+
+新井 健一郎; 楠 研一; 猪上 華子; 斉藤 貞夫; 加藤 亮平; 西橋 政秀; 佐藤 英一; 益子 渉; 林 修吾; 藤原 忠誠; 鈴木 博人 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 69* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266885658624) · [Evidence](https://openalex.org/W301972066)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4ce4f3cc5dda"></a>
+**2013 · B109 庄内平野で観測された突風と気象じょう乱 : 渦および渦内部の地上風についてII(竜巻・雷,口頭発表)**
+
+華子 猪上; 忠誠 藤原; 亮平 加藤; 研一 楠; 健一郎 新井; 貞夫 斉藤; 修吾 林; 渉 益子; 英一 佐藤; 政秀 西橋; 博人 鈴木 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 70* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/lognavi?name=nels&lang=jp&type=pdf&id=ART0010300948) · [Evidence](https://openalex.org/W397160299)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-aa0d0dc52c5b"></a>
+**2013 · B110 多点型地上観測システムでとらえた下層渦の構造(竜巻・雷,口頭発表)**
+
+加藤 亮平; 楠 研一; 佐藤 英一; 藤原 忠誠; 猪上 華子; 新井 健一郎; 西橋 政秀; 益子 渉; 斉藤 貞夫; 鈴木 博人 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 71* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417025394944) · [Evidence](https://openalex.org/W320029510)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-725ea7291667"></a>
+**2013 · B111 新潟市高密度地上気象観測網で捉えた竜巻発生時の風環境場(竜巻・雷,口頭発表)**
+
+藤田 彬; 本田 明治; 岩本 勉之; 浮田 甚郎 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 72* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932237952) · [Evidence](https://openalex.org/W247766511)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5292,6 +8669,39 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-bb01c2f83bcc"></a>
+**2013 · CFD numerical simulation of tornado wind field characteristics**
+
+Feng Xu et al. (author metadata incomplete) · *Kongqi donglixue xuebao · CNKI KQDX201303016* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2387254398)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-f714c01f027b"></a>
+**2013 · Comparative Analysis of Multiple Tornado Tracks During Severe Weather Outbreaks: 2011 Super Outbreak, Alabama**
+
+Shadya J. Sanders; T. Adams; E. Joseph · *93rd American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper223690.html) · [Evidence](https://openalex.org/W2788789989)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c2d1dfe4df45"></a>
+**2013 · D108 サリバン渦(竜巻の理想化モデル)の安定性について(大気力学,口頭発表)**
+
+松嶋 俊樹; 石岡 圭一 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 101* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942048692224) · [Evidence](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201302200639304284) · [Evidence](https://openalex.org/W3125424237) · [Evidence](https://openalex.org/W184591325)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-574bd1baf8a9"></a>
 **2013 · Difference Between IR Radiation Spectra of Ethanol in Free Diffusion Combustion Regime and Regime Influenced by an Air Flow in Modeling of a Fire Tornado**
 
@@ -5300,6 +8710,17 @@ M. V. Sherstobitov; R. Sh. Tsvyk · *Russian Physics Journal · vol. 56 · no. 1
 [DOI](https://doi.org/10.1007/s11182-013-0003-y)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-2d0144d5bf62"></a>
+**2013 · Do hailstorms and tornadoes really 'rest on weekends'?**
+
+Sandra Yuter; M. A. Miller; M. D. Parker; P. M. Markowski; Y. P. Richardson; H. E. Brooks; J. M. Straka · *93rd American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper220842.html) · [Evidence](https://openalex.org/W2807670912)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5314,6 +8735,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-4d545e736e05"></a>
+**2013 · Dynamical Aspects of the Japan Tsukuba Tornado**
+
+Ki‐Hong Min; Seonhee Choo; Jong-Seok Kim; Kyung-Eak Kim; GyuWon Lee et al. (author metadata incomplete) · *한국기상학회 학술대회 논문집 · pp. 508–509* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://www.dbpia.co.kr/Article/NODE02296540) · [Evidence](https://openalex.org/W2264224961)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-27a6771fab18"></a>
 **2013 · Estudos de caso de tornados, uso e ocupação do solo, topografia e análise meteorológica destes eventos atmosféricos no sul e sudeste do Brasil**
 
@@ -5322,6 +8754,17 @@ Bruno Gomez Leguizamon Bertoni · *Digital Library of Theses and Dissertations (
 [DOI](https://doi.org/10.11606/d.90.2013.tde-02052013-160126) · [Evidence](https://teses.usp.br/teses/disponiveis/90/90131/tde-02052013-160126/)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-6666f9d2dfb2"></a>
+**2013 · Fine-scale observations of the structure and evolution of a tornadic cold front**
+
+Matt Clark; Phil Rosenberg; Douglas J. Parker et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2013EGUGA..1510038C/abstract) · [Evidence](https://openalex.org/W2997879527)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5336,6 +8779,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-0157b29d9e2c"></a>
+**2013 · Hawaiian Record Hail and Tornado Event of March 9, 2012**
+
+Bill Ward · *93rd American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper224948.html) · [Evidence](https://openalex.org/W3016760735)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-65a7bb400d1c"></a>
 **2013 · How to Make a Tornado**
 
@@ -5344,6 +8798,17 @@ Paul Markowski; Yvette Richardson · *Weatherwise · vol. 66 · no. 4 · pp. 12�
 [DOI](https://doi.org/10.1080/00431672.2013.800413)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-f53c7bf7b4de"></a>
+**2013 · K05200 竜巻の発生環境を再現する試み(【K05200】流体工学部門企画,基調講演)**
+
+佐々 浩司 et al. (author metadata incomplete) · *The Proceedings of Mechanical Engineering Congress, Japan · vol. 2013* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1390282680818763008) · [Evidence](https://openalex.org/W1726590287)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5391,6 +8856,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4149742ade52"></a>
+**2013 · Mesoscale and stormscale ingredients of tornadic supercells producing long-track tornadoes in the 2011 Alabama super outbreak**
+
+Samantha Chiu et al. (author metadata incomplete) · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/45431) · [Evidence](https://openalex.org/W645701079)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-52d9c0694ae7"></a>
+**2013 · Meteorological Overview and Initial Scientific Assessment of the Devastating 27 April 2011 Tornado Outbreak (Invited Presentation)**
+
+Kevin Knupp · *41st Conference on Broadcast Meteorology/Second Conference on Weather Warnings and Communication* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/41BC2WxWarn/webprogram/Paper226293.html) · [Evidence](https://openalex.org/W2793095092)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-7c9e066a9461"></a>
 **2013 · Meteorological Situation near the Time of the Tornadogenesis and Characteristics of Tornadoes and their Parent Storms**
 
@@ -5424,6 +8911,72 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4c0e6377eaf7"></a>
+**2013 · Numerical Modeling Of April 16 2011 Tornado Outbreak And Squall Line Dynamics In North Carolina**
+
+Nimrod Mebrahtu Micael · *North Carolina A&T State University* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.ncat.edu/theses/182/) · [Evidence](https://openalex.org/W3036672190)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6ee948384138"></a>
+**2013 · Numerical study of tornado induced flow fields and aerodynamic force by using LES model**
+
+劉 震卿 · *Institutional Repositories DataBase (IRDB)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://repository.dl.itc.u-tokyo.ac.jp/records/6324) · [Evidence](https://openalex.org/W2207602025)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-eb43374b0772"></a>
+**2013 · Objective identification and tracking of merging and splitting storms in the 24 May 2011 Oklahoma tornadic supercell outbreak**
+
+Robin Tanamachi; P. L. Heinselman; L. J. Wicker; V. Lakshmanan; D. L. Priegnitz · *36th Conference on Radar Meteorology (16-20 September, 2013)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/36Radar/webprogram/Paper228410.html) · [Evidence](https://openalex.org/W2786850324)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-af1a2d42c15b"></a>
+**2013 · Observations of a Thermal Boundary and its interaction with the 27 April 2011 EF-5 Hackleburg Tornado**
+
+Adam Sherrer; K. R. Knupp; R. Wade; T. A. Murphy · *36th Conference on Radar Meteorology (16-20 September, 2013)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/36Radar/webprogram/Paper228852.html) · [Evidence](https://openalex.org/W2784500539)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-195847657089"></a>
+**2013 · P108 2012年5月6日に北関東で発生した竜巻をもたらした親雲の同化予測実験 : ドップラーレーダデータの同化インパクトと予測可能性(ポスター・セッション)**
+
+清水 慎吾; 鈴木 真一; 前坂 剛; 岩波 越; 真木 雅之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 103 · p. 85* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892002010880) · [Evidence](https://openalex.org/W413215072)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-f29707b071b4"></a>
+**2013 · P129 三重県いなべ市で竜巻をもたらしたメソサイクロンの構造(ポスター・セッション)**
+
+小林 哲也; 上田 博 et al. (author metadata incomplete) · *大会講演予講集 · vol. 104 · p. 213* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942048715520) · [Evidence](https://openalex.org/W290945089)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-388547c556ab"></a>
 **2013 · Physical Modeling of Tornadoes**
 
@@ -5446,6 +8999,39 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-15ec207c499a"></a>
+**2013 · Stalled Pulsing Inertial Oscillation Model for a Tornadic Cyclone**
+
+Robert C. Costen et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2060/20050204028) · [Evidence](https://openalex.org/W269567337)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-af9b2ce32871"></a>
+**2013 · Storm mergers and their role in tornado genesis during the 2011 Joplin storm**
+
+Kevin Van Leer · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/44134) · [Evidence](https://openalex.org/W1152762181)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-43289e797211"></a>
+**2013 · The 2012 Tornado and Severe Weather Season**
+
+Russell Schneider; G. W. Carbin · *93rd American Meteorological Society Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/93Annual/webprogram/Paper224946.html) · [Evidence](https://openalex.org/W2887093897)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-9c58e6c58eb9"></a>
 **2013 · The Fluid Dynamics of Tornadoes**
 
@@ -5454,6 +9040,28 @@ Richard Rotunno · *Annual Review of Fluid Mechanics* · `journal` · `direct` �
 [DOI](https://doi.org/10.1146/annurev-fluid-011212-140639) · [Evidence](https://api.crossref.org/works/10.1146%2Fannurev-fluid-011212-140639)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-59079f041881"></a>
+**2013 · The influence of tripole thundercloud charge structure on secondary circulation in tornadoes**
+
+S. А. Маslov et al. (author metadata incomplete) · *ISTINA, Lomonosov Moscow State University · pp. 206–209* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://istina.msu.ru/publications/article/28123305/) · [Evidence](https://openalex.org/W2526420610)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bdefbc7b2770"></a>
+**2013 · The Role of Topography on the 7 June 2012 Tornadic Supercell near Wheatland, WY**
+
+Danielle LaFlamme · *SUNY Digital Repository Support (State University of New York System)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.12648/6826) · [Evidence](https://openalex.org/W2122326044)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5490,6 +9098,17 @@ Repository manuscript. No peer-reviewed edition verified. The repository attribu
 
 ---
 
+<a id="ref-95b1a1d2995d"></a>
+**2013 · Tornado Review 2013: Historic Perspectives, and Updates from SPC**
+
+Gregory W. Carbin; R. S. Schneider · *41st Conference on Broadcast Meteorology/Second Conference on Weather Warnings and Communication* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/41BC2WxWarn/webprogram/Paper225942.html) · [Evidence](https://openalex.org/W2797076646)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-9cf46fcdc422"></a>
 **2013 · Tornadoes**
 
@@ -5512,6 +9131,83 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-a08d784d0025"></a>
+**2013 · Tornadogenesis: Can horizontal rotation be tilted to vertical?**
+
+Austin Mullen et al. (author metadata incomplete) · *Bulletin of the American Physical Society* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://meetings-archive.aps.org/osf/2013/c1/3/) · [Evidence](https://openalex.org/W2612696870)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-071b0a1c7e8c"></a>
+**2013 · Waterspout**
+
+Miquel Gayà · *Encyclopedia of Earth Sciences Series · pp. 1096–1097* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1007/978-1-4020-4399-4_33) · [Evidence](https://openalex.org/W4239842022)
+
+A separately authored waterspout chapter by Miquel Gayà, distinct from earlier observations with the same title.
+
+---
+
+<a id="ref-4226fcb77db3"></a>
+**2013 · Смерч под Ханты-Мансийском: пока исключение или уже симптом?**
+
+М. В. Курганский; А.В. Чернокульский; И. И. Мохов et al. (author metadata incomplete) · *Метеорология и гидрология · no. 8 · pp. 40–50* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://istina.msu.ru/publications/article/4777009/) · [Evidence](https://openalex.org/W2523048115)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c4dd4a0684ea"></a>
+**2013 · 気象学 竜巻研究の現状と課題 : 風環境の特異点の理解に向けて**
+
+新野 宏 et al. (author metadata incomplete) · *CiNii Research · vol. 9 · no. 4 · pp. 1–3* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520572359802281856) · [Evidence](https://openalex.org/W603949085)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4506f3dd10b4"></a>
+**2012 · 20058 数値流体計算による竜巻状旋回気流に与える地形影響の評価 : その1 単純地形条件下で移動する渦の再現(地形の影響,構造I,2012年度大会(東海)学術講演会・建築デザイン発表会)**
+
+片岡 浩人 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2012 · pp. 115–116* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1572261552821300992) · [Evidence](https://openalex.org/W375079580)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ef39baf26310"></a>
+**2012 · 20101 複数ファン風洞による竜巻特有の大風向変化の矩形断面への非定常作用の推定に関する実験的研究(物体の飛散と外装材の破壊,構造I,2012年度大会(東海)学術講演会・建築デザイン発表会)**
+
+帶刀 良之; 神田 順; 喜々津 仁密 et al. (author metadata incomplete) · *学術講演梗概集 · vol. 2012 · pp. 201–202* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570854177937154688) · [Evidence](https://openalex.org/W568191550)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-f5730efbf95e"></a>
+**2012 · 2011年6月16日汕头龙卷天气过程分析**
+
+许薇; 梁宏升; 陈欢欢 · *暴雨灾害 · vol. 31 · no. 2 · pp. 176–181 · CNKI HBQX201202012* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1004-9045.2012.02.012) · [Evidence](https://html.rhhz.net/BYZH/html/2810.htm) · [Evidence](https://openalex.org/W2391530655)
+
+English index title: Analysis of a tornado process over Shantou on 16 June 2011.
+
+---
+
 <a id="ref-06712a5dd89e"></a>
 **2012 · A damaging microburst and tornado near York on 3 August 2011**
 
@@ -5520,6 +9216,72 @@ David Smart; Matthew Clark; Louise Hill; Tim Prosser · *Weather* · `journal` �
 [DOI](https://doi.org/10.1002/wea.1925) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.1925)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-062b1f141851"></a>
+**2012 · A High-Elevation Tornado over Northern Arizona**
+
+David O. Blanchard · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper212193.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper212193/sls_2012_blanchard.pdf) · [Evidence](https://openalex.org/W2792505988)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0ec240ed1718"></a>
+**2012 · A101 2012年5月6日関東地方の環境場及び竜巻を発生させた擾乱の構造について(降水システムI,口頭発表)**
+
+佐藤 英一; 山内 洋; 小司 禎教; 益子 渉; 鈴木 修 et al. (author metadata incomplete) · *大会講演予講集 · vol. 102 · p. 43* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892001879552) · [Evidence](https://openalex.org/W84997301)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ac23783ed820"></a>
+**2012 · A103 2012年5月6日に発生したつくば竜巻の親雲の発生環境場(降水システムI,口頭発表)**
+
+加藤 輝之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 102 · p. 45* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932011648) · [Evidence](https://openalex.org/W352948880)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-270908c6a86f"></a>
+**2012 · A104 2012年5月6日に発生したつくば竜巻の数値シミュレーション(降水システムI,口頭発表)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 102 · p. 46* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942048458880) · [Evidence](https://openalex.org/W563700121)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4e1e1e5018cb"></a>
+**2012 · A105 2012年5月6日北関東に竜巻をもたらした積乱雲の落雷特性(降水システムI,口頭発表)**
+
+小林 文明; 大窪 拓未; 山路 実加; 桂 啓仁 et al. (author metadata incomplete) · *大会講演予講集 · vol. 102 · p. 47* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841955301632) · [Evidence](https://openalex.org/W609124970)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7386e03827c9"></a>
+**2012 · A111 50m-NHMで再現された2011年4月25日千葉県の複数の竜巻の発達過程(降水システムI,口頭発表)**
+
+荒木 健太郎; 新野 宏; 加藤 輝之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 102 · p. 53* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791908723840) · [Evidence](https://openalex.org/W416627526)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5534,6 +9296,94 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-a17050acd2ba"></a>
+**2012 · Analyses of the low-level winds in two tornadoes that crossed the Hong Kong International Airport**
+
+Paul Robinson; P. W. Chan; J. Wurman; C. M. Shun; K. A. Kosiba · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211755.html) · [Evidence](https://openalex.org/W2789929213)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bbb1dc2a639b"></a>
+**2012 · Analysis on a Severe Storm of Wenzhou Similar Tornado in TheOuter-Region of the Super Typhoon ‘Sepat’**
+
+郑峰; 钟建锋; 张灵杰 et al. (author metadata incomplete) · *Gaoyuan qixiang · vol. 31 · no. 1 · pp. 231–238* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.gyqx.ac.cn/CN/abstract/abstract3098.shtml) · [Evidence](https://openalex.org/W2346037967)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d94cb40b5d8a"></a>
+**2012 · Application of Benjamin-Feir equations to Tornadoes’ rogue waves modulational instability in oceans**
+
+Daika Augustin; Messanga E. Honoré; Ngabireng C. Marie; C. Mbané Biouélé · *International Journal of the Physical Sciences · vol. 7 · no. 46 · pp. 6053–6061* · `journal` · `context` · `bibliographic`
+
+[Open PDF](https://academicjournals.org/article/article1380621880_Augustin%20et%20al.pdf) · [Evidence](https://openalex.org/W2164148289)
+
+Identifier from source metadata without a confirmed usable target: 10.5897/IJPS12.673. Study of waves attributed to atmospheric forcing. Treat the tornado assumptions as untested context.
+
+---
+
+<a id="ref-b1551bb828a1"></a>
+**2012 · Application of the STMAS data assimilation system in a tornadogenesis numerical simulation**
+
+Huiling Yuan; Yu Xie; Steve Albers; Hailan Jiang; Daniel Birkenheuer; Zoltán Tóth; Steven E. Koch; Robert S. Ware et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2012* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2012AGUFM.A11E0081Y/abstract) · [Evidence](https://openalex.org/W3001214515)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-505cce76f37d"></a>
+**2012 · B206 2011年11月18日に徳之島で発生した竜巻の環境場と積乱雲の特徴(降水システムI,一般口頭発表)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 101 · p. 205* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316931923840) · [Evidence](https://openalex.org/W601191216)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7117aa2dd7ff"></a>
+**2012 · B208 2011年8月に福岡市で発生した多重竜巻の解析(降水システムI,一般口頭発表)**
+
+小林 哲也; 佐々 浩司 et al. (author metadata incomplete) · *大会講演予講集 · vol. 101 · p. 207* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942048371328) · [Evidence](https://openalex.org/W579427860)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c44552e92e4d"></a>
+**2012 · B404 2011年4月25日に千葉県で発生した竜巻とその親曇のドップラーレーダー解析(降水システムIII,一般口頭発表)**
+
+荒木 健太郎; 新野 宏; 加藤 輝之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 101 · p. 431* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366978571008) · [Evidence](https://openalex.org/W266197301)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-de6715ea3215"></a>
+**2012 · Can a gust front tilt horizontal vortex lines to produce a tornado?**
+
+Robert Davies-Jones; P. Markowski · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper212378.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper212378/sls26.pdf) · [Evidence](https://openalex.org/W2901714934)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f6dca65763a8"></a>
 **2012 · Comparing Aerosol and Low-Level Moisture Influences on Supercell Tornadogenesis: Three-Dimensional Idealized Simulations**
 
@@ -5542,6 +9392,39 @@ David G. Lerach; William R. Cotton · *Journal of the Atmospheric Sciences* · `
 [DOI](https://doi.org/10.1175/jas-d-11-043.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjas-d-11-043.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9c93908639f0"></a>
+**2012 · D153 2012年5月6日に発生したつくば竜巻に関するデータ同化実験(スペシャル・セッション「次世代スパコンが拓く超高精度メソスケール気象予測」,口頭発表)**
+
+川畑 拓矢; 小司 禎教; 斉藤 和雄; 荒木 健太郎; 西 暁史 et al. (author metadata incomplete) · *大会講演予講集 · vol. 102 · p. 169* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417025197184) · [Evidence](https://openalex.org/W253117405)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6d5db441ac0c"></a>
+**2012 · Electrical Characteristics of Simulated Tornadoes and Dust Devils**
+
+Michael I. Zimmerman; William M. Farrell; E. L. Barth; W. S. Lewellen; N. J. Perlongo; T. L. Jackson et al. (author metadata incomplete) · *American Geophysical Union Fall Meeting* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/citations/20120016311) · [Evidence](https://ui.adsabs.harvard.edu/abs/2012AGUFMAE23A0312Z/abstract) · [Evidence](https://openalex.org/W3040796989) · [Evidence](https://openalex.org/W812648258)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-cf7caed21ba9"></a>
+**2012 · Environmental and Observational Characteristics Associated with Tornadic QLCSs**
+
+Matthew E. Anderson; K. B. Laws; B. M. Williams; C. J. Rohrbach · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper212311.html) · [Evidence](https://openalex.org/W2797407190)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5556,6 +9439,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ea8f4e534051"></a>
+**2012 · Estudio descriptivo de los vórtices atmosféricos causantes de tornados en Venezuela**
+
+N. L. Falcon; Odalys Sira; Alejandro Medina et al. (author metadata incomplete) · *Revista de Climatología · no. 12 · pp. 49–60* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://dialnet.unirioja.es/servlet/articulo?codigo=7416857) · [Evidence](https://openalex.org/W3036754104)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-d97bf6449030"></a>
 **2012 · Estudio y simulación de tornados en el área geográfica de Barranquilla**
 
@@ -5564,6 +9458,39 @@ Ernesto Díaz · *Ciencia y Poder Aéreo · vol. 7 · no. 1 · pp. 32–45* · `
 [DOI](https://doi.org/10.18667/cienciaypoderaereo.19) · [Evidence](https://publicacionesfac.com/index.php/cienciaypoderaereo/article/view/19)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-5158bb312d6d"></a>
+**2012 · Examination of a Remarkable Great Lake-Spawned Tornadic Supercell: The 2011 Goderich Ontario F3 Tornado Event**
+
+David M. L. Sills; A. Ashton · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper211364.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper211364/SLS26_manuscript_GoderichF3_FINAL.pdf) · [Evidence](https://openalex.org/W2786421430)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8825922d4b19"></a>
+**2012 · Experimental and numerical study of tornado-like vortex formation**
+
+M. S. Kotelnikova; Zinaida Verbitskaya; Vadim V. Nikulin et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 3451* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2012EGUGA..14.3451K/abstract) · [Evidence](https://openalex.org/W3025329447)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-070a037ea164"></a>
+**2012 · Exploring Tornadogenesis with High-Resolution Simulations Initialized with Real Data**
+
+Alexander D. Schenkman et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/318637) · [Evidence](https://openalex.org/W2518875154)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5589,6 +9516,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c1445079ea67"></a>
+**2012 · Intensity and Structure Changes of Low-Level Tornadic Vortices during Landfall over the Japan Sea Area**
+
+Ryohei Kato; K. Kusunoki; K. I. Arai; M. Nishihashi; K. Shimose; W. Mashiko; E. Sato; S. Saito; H. Y. Inoue; H. Morishima · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211645.html) · [Evidence](https://openalex.org/W2804324440)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-173d6d217fa0"></a>
 **2012 · Large eddy simulations of translation and surface roughness effects on tornado-like vortices**
 
@@ -5597,6 +9535,28 @@ Diwakar Natarajan; Horia Hangan · *Journal of Wind Engineering and Industrial A
 [DOI](https://doi.org/10.1016/j.jweia.2012.05.004) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2012.05.004)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-0b965d2701ff"></a>
+**2012 · Leading Stratiform, Trailing Mesocyclone - Implications for QLCS Tornadoes**
+
+Karl Jungbluth; K. Skow; K. Deitsch · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211720.html) · [Evidence](https://openalex.org/W2797918779)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-53ada3ce27ad"></a>
+**2012 · Meteorological analysis of the 22 June 2007 F5 tornado in Elie, Manitoba**
+
+Justin J. Hobson · *Mspace (University of Manitoba) · p. 8* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1993/5022) · [Open PDF](https://mspace.lib.umanitoba.ca/bitstreams/8b42fd59-5357-45a2-9d21-dd665e085ec4/download) · [Evidence](https://openalex.org/W2793629761)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5611,6 +9571,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-889ebe4fe4a1"></a>
+**2012 · Numerical simulation of three-dimensional vortical interactions within an idealized tornado**
+
+Gregory J. Tripoli; M. L. Büker · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper212293.html) · [Evidence](https://openalex.org/W2796919492)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-900995777f77"></a>
+**2012 · Observations and Analysis of Atmospheric Waves During the Historic April 27, 2011 Tornado Outbreak**
+
+Todd A. Murphy; T. A. Coleman; K. R. Knupp · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper212024.html) · [Presentation materials](https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper212024/2012SLSposter.pdf) · [Evidence](https://openalex.org/W2792370352)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-3b72c04bef95"></a>
 **2012 · Observations and Laboratory Simulations of Tornadoes in Complex Topographical Regions**
 
@@ -5619,6 +9601,28 @@ Christopher D. Karstens · *Iowa State University Digital Repository (Iowa State
 [DOI](https://doi.org/10.31274/etd-180810-251) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/3fe12453-4f25-4d0b-af6d-687ca8277d8c/content) · [Evidence](https://dr.lib.iastate.edu/entities/publication/56b3e7de-0d14-4923-96bc-94050ee31cb2)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-20a115837846"></a>
+**2012 · P326 2012年5月6日常総市・つくば市に被害をもたらした竜巻の親雲のXバンドMPレーダによる観測(ポスター・セッション)**
+
+鈴木 真一; 前坂 剛; 岩波 越; 眞木 雅之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 102 · p. 500* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316932113408) · [Evidence](https://openalex.org/W395647130)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-302907c7dda3"></a>
+**2012 · P352 スーパーセルシミュレーターにより再現された多重竜巻の構造(ポスター・セッション)**
+
+濱田 一平; 佐々 浩司 et al. (author metadata incomplete) · *大会講演予講集 · vol. 101 · p. 382* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791908689920) · [Evidence](https://openalex.org/W44336803)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5633,6 +9637,39 @@ Prototype and educational use. No field validation of a tornado forecast was ide
 
 ---
 
+<a id="ref-21a61d2a2aaf"></a>
+**2012 · Rapid Intensification Mechanisms Including the Role of Storm Mergers in the 22 May 2011 Joplin, MO Tornadic Storm**
+
+Kevin W. Van Leer; B. F. Jewett; R. B. Wilhelmson · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211986.html) · [Evidence](https://openalex.org/W3176255361)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-708479ba4750"></a>
+**2012 · Revisiting the 1976 Jordan Iowa F5 tornado: A case of subtle forcing with extreme sensitivity of WRF simulations to initial conditions**
+
+William A. Gallus Jr. · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper212341.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper212341/bna_sls_extended.pdf) · [Evidence](https://openalex.org/W2791714772)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8eba54006a7c"></a>
+**2012 · Role of the rear-flank-downdraft in the evolution of an occluding mesocyclone in a tornadic supercell**
+
+Kyle J. Thiem; M. I. Biggerstaff; D. P. Betten; G. D. Carrie · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211630.html) · [Evidence](https://openalex.org/W2792318687)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="bystrai2012"></a>
 **2012 · Self-organization in the tornado: the new approach in the tornado description**
 
@@ -5641,6 +9678,17 @@ G. P. Bystrai; I. A Lykov · *arXiv* · `preprint` · `direct` · `bibliographic
 [Primary source](https://arxiv.org/abs/1204.6158) · [Open PDF](https://arxiv.org/pdf/1204.6158)
 
 arXiv metadata. Study design, results and code execution remain unverified. This version has not been verified as a journal article.
+
+---
+
+<a id="ref-db196dcea910"></a>
+**2012 · Significant tornado events associated with cell mergers**
+
+Jaret W. Rogers · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211575.html) · [Presentation materials](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper211575/Extended%20abstract.pdf) · [Evidence](https://openalex.org/W2786806868)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5677,6 +9725,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5dd44ea12afa"></a>
+**2012 · The 19 May 2012 tornadoes**
+
+Maryam Refan; Horia Hangan et al. (author metadata incomplete) · *American Association for Wind Engineering · Session 3a, ID 47* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://coe.northeastern.edu/Research/aawe2012/AAWE2012_Program-final-20120809.pdf#page=3) · [Evidence](https://openalex.org/W2909209400)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-f72e5e5159e6"></a>
 **2012 · The 2011 Tornadoes and the Future of Tornado Research**
 
@@ -5699,6 +9758,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-8e02be08de7a"></a>
+**2012 · The Devastating 27 April 2011 Tornado Outbreak: Initial Scientific Assessment**
+
+Kevin R. Knupp; T. Murphy; S. Mullins; R. Wade; T. Coleman · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper212693.html) · [Evidence](https://openalex.org/W2900573543)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a9296454043a"></a>
+**2012 · The Influence of Terrain during the 27 April 2011 Super Tornado Outbreak and 5 July 2012 Derecho around the Great Smoky Mountains National Park**
+
+David M. Gaffin · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/26SLS/webprogram/Paper220492.html) · [Open PDF](https://studio.m-anage.com/ams/26SLS/webprogram/Manuscript/Paper220492/highwindpaper.pdf) · [Research materials](https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper220492/gaffinslsposter.pdf) · [Evidence](https://openalex.org/W2808523162)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9824e6ab3bc2"></a>
+**2012 · The Pretornadic and Tornadogenesis Phases of the 12 May 2010 Supercell of Clinton, Oklahoma, Intercepted by Vortex2**
+
+Timothy Patrick Hatlee · *Pennsylvania State University* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://etda.libraries.psu.edu/catalog/13878) · [Evidence](https://openalex.org/W2719542117)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d5069e4d457f"></a>
+**2012 · The Raymore Tornado of 2 July 2010 - and the Potential Interaction of an Enhanced Horizontal Convective Roll**
+
+Mark A. Melsness; S. Massey · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211896.html) · [Evidence](https://openalex.org/W2787325722)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-b6ce85f4b4e2"></a>
 **2012 · The Roehampton tornado – another mid‐October storm**
 
@@ -5707,6 +9810,17 @@ Julian Mayes; Alan Heasman · *Weather* · `journal` · `direct` · `bibliograph
 [DOI](https://doi.org/10.1002/wea.1955) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.1955)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d37fc50882a9"></a>
+**2012 · The strucuture of a multiple-vortex type tornado realized in a supercell simulator**
+
+Koji Sassa; I. Hamada · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper211739.html) · [Presentation materials](https://studio.m-anage.com/ams/26SLS/webprogram/Handout/Paper211739/SLS26sassa.pdf) · [Evidence](https://openalex.org/W2793948404)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5729,6 +9843,17 @@ David Etkin; Kaz Higuchi; George Platsis · *Handbook of Hazards and Disaster Ri
 [DOI](https://doi.org/10.4324/9780203844236-27) · [Evidence](https://www.taylorfrancis.com/books/9780203844236/chapters/10.4324/9780203844236-27)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-45c201f7790f"></a>
+**2012 · Tornado maintenance and demise in the Goshen County, Wyoming supercell of 5 June 2009 intercepted by VORTEX2**
+
+Yvette P. Richardson; P. Markowski; J. N. Marquis; J. Wurman; K. A. Kosiba; P. Robinson; D. W. Burgess; C. C. Weiss · *26th Conference on Severe Local Storms (5 - 8 November 2012)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/26SLS/webprogram/Paper212526.html) · [Evidence](https://openalex.org/W2804672239)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5765,6 +9890,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-a371a5ed446a"></a>
+**2012 · Tornadogenesis and Tornadogenesis Failure in Numerically Simulated Supercells**
+
+Jason Naylor · *UND Scholarly Commons (University of North Dakota)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://commons.und.edu/theses/1364) · [Evidence](https://openalex.org/W2994710847)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-9d6e8d98ad32"></a>
 **2012 · Tornadogenesis in a Simulated Mesovortex within a Mesoscale Convective System**
 
@@ -5784,6 +9920,17 @@ Johannes M. L. Dahl; Matthew D. Parker; Louis J. Wicker · *Monthly Weather Revi
 [DOI](https://doi.org/10.1175/mwr-d-12-00131.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-12-00131.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a44ac307434f"></a>
+**2012 · Электрическая гипотеза Ломоносова о природе торнадо и восходящие смерч-вихри**
+
+В.Л. Натяганов; С.А. Маслов; А.К. Маслов et al. (author metadata incomplete) · *ISTINA, Lomonosov Moscow State University · pp. 73–75* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2219943307)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -5809,6 +9956,50 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-f544d06ad6a8"></a>
+**2012 · 最近の竜巻発生状況とそのメカニズム (特集 竜巻)**
+
+富沢 勝 et al. (author metadata incomplete) · *建築防災 · vol. 417 · pp. 3–6* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1523106604578249344) · [Evidence](https://openalex.org/W599737656)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-55b82cdc5aed"></a>
+**2012 · 竜巻状流れ場の可視化 (特集 自然界から学ぶフルードの世界(2))**
+
+松井 正宏; 田村 幸雄 et al. (author metadata incomplete) · *油空圧技術 · vol. 51 · no. 7 · pp. 45–50* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520291856051664128) · [Evidence](https://openalex.org/W50282653)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6e68b74c9ea2"></a>
+**2011 · 20049 竜巻状気流発生装置による実験気流の基本特性(流入変動風・竜巻,構造I)**
+
+喜々津 仁密; 奥田 泰雄; 河井 宏允; 神田 順 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2011 · pp. 97–98* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1571698602801287552) · [Evidence](https://openalex.org/W193176264)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d471a4a8c705"></a>
+**2011 · A cyclic, tornadic supercell on 10 May 2010: Analysis of a VORTEX2 case**
+
+Donald W. Burgess; C. M. Schwarz; J. Snyder; M. M. French; H. B. Bluestein; C. L. Ziegler · *35th Conference on Radar Meteorology* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/35Radar/webprogram/Paper191297.html) · [Open PDF](https://studio.m-anage.com/ams/35Radar/webprogram/Manuscript/Paper191297/RDRConf35_May10_DWB.pdf) · [Evidence](https://openalex.org/W2803452730)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ee985562e7b2"></a>
 **2011 · Albany Tornado, Tuesday 03 May 2011**
 
@@ -5817,6 +10008,61 @@ Kreft; Crouch et al. (author metadata incomplete) · *Weather and Climate* · `j
 [DOI](https://doi.org/10.2307/26169718) · [Evidence](https://api.crossref.org/works/10.2307%2F26169718)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-727b122cbaca"></a>
+**2011 · Analyses of YiLan NanAo Waterspout**
+
+劉清煌; 蔡沛旻 et al. (author metadata incomplete) · *大氣科學,； · vol. 39卷2期 (2011 / 06 / 01) · pp. P117–145* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://irlib.pccu.edu.tw/handle/987654321/32796) · [Evidence](https://openalex.org/W7113071894)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5a85411cd6bd"></a>
+**2011 · ANALYSIS OF A TORNADO-LIKE SEVERE STORM IN THE OUTER REGION OF THE 2007 SUPER TYPHOON SEPAT**
+
+Feng Zheng; Lianshou Chen; Zhong Jian-Feng et al. (author metadata incomplete) · *Journal of Tropical Meteorology · vol. 17 · no. 2 · pp. 175–180* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3969/j.issn.1006-8775.2011.02.010) · [Evidence](https://www.researchgate.net/publication/289751346_Analysis_of_a_tornado-like_severe_storm_in_the_outer_region_of_the_2007_super_typhoon_Sepat) · [Evidence](https://openalex.org/W285108677)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-80fec5b66ea0"></a>
+**2011 · Art Directable Tornadoes**
+
+Ravindra Dwivedi · *OakTrust (Texas A&M University Libraries)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1969.1/ETD-TAMU-2011-05-9417) · [Evidence](https://openalex.org/W2295909550)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-779395e1a3ed"></a>
+**2011 · C154 千葉県柏市に竜巻をもたらした2011年4月25日の降水システムの構造(降水システムII,一般口頭発表)**
+
+山田 芳則 et al. (author metadata incomplete) · *大会講演予講集 · vol. 100 · p. 214* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316931808640) · [Evidence](https://openalex.org/W182051305)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-b4abb6d4b437"></a>
+**2011 · C155 2011年4月25日に千葉県北西部で発生した竜巻の数値シミュレーション(降水システムII,一般口頭発表)**
+
+荒木 健太郎; 新野 宏; 加藤 輝之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 100 · p. 215* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942048255616) · [Evidence](https://openalex.org/W417566609)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -5842,6 +10088,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-8276d065eadd"></a>
+**2011 · Generation mechanisms of severe winds and tornadoes associated with typhoons**
+
+益子 渉 · *CiNii Research* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1920020910208467968) · [Evidence](https://openalex.org/W2304871114)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-480d05dfc517"></a>
 **2011 · Introduction of an atmospheric moment combining Eulerian and Lagrangian aspects of vortices: Application to tornadoes**
 
@@ -5864,6 +10121,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-beb688ef3060"></a>
+**2011 · Lomonosov and Electrical Nature of Tornado: Natural Facts, Arguments, Models and Results**
+
+A.A. Chaika; S. А. Маslov; V. L. Natyaganov et al. (author metadata incomplete) · *// Сборник тезисов докладов конференции «Потоки и структуры в жидкостях: Физика геосфер». 27-30 сентября 2011. Сборник тезисов докладов научно-практического семинара молодых ученых и специалистов «Морские измерения в геофизике и гидрофизике · pp. 35–38* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://istina.msu.ru/publications/article/27228847/) · [Evidence](https://openalex.org/W2517826190)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-7ecb15654f11"></a>
 **2011 · Mathematical modeling of tornadoes and squall storms**
 
@@ -5872,6 +10140,17 @@ Sergey A. Arsen’yev · *Geoscience Frontiers* · `journal` · `direct` · `bib
 [DOI](https://doi.org/10.1016/j.gsf.2011.03.007) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.gsf.2011.03.007)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f7e97b5d5324"></a>
+**2011 · Mesocyclone and microphysical evolution in simulated supercell storms with varying wind and moisture profiles**
+
+M. R. van den Broeke; Matthew B. Scott et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/319256) · [Evidence](https://openalex.org/W2523612781)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5886,6 +10165,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-e88de69db19e"></a>
+**2011 · Modelado Numérico de Tornados**
+
+Juan Pablo Arroyo; Victorio E. Sonzogni; Gustavo Balbastro et al. (author metadata incomplete) · *Mecánica Computacional (Asociación Argentina de Mecánica Computacional) · vol. 30 · no. 34 · pp. 2587–2597* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cimec.org.ar/ojs/index.php/mc/article/view/3937) · [Evidence](https://openalex.org/W2800547071)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5a5fbfc9154c"></a>
+**2011 · Multiple cyclic tornado production modes in the 5 May 2007 Greensburg, Kansas supercell storm**
+
+Robin L. Tanamachi et al. (author metadata incomplete) · *University of Oklahoma (SHAREOK)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/318475) · [Evidence](https://openalex.org/W3086714490)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b47f8e7de9cd"></a>
 **2011 · Numerical study on flow fields of tornado-like vortices using the LES turbulence model**
 
@@ -5894,6 +10195,61 @@ Takeshi Ishihara; Sho Oh; Yoshiteru Tokuyama · *Journal of Wind Engineering and
 [DOI](https://doi.org/10.1016/j.jweia.2011.01.014) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2011.01.014)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-e4488995548f"></a>
+**2011 · Observations from VORTEX2: The dissipation phase of the Goshen County, Wyoming tornado (05 June 2009)**
+
+Yvette P. Richardson; P. M. Markowski; J. M. Wurman; K. A. Kosiba; P. Robinson; J. N. Marquis; D. W. Burgess · *14th Conference on Mesoscale Processes/15th Conference on Aviation, Range, and Aerospace Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/14Meso15ARAM/webprogram/Paper191210.html) · [Evidence](https://openalex.org/W2785015011)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-cadd46d2456e"></a>
+**2011 · Observations from VORTEX2: The genesis and intensification of the Goshen County, Wyoming tornado (05 June 2009)**
+
+Karen A. Kosiba; J. Wurman; Y. P. Richardson; P. Markowski; P. Robinson · *14th Conference on Mesoscale Processes/15th Conference on Aviation, Range, and Aerospace Meteorology* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/14Meso15ARAM/webprogram/Paper190899.html) · [Evidence](https://openalex.org/W2786717568)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a37aa6ccb71b"></a>
+**2011 · OVERVIEW OF THE 24 MAY 2011 TORNADO OUTBREAK**
+
+Kiel L. Ortega; H. Bluestein; D. W. Burgess; G. S. Garfield; J. G. LaDue; K. L. Manross; B. R. Smith; R. Smith; T. M. Smith; J. C. Snyder; G. J. Stumpf · *American Meteorological Society* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/92Annual/webprogram/Paper201297.html) · [Open PDF](https://ams.confex.com/ams/92Annual/webprogram/Manuscript/Paper201297/ortegaetal_j4p2_symptorn2011.pdf) · [Evidence](https://openalex.org/W2187217733)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-760e505a7b80"></a>
+**2011 · P348 気象庁非静力学モデルによるスーパーセル竜巻の発生過程の解析(ポスター・セッション)**
+
+植木 綾乃; 益子 渉; 藤部 文昭 et al. (author metadata incomplete) · *大会講演予講集 · vol. 100 · p. 492* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791908585472) · [Evidence](https://openalex.org/W129414332)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3988a3b43946"></a>
+**2011 · Remarks On Tornado Dynamics**
+
+Siavosh Ahmadi et al. (author metadata incomplete) · *Scientific Information Database (SID) · vol. 5 · no. 2 · pp. 101–110* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.sid.ir/En/Journal/ViewPaper.aspx?ID=250625) · [Evidence](https://openalex.org/W2301294633)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -5963,6 +10319,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e90229ae1721"></a>
+**2011 · Using velocity data from NWRT PAR and OU-PRIME to determine dynamics affecting rapid intensification of an EF4 tornado**
+
+Adam J. Smith; D. Bodine; P. L. Heinselman; P. B. Chilson · *35th Conference on Radar Meteorology* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/35Radar/webprogram/Paper191761.html) · [Open PDF](https://studio.m-anage.com/ams/35Radar/webprogram/Manuscript/Paper191761/adam_2011_radar_conf_10may_mult_radar_final.pdf) · [Evidence](https://openalex.org/W2956147352)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f3ee90b2b499"></a>
 **2011 · Vorticity budget of a tornado-like vortex**
 
@@ -5982,6 +10349,61 @@ Daniel Rosenfeld; Thomas L. Bell · *Journal of Geophysical Research* · `journa
 [DOI](https://doi.org/10.1029/2011jd016214) · [Evidence](https://api.crossref.org/works/10.1029%2F2011jd016214)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-61458f0789e1"></a>
+**2011 · 盐城一次龙卷、短时强降水的地面中尺度分析和雷达回波特征**
+
+周宏伟; 王群; 夏文梅; 仓粟 · *大气科学学报 · vol. 34 · no. 6 · pp. 763–768 · CNKI NJQX201106017* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://www.sciengine.com/doi/pdf/C469BDEA6E69424D9721966A407636FB) · [DOI](https://doi.org/10.13878/j.cnki.dqkxxb.2011.06.014) · [Evidence](https://openalex.org/W2388806045)
+
+English index title: Ground and mesoscale analysis of a tornado and heavy rainfall and their radar echo characteristics in Yancheng.
+
+---
+
+<a id="ref-f9d386109bd3"></a>
+**2011 · 竜巻の発生環境を再現する実験( 地球科学における流体現象2〜地球表層編〜)**
+
+佐々 浩司 et al. (author metadata incomplete) · *ながれ : 日本流体力学会誌 · vol. 30 · no. 5 · pp. 395–400* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520572357715451008) · [Evidence](https://openalex.org/W369409916)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-652b005c7422"></a>
+**2011 · 竜巻状渦に関する研究**
+
+敏秀 羽成 et al. (author metadata incomplete) · *Terrestrial Environment Research Center (University of Tsukuba)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2241/114335) · [Evidence](https://tsukuba.repo.nii.ac.jp/records/25446) · [Evidence](https://openalex.org/W7145053444) · [Evidence](https://openalex.org/W7137561551)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bacc53a2d8a7"></a>
+**2010 · A diagnostic study of a numerically generated supercell tornado vortex**
+
+Gregory J. Tripoli; M. L. Büker · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176216.html) · [Evidence](https://openalex.org/W2792537206)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-551445ac084c"></a>
+**2010 · A new tornado simulator reproducing flow fields under supercell**
+
+Koji Sassa; S. Takemura; A. Yamasaki · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176222.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176222.pdf) · [Evidence](https://openalex.org/W2797649563)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6007,6 +10429,94 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-827ab270f178"></a>
+**2010 · A402 2009年10月8日に土浦市で発生した竜巻の親雲の特徴(降水システムIII,一般口頭発表)**
+
+山内 洋; 鈴木 修; 中里 真久; 猪上 華子; 益子 渉; 星野 俊介; 小林 隆久; アホロ 足立 et al. (author metadata incomplete) · *大会講演予講集 · vol. 97 · p. 63* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841954781952) · [Evidence](https://openalex.org/W374790301)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6c9ab013de7c"></a>
+**2010 · Acercamiento tecnológico a la aparición de tornados en Barranquilla**
+
+Gabriel Darío Piñeres Espitia et al. (author metadata incomplete) · *DSPACE System - Metalibrary (University of the Coast)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11323/8073) · [Evidence](https://openalex.org/W3159599524)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-639db19cfe85"></a>
+**2010 · An Analysis of Clustered Tornado Events**
+
+Andrew R. Dean · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176148.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176148.pdf) · [Evidence](https://openalex.org/W2953569199)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7f844db9ba60"></a>
+**2010 · An Examination of a Tornado Producing Supercell Behind the Leading Edge of the May 8th, 2009 Historic Wind Storm in Southern Missouri**
+
+Mark F. Britt; R. W. Przybylinski · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176096.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176096.pdf) · [Evidence](https://openalex.org/W2796515931)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6af379face7e"></a>
+**2010 · An Outbreak of Tornado on March 28, 2001: A Case Study**
+
+Faisal Nadeem; A. Abdul Jameel et al. (author metadata incomplete) · *Pakistan journal of meteorology · vol. 6 · no. 12* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.pmd.gov.pk/rnd/rnd_files/vol6_issue12/5_An%20outbreak%20of%20Tornado%20on%20March%2028.pdf) · [Evidence](https://openalex.org/W2757595523)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4f0bada12ffc"></a>
+**2010 · Analysis of near-surface wind flow in close proximity to tornadoes**
+
+Christopher D. Karstens; T. M. Samaras; W. A. Gallus Jr.; C. A. Finley; B. D. Lee · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176188.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176188.pdf) · [Evidence](https://openalex.org/W2950171025)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3a3f37e4ad01"></a>
+**2010 · Analysis on the Tornado in Outer Periphery of Typhoon Prapiroon**
+
+HE Wei-fen et al. (author metadata incomplete) · *Anhui nongye kexue · CNKI AHNY201018102* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2369579429)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-c2f6b5ce426e"></a>
+**2010 · B302 冬季寒気吹き出し時に日本海上に発生する竜巻の特性(中高緯度大気,口頭発表)**
+
+坪木 和久; 榊原 篤志 et al. (author metadata incomplete) · *大会講演予講集 · vol. 98 · p. 158* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366978167936) · [Evidence](https://openalex.org/W599783025)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-51b4334946fc"></a>
 **2010 · Comparison of Evaporation and Cold Pool Development between Single-Moment and Multimoment Bulk Microphysics Schemes in Idealized Simulations of Tornadic Thunderstorms**
 
@@ -6015,6 +10525,17 @@ Daniel T. Dawson II; Ming Xue; Jason A. Milbrandt; M. K. Yau · *Monthly Weather
 [DOI](https://doi.org/10.1175/2009mwr2956.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2009mwr2956.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-960a65630470"></a>
+**2010 · Convective Mode of Thunderstorms Producing Significant Cool Season Tornadoes in the National Weather Service's Central Region**
+
+Fred H. Glass; M. F. Britt · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176093.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176093.pdf) · [Evidence](https://openalex.org/W2804054790)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6049,6 +10570,50 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-351de2a02782"></a>
+**2010 · DSD Characteristics of a Mid-Winter Tornadic Storm Using C-Band Polarimetric Radar and Two 2D-Video Disdrometers**
+
+M. Thurai; W. A. Petersen; L. A. Carey et al. (author metadata incomplete) · *European Radar Conference Meteorology and Hydrology/National Mcleorological Administration of Romania* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/citations/20100040498) · [Evidence](https://openalex.org/W778521785)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-cbeda62fecab"></a>
+**2010 · Dual-plane stereo-PIV study on tornado-like vortex in water**
+
+Toshihide HANARI; Jun SAKAKIBARA · *Transaction of the Visualization Society of Japan · vol. 30 · no. 7 · pp. 47–54* · `journal` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.3154/tvsj.30.47) · [Open PDF](https://www.jstage.jst.go.jp/article/tvsj/30/7/30_7_47/_pdf) · [Evidence](https://openalex.org/W4256305853)
+
+The 2010 paper describes a swirl ratio of 2.2, distinct from the 0.45 experiment in the 2007 supplement. Retain separate experiments.
+
+---
+
+<a id="ref-beb425b62c99"></a>
+**2010 · Estimation of Low-Level Wind Structures in a Tornado-like Vortex**
+
+Sean Crowell; L. J. Wicker; L. W. White · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper175838.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/175838.pdf) · [Evidence](https://openalex.org/W2789495694)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-434b2d4dcb5a"></a>
+**2010 · Estudi de l'episodi tornàdic nocturn amb precipitacions intenses del 2 de novembre de 2008 a Catalunya**
+
+Oscar Arnoud Van der Velde; Joan Bech; Nicolau Pineda; Tomeu Rigo; Montserrat Aran; Jésica Amaró; Miquel Gayà; Joan Sellent Arús; Juan Montañá Puig et al. (author metadata incomplete) · *UPCommons institutional repository (Universitat Politècnica de Catalunya)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2117/7307) · [Evidence](https://openalex.org/W569819557)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-328925bd48b3"></a>
 **2010 · Experimental investigation of tornado-like vortex dynamics with swirl ratio: The mean and turbulent flow fields**
 
@@ -6057,6 +10622,94 @@ Pooyan Hashemi Tari; Roi Gurka; Horia Hangan · *Journal of Wind Engineering and
 [DOI](https://doi.org/10.1016/j.jweia.2010.10.001) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2010.10.001)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-c59ec4a204a8"></a>
+**2010 · Experimental simulation on an array of waterspouts**
+
+Ippei Hamada; Koji Sassa et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2010 · p. 144* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050307417092349184) · [Evidence](https://openalex.org/W643206361)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-399fc5a18602"></a>
+**2010 · Impact of initial environmental velocity profiles on numerical-model-based storm-scale analyses of the 4 May 2007 Greensburg, Kansas cyclic tornadic thunderstorm**
+
+Robin L. Tanamachi; D. C. Dowell; L. J. Wicker; H. B. Bluestein; S. J. Frasier; K. Hardwick · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176084.html) · [Evidence](https://openalex.org/W2797846256)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-610b836fc8e5"></a>
+**2010 · Intercomparison between the observed and modeled 21 January 2010 low topped tornado producing thunderstorm in Huntsville, AL**
+
+Elise V. Schultz; C. Kirkpatrick; U. S. Nair; C. J. Schultz; K. Knupp; W. A. Petersen; L. D. Carey · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176114.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176114.pdf) · [Evidence](https://openalex.org/W2807084150)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ecf7178e2395"></a>
+**2010 · Investigations of Cai's Power Law for Strong Tornados**
+
+Douglas P. Dokken; K. Scholz; M. Shvartsman · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176092.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176092.pdf) · [Evidence](https://openalex.org/W2806342567)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b34c92d3a4b4"></a>
+**2010 · Mesocyclone and RFD evolution in simulated supercell storms with varying wind profiles**
+
+Matthew S. Van Den Broeke; Jerry M. Straka; Erik N. Rasmussen et al. (author metadata incomplete) · *Lincoln (University of Nebraska)* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://digitalcommons.unl.edu/geosciencefacpub/302) · [Evidence](https://openalex.org/W8109953)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-04783a203025"></a>
+**2010 · Micro-tornados y trombas marinas en Venezuela**
+
+Odalys Sira; Nelson Falc; Crist ́ obal Vega et al. (author metadata incomplete) · *Revista INGENIERÍA UC · vol. 17 · no. 1 · pp. 73–82* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://servicio.bc.uc.edu.ve/ingenieria/revista/v17n1/art08.pdf) · [Evidence](https://openalex.org/W1598917935)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1f937ea64b24"></a>
+**2010 · Mobile mesonet observations of the rear-flank downdraft evolution associated with a violent tornado near Bowdle, SD on 22 May 2010**
+
+Catherine A. Finley; B. D. Lee; M. Grzych; C. D. Karstens; T. M. Samaras · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176132.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176132.pdf) · [Evidence](https://openalex.org/W2800224422)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-aaab9f92bf35"></a>
+**2010 · Non-mesocyclone Tornadoes**
+
+Zoltán Polyánszky; Gyula Bondor et al. (author metadata incomplete) · *Technical soaring · vol. 35 · no. 1 · pp. 8–15* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ts.ostiv.org/index.php/ts/article/view/47) · [Evidence](https://openalex.org/W1590428409)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6082,6 +10735,72 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-8beefaf7c0df"></a>
+**2010 · Objective environmental analyses and convective modes for U. S. tropical cyclone tornadoes from 2003–2008**
+
+Roger Edwards; A. R. Dean; R. L. Thompson; B. T. Smith · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper175397.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/175397.pdf) · [Evidence](https://openalex.org/W2795604333)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6d901cb22ec1"></a>
+**2010 · Oklahoma tornadoes of 10 May 2010**
+
+Leslie R. Lemon; C. D. Payne; C. A. Van Den Broeke; P. T. Schlatter · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper175759.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/175759.pdf) · [Evidence](https://openalex.org/W2787033588)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2b91c6fd8fe1"></a>
+**2010 · Origins of the Granite Falls, MN Tornado, July 25, 2000 Revisited**
+
+Douglas P. Dokken; L. Edholm; J. Nelson; K. Scholz; P. Shanahan; K. Weise; R. Naistat; W. E. Togstad · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176090.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176090.pdf) · [Evidence](https://openalex.org/W2791841507)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-32584c257b41"></a>
+**2010 · P122 新しいスーパーセル竜巻の模擬実験(ポスター・セッション)**
+
+山崎 麻未; 竹村 早紀; 佐々 浩司 et al. (author metadata incomplete) · *大会講演予講集 · vol. 98 · p. 359* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841954929920) · [Evidence](https://openalex.org/W172147761)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-417ab8c6ad62"></a>
+**2010 · P123 2009年台風第18号の接近に伴い関東平野で発生した竜巻 : 数値シミュレーションによって再現された下層渦の解析(ポスター・セッション)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 98 · p. 360* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366978219392) · [Evidence](https://openalex.org/W407261374)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2ecca3c853ab"></a>
+**2010 · Rear-flank downdraft dynamics in tornadic and non-tornadic supercell thunderstorms**
+
+Michael I. Biggerstaff; D. P. Betten; C. L. Ziegler; D. R. MacGorman; L. J. Wicker; D. W. Burgess; E. R. Mansell · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176087.html) · [Evidence](https://openalex.org/W2786367988)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-52d31808f251"></a>
 **2010 · Shear Features Matching Approach and Its Application to Rapid Positioning of Mesocyclone**
 
@@ -6090,6 +10809,28 @@ Yunhong Pan; Zhifang Wu; Yun Zhang; Zhong Ling · *2010 International Conference
 [DOI](https://doi.org/10.1109/icicci.2010.72) · [Evidence](https://api.crossref.org/works/10.1109%2Ficicci.2010.72)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-264305ed8d0b"></a>
+**2010 · Statistical Mechanics of Tornado Intensity Distributions**
+
+Masahisa Nakazato; O. Suzuki; K. Kusunoki; H. Yamauchi; H. Y. Inoue · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176150.html) · [Evidence](https://openalex.org/W2802424316)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ceef691a5302"></a>
+**2010 · Taxonomy and analysis of tornado surface marks**
+
+M. I. Zimmerman; D. C. Lewellen · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper175683.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/175683.pdf) · [Evidence](https://openalex.org/W2803683658)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6104,6 +10845,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-948491521a69"></a>
+**2010 · The Association of Strong Near-Surface Wind Shear Profiles with Enhanced Probabilities of Significant Severe Weather and Tornado Events**
+
+Stephanie L. Ludwig · *Creighton Digital Repository (CDR)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10504/6118) · [Open PDF](https://cdr.creighton.edu/bitstreams/f656f218-581b-4208-b117-5aeb11369290/download) · [Evidence](https://openalex.org/W2275129640)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b046e1f84234"></a>
+**2010 · The electromagnetic-hydrodynamic analogy: an approach to vortex dynamics and preservation in tornadic simulations**
+
+Marcus L. Büker; G. J. Tripoli · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper175852.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/175852.pdf) · [Evidence](https://openalex.org/W2785860442)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7b857193c50d"></a>
+**2010 · The Goshen County, Wyoming, supercell of 5 June 2009 intercepted by VORTEX2: Tornado intensification phase**
+
+Karen A. Kosiba; J. Wurman; P. M. Markowski; Y. P. Richardson; D. Dowell; P. Robinson; J. Marquis · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176157.html) · [Evidence](https://openalex.org/W2887613539)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4ee8586d0025"></a>
+**2010 · The Goshen County, Wyoming, supercell of 5 June 2009 intercepted by VORTEX2: Tornadogenesis phase**
+
+Karen A. Kosiba; J. Wurman; Y. P. Richardson; P. Markowski; D. C. Dowell; P. Robinson; J. Marquis · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper176038.html) · [Evidence](https://openalex.org/W2796019221)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a486b4ab61b9"></a>
+**2010 · The mystery of the Saragosa, Texas tornadoes: Was Saragosa hit by tornadoes multiple times prior to the 1987 tornado?**
+
+Mark R. Conder; G. Skwira · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper175845.html) · [Evidence](https://openalex.org/W2788080637)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-7803d40696eb"></a>
 **2010 · The possibilities of visualization in the case of simulation of air tornados**
 
@@ -6112,6 +10908,39 @@ A. Yu. Varaksin; M. E. Romash; V. N. Kopeitsev · *High Temperature* · `journal
 [DOI](https://doi.org/10.1134/s0018151x10040176) · [Evidence](https://api.crossref.org/works/10.1134%2Fs0018151x10040176)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-d069b4a97337"></a>
+**2010 · The Vertical Structures within a winter tornadic storm during landfall over the Japan Sea area**
+
+Kenichi Kusunoki; H. Inoue; K. Bessho; M. Nakazato; W. Mashiko; S. Hayashi; S. Hoshino; H. Yamauchi; T. Imai; K. Araki; T. Fukuhara; T. Shibata; Y. Hono; W. Kato; K. Adachi; T. Takemi · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper175577.html) · [Evidence](https://openalex.org/W2797302729)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-38f264086d19"></a>
+**2010 · Tornadic supercells in hurricane katrina: a high-resolution modeling study**
+
+Zachary Handlos; W. E. Lewis; G. J. Tripoli · *29th Conference on Hurricanes and Tropical Meteorology (10-14 May 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/29Hurricanes/webprogram/Paper168928.html) · [Evidence](https://openalex.org/W2952176882)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e06b40f91184"></a>
+**2010 · Tornado deaths: what the past tells us about the future**
+
+Harold E. Brooks · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/25SLS/webprogram/Paper175312.html) · [Evidence](https://openalex.org/W2802193450)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6126,6 +10955,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-4919889013a1"></a>
+**2010 · Tornado-type convection with moist ascending and dry descending air**
+
+P. B. Rutkevich; B. P. Rutkevych et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 958* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2010EGUGA..12..958R/abstract) · [Evidence](https://openalex.org/W3028087842)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-92f11c73331c"></a>
 **2010 · Tornado-type stationary vortex with nonlinear term due to moisture transport**
 
@@ -6134,6 +10974,28 @@ P. B. Rutkevich; P. P. Rutkevych · *Advances in Science and Research* · `journ
 [DOI](https://doi.org/10.5194/asr-4-77-2010) · [Open PDF](https://asr.copernicus.org/articles/4/77/2010/asr-4-77-2010.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Fasr-4-77-2010)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cbefd5f46359"></a>
+**2010 · Tornadoes in close proximity to a major winter storm event over East Central Colorado**
+
+Stephen J. Hodanish · *25th Conference on Severe Local Storms (11 - 14 October 2010)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper175673.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/175673.pdf) · [Evidence](https://openalex.org/W2883824849)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-faf3c6a4fba6"></a>
+**2010 · Vertically homogeneous stationary tornado-type vortex**
+
+P. B. Rutkevich; P. P. Rutkevych et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 946* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://meetingorganizer.copernicus.org/EGU2010/EGU2010-946.pdf) · [Evidence](https://openalex.org/W1670686018)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6148,14 +11010,80 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-971890104167"></a>
+**2010 · スーパーセル竜巻模擬装置の改良(渦・回転(2),一般講演)**
+
+山崎 麻未; 濱田 一平; 佐々 浩司 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2010 · p. 145* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/naid/110008460133) · [Evidence](https://openalex.org/W118167425)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8acbf785bc93"></a>
+**2010 · 圣帕（0709）台风外围温州强龙卷风特征分析**
+
+郑峰; 钟建锋; 娄伟平 et al. (author metadata incomplete) · *Gaoyuan qixiang · vol. 29 · no. 2 · pp. 506–513* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.gyqx.ac.cn/CN/abstract/abstract2755.shtml) · [Evidence](https://openalex.org/W2388704162) · [Evidence](https://openalex.org/W315862262)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c37e382a216c"></a>
+**2010 · 数値流体解析による竜巻状渦内の三次元流れ場及びその形成メカニズムの解明（要旨）**
+
+翔 福王 · *Institutional Repositories DataBase (IRDB)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://repository.dl.itc.u-tokyo.ac.jp/records/969) · [Evidence](https://openalex.org/W7208627119)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a5faf8deeaee"></a>
+**2009 · A proposed classification system for tornadic convective systems**
+
+Erin Jones · *Purdue e-Pubs (Purdue University System)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://docs.lib.purdue.edu/dissertations/AAI1470059) · [Evidence](https://openalex.org/W1490996467)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ee7f09c38f74"></a>
 **2009 · A TORNADO WITH ANTICYCLONIC ROTATION AT CLOONCAN, CO. MAYO**
 
 John G. Tyrrell · *Biology and Environment: Proceedings of the Royal Irish Academy* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1353/bae.2009.0012) · [Evidence](https://api.crossref.org/works/10.1353%2Fbae.2009.0012) · [Evidence](https://doi.org/10.1353/bae.2009.a809709)
+[DOI](https://doi.org/10.1353/bae.2009.0012) · [Evidence](https://doi.org/10.3318/bioe.2009.109.1.1) · [Evidence](https://api.crossref.org/works/10.1353%2Fbae.2009.0012) · [Evidence](https://doi.org/10.1353/bae.2009.a809709)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dca5b521d78c"></a>
+**2009 · An attempt of finite element flow simulation of tornado vortices**
+
+Takashi Nomura; Hiroshi Hasebe; Shuta Miyata et al. (author metadata incomplete) · *J-GLOBAL* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902217772104446) · [Evidence](https://openalex.org/W3086931714)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b868206a87d5"></a>
+**2009 · An observational description of a tornadic severe weather event**
+
+Joan Bech; Nicolau Pineda; Montserrat Aran; J. Amaro; Miquel Gayà; Joan Arús; Juan Montañá Puig; Oscar Arnoud Van der Velde et al. (author metadata incomplete) · *UPCommons institutional repository (Universitat Politècnica de Catalunya)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2117/7401) · [Evidence](https://openalex.org/W781528093)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6167,6 +11095,83 @@ Zheng Feng; Chen Lian-shou; Zhong Jian-feng · *2009 WRI World Congress on Compu
 [DOI](https://doi.org/10.1109/csie.2009.407) · [Evidence](https://api.crossref.org/works/10.1109%2Fcsie.2009.407)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-fcfe73d6e76b"></a>
+**2009 · B206 2008年12月5日寒冷前線通過時に横浜で発生した竜巻(降水システムII)**
+
+小林 文明; 前坂 剛; 岩波 越; 真木 雅之; X-NET観測グループ; 三隅 良平; 清水 慎吾; 加藤 敦; 鈴木 真一; 山田 正; 平野 廣和; 加藤 拓磨; 守屋 岳; 鈴木 靖; 増田 有俊 et al. (author metadata incomplete) · *大会講演予講集 · vol. 95 · p. 108* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316931300608) · [Evidence](https://openalex.org/W105092072)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fcfdad7360b9"></a>
+**2009 · B208 現実場を用いた竜巻発生の数値シミュレーション : Part I:竜巻の発生過程(降水システムII)**
+
+下瀬 健一; 川野 哲也 et al. (author metadata incomplete) · *大会講演予講集 · vol. 95 · p. 110* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892001169280) · [Evidence](https://openalex.org/W425122886)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d37307352ba7"></a>
+**2009 · B311 竜巻の複合渦の理想化数値シミュレーションによる構造解析(降水システムII)**
+
+松本 全史; 里村 雄彦 et al. (author metadata incomplete) · *大会講演予講集 · vol. 96 · p. 156* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316931396608) · [Evidence](https://openalex.org/W367888937)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0c289daaa9f9"></a>
+**2009 · B312 2006年台風第13号に伴う竜巻の数値シミュレーション : ミニスーパーセルに伴う竜巻の発生機構(II)(降水システムII)**
+
+益子 渉; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 96 · p. 157* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/naid/110007626507) · [Evidence](https://openalex.org/W361504608)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4ac882df4fe0"></a>
+**2009 · B351 2009年7月27日に館林市で発生した竜巻をもたらした対流雲の構造(スペシャル・セッション「雷嵐(Severe Storm)の観測的研究」)**
+
+鈴木 真一; 清水 慎吾; 前坂 剛; 櫻井 南海子; 岩波 越; 真木 雅之; 三隅 良平; 増田 有俊; 鈴木 靖; 山路 昭彦; 竹下 航; 木枝 香織 et al. (author metadata incomplete) · *大会講演予講集 · vol. 96 · p. 159* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791908108032) · [Evidence](https://openalex.org/W615813993)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1eac18dd2c19"></a>
+**2009 · B352 2009年7月27日群馬県館林市で発生した竜巻の親雲と環境場の特徴(スペシャル・セッション「雷嵐(Severe Storm)の観測的研究」)**
+
+猪上 華子; 鈴木 修; 山内 洋; 中里 真久; 益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 96 · p. 160* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266884818688) · [Evidence](https://openalex.org/W636390456)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-c66148614371"></a>
+**2009 · B355 2008年1月25日庄内平野に突風をもたらした気象じょう乱(III) : 上陸前後の竜巻渦の立体構造の変化(スペシャル・セッション「雷嵐(Severe Storm)の観測的研究」)**
+
+楠 研一; 新井 健一郎; 猪上 華子; 益子 渉; 林 修吾; 山内 洋; 加藤 亘; 荒木 啓司; 別所 康太郎; 星野 俊介; 中里 真久; 今井 俊昭; 保野 聡裕; 竹見 哲也; 福原 隆彰; 柴田 徹; 足立 啓二 et al. (author metadata incomplete) · *大会講演予講集 · vol. 96 · p. 163* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942047844864) · [Evidence](https://openalex.org/W638941461)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6192,6 +11197,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-59e93de6ca65"></a>
+**2009 · Developing Georeferenced Representations of Tornado Tracks during the Spring 2008 Severe Weather Season**
+
+C. C. Buonanno; D. Koch · *23rd Conference on Weather Analysis and Forecasting/19th Conference on Numerical Weather Prediction (1-5 June 2009)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23WAF19NWP/webprogram/Paper154089.html) · [Evidence](https://openalex.org/W2957281527)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-3fb67f25c090"></a>
 **2009 · Development of parallel software for resolving the 3D task about the origin of the Tornado according to the Nikolaevskii theory**
 
@@ -6214,6 +11230,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-cad25975390f"></a>
+**2009 · Numerical simulation of a mesoscale convective system and a tornadic supercell storm in Marmara Region, Turkey**
+
+Abdullah Kahraman; Mikdat Kadıoğlu et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 9001* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2009EGUGA..11.9001K/abstract) · [Evidence](https://openalex.org/W3109165369)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-c6025301f246"></a>
 **2009 · Numerical simulation of tornado-like vortices around complex geometries**
 
@@ -6222,6 +11249,17 @@ Frederique Drullion · *International Journal of Computer Mathematics* · `journ
 [DOI](https://doi.org/10.1080/00207160903023532) · [Evidence](https://api.crossref.org/works/10.1080%2F00207160903023532)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-e8e861ad85a4"></a>
+**2009 · Numerical simulation of tornadogenesis in a realistic condition**
+
+下瀬 健一 · *CiNii Research* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1920583860107925760) · [Evidence](https://openalex.org/W2289847358)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6236,6 +11274,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1f87a021b8e1"></a>
+**2009 · Observations and simulations of a long-lived tornadic mesocyclone that formed in a low-CAPE environment with PV banners spawned by the Colorado Front Range**
+
+Bart Geerts; T. Andretta; J. Vogt; Y. Wang; S. Luberda · *13th Conference on Mesoscale Processes (17–20 August 2009)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/13Meso/webprogram/Paper155032.html) · [Evidence](https://openalex.org/W2888620085)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-2818f95754cd"></a>
 **2009 · On some stationary mathematical models for Tornados and other funnel‐shaped rotating liquid and gas media**
 
@@ -6247,6 +11296,50 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-ade47f9a55a8"></a>
+**2009 · P106 2008年6月13日青森県藤崎町に発生した竜巻の解析 : 函館ドップラーレーダーを用いて**
+
+いづみ 平塚; 児玉 安正 et al. (author metadata incomplete) · *大会講演予講集 · vol. 96 · p. 338* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266884864768) · [Evidence](https://openalex.org/W236859429)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e1122b110dbb"></a>
+**2009 · P242 現実場を用いた竜巻発生の数値シミュレーション : Part II:大気摩擦層環境の重要性**
+
+下瀬 健一; 川野 哲也 et al. (author metadata incomplete) · *大会講演予講集 · vol. 95 · p. 321* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366977928832) · [Evidence](https://openalex.org/W378472813)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-ca12f85cfb11"></a>
+**2009 · P307 2009年7月27日竜巻発生時における館林市街地の気温・湿度変化**
+
+鍋島 秀孝; 西村 満; 蔵田 英之; 小笠原 拓也; 戸辺 義人; 高木 篤大; 菅生 啓示 et al. (author metadata incomplete) · *大会講演予講集 · vol. 96 · p. 433* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050588892001334400) · [Evidence](https://openalex.org/W581547143)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0403c3aab3cf"></a>
+**2009 · Possible stretching mechanisms producing the tornado vortex in the mid-level**
+
+Masahisa Nakazato; O. Suzuki; K. Kusunoki; H. Yamauchi; H. Y. Inoue · *13th Conference on Mesoscale Processes (17–20 August 2009)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/13Meso/webprogram/Paper154933.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/154933.pdf) · [Evidence](https://openalex.org/W2953568823)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-5359324120f9"></a>
 **2009 · Prognosis of Central-Eastern Mediterranean waterspouts**
 
@@ -6255,6 +11348,17 @@ Alexander G. Keul; Michalis V. Sioutas; Wade Szilagyi · *Atmospheric Research* 
 [DOI](https://doi.org/10.1016/j.atmosres.2008.10.028) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.atmosres.2008.10.028)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-011e7f9c6b7f"></a>
+**2009 · Representation and Localization of Gusty Winds Induced by Microscale Tornado-Like Vortices with a High-Resolution Meteorological Modeling**
+
+Tetsuya Takemi; Hanako Inoue; Kenichi Kusunoki; Wataru Kato; Keiji Araki; Kotaro Bessho; Masahisa Nakazato; Shunsuke Hoshino; Wataru Mashiko; Shugo Hayashi; Yoshihiro Hono; Toshiaki Imai; T. Shibata et al. (author metadata incomplete) · *NCTAM papers, National Congress of Theoretical and Applied Mechanics, Japan · vol. 58 · p. 183* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1390001205592519936) · [Evidence](https://openalex.org/W2311793923)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6280,6 +11384,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-361a3bda01dd"></a>
+**2009 · The Electromagnetic Theory of Tornado. II. Hydrodynamics of a Whirlwind**
+
+A. G. Boev et al. (author metadata incomplete) · *Radio physics and radio astronomy · vol. 14 · no. 3 · pp. 233–253* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rpra-journal.org.ua/index.php/ra/article/view/509) · [Evidence](https://openalex.org/W3017052854)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-bc86f1606164"></a>
 **2009 · The Formation and Early Evolution of the Greensburg, Kansas, Tornadic Supercell on 4 May 2007**
 
@@ -6288,6 +11403,39 @@ Howard B. Bluestein · *Weather and Forecasting* · `journal` · `direct` · `bi
 [DOI](https://doi.org/10.1175/2009waf2222206.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2009waf2222206.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6cd2eed585c0"></a>
+**2009 · The Impact of Terrain on Three Cases of Tornadogenesis in the Great Tennessee Valley**
+
+Douglas Schneider et al. (author metadata incomplete) · *National Weather Association* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://www.nwas.org/ej/pdf/2009-EJ11.pdf) · [Evidence](https://openalex.org/W2185156297)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-15ed7cb845e0"></a>
+**2009 · The impact of the Little Sioux Scout Ranch tornado of 11 June 2008**
+
+Daniel Nietfeld; R. Griffis · *23rd Conference on Weather Analysis and Forecasting/19th Conference on Numerical Weather Prediction (1-5 June 2009)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23WAF19NWP/webprogram/Paper154297.html) · [Evidence](https://openalex.org/W2952316507)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9f944069da6a"></a>
+**2009 · The Presidents' Day 2005 tornadoes in the southern Sacramento Valley of northern California**
+
+James H. Mathews et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6547) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6547/noaa_6547_DS1.pdf) · [Evidence](https://openalex.org/W2738697541)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6313,6 +11461,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4f853f590a1c"></a>
+**2009 · Top-down vs bottom-up genesis of tornadoes and tropical cyclones**
+
+William R. Cotton · *13th Conference on Mesoscale Processes (17–20 August 2009)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/13Meso/webprogram/Paper154848.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/154848.pdf) · [Evidence](https://openalex.org/W2996665107)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b1ac7cac8372"></a>
 **2009 · Tornado funnel-shaped cloud as convection in a cloudy layer**
 
@@ -6321,6 +11480,17 @@ M. V. Zavolgenskiy; P. B. Rutkevich · *Advances in Science and Research* · `jo
 [DOI](https://doi.org/10.5194/asr-3-17-2009) · [Open PDF](https://asr.copernicus.org/articles/3/17/2009/asr-3-17-2009.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Fasr-3-17-2009)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a9cd09a6fb6d"></a>
+**2009 · Tornado w rejonie Częstochowy – 20 lipca 2007. Część II. Symulacje komputerowe i analiza**
+
+J. Parfiniewicz et al. (author metadata incomplete) · *Przegląd Geofizyczny · pp. 161–182* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.infona.pl/resource/bwmeta1.element.baztech-article-BUS8-0007-0002) · [Evidence](https://openalex.org/W1009450873)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6346,6 +11516,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-c60fa61dd753"></a>
+**2009 · Vorticity recycling processes in tornadic thunderstorms**
+
+G. J. Tripoli; Marcus L. Büker et al. (author metadata incomplete) · *EGU General Assembly Conference Abstracts · p. 13846* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2009EGUGA..1113846T/abstract) · [Evidence](https://openalex.org/W3134357097)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-2269dc7a58fe"></a>
 **2009 · Waterspout near Indjija: The analysis of the case from 6th June 2008**
 
@@ -6357,6 +11538,193 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-dab1326b1019"></a>
+**2009 · 人工竜巻を用いた渦崩壊現象(渦・回転+大気(2),一般講演)**
+
+伊藤 春美; 児山 秀晴 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2009 · p. 144* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2051433316999118848) · [Evidence](https://openalex.org/W267410361)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c454171d391a"></a>
+**2009 · 大気の組織構造: 竜巻とダウンバースト**
+
+Koji Sassa et al. (author metadata incomplete) · *Institutional Repositories DataBase (IRDB) · vol. JAXA-SP-08-006* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://id.nii.ac.jp/1696/00005472/) · [Evidence](https://openalex.org/W7146003129)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d4ea807e5fbf"></a>
+**2009 · 日本海冬季沿岸地域における竜巻状渦の発生機構と突風の高解像度モデル解析(渦・回転+大気(4),一般講演)**
+
+竹見 哲也; 楠 研一; 荒木 啓司; 今井 俊昭; 別所 康太郎; 星野 俊介; 林 修吾 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2009 · p. 277* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050307417092301696) · [Evidence](https://openalex.org/W239922217)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-aeff92d03916"></a>
+**2009 · 流入角が竜巻状流れ場に及ぼす影響(渦・回転+大気(4),一般講演)**
+
+野田 稔; 長尾 文明; 山下 翔平; 宗田 和之 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2009 · p. 276* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050870367045722880) · [Evidence](https://openalex.org/W658967321)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-34cb35f512c3"></a>
+**2009 · 竜巻とダウンバースト (特集 異常気象)**
+
+石原 正仁 et al. (author metadata incomplete) · *理大科学フォーラム · vol. 26 · no. 2 · pp. 14–19* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853834216339456) · [Evidence](https://openalex.org/W357626270)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b326f197a2b9"></a>
+**2009 · 竜巻とダウンバースト : わが国における実態とその観測(総合講演,第6回天気予報研究会の報告,研究会報告)**
+
+小林 文明 et al. (author metadata incomplete) · *天気 · vol. 56 · no. 12 · pp. 1003–1004* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050025942050372608) · [Evidence](https://openalex.org/W603645201)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-21d0300439b9"></a>
+**2009 · 竜巻の構造と発生機構及びバスタブ渦の力学と速度構造について (オイラー方程式の数理 : 渦運動150年)**
+
+新野 宏; 雪本 真治; 野口 尚史; 木村 龍治; フレデリック ムーラン et al. (author metadata incomplete) · *数理解析研究所講究録 · vol. 1642 · no. 1642 · pp. 126–137* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2433/140599) · [Evidence](https://openalex.org/W69048599)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d2e37d895dff"></a>
+**2009 · 竜巻型旋回流のPIVによる計測(解析・予測・制御 流体計測・実験法(3),一般講演)**
+
+宗形 広志; 羽成 敏秀; 榊原 潤 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2009 · p. 72* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050025942115548288) · [Evidence](https://openalex.org/W633352003)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e2e478854310"></a>
+**2009 · 竜巻状渦の熱線計測(渦・回転+大気(2),一般講演)**
+
+竹村 早紀; 佐々 浩司 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2009 · p. 145* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/naid/110008459810) · [Evidence](https://openalex.org/W359853580)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-efafef19cb81"></a>
+**2008 · 2.竜巻の理解の現状について(第29回メソ気象研究会報告 竜巻-その実態の理解はどこまで進んだのか-,研究会報告)**
+
+新野 宏 et al. (author metadata incomplete) · *天気 · vol. 55 · no. 9 · pp. 771–772* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2051433316933852928) · [Evidence](https://openalex.org/W412003273)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-163ea563c10f"></a>
+**2008 · 3.「延岡竜巻」と「佐呂間竜巻」 : 竜巻の多発と多様性(第29回メソ気象研究会報告 竜巻-その実態の理解はどこまで進んだのか-,研究会報告)**
+
+小林 文明 et al. (author metadata incomplete) · *天気 · vol. 55 · no. 9 · p. 772* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050588892003721216) · [Evidence](https://openalex.org/W619905926)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d4eb607f1b09"></a>
+**2008 · 5.竜巻をもたらす環境場と佐呂間町の竜巻をもたらした積乱雲のシミュレーション(第29回メソ気象研究会報告 竜巻-その実態の理解はどこまで進んだのか-,研究会報告)**
+
+加藤 輝之 et al. (author metadata incomplete) · *天気 · vol. 55 · no. 9 · pp. 773–774* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050025942050300032) · [Evidence](https://openalex.org/W635919456)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3ffdf43500ed"></a>
+**2008 · 6.2006年台風第13号に伴う竜巻のシミュレーション : 環境場・竜巻をもたらしたスーパーセル・竜巻の数値解析(第29回メソ気象研究会報告 竜巻-その実態の理解はどこまで進んだのか-,研究会報告)**
+
+益子 渉 et al. (author metadata incomplete) · *Tenki · vol. 55 · no. 9 · p. 774* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050307417027010816) · [Evidence](https://openalex.org/W142339425)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f4858d16cbab"></a>
+**2008 · A detailed analysis of vortex characteristics within a tornadic quasi-linear convective system**
+
+Pamela M. Murray; J. Martinelli; J. B. Eylander · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142268.html) · [Evidence](https://openalex.org/W2797636392)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e55124b12063"></a>
+**2008 · A LABORATORY INVESTIGATION OF THE STRUCTURE OF TORNADO-LIKE VORTICES THROUGH MEASUREMENT OF SURFACE PRESSURE**
+
+Jennifer Lynn Mantini · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=miami1218653459) · [Evidence](https://openalex.org/W2596173229)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-af1c8420f6a7"></a>
+**2008 · An Analysis of a Prolific Tornado-producing Cyclic Supercell Thunderstorm in Nuckolls County Nebraska, May 24, 2004**
+
+John P. Monteverdi; E. Polito; M. Gough; R. Bethke; T. Seddon · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141388.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141388.pdf) · [Evidence](https://openalex.org/W2799725482)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-308d9d4c67c7"></a>
+**2008 · An analysis of the 22 May 2008 Windsor, Colorado, tornado**
+
+Daniel T. Lindsey; S. D. Miller; J. Braun; D. Bikos · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141807.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141807.pdf) · [Evidence](https://openalex.org/W2785053592)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a09acb1e39d3"></a>
 **2008 · An electric force facilitator in descending vortex tornadogenesis**
 
@@ -6365,6 +11733,116 @@ Forest S. Patton; Gregory D. Bothun; Sharon L. Sessions · *Journal of Geophysic
 [DOI](https://doi.org/10.1029/2007jd009027) · [Open PDF](https://arxiv.org/pdf/physics/0612216v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2007jd009027)
 
 Crossref metadata. Study design, results and code execution remain unverified. The PDF is a manuscript version. Consult the journal DOI for the version of record.
+
+---
+
+<a id="ref-ad94d2aaa20e"></a>
+**2008 · An investigation of the significant tornado outbreak in southern South Carolina and northern coastal Georgia on March 15, 2008**
+
+Frank Alsheimer; R. Bright; J. Jelsema; W. Moen; J. Quagliariello; D. Berry · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141830.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141830.pdf) · [Evidence](https://openalex.org/W2885965317)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9dfa4d196989"></a>
+**2008 · An observational and modeling study of a rare tornadic storm in a major central business district: Possible linkages to drought and urban land cover**
+
+Dev Niyogi; J. Marshall Shepherd; Manqin Lei; W. Shem; Jared Entin et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2008* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2008AGUFMGC43B0730N/abstract) · [Evidence](https://openalex.org/W3035850577)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1f31b48b96e9"></a>
+**2008 · Analysis of atmospheric conditions associated with the Embry-Riddle tornado of Christmas Day 2006**
+
+John M. Lanicci · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141884.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141884.pdf) · [Evidence](https://openalex.org/W2809617084)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-58ddb0c3876d"></a>
+**2008 · Analysis of cross-spectrum supercells during the north Georgia tornado event of 2 January 2006**
+
+Trisha D. Palmer; B. A. Miller; L. P. Rothfusz; S. E. Nelson · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141590.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141590.pdf) · [Evidence](https://openalex.org/W2883060976)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7164000c84db"></a>
+**2008 · Analysis of the Stuttgart Arkansas tornado**
+
+Boniface J. Mills; D. Wheeler; D. Jones · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142593.html) · [Evidence](https://openalex.org/W2887214073)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-226b4cf212a0"></a>
+**2008 · B168 2008年3月25日に相模湾で発生した海上竜巻 : スーパーセルライクストームの解析(降水システムI)**
+
+鈴木 修; 山内 洋; 中里 真久; 猪上 華子 et al. (author metadata incomplete) · *大会講演予講集 · vol. 94 · p. 143* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841954469760) · [Evidence](https://openalex.org/W360117688)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-dd3358eed15e"></a>
+**2008 · B170 竜巻を伴う鉛直渦の引き伸ばしメカニズム(降水システムI)**
+
+中里 真久; 鈴木 修; 山内 洋; 猪上 華子; 高谷 美正 et al. (author metadata incomplete) · *大会講演予講集 · vol. 94 · p. 145* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266884602880) · [Evidence](https://openalex.org/W320777625)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0d622d5825a3"></a>
+**2008 · B201 2006年11月7日に発生した北海道佐呂間竜巻の雲解像モデルによる再現(降水システムI)**
+
+加藤 輝之; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 93 · p. 133* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417024233344) · [Evidence](https://openalex.org/W415802354)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8fe6b074e7da"></a>
+**2008 · B202 2006年台風第13号に伴う竜巻の数値シミュレーション : ミニスーパーセルに伴う竜巻の発生機構(降水システムI)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 93 · p. 134* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/naid/110007625140) · [Evidence](https://openalex.org/W405823860)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1f3d7dbf6b93"></a>
+**2008 · B203 スーパーセル竜巻の模擬実験(降水システムI)**
+
+佐々 浩司; 清水 佐妃 et al. (author metadata incomplete) · *大会講演予講集 · vol. 93 · p. 135* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316931076480) · [Evidence](https://openalex.org/W415376942)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6390,6 +11868,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-27126b6a4e62"></a>
+**2008 · Composite Distribution and Analysis of Tropical Cyclone Tornadoes: 1950-2005**
+
+Lori A. Schultz; D. J. Cecil · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142212.html) · [Evidence](https://openalex.org/W2884630786)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-f49f60bbd2ab"></a>
 **2008 · CONDICIONANTES FÍSICOS E IMPACTOS DOS TORNADOS DO FINAL DE MARÇO DE 2006 NO INTERIOR PAULISTA**
 
@@ -6401,6 +11890,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3c8fdc644841"></a>
+**2008 · Cool season tornadoes in the southeast U.S**
+
+Stephen B. Konarik; S. E. Nelson · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141591.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141591.pdf) · [Evidence](https://openalex.org/W2806993262)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ea36d6dfda12"></a>
 **2008 · Cross Sectional Particle Concentration of Laboratory Model Tornado**
 
@@ -6409,6 +11909,28 @@ Takahiro YOSHIMOTO · *Journal of the Visualization Society of Japan* · `journa
 [DOI](https://doi.org/10.3154/jvs.28.413) · [Open PDF](https://www.jstage.jst.go.jp/article/jvs/28-1/1/28-1_1_413/_pdf) · [Evidence](https://api.crossref.org/works/10.3154%2Fjvs.28.413)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-27c160906d4b"></a>
+**2008 · Development of parallel software for 3D tornado arising modeling by Nikolaevskiy theory**
+
+A. I. Avetisyan; V. V. Babkova; S. S. Gaysaryan; A. Yu. Gubar et al. (author metadata incomplete) · *zbMATH Open · vol. 20 · no. 8 · pp. 28–40* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/5493349) · [Evidence](https://openalex.org/W7248900134)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-07fae40aa361"></a>
+**2008 · Effect of the lower boundary condition on tornado intensity in an axisymmetric, constant-viscosity, closed model of tornadogenesis 14.5**
+
+Robert Davies-Jones · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141745.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141745.pdf) · [Evidence](https://openalex.org/W2796591094)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6434,6 +11956,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5c7dec2e2646"></a>
+**2008 · Elie, Manitoba, Canada, June 22, 2007: Canada's first F5 tornado**
+
+Patrick J. McCarthy; D. Carlsen; J. Slipec · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141718.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141718.pdf) · [Evidence](https://openalex.org/W2804268375)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-348bfba3c538"></a>
+**2008 · Evolution of a Wintertime Pacific Northwest Mini-Supercell and Tornado**
+
+David Elson; J. Wolfe; C. Dalton; W. R. Schneider · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141838.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141838.pdf) · [Evidence](https://openalex.org/W2883895257)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-07f98dc6ed61"></a>
+**2008 · Evolution of low-level rotation in the tornadic 29 May 2004 Geary, Oklahoma supercell storm**
+
+Conrad L. Ziegler; K. M. Kuhlman; M. I. Biggerstaff; D. P. Betten; L. J. Wicker; E. R. Mansell; D. R. MacGorman · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141954.html) · [Evidence](https://openalex.org/W2785330855)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-fcb04f3ba728"></a>
 **2008 · Experimental determination of the time of tornado-like vortex formation in a closed chamber**
 
@@ -6442,6 +11997,39 @@ D. G. Akhmetov; V. V. Nikulin · *Technical Physics Letters* · `journal` · `di
 [DOI](https://doi.org/10.1134/s1063785008120201) · [Evidence](https://api.crossref.org/works/10.1134%2Fs1063785008120201)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8a16401d36dc"></a>
+**2008 · Graphically depicting local threat assessment and potential impact information during Peninsular Florida tornado situations**
+
+David Sharp; P. Santos · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142167.html) · [Evidence](https://openalex.org/W2883423080)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-5996f4a15d49"></a>
+**2008 · High-resolution observations of cyclic tornadogenesis on 12 May 2004 near Attica, KS**
+
+Yvette P. Richardson; J. M. Wurman; P. M. Markowski · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142114.html) · [Evidence](https://openalex.org/W2886503102)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-703cd8311a28"></a>
+**2008 · Hurricanes that do and do not spawn tornado outbreaks: Offshore traits and their evolution at landfall**
+
+Dale E. Unruh Jr.; G. M. Barnes · *18th Conference on Atmospheric BioGeosciences/28th Conference on Agricultural and Forest Meteorology/28th Conference on Hurricanes and Tropical Meteorology (28 April–2 May 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/28Hurricanes/webprogram/Paper138154.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/138154.pdf) · [Evidence](https://openalex.org/W2793824124)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6467,6 +12055,50 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-d3f27164acdb"></a>
+**2008 · Mesoscale analysis of wintertime nonmesocyclone tornadogenesis in northwest Texas: 27 December 2007**
+
+Mark R. Conder; G. Skwira; T. T. Lindley · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141885.html) · [Evidence](https://openalex.org/W2799552600)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d0ec09d4d12c"></a>
+**2008 · Mesoscale phenomena affecting the Alabama EF-4 tornadoes during the Super Tuesday Tornado Outbreak of 5-6 February 2008**
+
+Timothy A. Coleman; K. Knupp; C. C. Crowe · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142202.html) · [Evidence](https://openalex.org/W2795932314)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e56be9a152ee"></a>
+**2008 · Mobile mesonet observations of an intense RFD and multiple RFD gust fronts in the May 23 Quinter, Kansas tornadic supercell during TWISTEX 2008**
+
+Catherine A. Finley; B. D. Lee · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper142133.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/142133.pdf) · [Evidence](https://openalex.org/W2789123771)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-88f5c1e99609"></a>
+**2008 · Multi-Scale Simulations of the 26 August 2007 Northwood, ND EF4 Tornado**
+
+Jeffrey S. Tilley; C. J. Theisen; M. Askelson · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142111.html) · [Evidence](https://openalex.org/W2884737902)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-7ac311277678"></a>
 **2008 · Nonlinear analysis of the equilibrium shape of a charged drop in the tornado funnel wall**
 
@@ -6475,6 +12107,28 @@ S. O. Shiryaeva; A. I. Grigor’ev; P. V. Moksheew · *Technical Physics · vol.
 [DOI](https://doi.org/10.1134/s1063784208030031)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-6b69c33d584e"></a>
+**2008 · Numerical modeling of EMHD tornado model**
+
+Pavel Fiala; R. Kadlec; T. Kříž et al. (author metadata incomplete) · *ANSYS 2008* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://mostreal.sk/ansys2008/prednasky/svs%20fem/electric/A7_Fiala%26Kadlec%26Kriz_Numerical_modeling_of_EMHD_tornado_model.pdf) · [Evidence](https://openalex.org/W2185786232)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-daa221a2bdce"></a>
+**2008 · Numerical simulation of a tornadogenesis in a mini-supercell associated with Typhoon Shanshan on 17 September 2006**
+
+Wataru Mashiko; H. Niino; T. Kato · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141845.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141845.pdf) · [Evidence](https://openalex.org/W2885513276)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6489,6 +12143,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-cd3592c7de7e"></a>
+**2008 · Numerical simulations of supercell tornadogenesis associated with Typhoon Shanshan (2006)**
+
+Wataru Mashiko · *18th Conference on Atmospheric BioGeosciences/28th Conference on Agricultural and Forest Meteorology/28th Conference on Hurricanes and Tropical Meteorology (28 April–2 May 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/28Hurricanes/webprogram/Paper138008.html) · [Evidence](https://openalex.org/W2807031135)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-257d7db21601"></a>
 **2008 · On calculation of wind speed in tornado**
 
@@ -6500,6 +12165,39 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-7621e8eeb2da"></a>
+**2008 · On the role of descending rain curtains in tornadogenesis**
+
+Amanda K. Kis; J. M. Straka; K. M. Kanak · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper142115.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/142115.pdf) · [Evidence](https://openalex.org/W2802131017)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-75388f5e905b"></a>
+**2008 · P230 2007年8月29日徳島で竜巻を発生させたSevere Stormの事例解析**
+
+森 真理子; 鈴木 修; 山内 洋; 赤枝 健台; 森 一正 et al. (author metadata incomplete) · *大会講演予講集 · vol. 93 · p. 392* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/naid/110007625398) · [Evidence](https://openalex.org/W638733274)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-91efd3d711d3"></a>
+**2008 · Persistent low level mesocyclones in simulated supercell thunderstorms**
+
+Leigh Orf; G. H. Bryan; R. Rotunno; M. L. Weisman; H. B. Bluestein · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141937.html) · [Evidence](https://openalex.org/W2883349606)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-b6ebbd159427"></a>
 **2008 · Physical simulation of a single-celled tornado-like vortex, Part A: Flow field characterization**
 
@@ -6508,6 +12206,17 @@ Amit R. Mishra; Darryl L. James; Chris. W. Letchford · *Journal of Wind Enginee
 [DOI](https://doi.org/10.1016/j.jweia.2008.02.063) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.jweia.2008.02.063)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-7ab8071d3b61"></a>
+**2008 · Structure and evolution of the 29 May 2004 Geary, OK tornadic supercell thunderstorm**
+
+Michael I. Biggerstaff; K. M. Kuhlman; D. P. Betten; D. R. MacGorman; G. D. Carrie; C. L. Ziegler · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141894.html) · [Evidence](https://openalex.org/W2808284527)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6544,6 +12253,83 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-06f0ca43c5ea"></a>
+**2008 · The 2008 Super Tuesday Tornado Outbreak: Overview of the tornadoes and their parent storms**
+
+Kevin R. Knupp; T. Coleman; W. Petersen; L. Carey · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142175.html) · [Evidence](https://openalex.org/W841982733)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-62f978975655"></a>
+**2008 · The 25 May 2008 Hugo, Minnesota EF-3 Tornado: supercell tornadogenesis in the presence of an apparently cold rear flank downdraft**
+
+Thomas R. Hultquist · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141657.html) · [Evidence](https://openalex.org/W2807956336)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-edf12d2aab0c"></a>
+**2008 · The April 28, 2008 Southeast Virginia Historic Tornado Outbreak**
+
+Bryan Jackson; J. Billet · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper142108.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/142108.pdf) · [Evidence](https://openalex.org/W2805160075)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-58d5dadd66ac"></a>
+**2008 · The dependence of tornado corner flow dynamics on the outer core flow ‎**
+
+Karen A. Kosiba; R. J. Trapp · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142106.html) · [Evidence](https://openalex.org/W2884707030)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2e9923a9d0d4"></a>
+**2008 · The development of multiple low-level mesocyclones within a supercell**
+
+Joshua M. Boustead; P. N. Schumacher · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper142131.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/142131.pdf) · [Evidence](https://openalex.org/W2799847768)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fd92a20f889a"></a>
+**2008 · The development of tornadic storms near a surface warm front in England**
+
+Pieter Groenemeijer; U. Corsmeier; C. Kottmeier · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142120.html) · [Evidence](https://openalex.org/W2797196406)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-f9e78830057b"></a>
+**2008 · The interactions of gravity waves with mesocyclones and tornadoes**
+
+Timothy A. Coleman · *NASA ADS* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/2008PhDT.......136C/abstract) · [Evidence](https://openalex.org/W3119983142)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f062ec0aee53"></a>
 **2008 · The Interactions of Gravity Waves with Mesocyclones: Preliminary Observations and Theory**
 
@@ -6566,6 +12352,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-80d7bbd4e77b"></a>
+**2008 · The Parkersburg, IA tornado**
+
+Timothy P. Marshall; K. Jungbluth; A. Baca · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141533.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141533.pdf) · [Evidence](https://openalex.org/W2807050761)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-57b56c1d438c"></a>
 **2008 · The possibility of physical simulation of air tornados under laboratory conditions**
 
@@ -6574,6 +12371,50 @@ A. Yu. Varaksin; M. E. Romash; V. N. Kopeitsev; S. I. Taekin · *High Temperatur
 [DOI](https://doi.org/10.1134/s0018151x08060229) · [Evidence](https://api.crossref.org/works/10.1134%2Fs0018151x08060229)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8ec6a8ca0845"></a>
+**2008 · The role of near-surface wind shear on low-level mesocyclone generation and tornadoes: Renascentia**
+
+Louis J. Wicker · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142064.html) · [Evidence](https://openalex.org/W2803940855)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-54d7530fc887"></a>
+**2008 · The southwest Ohio minisupercell tornado outbreak of 11 July 2006. Part II: Investigation into rear-flank downdraft formation and its relation to tornadogenesis**
+
+Daniel Hawblitzel · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141711.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141711.pdf) · [Evidence](https://openalex.org/W2808849223)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-df4e23b1e1f5"></a>
+**2008 · Three strong tornadoes in 2008 associated with boundary intersections and narrow instability close to 700 mb “cold-core” lows**
+
+Jonathan M. Davies · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper142107.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/142107.pdf) · [Evidence](https://openalex.org/W2799695701)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-61fe3ae4ff3f"></a>
+**2008 · Tornadic convection in the New York City Metropolitan Region: The 8 August 2007 event and a composite analysis**
+
+Brian A. Colle; K. Lombardo; J. S. Tongue; W. Goodman; N. Vaz · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper141866.html) · [Evidence](https://openalex.org/W2799431947)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6588,6 +12429,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5d05ea85df48"></a>
+**2008 · Tornadoes and Severe Thunderstorms: Physical Understanding and Climate Questions**
+
+Harold E. Brooks et al. (author metadata incomplete) · *Bulletin of the American Physical Society* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://meetings-archive.aps.org/mar/2008/h6/2/) · [Evidence](https://openalex.org/W1652705385)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-32936ca2b71f"></a>
+**2008 · Un tornado asesino sobre Madrid**
+
+Luis García Gómez et al. (author metadata incomplete) · *Madrid histórico · no. 14 · pp. 68–69* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://dialnet.unirioja.es/servlet/articulo?codigo=5344838) · [Evidence](https://openalex.org/W2514967657)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-be5465b157f9"></a>
+**2008 · Understanding the balance of forces in a long-lived simulated supercell-spawned tornado**
+
+Matthew S. Gilmore; R. B. Wilhelmson; L. J. Wicker; G. S. Romine · *24th Conference on Severe Local Storms (27–31 October 2008)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/24SLS/webprogram/Paper142217.html) · [Evidence](https://openalex.org/W2953787383)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8206a12585ac"></a>
+**2008 · Using simulated tornado surface marks to help decipher near-ground wind fields**
+
+D. C. Lewellen; M. I. Zimmerman · *24th Conference on Severe Local Storms (27–31 October 2008)* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/24SLS/webprogram/Paper141749.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/141749.pdf) · [Evidence](https://openalex.org/W2802389219)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-282b7aca6cb9"></a>
 **2008 · Weather sayings and waterspouts**
 
@@ -6596,6 +12481,72 @@ Stan Cornford · *Weather* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1002/wea.203) · [Evidence](https://api.crossref.org/works/10.1002%2Fwea.203)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f4e3a0d6bb76"></a>
+**2008 · 一次伴随强烈龙卷的强降水超级单体风暴研究**
+
+俞小鼎; 郑媛媛; 廖玉芳 et al. (author metadata incomplete) · *大气科学 · vol. 32 · no. 3 · pp. 508–522 · CNKI DQXK200803007* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.3878/j.issn.1006-9895.2008.03.08) · [Evidence](https://graduate.camscma.cn/article/3/40.html) · [Evidence](https://openalex.org/W2366619397)
+
+English index title: Observational Investigation of a Tornadic Heavy Precipitation Supercell Storm.
+
+---
+
+<a id="ref-27c7f2ffb849"></a>
+**2008 · 台風8019号に伴い発生した竜巻に関する数値実験**
+
+Wakako SATO; Hirohiko ISHIKAWA et al. (author metadata incomplete) · *京都大学防災研究所年報 · vol. 51 · no. B · pp. 417–426* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://repository.kulib.kyoto-u.ac.jp/bitstreams/21ac0143-c686-432f-9096-49de07be34d9/download) · [Evidence](https://openalex.org/W7144792110)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f828596e9f31"></a>
+**2008 · 竜巻とその収束流の渦度収支(回転(2),一般講演)**
+
+竹村 早紀; 佐々 浩司 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2008 · p. 186* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050307417092195584) · [Evidence](https://openalex.org/W583905674)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8ccc468566d5"></a>
+**2008 · 竜巻形成初期に見られる多重渦(回転(2),一般講演)**
+
+佐々 浩司; 山崎 麻未; 竹村 早紀; 清水 佐妃 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2008 · p. 188* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050870367045617664) · [Evidence](https://openalex.org/W150674963)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b7c4b9bc9d5b"></a>
+**2007 · 1012 流れ場の状態が竜巻状旋回流の形成に与える影響(1)(OS10-3 大気海洋の流体現象と環境流体,OS10 大気海洋の流体現象と環境流体,オーガナイズドセッション)**
+
+松井 正宏; 田村 幸雄 et al. (author metadata incomplete) · *Ryuutai Kougaku Bumon Kouenkai kouen rombunshuu/Ryutai Kogaku Bumon Koenkai koen ronbunshu · vol. 2007* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1390282680860447616) · [Evidence](https://openalex.org/W1534488397)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8b7be1cdd88c"></a>
+**2007 · 1012 流れ場の状態が竜巻状旋回流の形成に与える影響(2)(OS10-3 大気海洋の流体現象と環境流体,OS10 大気海洋の流体現象と環境流体,オーガナイズドセッション)**
+
+松井 正宏; 田村 幸雄 et al. (author metadata incomplete) · *Ryuutai Kougaku Bumon Kouenkai kouen rombunshuu/Ryutai Kogaku Bumon Koenkai koen ronbunshu · vol. 2007* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1390001205883736832) · [Evidence](https://openalex.org/W2917395115)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6621,6 +12572,39 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-6d0eeced3df2"></a>
+**2007 · 1013 竜巻に収束する流れの構造(2)(OS10-3 大気海洋の流体現象と環境流体,OS10 大気海洋の流体現象と環境流体,オーガナイズドセッション)**
+
+佐々 浩司; 竹村 早紀; 山下 賢介 et al. (author metadata incomplete) · *Ryuutai Kougaku Bumon Kouenkai kouen rombunshuu/Ryutai Kogaku Bumon Koenkai koen ronbunshu · vol. 2007* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1390282680860444928) · [Evidence](https://openalex.org/W2917803754)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5a9c452dd64d"></a>
+**2007 · 2006年11月7日北海道佐呂間町で発生した竜巻(2) : 竜巻をもたらした積乱雲の落雷特性**
+
+小林 文明; 菅原 祐也 et al. (author metadata incomplete) · *CiNii Research · vol. 1 · no. 2 · pp. 79–80* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1570572700549058176) · [Evidence](https://openalex.org/W422132792)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-244d7357cc04"></a>
+**2007 · 2007年11月7日北海道佐呂間町で発生した竜巻(1) : 気象状況と被害特性**
+
+小林 文明 et al. (author metadata incomplete) · *CiNii Research · vol. 1 · no. 2 · pp. 77–78* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1570009750595632256) · [Evidence](https://openalex.org/W419740556)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f0db586fac73"></a>
 **2007 · 306 Two-phase dynamics of heavy particles captured by tornado core**
 
@@ -6643,6 +12627,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ce3db2a0835f"></a>
+**2007 · A LABORATORY INVESTIGATION OF THE NEAR-SURFACE VELOCITIES IN TORNADO-LIKE VORTICES**
+
+Simon Patrick Wayne · *OhioLink ETD Center (Ohio Library and Information Network)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://rave.ohiolink.edu/etdc/view?acc_num=miami1186170043) · [Evidence](https://openalex.org/W2596813717)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-754530d43bbc"></a>
 **2007 · A multiscale observational case study of an isolated tornadic supercell**
 
@@ -6654,6 +12649,149 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b8ce6908523b"></a>
+**2007 · Analysis of offshore deep convection within landfalling hurricanes just prior to tornadogenesis**
+
+Matthew D. Eastin; M. C. Link; H. B. Anderson · *Seventh Conference on Coastal Atmospheric and Oceanic Prediction and Processes joint with the Seventh Symposium on the Urban Environment (10-13 September 2007)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/7Coastal7Urban/webprogram/Paper127324.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/127324.pdf) · [Evidence](https://openalex.org/W2954315801)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a259e9eaa7c3"></a>
+**2007 · B152 竜巻・ダウンバーストの微細構造(§1 最近の観測-小規模じょう乱から気候変動まで-(続き),可搬型気象レーダーの現状と将来展望-小規模じょう乱から気候変動の観測まで-,専門分科会)**
+
+小林 文明 et al. (author metadata incomplete) · *大会講演予講集 · vol. 91 · p. 82* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417024006912) · [Evidence](https://openalex.org/W630225759)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-192f56a58e93"></a>
+**2007 · B201 雲解像モデルによるT0613号に伴う竜巻の再現実験(竜巻)**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 91 · p. 90* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791907562240) · [Evidence](https://openalex.org/W384428640)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-856f33225c25"></a>
+**2007 · B202 台風0613号の外域降雨帯に発生したスーパーセルに伴う竜巻のシミュレーション(竜巻)**
+
+坪木 和久 et al. (author metadata incomplete) · *大会講演予講集 · vol. 91 · p. 91* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051433316930851840) · [Evidence](https://openalex.org/W372876887)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-776b4bfa4414"></a>
+**2007 · B203 2006年11月7日北海道佐呂間町で観測された竜巻の発生環境 : 雲解像モデルによるスーパーセルの再現結果から(竜巻)**
+
+加藤 輝之; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 91 · p. 92* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417024009984) · [Evidence](https://openalex.org/W562997540)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e9c78adc7d47"></a>
+**2007 · B205 北海道佐呂間町での竜巻発生時の総観場と竜巻発生成因の可能性(竜巻)**
+
+遊馬 芳雄 et al. (author metadata incomplete) · *大会講演予講集 · vol. 91 · p. 94* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791907563264) · [Evidence](https://openalex.org/W581879659)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fb9bb4d6c1f7"></a>
+**2007 · B206 2001年8月に羽生市で竜巻をもたらした親雲の構造について(竜巻)**
+
+前坂 剛; 清水 慎吾; 真木 雅之; 岩波 越; 三隅 良平 et al. (author metadata incomplete) · *大会講演予講集 · vol. 91 · p. 95* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/naid/110007602062) · [Evidence](https://openalex.org/W1520895855)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4c893cb41ed4"></a>
+**2007 · B263 特殊回転風洞におけるPIVを用いた竜巻状渦の流速解析(大気力学)**
+
+板野 稔久; 杉富 裕生 et al. (author metadata incomplete) · *大会講演予講集 · vol. 92 · p. 161* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366977534080) · [Evidence](https://openalex.org/W422993454)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-09a53cfad034"></a>
+**2007 · B357 竜巻をもたらした台風2006年第13号周辺の環境場(スペシャルセッション「熱帯低気圧の力学研究・モデリング・予報の未来:大山先生・栗原先生の業績を記念して」)**
+
+榎本 剛; 吉田 聡 et al. (author metadata incomplete) · *大会講演予講集 · vol. 92 · p. 178* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942047405568) · [Evidence](https://openalex.org/W651147053)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-acbb38b8abba"></a>
+**2007 · C253 佐呂間竜巻の地形効果に関する模擬実験(降水システムIII)**
+
+佐々 浩司; 山下 賢介 et al. (author metadata incomplete) · *大会講演予講集 · vol. 92 · p. 224* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051714791907681152) · [Evidence](https://openalex.org/W361525525)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-85863790a4c1"></a>
+**2007 · C254 2007年5月31日富津市沖で発生した竜巻のドップラーレーダ観測(降水システムIII)**
+
+菅原 祐也; 小林 文明; 今井 真希; 前坂 剛 et al. (author metadata incomplete) · *大会講演予講集 · vol. 92 · p. 225* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050870366977549568) · [Evidence](https://openalex.org/W604339898)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a3c4142fe41f"></a>
+**2007 · Diseño y desarrollo de una máquina interactiva que simule la formación del tornado como fenómeno meteorológico para el Museo Parque Interactivo Explora**
+
+Lina María Correa Ramírez; Nicolás Jiménez Uribe; Ana María Valenzuela Roldán et al. (author metadata incomplete) · *El Repositorio Institucional de la Universidad EAFIT (Universidad EAFIT)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10784/285) · [Evidence](https://openalex.org/W72366346)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ebcd74e98b07"></a>
+**2007 · Dual-Plane Stereo-PIVによる水中竜巻の流動計測(乱流渦構造(3),一般講演)**
+
+羽成 敏秀; 榊原 潤 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2007 · p. 83* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050025942115389952) · [Evidence](https://openalex.org/W222740121)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b28420f6886a"></a>
 **2007 · Effect of the interaction between fire tornadoes on their propagation**
 
@@ -6662,6 +12800,17 @@ A. M. Grishin · *Doklady Physics · vol. 52 · no. 10 · pp. 521–522* · `jou
 [DOI](https://doi.org/10.1134/s1028335807100023)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-39cbaba53c03"></a>
+**2007 · Environmental atmospheric conditions under which a tornado formed over Hokkaido Island, Japan on 7 Nov. 2006, detected from a supercell reproduced by a cloud-resolving model**
+
+Teruyuki Kato; H. Niino · *12th Conference on Mesoscale Processes (6-9 August 2007)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/12meso/webprogram/Paper125792.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/125792.pdf) · [Evidence](https://openalex.org/W2798226210)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6695,6 +12844,39 @@ Maria Assunção Faus da Silva Dias · *Revista USP · no. 72 · pp. 44–53* ·
 [DOI](https://doi.org/10.11606/issn.2316-9036.v0i72p44-53) · [Open PDF](https://www.revistas.usp.br/revusp/article/download/13567/15385) · [Evidence](https://www.revistas.usp.br/revusp/article/view/13567)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-31922f021314"></a>
+**2007 · Initiation and Evolution of the South Dakota Tornado Outbreak of 24 June 2003**
+
+Jay Trobec et al. (author metadata incomplete) · *Open PRAIRIE (South Dakota State University)* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://openprairie.sdstate.edu/cgi/viewcontent.cgi?article=1643&context=etd) · [Evidence](https://openalex.org/W1669491101)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8b9dd4418b89"></a>
+**2007 · LESによる竜巻状の渦のシミュレーション(流体計算,構造I)**
+
+丸山 敬 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2007 · pp. 181–182* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570572702290051968) · [Evidence](https://openalex.org/W644547955)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fcd436ad6ef9"></a>
+**2007 · Mesocyclone characteristics in Romania**
+
+Aurora Stan-Sion; B. Antonescu · *33rd Conference on Radar Meteorology (6–10 August 2007)* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/33Radar/webprogram/Paper123232.html) · [Evidence](https://openalex.org/W2800319171)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6753,6 +12935,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4854fc8f30b4"></a>
+**2007 · P359 高解像度非静力学モデルによるT0613号に伴う竜巻のシミュレーション : 竜巻の発生過程の解析**
+
+益子 渉 et al. (author metadata incomplete) · *大会講演予講集 · vol. 92 · p. 504* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/naid/110007625014) · [Evidence](https://openalex.org/W399533496)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8336baf8a2ef"></a>
+**2007 · PIVを用いた竜巻状渦の流速解析(大気・海洋・惑星の流れ(2),一般講演)**
+
+板野 稔久; 杉富 裕生 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2007 · p. 127* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050870367045532928) · [Evidence](https://openalex.org/W633767305)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4074711054c2"></a>
+**2007 · Polarization Catastrophe Contributing to Rotation and Tornadic Motion in Cumulo-Nimbus Clouds**
+
+Peter Händel et al. (author metadata incomplete) · *AGU Spring Meeting Abstracts · vol. 2007* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2007AGUSMSA51B..03H/abstract) · [Evidence](https://openalex.org/W3019852440)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-80848501590a"></a>
 **2007 · Real time simulation of a tornado**
 
@@ -6761,6 +12976,17 @@ Shiguang Liu; Zhangye Wang; Zheng Gong; Qunsheng Peng · *The Visual Computer* �
 [DOI](https://doi.org/10.1007/s00371-007-0118-7) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00371-007-0118-7)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Related analogue, visualization, fire-generated vortex or multi-hazard context; not evidence of conventional atmospheric tornado forecasting skill.
+
+---
+
+<a id="ref-b1b72ac72d5f"></a>
+**2007 · Swirl ratio effects on tornado-like vortices**
+
+Pooyan Hashemi-Tari; Roi Gurka; Horia Hangen et al. (author metadata incomplete) · *Bulletin of the American Physical Society · vol. 60* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://meetings-archive.aps.org/dfd/2007/ar/7/) · [Evidence](https://openalex.org/W1667674018)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6775,6 +13001,50 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-5eb0833ed140"></a>
+**2007 · The association of thunderstorm cell mergers with tornado occurrence**
+
+Jaret W. Rogers · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/15608) · [Evidence](https://openalex.org/W2487801131)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fc39ca05db5f"></a>
+**2007 · The efficacy of subsidence warming in tornadoes**
+
+Matthew R. Kumjian; Björn Fiedler et al. (author metadata incomplete) · *Bulletin of the American Meteorological Society · vol. 88 · no. 10 · pp. 1538–1539* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://pennstate.pure.elsevier.com/en/publications/the-efficacy-of-subsidence-warming-in-tornadoes) · [Evidence](https://openalex.org/W3150539752)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-25106272c8df"></a>
+**2007 · The evolution and structure of a tornadic supercell storm in Finland on 12 June 1998**
+
+Jenni Teittinen · *33rd Conference on Radar Meteorology (6–10 August 2007)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/33Radar/webprogram/Paper123602.html) · [Evidence](https://openalex.org/W2800343947)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-73c8c03df6f0"></a>
+**2007 · The Greensburg, KS Tornado**
+
+Daniel McCarthy · *22nd Conference on Weather Analysis and Forecasting/18th Conference on Numerical Weather Prediction (25-29 June 2007)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/22WAF18NWP/webprogram/Paper126927.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/126927.pdf) · [Evidence](https://openalex.org/W2886247093)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-994f39f6190b"></a>
 **2007 · The North Dakota Tornadic Supercells of 18 July 2004: Issues Concerning High LCL Heights and Evapotranspiration**
 
@@ -6783,6 +13053,17 @@ David J. Kellenbenz; Thomas J. Grafenauer; Jonathan M. Davies · *Weather and Fo
 [DOI](https://doi.org/10.1175/2007waf2006109.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2007waf2006109.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e4b8a3e67dba"></a>
+**2007 · Tornado del 30 de abril de 2007 en Arnedo (La Rioja) : informe de daños en superficie**
+
+Centro Meteorológico Territorial en Aragón; La Rioja y Navarra et al. (author metadata incomplete) · *Agencia Estatal de Meteorología* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/7087/1/Informe_danos_Arnedo.pdf) · [Evidence](https://openalex.org/W3015704818)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6819,6 +13100,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-144e5e68d196"></a>
+**2007 · Tornadoes from elevated convection**
+
+Frank P. Colby Jr.; B. E. Walker · *22nd Conference on Weather Analysis and Forecasting/18th Conference on Numerical Weather Prediction (25-29 June 2007)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/22WAF18NWP/webprogram/Paper124653.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/124653.pdf) · [Evidence](https://openalex.org/W2805105837)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-67c9575200fb"></a>
 **2007 · Tornadoes in Germany 1950–2003 and their relation to particular weather conditions**
 
@@ -6827,6 +13119,72 @@ P BISSOLLI; J GRIESER; N DOTZEK; M WELSCH · *Global and Planetary Change* · `j
 [DOI](https://doi.org/10.1016/j.gloplacha.2006.11.007) · [Open PDF](https://elib.dlr.de/45797/1/sdarticle.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.gloplacha.2006.11.007)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-ceadbbd979cf"></a>
+**2007 · 「2006年台風13号に伴う暴風・竜巻・水害の発生機構解明と対策に関する研究」報告書**
+
+太一 真木 et al. (author metadata incomplete) · *九州大学 eBooks* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/ncid/BA82162336) · [Evidence](https://ci.nii.ac.jp/ncid/BB05635463) · [Evidence](https://openalex.org/W642298698) · [Evidence](https://openalex.org/W387396632)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-fea9217c56bd"></a>
+**2007 · ラージ・エディ・シミュレーションによる竜巻状の渦を作る試み**
+
+敬 丸山 et al. (author metadata incomplete) · *京都大学防災研究所年報 · vol. 51 · no. 51 · pp. 481–488* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/73383/1/a51b0p50.pdf) · [Open PDF](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/946d380f-200e-4d68-b263-e9544904d538/content) · [Evidence](https://openalex.org/W386972411)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c9fbf5a909e6"></a>
+**2007 · 移動する竜巻に伴う下層風の変動(大気・海洋・惑星の流れ(2),一般講演)**
+
+佐々 浩司; 道下 翔吾; 井上 暁; 竹村 早紀 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2007 · p. 129* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2051151842022244224) · [Evidence](https://openalex.org/W436153448)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0ef2c4651b42"></a>
+**2007 · 辽宁省2005年6月龙卷风过程的诊断与数值模拟**
+
+刘宁微; 马雁军; 刘晓梅; 戴萍 · *自然灾害学报 · vol. 16 · no. 5 · pp. 84–90* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://www.airitilibrary.com/Publication/alDetailedMesh?DocID=10044574-200710-16-5-84-90-a) · [Evidence](https://html.rhhz.net/yyqxxb/html/20160308.htm) · [Evidence](https://openalex.org/W1036011582)
+
+English index title: Diagnosis and numerical simulation of a tornado course in Liaoning Province in June 2005.
+
+---
+
+<a id="ref-f8fd0f1790aa"></a>
+**2006 · 20063 竜巻状流れ場に対するスワール比, 粗度の影響に関する実験的研究(強風災害, 構造I)**
+
+松井 正宏; 田村 幸雄 et al. (author metadata incomplete) · *学術講演梗概集. B-1, 構造I, 荷重・信頼性,応用力学・構造解析,基礎構造,シェル・立体構造・膜構造 · vol. 2006 · no. 2006 · pp. 125–126* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573668927095009920) · [Evidence](https://openalex.org/W14112412)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-272fb4ee3291"></a>
+**2006 · A Mesoscale and Storm-Scale Analysis of the Rapid Mini-Supercell Formation and Tornadogenesis Associated With A Remnant Tropical System**
+
+Mark Bacon; S. Pfaff · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115183.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115183.pdf) · [Evidence](https://openalex.org/W2804987765)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6841,6 +13199,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-bfa7870cc6a6"></a>
+**2006 · AM06-04-009 ステレオPIVによる水中竜巻の流動計測(流体一般(2),一般講演)**
+
+羽成 敏秀; 榊原 潤 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2006 · p. 357* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2051433316998924544) · [Evidence](https://openalex.org/W594428019)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a39a6c29220c"></a>
+**2006 · An Analysis of the 22 May 2004 Furnas County, Nebraska Tornadic Supercell**
+
+John P. Monteverdi; K. Saussy; A. Cross; C. Meherin; C. Medjber; S. Lau · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115046.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115046.pdf) · [Evidence](https://openalex.org/W2805224017)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5d1d67345805"></a>
+**2006 · An Examination of the Mesoscale Environment of the James Island Memorial Day Tornado**
+
+Steven B. Taylor · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115474.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115474.pdf) · [Evidence](https://openalex.org/W2799634340)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-facd3c77cb00"></a>
+**2006 · An Overview of the May 10, 2003 Tornado Outbreak**
+
+Fred H. Glass · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115405.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115405.pdf) · [Evidence](https://openalex.org/W2801856848)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-528d1d609f95"></a>
+**2006 · Analysis of Tornado Outbreaks Using Principal Components**
+
+Andrew E. Mercer; C. M. Shafer; C. A. Doswell III; M. B. Richman; L. M. Leslie · *23rd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23SLS/webprogram/Paper115440.html) · [Evidence](https://openalex.org/W2885299561)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-76a9baf9b37c"></a>
 **2006 · CFD simulation study of the flow field in a tornado-like vortex**
 
@@ -6849,6 +13262,94 @@ Le Kuai · *Iowa State University* · `thesis` · `context` · `bibliographic`
 [DOI](https://doi.org/10.31274/rtd-20200618-27) · [Open PDF](https://dr.lib.iastate.edu/server/api/core/bitstreams/6e229a00-1a9a-4e3b-ab92-4fb1de43c872/content) · [Evidence](https://dr.lib.iastate.edu/entities/publication/3adfe76e-e5fc-441a-a21a-284c5cc01bea)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-a8933c9acdc9"></a>
+**2006 · Cool season significant (F2-F5) tornadoes in the Gulf Coast states**
+
+Jared L. Guyer; A. K. Kis; K. N. Venable; D. A. Imy · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115320.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115320.pdf) · [Evidence](https://openalex.org/W2803366960)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-115498c90d8d"></a>
+**2006 · Dynamic Measurements of the Lowest 10 meters of Tornadoes**
+
+Timothy M. Samaras · *23rd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23SLS/webprogram/Paper115005.html) · [Evidence](https://openalex.org/W2806272323)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-15b054677e12"></a>
+**2006 · Effects of fine-scale debris on different tornado corner flows**
+
+Baiyun Gong; D. C. Lewellen; W. S. Lewellen · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115317.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115317.pdf) · [Evidence](https://openalex.org/W2808071810)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9511e4af6cec"></a>
+**2006 · Environmental and Synoptic Conditions Associated with Cool Season Strong and Violent Tornadoes in the North Central United States**
+
+Mark F. Britt et al. (author metadata incomplete) · *AMS Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Open PDF](https://ams.confex.com/ams/pdfpapers/115490.pdf) · [Evidence](https://openalex.org/W2784700072)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-eedb9d76a3c7"></a>
+**2006 · Evolution of the mesoscale environment prior to the 12 March 2006 Missouri Ozarks tornado outbreak**
+
+Gino Izzi; J. P. Gagan · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115388.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115388.pdf) · [Evidence](https://openalex.org/W2886386924)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-99cb124460e5"></a>
+**2006 · Fine-scale Mobile Mesonet and Stick-net observations of a non-tornadic HP supercell near Scottsbluff, NE**
+
+Jaret W. Rogers; C. C. Weiss · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115378.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115378.pdf) · [Evidence](https://openalex.org/W2809823352)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-56ec2c9c7017"></a>
+**2006 · Genesis mechanism and structure of a supercell tornado in a fine-resolution numerical simulation**
+
+Akira T. Noda; Hiroshi Niino · *4th International Symposium on Computational Wind Engineering · no. 108 · pp. 205–209* · `conference` · `direct` · `bibliographic`
+
+[Open PDF](https://iawe.org/wp-content/uploads/2025/07/MB1-05.pdf) · [Evidence](https://iawe.org/cwe2006-proceedings/) · [Evidence](https://openalex.org/W354797280)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-731489006530"></a>
+**2006 · Global properties of a simple axisymmetric simulation of tornadogenesis**
+
+Robert Davies-Jones · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115323.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115323.pdf) · [Evidence](https://openalex.org/W2805195841)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6869,6 +13370,17 @@ Examines how drag couples debris to the surrounding flow and why the velocity of
 [DOI](https://doi.org/10.33915/etd.2745) · [Evidence](https://researchrepository.wvu.edu/etd/2745)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-b312e28702f2"></a>
+**2006 · Learning to teach about vorticity with a tornado vortex model**
+
+James A. Brey · *Seventh International Conference on School and Popular Meteorological and Oceanographic Education* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/EWOC/webprogram/Paper112536.html) · [Evidence](https://openalex.org/W2809620431)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6894,6 +13406,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-15e756307bc7"></a>
+**2006 · Mesocyclone and RFD induced damaging winds observed in the 27 May 2004 southwest Ohio supercell**
+
+John T. DiStefano · *23rd Conference on Severe Local Storms* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115221.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115221.pdf) · [Evidence](https://openalex.org/W2886456807)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ed5bf81d99bd"></a>
 **2006 · Meteorological conditions contributing to the development of severe tornadoes in southern Cyprus**
 
@@ -6902,6 +13425,39 @@ Michalis Sioutas; Robert Doe; Silas Michaelides; Maria Christodoulou; Ric Robins
 [DOI](https://doi.org/10.1256/wea.268.04) · [Evidence](https://api.crossref.org/works/10.1256%2Fwea.268.04)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-6b4ee7219a5d"></a>
+**2006 · Numerical simulation and diagnostic analysis of a severe convective storm process with tornado**
+
+Shaowen Shou; L. Zhang; Y. Shou · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115146.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115146.pdf) · [Evidence](https://openalex.org/W2801436390)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-30590882af52"></a>
+**2006 · Numerical Simulation of Tornado Vortices**
+
+H. Hangan; J.-D. Kim · *4th International Symposium on Computational Wind Engineering · pp. 481–484* · `conference` · `context` · `bibliographic`
+
+[Open PDF](https://iawe.org/wp-content/uploads/2025/07/TA1-06.pdf) · [Evidence](https://iawe.org/cwe2006-proceedings/) · [Evidence](https://openalex.org/W359217068)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-29b7c89fe1c0"></a>
+**2006 · Numerical simulation of tornadogenesis in a supercell storm**
+
+Ken Ichi Shimose; Tetsuya Kawano et al. (author metadata incomplete) · *Kyushu University* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://kyushu-u.pure.elsevier.com/en/publications/numerical-simulation-of-tornadogenesis-in-a-supercell-storm) · [Evidence](https://openalex.org/W2783600690)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6936,6 +13492,28 @@ Graphics simulation, included for comparison with physical modeling.
 
 ---
 
+<a id="ref-097ebe08c84f"></a>
+**2006 · Rapid-Scan 3D observations of a tornado**
+
+Joshua Wurman; P. Robinson · *23rd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23SLS/webprogram/Paper115385.html) · [Evidence](https://openalex.org/W2887393652)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-af0e2009599a"></a>
+**2006 · Some potentially interesting differences in the midlevel kinematic characteristics of a nontornadic and tornadic supercell observed by ELDORA during VORTEX**
+
+Paul Markowski · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115191.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115191.pdf) · [Evidence](https://openalex.org/W2809080757)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e842be6ca717"></a>
 **2006 · Supercell Tornadogenesis over Complex Terrain: The Great Barrington, Massachusetts, Tornado on 29 May 1995**
 
@@ -6944,6 +13522,72 @@ Lance F. Bosart; Anton Seimon; Kenneth D. LaPenta; Michael J. Dickinson · *Weat
 [DOI](https://doi.org/10.1175/waf957.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf957.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-38db5e95ece8"></a>
+**2006 · The Birmingham, U.K. Tornado: 28 July 2005**
+
+Timothy P. Marshall; S. Robinson · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115203.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115203.pdf) · [Evidence](https://openalex.org/W2885178436)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a6f7bc9bf318"></a>
+**2006 · The interaction of gravity waves with tornadoes and mesocyclones: theories and observations**
+
+Timothy A. Coleman et al. (author metadata incomplete) · *AMS Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Open PDF](https://ams.confex.com/ams/pdfpapers/115242.pdf) · [Evidence](https://openalex.org/W2784878154)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a03792540329"></a>
+**2006 · The relationship of cool season significant tornado events and buoy data in the western Gulf of Mexico**
+
+Jeffry S. Evans; J. L. Guyer · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115444.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115444.pdf) · [Evidence](https://openalex.org/W2793540676)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4eeb83c5595f"></a>
+**2006 · The Role of a Squall-line and Boundary Interaction in the Development of the Long-lived 21-22 July 2003 Tornadic Supercell across Eastern New York and Western New England**
+
+Thomas A. Wasula; K. D. LaPenta · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115123.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115123.pdf) · [Evidence](https://openalex.org/W2806030879)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5b7a6fb8677f"></a>
+**2006 · The Tri-State Tornado of 18 March 1925. Part II: Re-examination of the weather conditions supporting the parent storm**
+
+Robert A. Maddox; M. S. Gilmore; C. Crisp; J. A. Hart; C. A. Doswell III; D. W. Burgess · *23rd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23SLS/webprogram/Paper115418.html) · [Evidence](https://openalex.org/W2886406199)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0fc266a685ac"></a>
+**2006 · The Unique Microphysical Signature of Severe Storms Clouds that Produce Tornado and Large Hail**
+
+Amit Lerner; D. Rosenfeld · *12th Conference on Atmospheric Radiation/12th Conference on Cloud Physics (10-14 July 2006)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Madison2006/webprogram/Paper111863.html) · [Evidence](https://openalex.org/W2804957111)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -6958,6 +13602,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-9c1b6c523e3b"></a>
+**2006 · Tornadic Mini-Supercells in Northern Canada**
+
+Patrick J. McCarthy; S. Massey; D. Patrick · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper114899.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/114899.pdf) · [Evidence](https://openalex.org/W2802029169)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-38ddeb4036bb"></a>
+**2006 · Tornado failure modes in central and southern Great Plains severe thunderstorm episodes**
+
+Richard L. Thompson; C. M. Mead · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115239.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115239.pdf) · [Evidence](https://openalex.org/W2886432980)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ec5f0dfb87ea"></a>
 **2006 · Tornadoes**
 
@@ -6966,6 +13632,50 @@ Sarah M. Kelmenson · *Springer eBooks · pp. 61–63* · `chapter` · `direct` 
 [DOI](https://doi.org/10.1007/978-0-387-32804-1_15)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-21ddc76afff9"></a>
+**2006 · Tornadoes associated with cold-core, closed 500mb lows: The 20 March 2006, northwestern Oklahoma tornadoes**
+
+Jeffrey C. Snyder; D. T. Dawson II; H. B. Bluestein · *23rd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/23SLS/webprogram/Paper115445.html) · [Evidence](https://openalex.org/W2805025448)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e233353dde3e"></a>
+**2006 · TORNADOES AT NOVIGRAD, ISTRIA, ON AUGUST 14, 2006**
+
+André Simon; Tomislav Kovačić et al. (author metadata incomplete) · *Hrvatski meteorološki časopis · vol. 41 · no. 41 · pp. 69–80* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://hrcak.srce.hr/64351) · [Evidence](https://openalex.org/W1899304834)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7d6f7986a9d9"></a>
+**2006 · Total Cape, low-level CAPE, and LFC in significant tornado events with relatively high LCL heights**
+
+Jonathan M. Davies · *23rd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/23SLS/webprogram/Paper115481.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/115481.pdf) · [Evidence](https://openalex.org/W2886297344)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bafcdcaf01a5"></a>
+**2006 · Turbulence structure of a tornado-like vortex**
+
+Koji Sassa; Saki Takemura; Kensuke Yamashita et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2006 · p. 134* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2051996266952301184) · [Evidence](https://openalex.org/W367289648)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -6980,6 +13690,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ac325863efd4"></a>
+**2005 · 2001年6月19日に発生した敦賀竜巻・濃尾竜巻に関する総観・メソ解析**
+
+田畑 弾; 山川 修治 et al. (author metadata incomplete) · *研究紀要 · vol. 40 · no. 40 · pp. 157–166* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://nihon-u.repo.nii.ac.jp/records/2004077) · [Evidence](https://openalex.org/W1560632401)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4d5bd58f674a"></a>
+**2005 · 2004 Year in Tornadoes: What A Year It Was!**
+
+Daniel W. McCarthy; J. Schaefer · *34th Conference on Broadcast Meteorology/21st Conference on Weather Analysis and Forecasting/17th Conference on Numerical Weather Prediction* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/WAFNWP34BC/webprogram/Paper95244.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/95244.pdf) · [Evidence](https://openalex.org/W2894737921)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-4e9805f350c0"></a>
 **2005 · 910 Flow Analysis of Artificial Tornado**
 
@@ -6988,6 +13720,39 @@ Kazunori NAKAYAMA; Tetsuhiro TSUKIJJI · *The Proceedings of Conference of Kyush
 [DOI](https://doi.org/10.1299/jsmekyushu.2005.58.341) · [Open PDF](https://www.jstage.jst.go.jp/article/jsmekyushu/2005.58/0/2005.58_341/_pdf) · [Evidence](https://www.jstage.jst.go.jp/article/jsmekyushu/2005.58/0/2005.58_341/_article/-char/ja/)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-cc6e6e82a773"></a>
+**2005 · 910 人工竜巻流の流動解析(G.S.流体工学(送風機・ファン),九州支部 第58期総会・講演会)**
+
+中山 和典; 築地 徹浩 et al. (author metadata incomplete) · *日本機械学会九州支部講演論文集 · vol. 2005 · no. 58 · pp. 341–342* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1390001205866382592) · [Evidence](https://openalex.org/W607075433)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-82ed85e06831"></a>
+**2005 · A Case Study of Insitu-Aircraft Observations in a Waterspout Producing Cloud**
+
+Clayton M. Baskin · *Calhoun: The Naval Postgraduate School Institutional Archive (Naval Postgraduate School)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://calhoun.nps.edu/bitstreams/89a0a33b-7e33-44f6-ac81-6189284e5347/download) · [Evidence](https://openalex.org/W1599327551)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9688c9e0e06f"></a>
+**2005 · A case study of supercell thunderstorm merger and tornadogenesis [abstract]**
+
+William T. Gilmore et al. (author metadata incomplete) · *MOspace Institutional Repository (University of Missouri)* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://hdl.handle.net/10355/784) · [Presentation materials](https://mospace.umsystem.edu/bitstreams/d80458c8-ae5a-46a7-98c6-81ea8b48a211/download) · [Evidence](https://openalex.org/W2612142051)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -7024,6 +13789,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-e3dfefa48af9"></a>
+**2005 · A115 ノンスーパーセル竜巻の走行実験(降水システム)**
+
+佐々 浩司 et al. (author metadata incomplete) · *大会講演予講集 · vol. 88 · p. 39* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417023698432) · [Evidence](https://openalex.org/W371382300)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-6fd16fc2cbb7"></a>
+**2005 · AM05-13-009 ノンスーパーセル竜巻の模擬実験(大気・海洋の流れ2,一般講演)**
+
+佐々 浩司 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2005 · p. 177* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2050870367045387264) · [Evidence](https://openalex.org/W231522646)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8cba12acb0fb"></a>
+**2005 · AM05-15-007 回転羽根車により形成された水中竜巻の流動計測(流体機械2,一般講演)**
+
+羽成 敏秀; 榊原 潤 et al. (author metadata incomplete) · *日本流体力学会年会講演論文集 · vol. 2005 · p. 195* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/2051996266952235136) · [Evidence](https://openalex.org/W2978813783)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5573c93ab7d6"></a>
+**2005 · Analysis of tornado characteristics in the state of São Paulo for the improvement of an automatic alert system**
+
+Gerhard Held; Ana Maria Gomes; Kleber P. Naccarato; Osmar Pinto Jr.; Ernani De Lima Nascimento; Adelmo Antonio Correia; Isabela P.V.O. Marcelino et al. (author metadata incomplete) · *UNESP Institutional Repository (São Paulo State University) · pp. 1859–1868* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/32Rad11Meso/techprogram/paper_96729.htm) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/96729.pdf) · [Evidence](https://openalex.org/W804383583)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bc375e510ea1"></a>
+**2005 · Characteristics of tornado-like flows as functions of swirl ratio and surface roughness**
+
+正宏 松井; 幸雄 田村 et al. (author metadata incomplete) · *東京工芸大学工学部紀要 · vol. 28 · no. 1 · pp. 113–119* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://kougei.repo.nii.ac.jp/records/424) · [Evidence](https://openalex.org/W7208678766)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6c569009f367"></a>
 **2005 · Comparison between Tornadic and Nontornadic Mesocyclones Using the Vorticity (Pseudovorticity) Line Technique**
 
@@ -7035,6 +13855,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d86bfa6ce24e"></a>
+**2005 · D353 ろうそく3本だけで2温度回転円盤による世界最小の竜巻を発生させる実験(大気力学II)**
+
+間瀬 博文 et al. (author metadata incomplete) · *大会講演予講集 · vol. 88 · p. 282* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050025942047044864) · [Evidence](https://openalex.org/W647094418)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e109475b10ea"></a>
+**2005 · Detailed comparison of observed and modeled tornadogenesis**
+
+Donald W. Burgess; D. C. Dowell; L. J. Wicker; A. Witt · *32nd Conference on Radar Meteorology/11th Conference on Mesoscale Processes* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper97377.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/97377.pdf) · [Evidence](https://openalex.org/W2805516793)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b314c3d0a658"></a>
 **2005 · Dusty debris in tornadoes modelled by high Reynolds number two cells vortices**
 
@@ -7043,6 +13885,28 @@ Arnaud Chauvière; Joël Chaskalovic · *International Journal of Engineering Sc
 [DOI](https://doi.org/10.1016/j.ijengsci.2005.08.001) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijengsci.2005.08.001)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1219aa2231aa"></a>
+**2005 · EHD Approach to Tornadic Thunderstorms and Methods of Their Destruction**
+
+Hiroshi Kikuchi et al. (author metadata incomplete) · *AGU Spring Meeting Abstracts · vol. 2005* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2005AGUSMAE11B..01K/abstract) · [Evidence](https://openalex.org/W3019631709)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-398acead6868"></a>
+**2005 · El tornado de Cádiz de 1671**
+
+José María Sánchez-Laulhe Ollero et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency) · vol. 5 · no. 9 · pp. 11–15* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/2499) · [Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/2499/1/TyC_2005_9_02.pdf) · [Evidence](https://openalex.org/W2565386416)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7073,7 +13937,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Barnes W. McCormick · *Journal of the American Helicopter Society · vol. 50 · no. 3 · p. 219* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.4050/1.3092858) · [Evidence](https://doi.org/10.4050/vfs-f60-000184)
+[DOI](https://doi.org/10.4050/1.3092858) · [Evidence](https://vtol.org/store/product/hurricanes-tornadoes-wake-turbulence-and-bvi-vortices-come-in-all-sizes-nikolsky-lecture-4049.cfm) · [Evidence](https://openalex.org/W2735387222) · [Evidence](https://doi.org/10.4050/vfs-f60-000184)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -7087,6 +13951,94 @@ S. Mori · *4th Congress of the Balkan Geophysical Society* · `conference` · `
 [DOI](https://doi.org/10.3997/2214-4609-pdb.26.o12-03) · [Evidence](https://api.crossref.org/works/10.3997%2F2214-4609-pdb.26.o12-03)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-34d8c1d6e31f"></a>
+**2005 · Numerical simulation of waterspouts observed in the Tyrrhenian Sea**
+
+Gregory J. Tripoli et al. (author metadata incomplete) · *IRIS Research product catalog (Sapienza University of Rome) · pp. 817–821* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11573/505222) · [Evidence](https://openalex.org/W2885322864)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-720d70855d70"></a>
+**2005 · Observations of supercell merger and tornadogenesis from May 4, 2003**
+
+William T. Gilmore; N. I. Fox · *32nd Conference on Radar Meteorology/11th Conference on Mesoscale Processes* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper96526.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/96526.pdf) · [Evidence](https://openalex.org/W2805877367)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d59e66d7e341"></a>
+**2005 · Physically-based Simulation of Tornadoes**
+
+Xiangyang Ding · *UWSpace (University of Waterloo)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10012/1200) · [Open PDF](https://uwspace.uwaterloo.ca/bitstream/10012/1200/1/xyding2005.pdf) · [Evidence](https://openalex.org/W2527076434)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-11f67f38f8ec"></a>
+**2005 · The Corpus Christi, Texas tornadoes of October 24, 2002**
+
+Timothy M. Tinsley; Jennifer L. Salato; Jason T. Dunn; Armando L. Garza et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6564) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6564/noaa_6564_DS1.pdf) · [Evidence](https://openalex.org/W2796961534)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-978503a9fdde"></a>
+**2005 · The meteorological environment of significant tornadoes in northern and central Europe**
+
+Pieter Groenemeijer; J. Teittinen; A. J. Punkka · *32nd Conference on Radar Meteorology/11th Conference on Mesoscale Processes* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper96527.html) · [Evidence](https://openalex.org/W2995401048)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4a113495f9b8"></a>
+**2005 · The role of storm dynamics on cloud electrification: The 29 May 2004 tornadic supercell observed during TELEX**
+
+Michael I. Biggerstaff; D. R. MacGorman; W. D. Rust; C. L. Ziegler; J. M. Straka; T. J. Schuur; G. Carrie; K. M. Kuhlman; E. N. Rasmussen; P. R. Krehbiel; W. Rison; T. Hamlin · *32nd Conference on Radar Meteorology/11th Conference on Mesoscale Processes* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper96435.html) · [Evidence](https://openalex.org/W2804665356)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-02ee9813b61a"></a>
+**2005 · The Tornado Outbreak across the North Florida Panhandle in association with Hurricane Ivan**
+
+Andrew I. Watson; M. A. Jamski; T. J. Turnage; J. R. Bowen; J. C. Kelley · *32nd Conference on Radar Meteorology/11th Conference on Mesoscale Processes* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/32Rad11Meso/webprogram/Paper96111.html) · [Presentation materials](https://studio.m-anage.com/ams/pdfpapers/96111.pdf) · [Evidence](https://openalex.org/W2795403308)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8906d851dbce"></a>
+**2005 · Tornado-like vortices generation and its aerodynamic characteristics**
+
+Xingang Liang et al. (author metadata incomplete) · *Kongqi donglixue xuebao · CNKI KQDX200502007* · `journal` · `context` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2349735016)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -7112,6 +14064,127 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-31cdac435805"></a>
+**2004 · A case study of colliding tornadic storms**
+
+Allen L. Logan; Neil I. Fox; Patrick S. Market et al. (author metadata incomplete) · *MOspace Institutional Repository (University of Missouri)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10355/1744) · [Evidence](https://openalex.org/W2565709103)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d369e7059614"></a>
+**2004 · A case study of three severe Tornadic storms in Alberta, Canada**
+
+Max Dupilka; G. Reuter · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper80919.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/80919.pdf) · [Evidence](https://openalex.org/W2854166757)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5140d8c52228"></a>
+**2004 · A study of the pre-storm environment of tornadic quasi-linear convective systems**
+
+Elaine S. Godfrey; R. J. Trapp; H. E. Brooks · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81388.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81388.pdf) · [Evidence](https://openalex.org/W2885214694)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f3489f3720b5"></a>
+**2004 · A111 2004年6月27日に佐賀市で被害をもたらした竜巻の解析(降水システムI)**
+
+下瀬 健一; 川野 哲也; 加藤 輝之 et al. (author metadata incomplete) · *大会講演予講集 · vol. 86 · p. 36* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2050307417023467008) · [Evidence](https://openalex.org/W418922940)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7db49d527f93"></a>
+**2004 · A112 2002年7月10日境町竜巻日の関東地方の気象条件について(降水システムI)**
+
+鈴木 修 et al. (author metadata incomplete) · *大会講演予講集 · vol. 86 · p. 37* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841953599360) · [Evidence](https://openalex.org/W604190099)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-cfc3287dba95"></a>
+**2004 · An Analysis of the June 23rd, 2002, Brown County, South Dakota Tornadic Cyclical Supercell**
+
+Scott Landolt; D. Porter; J. P. Monteverdi · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81907.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81907.pdf) · [Evidence](https://openalex.org/W2884136871)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-42b2cf59560f"></a>
+**2004 · An early morning mid-Atlantic severe weather episode: short-lived tornadoes in a high-shear low-instability environment**
+
+Alan M. Cope · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81834.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81834.pdf) · [Evidence](https://openalex.org/W2786731288)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8368068dd39e"></a>
+**2004 · An update to the supercell composite and significant tornado parameters**
+
+Richard L. Thompson; R. Edwards; C. M. Mead · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper82100.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/82100.pdf) · [Evidence](https://openalex.org/W2807181570)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-709bb010a1ba"></a>
+**2004 · Analysis of a Texas tornado outbreak involving three modalities of enhanced tornadogenesis**
+
+Lon Curtis · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper80728.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/80728.pdf) · [Evidence](https://openalex.org/W2885891846)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-eae16ceef80c"></a>
+**2004 · Analysis of simulated supercell tornadogenesis**
+
+Glen Romine; L. Wicker; M. S. Gilmore · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81794.html) · [Evidence](https://openalex.org/W2912315878)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-992a5bff92a6"></a>
+**2004 · Analysis of the 28 April 2002 La Plata, Maryland tornado mesoscale environment**
+
+Stephen J. Rogowski; S. M. Zubrick · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper82339.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/82339.pdf) · [Evidence](https://openalex.org/W2800248017)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-409186d41bf0"></a>
 **2004 · Aspects of a Tornadic Left-Moving Thunderstorm of 25 May 1999**
 
@@ -7131,6 +14204,28 @@ Andrew Sibley; Tony Brown; Tom McIlwaine · *Weather* · `journal` · `direct` �
 [DOI](https://doi.org/10.1256/wea.21.04) · [Evidence](https://api.crossref.org/works/10.1256%2Fwea.21.04)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-ff406f849643"></a>
+**2004 · Calculation of detailed surface temperature maps using the Helipod and the Tornado reconnaissance aircraft of the German Airforce**
+
+Jens Bange; S. Wilken; T. Spiess; P. Zittel · *16th Symposium on Boundary Layers and Turbulence and 13th Conference on Interactions of the Sea and Atmosphere* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/BLTAIRSE/webprogram/Paper77779.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/77779.pdf) · [Evidence](https://openalex.org/W2805361789)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f0f2da372f12"></a>
+**2004 · Characteristics of a tornado outbreak associated with the remnants of Tropical Storm Bill**
+
+Paul A. Yura; D. P. St. Jean · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81431.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81431.pdf) · [Evidence](https://openalex.org/W2886955002)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7156,6 +14251,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-d4e2de1e90c2"></a>
+**2004 · Emergence of Asymmetry and Unsteadiness in Laboratory Simulation of the Hydrodynamics Structure of a Tornado**
+
+V.L. Okulov; Jens Nørkær Sørensen; E. Varlamova; I.V. Naumov et al. (author metadata incomplete) · *Technical University of Denmark, DTU Orbit (Technical University of Denmark, DTU) · vol. 40 · no. 2 · pp. 169–182* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://orbit.dtu.dk/en/publications/4682bf87-78cf-445a-9aa5-7d4b99bb44dd) · [Evidence](https://openalex.org/W3045324911)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b0c8b0896ba3"></a>
 **2004 · Estimations of CIN and LFC Associated with Tornadic and Nontornadic Supercells**
 
@@ -7164,6 +14270,28 @@ Jonathan M. Davies · *Weather and Forecasting* · `journal` · `direct` · `bib
 [DOI](https://doi.org/10.1175/1520-0434%282004%29019%3C0714%3Aeocala%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282004%29019%3C0714%3Aeocala%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-72215493fdde"></a>
+**2004 · Evolution of tornado-like vortices in a numerically simulated supercell thunderstorm**
+
+Leigh Orf; R. B. Wilhelmson · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper80853.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/80853.pdf) · [Evidence](https://openalex.org/W2804902507)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-43be3255fe60"></a>
+**2004 · Examination of Tornadic and Non-tornadic Supercells in Southwest Virginia on 28 April 2002**
+
+Stephen J. Keighton; K. Kostura; C. Liscinsky · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81603.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81603.pdf) · [Evidence](https://openalex.org/W2800847002)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7178,6 +14306,50 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-bbed7d355dc5"></a>
+**2004 · Impacts of tornadic supercells on the central business district of Oklahoma City**
+
+Peter K. Hall Jr.; J. B. Basara · *26th Agricultural and Forest Meteorology/13th Air Pollution/5th Urban Environment/16th Biometeorology and Aerobiology* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/AFAPURBBIO/webprogram/Paper79683.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/79683.pdf) · [Evidence](https://openalex.org/W2946707261)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-cbf160dd8d41"></a>
+**2004 · Intensity and temporal distributions of tornadoes from quasi-linear convective systems**
+
+Elaine S. Godfrey; R. J. Trapp; H. E. Brooks; S. A. Tessendorf · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81687.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81687.pdf) · [Evidence](https://openalex.org/W2883401293)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b6fc86f097b3"></a>
+**2004 · MESOCYCLONE INDUCED SEVERE WINDS WITHIN DERECHO PRODUCING MESOSCALE CONVECTIVE SYSTEMS (DMCSs)**
+
+Shawn M. Liebl; R. E. Peterson · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81721.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81721.pdf) · [Evidence](https://openalex.org/W2806729628)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-13be06244cac"></a>
+**2004 · Mesoscale analysis of the cavendish, VT bow-echo tornado on 21 July 2003**
+
+Nolan T. Atkins; B. Taber · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81557.html) · [Presentation materials](https://studio.m-anage.com/ams/pdfpapers/81557.pdf) · [Evidence](https://openalex.org/W2787108613)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-f0a9247e9ca0"></a>
 **2004 · On the Relationship of Tornado Path Length and Width to Intensity**
 
@@ -7186,6 +14358,105 @@ Harold E. Brooks · *Weather and Forecasting* · `journal` · `direct` · `bibli
 [DOI](https://doi.org/10.1175/1520-0434%282004%29019%3C0310%3Aotrotp%3E2.0.co%3B2) · [Open PDF](https://zenodo.org/records/1234655/files/article.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282004%29019%3C0310%3Aotrotp%3E2.0.co%3B2) · [Evidence](https://zenodo.org/records/1234655)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-c55385fd5f87"></a>
+**2004 · Overview and synoptic assessment of the 28 April 2002 La Plata, MD tornado**
+
+Christopher A. Strong; S. Zubrick · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper82335.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/82335.pdf) · [Evidence](https://openalex.org/W2883882466)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4fda4b0aec4c"></a>
+**2004 · Precipitation, the Rear Flank Downdraft, and Tornadoes**
+
+Mark Askelson; J. M. Straka; E. N. Rasmussen · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81646.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81646.pdf) · [Evidence](https://openalex.org/W2884206643)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4d3614ab1d11"></a>
+**2004 · Presumable cause of tornado evolution**
+
+Alex Guskov · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81018.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81018.pdf) · [Evidence](https://openalex.org/W2805965581)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b7a4997064f7"></a>
+**2004 · Proposals for modernizing definitions of tornado and severe thunderstorm outbreaks**
+
+Roger Edwards; R. L. Thompson; C. Crosbie; J. A. Hart; C. A. Doswell III · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81342.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81342.pdf) · [Evidence](https://openalex.org/W2802603799)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-eaa6f0af2426"></a>
+**2004 · Roles of EHD, MHD, and (T)HD in tornadic thunderstorms**
+
+Hiroshi Kikuchi et al. (author metadata incomplete) · *J-GLOBAL · pp. 831–834* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201902214497528681) · [Evidence](https://openalex.org/W3092290207)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ffdc22bbf86a"></a>
+**2004 · Self-organization of tornado and hurricanes in atmospheric currents with meso-scale eddies**
+
+Sergey Arsenyev; Alexander Yu. Gubar; V. N. Nikolayevskiy et al. (author metadata incomplete) · *Doklady Earth Sciences · vol. 396 · no. 4 · pp. 541–546* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://istina.msu.ru/publications/article/107848621/) · [Evidence](https://openalex.org/W2527639473)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9689f0a6aff5"></a>
+**2004 · Surface observations in the forward-flank downdraft of a tornadic and nontornadic supercell**
+
+Chris Shabbott; P. Markowski · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81190.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81190.pdf) · [Evidence](https://openalex.org/W2787670433)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-40985a2bc937"></a>
+**2004 · Terrain-Influenced tornadogenesis in the Northeastern United States: An examination of the 29 May 1995 Great Barrington, Massachusetts, tornado**
+
+Lance F. Bosart; K. D. LaPenta; A. Seimon; M. J. Dickinson · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81734.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81734.pdf) · [Evidence](https://openalex.org/W2886253774)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a8ae6e8b3076"></a>
+**2004 · The 10 May 2004 Limon, Colorado tornadic event: An examination of a cyclic tornadic supercell in a weak upper level flow environment**
+
+Stephen J. Hodanish · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81757.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81757.pdf) · [Evidence](https://openalex.org/W2801399606)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7200,6 +14471,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-7d42c15cc3db"></a>
+**2004 · The Anatomy of the Big Event That Never Happened—The Grand Finale of the May 2003 Tornado Outbreak**
+
+Neil A. Stuart · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81448.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81448.pdf) · [Evidence](https://openalex.org/W2807499979)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-a3738299b2fc"></a>
+**2004 · The Evolution of Mesoscylcones and Tornadic Development Under Different Shear Profiles**
+
+Philip N. Schumacher; J. M. Boustead; J. A. Chapman · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81820.html) · [Evidence](https://openalex.org/W2895185489)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-e02ab9cdcfd6"></a>
+**2004 · The formation and intensification of supercritical tornado-like vortices - a laboratory study**
+
+Christopher R. Church; K. A. Kosiba; D. Cleland; C. P. Beer · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `context` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81522.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81522.pdf) · [Evidence](https://openalex.org/W2805229499)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-271a7f12d3ff"></a>
+**2004 · The role of a surface boundary and multiple-cell mergers in the development of the 21 April 2003 tornado in Upstate South Carolina**
+
+Bryan P. McAvoy · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81400.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81400.pdf) · [Evidence](https://openalex.org/W2807062114)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d29757d3c882"></a>
+**2004 · The role of litigation in the discovery of a probable undocumented F1 tornado in Munster, Indiana (27 June 1995)**
+
+Walter A. Lyons · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81405.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81405.pdf) · [Evidence](https://openalex.org/W2804277238)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-98087b6b1ae5"></a>
 **2004 · The Seeds of Tornado Prevention**
 
@@ -7208,6 +14534,17 @@ J. G. Glenn; Ronald W. Armstrong · *Defense Technical Information Center (DTIC)
 [DOI](https://doi.org/10.21236/ada424876)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-3111e57bbcdc"></a>
+**2004 · The Tornadoes in Ontario Project (TOP)**
+
+David M. L. Sills; S. J. Scriver; P. W. S. King · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81123.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81123.pdf) · [Evidence](https://openalex.org/W2888731685)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7222,6 +14559,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-a64540f8695e"></a>
+**2004 · To the problem of dynamics of a tornado**
+
+Sergij O. Vojtsekhovs'kyj; Vasyl' I. Garkusha; Dmytro I. Chernij et al. (author metadata incomplete) · *zbMATH Open · vol. 2004 · no. 2 · pp. 378–381* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/2169235) · [Evidence](https://openalex.org/W7248011747)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ce446c63ed1b"></a>
 **2004 · Tornado, twisters — secondary currents within the atmosphere**
 
@@ -7233,6 +14581,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-27547cdd6084"></a>
+**2004 · Tornadoes in a Deceptively Small CAPE Environment: The 4/20/04 Outbreak in Illinois and Indiana**
+
+Albert E. Pietrycha; J. M. Davies; M. Ratzer; P. Merzlock · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81569.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81569.pdf) · [Evidence](https://openalex.org/W2797423310)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f5ceb39d4b56"></a>
 **2004 · Tornadoes in the Atmosphere Characteristics and Factors Affecting Size**
 
@@ -7241,6 +14600,61 @@ Aloysius Chang · *The University of Queensland* · `thesis` · `direct` · `bib
 [DOI](https://doi.org/10.14264/345507) · [Evidence](https://espace.library.uq.edu.au/view/UQ:345507)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-b4058a952881"></a>
+**2004 · Tornadogenesis and the role of a lake breeze boundary on 14 June 2003 in northwest Illinois**
+
+Ray A. Wolf · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81527.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81527.pdf) · [Evidence](https://openalex.org/W2887042227)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-909957a20992"></a>
+**2004 · Tornadogenesis within a Simulated Supercell Storm**
+
+Ming Xue · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81574.html) · [Evidence](https://openalex.org/W2803147517)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-269029867b28"></a>
+**2004 · Warm Sector Tornadoes with Discernible Surface Boundaries and Minimal Deep Layer Shea**
+
+Joshua M. Boustead; P. N. Schumacher · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://ams.confex.com/ams/11aram22sls/webprogram/Paper81885.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/81885.pdf) · [Evidence](https://openalex.org/W2800219913)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-5c897b63b8d9"></a>
+**2004 · Waterspout as a special type of atmospheric aerosol dusty plasma**
+
+V. A. Rantsev-Kartinov et al. (author metadata incomplete) · *APS Division of Plasma Physics Meeting Abstracts · vol. 46* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2004APS..DPPRO2005R/abstract) · [Evidence](https://openalex.org/W1642018668)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3d480fc6f3cc"></a>
+**2004 · スーパーセル型積乱雲に伴う竜巻の発生過程とその構造 (総特集 流体力学から見た大気と海洋--木村龍治教授退官記念論文集) -- (4章 メソ気象)**
+
+野田 暁 et al. (author metadata incomplete) · *月刊海洋 · no. 38 · pp. 168–171* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1521417755674578688) · [Evidence](https://openalex.org/W600314898)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7274,6 +14688,28 @@ Mirko Bertato; Dario B. Giaiotti; Agostino Manzato; Fulvio Stel · *Atmospheric 
 [DOI](https://doi.org/10.1016/s0169-8095%2803%2900043-7) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0169-8095%2803%2900043-7)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-434e786ae92a"></a>
+**2003 · B105 2001年11月29日に西部熱帯太平洋上で発生した竜巻とその環境場について(香水システムI)**
+
+中田 隆; 城岡 竜一; 陳 敬陽; 岩崎 杉紀; 牛山 朋来; 久保田 尚之; 竹内 謙介; 勝俣 昌己; 米山 邦夫; 坂本 晃平 et al. (author metadata incomplete) · *大会講演予講集 · vol. 83 · p. 87* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ci.nii.ac.jp/naid/10013699134) · [Evidence](https://openalex.org/W218654274)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-abae1dd7e119"></a>
+**2003 · C203 スーパーセル型積乱雲に伴う竜巻の発生機構とその構造(降水システムIII)**
+
+野田 暁; 新野 宏 et al. (author metadata incomplete) · *大会講演予講集 · vol. 84 · p. 197* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051996266883561216) · [Evidence](https://openalex.org/W385482828)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -7327,6 +14763,39 @@ Geoff Monk · *Weather* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1256/004316502322115410) · [Evidence](https://api.crossref.org/works/10.1256%2F004316502322115410)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-90021af645e8"></a>
+**2003 · P3.3 CHARACTERISTICS AND STORM EVOLUTION ASSOCIATED WITH THE 30 MAY 2003 TORNADIC EVENT OVER CENTRAL ILLINOIS**
+
+Ed Holicky; Ron W. Przybylinski et al. (author metadata incomplete) · *11th Conference on Aviation, Range, and Aerospace and the 22nd Conference on Severe Local Storms* · `conference` · `direct` · `bibliographic`
+
+[Open PDF](https://ams.confex.com/ams/pdfpapers/81862.pdf) · [Evidence](https://openalex.org/W2167987859)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6067aa003bc2"></a>
+**2003 · P352 特殊回転風洞を用いた竜巻状渦の性状に関する実験(第二報)**
+
+中尾 哲弥; 板野 稔久; 内藤 玄一; 遠峰 菊郎 et al. (author metadata incomplete) · *大会講演予講集 · vol. 83 · p. 423* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/2051151841953372544) · [Evidence](https://openalex.org/W617997493)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2c04b20a5bab"></a>
+**2003 · Tame a Tornado**
+
+Jim Cronin et al. (author metadata incomplete) · *Science Scope · vol. 27 · no. 2 · pp. 20–23* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=EJ789659) · [Evidence](https://openalex.org/W333662592)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7440,6 +14909,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-c11d6d1cb67f"></a>
+**2003 · 茂原市と豊橋市の竜巻の比較をもとにした竜巻災害に関する研究 : その1 竜巻発生直前・直後の現象の分析**
+
+小泉 俊雄 et al. (author metadata incomplete) · *自然災害科学 · vol. 22 · no. 2 · pp. 187–200* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853833935266048) · [Evidence](https://openalex.org/W602014646)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3c513be3b682"></a>
+**2002 · A Case of Supercell Intensification along a Preexisting Boundary – Clay County Nebraska Tornado of 22 September 2001**
+
+Jared Guyer et al. (author metadata incomplete) · *Lincoln (University of Nebraska)* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.unl.edu/usdeptcommercepub/35) · [Evidence](https://openalex.org/W394891559)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-78ee86db2e82"></a>
 **2002 · A Multiscale Observational Case Study of the Development of an Isolated High Plains Tornadic Supercell**
 
@@ -7448,6 +14939,17 @@ Mace L. Bentley; Michael Buban; Stonie Cooper · *Weather and Forecasting* · `j
 [DOI](https://doi.org/10.1175/1520-0434%282002%29017%3C1268%3Aamocso%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%282002%29017%3C1268%3Aamocso%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-22fe64eb9845"></a>
+**2002 · A study of fire tornado based on computational approach**
+
+小紫 誠子 · *CiNii Research* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1920020909843710592) · [Evidence](https://openalex.org/W2295661266)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7488,6 +14990,39 @@ Reviews how hook echoes and rear-flank downdrafts relate to tornado formation, i
 [DOI](https://doi.org/10.1175/1520-0493%282002%29130%3C0852%3Ahearfd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282002%29130%3C0852%3Ahearfd%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-dd22d00d9674"></a>
+**2002 · Hydrodynamic vortex instability in open system with a bulk sink and unlimited matter inflow as a possible mechanism of tornado origination**
+
+E. A. Pashitskii et al. (author metadata incomplete) · *zbMATH Open · vol. 4(76) · no. 1 · pp. 50–60* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/1961408) · [Evidence](https://openalex.org/W7248292265)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-3e9f91540023"></a>
+**2002 · Informe meteorológico: vientos en Puerto de la Torre (Málaga) originados por un tornado el día 7 de abril de 2002**
+
+José María Sánchez-Laulhé et al. (author metadata incomplete) · *Arcimis (State Meteorological Agency)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/20.500.11765/1180) · [Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/1180/1/tornado_puertodelatorre_2002.pdf) · [Evidence](https://openalex.org/W2418614264)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0b4d3ce9c7ca"></a>
+**2002 · Investigation of Heavy Thunderstorm With Tornadoes In Fukuoka, Japan, On June 29, 1999**
+
+Kenji Wakimizu; K. Nishiyama et al. (author metadata incomplete) · *EGS General Assembly Conference Abstracts · p. 4094* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2002EGSGA..27.4094W/abstract) · [Evidence](https://openalex.org/W3136900461)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -7579,6 +15114,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a6a385089846"></a>
+**2002 · Tormentas de arena y tornados**
+
+Jorge Olcina Cantos; Javier Miró Pérez et al. (author metadata incomplete) · *Dialnet (Universidad de la Rioja) · pp. 681–702* · `chapter` · `direct` · `bibliographic`
+
+[Primary source](https://dialnet.unirioja.es/servlet/articulo?codigo=935362) · [Evidence](https://openalex.org/W2248018279)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ec8a391c6e88"></a>
+**2002 · Tornado formation and the rear flank downdraft**
+
+Paul Markowski; Jerry M. Straka; Erik N. Rasmussen et al. (author metadata incomplete) · *Bulletin of the American Meteorological Society · vol. 83 · no. 3 · pp. 348–349* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://pennstate.pure.elsevier.com/en/publications/tornado-formation-and-the-rear-flank-downdraft) · [Evidence](https://openalex.org/W3148529491)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-aeea2cb16485"></a>
 **2002 · Tornado Oddities**
 
@@ -7595,9 +15152,20 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Hiroshi Kikuchi · *Sixteenth International Wrocław Symposium and Exhibition, Electromagnetic Compatibility 2002* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.23919/emc.2002.10842372) · [Evidence](https://api.crossref.org/works/10.23919%2Femc.2002.10842372)
+[DOI](https://doi.org/10.23919/emc.2002.10842372) · [Evidence](https://doi.org/10.23919/emc.2002.10842537) · [Evidence](https://openalex.org/W4406459514) · [Evidence](https://api.crossref.org/works/10.23919%2Femc.2002.10842372)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-1a31010813a2"></a>
+**2002 · 新县2001—08—04龙卷的调查分析**
+
+高洪 et al. (author metadata incomplete) · *气象与环境科学 · no. 1 · p. 22* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2262184245)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -7663,6 +15231,39 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-b7572846052b"></a>
+**2001 · Analysis of a non-tornadic storm and test of the supercell propagation theory using data from VORTEX 95**
+
+Huaqing Cai · *NASA ADS* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/2001PhDT.......273C/abstract) · [Evidence](https://openalex.org/W3097167078)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c24b2a21803d"></a>
+**2001 · Computational Study of a Fire Tornado in a Stratified Fluid Flow**
+
+Satoko Komurasaki; Tetuya Kawamura; Kunio Kuwahara et al. (author metadata incomplete) · *American Physical Society · vol. 54* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2001APS..DFD.KL004K/abstract) · [Evidence](https://openalex.org/W3013349939)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-252b9179c061"></a>
+**2001 · El tornado del 28 de agosto de 1999 en Teruel**
+
+Francisco Espejo Gil; Ricardo Sanz Barajas et al. (author metadata incomplete) · *Agencia Estatal de Meteorología* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/4690/1/A8-ZAR_Tornado.pdf) · [Evidence](https://openalex.org/W2794586468)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-39fcbea10210"></a>
 **2001 · Large -eddy simulation of a three-dimensional compressible tornado vortex**
 
@@ -7696,6 +15297,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-04298744099d"></a>
+**2001 · The Easter weekend tornadoes of April 3, 1999**
+
+Mike Berry et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6456) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6456/noaa_6456_DS1.pdf) · [Evidence](https://openalex.org/W2796535941)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b2526124ba99"></a>
 **2001 · The June 4th 1999 severe weather episode in San Quirino, Italy: a tornado event?**
 
@@ -7707,6 +15319,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3e2cc074623c"></a>
+**2001 · The Kailua-Kona tornado of 28 January 1971**
+
+Derek R. Wroe et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6408) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6408/noaa_6408_DS1.pdf) · [Evidence](https://openalex.org/W2789277186)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f336f6714266"></a>
+**2001 · The Role of Dual Cold Fronts Aloft in a Major Tornado and Flash Flooding Event**
+
+Steven E. Koch; J. Mitchem · *The 81st AMS Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/annual2001/webprogram/Paper18743.html) · [Evidence](https://openalex.org/W2885681478)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-7c29a82d2e0d"></a>
 **2001 · The Truth About Tornadoes**
 
@@ -7715,6 +15349,17 @@ Roger Yepsen · *Weatherwise · vol. 54 · no. 3 · pp. 38–41* · `journal` ·
 [DOI](https://doi.org/10.1080/00431670109605188)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-20dc3bf457bb"></a>
+**2001 · Tornado model**
+
+V. L. Sennitskij et al. (author metadata incomplete) · *zbMATH Open · vol. 1 · no. 1 · pp. 103–106* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/1979594) · [Evidence](https://openalex.org/W7247849777)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7741,9 +15386,9 @@ A physical reference to read alongside data-driven tornado papers.
 - **Method / input:** Physical synthesis / Observations and storm dynamics.
 - **Target & horizon:** Tornadogenesis and tornadic storms.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1007/978-1-935704-06-5_5) · [Evidence](https://www.flame.org/~cdoswell/tornado_musings/tornado_musings_08.html)
+[DOI](https://doi.org/10.1007/978-1-935704-06-5_5) · [Evidence](https://doi.org/10.1175/0065-9401-28.50.167) · [Evidence](https://openalex.org/W2065958470) · [Evidence](https://www.flame.org/~cdoswell/tornado_musings/tornado_musings_08.html)
 
 Code availability: not verified in this snapshot.
 
@@ -7760,6 +15405,39 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-97728b67236d"></a>
+**2001 · 竜巻型旋回流の流動構造**
+
+剛良 井上 et al. (author metadata incomplete) · *Institutional Repositories DataBase (IRDB) · vol. 2 · pp. 437–438* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://t2r2.star.titech.ac.jp/cgi-bin/publicationinfo.cgi?q_publication_content_number=CTT100463017) · [Evidence](https://openalex.org/W7145434886)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-dca687e3b833"></a>
+**2001 · 話題 平成13年(2001年)1月13日糸満市座波付近の竜巻について**
+
+新屋 勉; 棚原 聡 et al. (author metadata incomplete) · *沖縄技術ノ-ト · no. 57 · pp. 28–33* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1523106603322263168) · [Evidence](https://openalex.org/W371966863)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-84551c0cd975"></a>
+**2000 · 1999年12月20日東尋坊で発生した竜巻 (1) 地上被害のスケール**
+
+Fumiaki Kobayashi; Ueno Yosuke; Shimura Takashi; Kitamura Akiko; Kurita Tomoya et al. (author metadata incomplete) · *日本気象学会大会講演予稿集 · vol. 77 · no. 77 · p. 87* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1573668924837097216) · [Evidence](https://openalex.org/W299530037)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-4610c0455179"></a>
 **2000 · 3. Tornado-like mltiple vortices in a simulated supercell thunderstorm**
 
@@ -7768,6 +15446,17 @@ A. Noda; H. Niino; R. Kimura · *Journal of Visualization* · `journal` · `dire
 [DOI](https://doi.org/10.1007/bf03181839) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf03181839)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cfcbc65cb02f"></a>
+**2000 · A case study of a well-documented tornadic thunderstorm in the San Joaquin Valley, California**
+
+Theodore B. Schlaepfer; J. P. Monteverdi · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper15548.html) · [Evidence](https://openalex.org/W2794445560)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -7782,6 +15471,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-577950eef224"></a>
+**2000 · A Comparison of Outer and Inner Rainband Mesocyclone Characteristics in Hurricane Georges**
+
+John E. Wright; J. Aguirre-Echevarria · *Orlando Meeting* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16246.html) · [Evidence](https://openalex.org/W2906114032)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d3e1bb738ecf"></a>
+**2000 · A numerical study of cyclic tornadogenesis: The 8 June 1995 VORTEX Case**
+
+Louis J. Wicker; D. C. Dowell · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16391.html) · [Evidence](https://openalex.org/W2897264190)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-55f0b514c013"></a>
+**2000 · A preliminary look at deep layer shear and middle level lapse rates associated with major tornado outbreaks**
+
+Jeffrey P. Craven · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16453.html) · [Evidence](https://openalex.org/W2904639088)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-201ab1ecec47"></a>
 **2000 · A Tornadic Supercell over Elevated, Complex Terrain: The Divide, Colorado, Storm of 12 July 1996**
 
@@ -7790,6 +15512,17 @@ Howard B. Bluestein · *Monthly Weather Review* · `journal` · `direct` · `bib
 [DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C0795%3Aatsoec%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282000%29128%3C0795%3Aatsoec%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5815d5d807fb"></a>
+**2000 · A Tornadic Thunderstorm in the Complex Terrain of Southcentral New Mexico**
+
+Jeffrey E. Passner; J. A. Rogash · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper15877.html) · [Evidence](https://openalex.org/W2884487377)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -7804,6 +15537,226 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-1302716b1743"></a>
+**2000 · An analysis of low-level moisture flux convergence prior to the 3 May 1999 Oklahoma City tornadoes**
+
+Ralph A. Petersen; W. F. Feltz; J. Schaefer; R. Schneider · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16177.html) · [Evidence](https://openalex.org/W2887371456)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bdf74db36a1e"></a>
+**2000 · An analytical and numerical investigation of the Kuo tornado model**
+
+Eric D. Vugrin · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/14295) · [Evidence](https://openalex.org/W2786758600)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7b57bddd8efa"></a>
+**2000 · An axially symmetric numerical model for the emergence of a tornado in a mesoscale cyclone**
+
+V. M. Malbackov et al. (author metadata incomplete) · *zbMATH Open · vol. 6 · pp. 35–42* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/1882414) · [Evidence](https://openalex.org/W7247948451)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-110b4752c289"></a>
+**2000 · An Examination of a Tornadic Mesocyclone Associated with Tropical Storm Mitch in the Upper Keys of Florida**
+
+Dan J. Grams; R. E. Peterson · *Ft. Lauderdale Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/last2000/webprogram/Paper12708.html) · [Evidence](https://openalex.org/W2955606113)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-3a0ef6cde971"></a>
+**2000 · Animación de Tornados en Tiempo Real Mediante Motores Físicos**
+
+M. Lazo; Cristian García Bauza; Alejandro Clausse et al. (author metadata incomplete) · *Mecánica Computacional (Asociación Argentina de Mecánica Computacional) · vol. 28 · no. 15 · pp. 1247–1258* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cimec.org.ar/ojs/index.php/mc/article/view/2796) · [Evidence](https://openalex.org/W2965301546)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-b19ff9826673"></a>
+**2000 · Axisymmetric Modelling of Tornado-Like Vortices with Adaptive Mesh Refinement**
+
+David S. Nolan; A. S. Almgren; J. B. Bell · *80th AMS Annual Meeting* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/annual2000/webprogram/Paper5575.html) · [Evidence](https://openalex.org/W2808271424)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-4a135b30bcea"></a>
+**2000 · Cincinnati, Ohio Tornadic Outbreak 9 April 1999—A Case Study**
+
+Gregory A. Tipton; J. T. DiStefano; G. J. Stumpf · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16256.html) · [Evidence](https://openalex.org/W2810270127)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-318767be85c1"></a>
+**2000 · Conceptual models of cyclic supercell tornadogenesis**
+
+David C. Dowell; H. B. Bluestein · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper15896.html) · [Evidence](https://openalex.org/W2910411158)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-747bf89a15af"></a>
+**2000 · Documentation of high based thunderstorms developing on a boundary which became tornadic**
+
+Stephen Hodanish · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16341.html) · [Evidence](https://openalex.org/W2808213149)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9b4f4323708a"></a>
+**2000 · Donaldson-Sullivan tornado model**
+
+Church E. Mickel · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/14799) · [Evidence](https://openalex.org/W140828770)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1210ecbca1ea"></a>
+**2000 · Effect of the Stratification on a Fire Tornado**
+
+Satoko Komurasaki; Tetuya Kawamura; Kunio Kuwahara et al. (author metadata incomplete) · *APS Division of Fluid Dynamics Meeting Abstracts · vol. 53* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2000APS..DFD.MK003K/abstract) · [Evidence](https://openalex.org/W3088922151)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-238e598746dc"></a>
+**2000 · El tornado de Cruces del 9 de mayo de 1999: características sinópticas, mesoescalares y daños causados**
+
+Antonio de Jesús Fernández García; Pastor Arturo Hurtado Ruíz et al. (author metadata incomplete) · *Revista Cubana de Meteorología · vol. 7 · no. 1* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://rcm.insmet.cu/index.php/rcm/article/download/384/444) · [Evidence](https://openalex.org/W2891911318)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8f8f69c82ac0"></a>
+**2000 · Evolution of Low Level Mesocyclone Rotation: The 29 MAY 1994 Newcastle, Texas Storm During VORTEX**
+
+Conrad Ziegler; E. N. Rasmussen; T. R. Shepherd; A. I. Watson; J. M. Straka · *80th AMS Annual Meeting* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/annual2000/webprogram/Paper315.html) · [Evidence](https://openalex.org/W2786750810)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8b86d5fddee7"></a>
+**2000 · Formation of a Tornado and Its Breakdown (Coherent Vortical Structures : Their Roles in Turbulence Dynamics)**
+
+小紫 誠子; 河村 哲也; 桑原 邦郎 et al. (author metadata incomplete) · *数理解析研究所講究録 · no. 1121 · pp. 120–128* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1121-15.pdf) · [Evidence](https://openalex.org/W560418994)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-16102ad9e64c"></a>
+**2000 · Formation, movement and decay of the dryline during the May 1999 Oklahoma tornado episode**
+
+Mukut B. Mathur · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper15604.html) · [Evidence](https://openalex.org/W2794940376)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-93ebcf461417"></a>
+**2000 · High viscosity solutions of the Navier-Stokes equations modeling a tornado vortex**
+
+Joshua Thomas Baker · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/18824) · [Evidence](https://openalex.org/W2271955525)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-20e2e1aa7acd"></a>
+**2000 · Influences on the formation of a modeled tornado-like vortex**
+
+Brian J. Gaudet · *80th AMS Annual Meeting* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/annual2000/webprogram/Paper6646.html) · [Evidence](https://openalex.org/W2809540943)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1d11da0089ca"></a>
+**2000 · Investigation of an Unusual Storm Structure Associated with Weak to Occasionally Strong Tornadoes over the Eastern United States**
+
+Bryan P. McAvoy; W. A. Jones; P. D. Moore · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16490.html) · [Evidence](https://openalex.org/W2808362694)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-bdd175782b30"></a>
+**2000 · Map of All Known North American Killer Tornadoes, 1700-1999**
+
+Thomas P. Grazulis; M. D. Biddle · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16382.html) · [Evidence](https://openalex.org/W2959250484)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-56ad37dcd64c"></a>
+**2000 · Modeling the Region of Strongest Winds in a Tornado**
+
+W. Steve Lewellen; D. C. Lewellen · *80th AMS Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/annual2000/webprogram/Paper362.html) · [Evidence](https://openalex.org/W2797244548)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-9bf5ba3f7a09"></a>
 **2000 · Multiple Waterspouts at Lake Tahoe**
 
@@ -7815,14 +15768,80 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-af9fec8d9d0a"></a>
+**2000 · Numerical simulation of secondary vortex development in a tornadic vortex**
+
+Catherine A. Finley; B. D. Lee; W. R. Cotton · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16108.html) · [Evidence](https://openalex.org/W2887244096)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-761a1a162cb9"></a>
+**2000 · Severe Tornadoes and Their Parent Meso-Cyclones Formed in the Outermost Region of Typhoon 9918 in Tokai District on 24 September 1999**
+
+Kazuhisa Tsuboki; Biao Geng; Takao Takeda et al. (author metadata incomplete) · *Tenki · vol. 47 · no. 11 · pp. 777–783* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520572358522314752) · [Evidence](https://openalex.org/W2577418214)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-16570c1c083e"></a>
 **2000 · Simulation of the tornado hazard in the U.S**
 
 B.M. Sigal; A. Singhal; Kai Pan; P. Seneviratna; M.M. Zadeh · *2000 Winter Simulation Conference Proceedings (Cat. No.00CH37165)* · `conference` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1109/wsc.2000.899090) · [Evidence](https://api.crossref.org/works/10.1109%2Fwsc.2000.899090) · [Evidence](https://openalex.org/W4213074074)
+[DOI](https://doi.org/10.1109/wsc.2000.899090) · [Evidence](https://dblp.uni-trier.de/db/conf/wsc/wsc2000.html#SigalSPSZ00) · [Evidence](https://openalex.org/W2083584682) · [Evidence](https://api.crossref.org/works/10.1109%2Fwsc.2000.899090) · [Evidence](https://openalex.org/W4213074074)
 
 Crossref + OpenAlex metadata. Study design, results and code execution remain unverified. Publication year from OpenAlex.
+
+---
+
+<a id="ref-647703cb7cf2"></a>
+**2000 · Some possible mechanisms for tornadogenesis failure in a supercell**
+
+David O. Blanchard · *80th AMS Annual Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/annual2000/webprogram/Paper10128.html) · [Evidence](https://openalex.org/W2803329972)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-82cd29c60adb"></a>
+**2000 · South Florida 1998 Groundhog Day tornado outbreak**
+
+Kim O. Brabander · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper15696.html) · [Evidence](https://openalex.org/W2906850394)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-51390aeef2e7"></a>
+**2000 · Supercell differentiation and organization for the 19 April 1996 Illinois tornado outbreak**
+
+Bruce D. Lee; B. F. Jewett; R. B. Wilhelmson · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16459.html) · [Evidence](https://openalex.org/W2884472553)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-5ba82ab32002"></a>
+**2000 · Surface thermodynamic characteristics of hook echoes and rear-flank downdrafts, with implications for tornado genesis and maintenance**
+
+Paul Markowski · *SHAREOK (University of Oklahoma; University of Central Oklahoma) · p. 4779* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/6030) · [Evidence](https://openalex.org/W3042211692)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -7881,6 +15900,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-4d12efc1ccc4"></a>
+**2000 · The role of low-level shear, mid-level shear, and buoyancy in the intensity of modelled low-level mesocyclones (Formerly Paper P6.15)**
+
+Louis J. Wicker; R. W. Carver · *Orlando Meeting* · `abstract` · `context` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16395.html) · [Evidence](https://openalex.org/W2785268831)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-fbc3489b7d13"></a>
+**2000 · The role of mid-level dry intrusions in tornadogenesis associated with landfalling tropical cyclones in the western Gulf of Mexico**
+
+Lon Curtis · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16076.html) · [Evidence](https://openalex.org/W2804700392)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-7a5b139939c0"></a>
+**2000 · The Saint James Tornado: A Case Study of Boundary Interaction**
+
+James L. Taggart · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper15859.html) · [Evidence](https://openalex.org/W2804225449)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-db428e585670"></a>
+**2000 · The tornadic supercell of 8 April 1998 across Alabama and Georgia**
+
+Kevin J. Pence; B. E. Peters · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper15819.html) · [Evidence](https://openalex.org/W2885142516)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-8fb3c8494f80"></a>
+**2000 · The tornadic thunderstorm events during the 1998-1999 South African summer**
+
+Estelle de Coning; B. F. Adam · *Water SA · vol. 26 · no. 3 · pp. 361–376* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://wrc.org.za/water-sa-issue/26-no-3-july-2000/) · [Open PDF](https://wrc.org.za/wp-content/uploads/mdocs/WaterSA_2000_03_1263.pdf) · [Evidence](https://openalex.org/W2341650625)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2a856e5281e9"></a>
 **2000 · Tornado-Producing Mini Supercells Associated with Typhoon 9019**
 
@@ -7889,6 +15963,17 @@ Osamu Suzuki; Hiroshi Niino; Hisao Ohno; Hiroshi Nirasawa · *Monthly Weather Re
 [DOI](https://doi.org/10.1175/1520-0493%282000%29128%3C1868%3Atpmsaw%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%282000%29128%3C1868%3Atpmsaw%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a6b37cda17a9"></a>
+**2000 · Tornadoes of the Former Soviet Union**
+
+Richard E. Peterson · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16017.html) · [Evidence](https://openalex.org/W2908430014)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -7903,6 +15988,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-905b802813d9"></a>
+**2000 · VORTEX 95 High precision barogram obtained near the Allison, TX tornado**
+
+Emmett Redd · *Orlando Meeting* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ams.confex.com/ams/Sept2000/webprogram/Paper16399.html) · [Evidence](https://openalex.org/W2886888323)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-0201abba76d4"></a>
+**1999 · 1988年9月22日千歳竜巻のライフサイクル : 1997年度山本・正野論文賞受賞記念講演**
+
+小林 文明 et al. (author metadata incomplete) · *天気 · vol. 46 · no. 2 · pp. 67–74* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853835177030656) · [Evidence](https://openalex.org/W402374178)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c19f5ac8054a"></a>
+**1999 · A small short-lived Tornado in an alpine valley with clear sky conditions**
+
+Andrea Piazza; Emanuele Eccel et al. (author metadata incomplete) · *CINECA IRIS Institutional Research Information System (Fondazione Edmund Mach) · p. 38 (poster D-23)* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10449/16418) · [Evidence](https://openalex.org/W2624660016)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f0aa87173ffd"></a>
 **1999 · Formation of a tornado and its breakdown**
 
@@ -7914,6 +16032,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-8e905209b9a2"></a>
+**1999 · Mesoscale Simulations of Dynamical Factors Discriminating Between a Tornado Outbreak and Non-Event Over the Southeast US**
+
+J. M. Egentowich · *Defense Technical Information Center · DTIC ADA366463* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://archive.org/details/DTIC_ADA366463) · [Open PDF](https://archive.org/download/DTIC_ADA366463/DTIC_ADA366463.pdf) · [Evidence](https://openalex.org/W290772076)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2fc01f106120"></a>
 **1999 · Mr. Tornado: The Life and Career of Ted Fujita**
 
@@ -7922,6 +16051,17 @@ Jeff Rosenfeld · *Weatherwise · vol. 52 · no. 3 · pp. 18–25* · `journal` 
 [DOI](https://doi.org/10.1080/00431679909604293)
 
 Biographical account of a tornado researcher.
+
+---
+
+<a id="ref-8d12a77f21ae"></a>
+**1999 · Numerical and analytical analyses of a tornado model**
+
+Patrick Schmitt · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/10280) · [Evidence](https://openalex.org/W2786356802)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -8011,6 +16151,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-41cdd6126393"></a>
+**1998 · A DEMONSTRATION OF VORTEX CONFIGURATIONS IN AN INEXPENSIVE TORNADO SIMULATOR**
+
+Charles A. Doswell; Thomas P. Grazulis et al. (author metadata incomplete) · *19th Conference on Severe Local Storms · P1.5* · `conference` · `context` · `bibliographic`
+
+[Open PDF](https://www.flame.org/~cdoswell/publications/simulators.pdf) · [Evidence](https://openalex.org/W2341445349)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b2ecfa1fba30"></a>
 **1998 · Autumnal funnel clouds over west Hampshire: A precursor to wintertime tornadoes**
 
@@ -8055,6 +16206,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-8232acf9a676"></a>
+**1998 · Numerical investigations of tornado-like vortices using two- and three-dimensional simulations**
+
+Thomas Melville McClelland · *Purdue e-Pubs (Purdue University System) · p. 6356* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://docs.lib.purdue.edu/dissertations/AAI9914524) · [Evidence](https://openalex.org/W1645459369)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a2f997c1f0ad"></a>
 **1998 · The Garden City, Kansas, Storm during VORTEX 95. Part II: The Wall Cloud and Tornado**
 
@@ -8077,6 +16239,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-91ab7ca94817"></a>
+**1998 · The sensitivity of the PSU-NCAR model (MM5) to cumulus parameterization in simulating the mesoscale environment associated with 2 June 1995 West Texas tornado outbreak**
+
+Sang‐Ok Han · *OakTrust (Texas A&M University Libraries)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1969.1/ETD-TAMU-1998-THESIS-H362) · [Evidence](https://openalex.org/W2301148063)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-38f73ed67647"></a>
+**1998 · Tornado produced in the vicinity of cold front. Analysis of environment**
+
+Sakai Toshiaki et al. (author metadata incomplete) · *Kishocho Kenkyu Jiho · vol. 50 · pp. 122–123* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902193927972764) · [Evidence](https://openalex.org/W3210131730)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-9720fd3a0ad6"></a>
 **1998 · Virtual Vortex: Landspout in a Box**
 
@@ -8093,9 +16277,20 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 B. H. Fiedler · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/qj.49712455110) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49712455110)
+[DOI](https://doi.org/10.1002/qj.49712455110) · [Evidence](https://doi.org/10.1256/smsqj.55109) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49712455110)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-5036f29f1802"></a>
+**1998 · 东洞庭湖湖洲“98,5”龙卷风分析**
+
+杨金莲; 李璨宇 et al. (author metadata incomplete) · *Haiyang huzhao tongbao · no. 3 · pp. 13–17* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W798293200)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -8121,6 +16316,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-bacbeb5049b9"></a>
+**1997 · An investigation of shear instabilities in the mesocyclone**
+
+Heather M. Hauser · *SMARTech Repository (Georgia Institute of Technology) · p. 1159* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1853/26234) · [Evidence](https://openalex.org/W3088459840)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7a2f4ad0fe4c"></a>
+**1997 · Analysis of coastal front tornadoes associated with tropical storm Josephine over eastern North Carolina on 8 October 1996**
+
+James E. Hudgins; Robert J. Frederick et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6941) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6941/noaa_6941_DS1.pdf) · [Evidence](https://openalex.org/W2794266111)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-79c2f13008f2"></a>
 **1997 · Discriminating between Tornadic and Nontornadic Thunderstorms Using Mesoscale Model Output**
 
@@ -8132,6 +16349,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a4673efe2eb0"></a>
+**1997 · High Reynolds Number Simulations of Axisymmetric Tornado-like Vortices with Adaptive Mesh Refinement**
+
+David S. Nolan; Ann Almgren; John B. Bell et al. (author metadata incomplete) · *eScholarship (California Digital Library)* · `report` · `context` · `bibliographic`
+
+[Primary source](https://escholarship.org/uc/item/02x48343) · [Evidence](https://openalex.org/W178961523)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-98029d045f90"></a>
 **1997 · Large-Eddy Simulation of a Tornado’s Interaction with the Surface**
 
@@ -8140,6 +16368,28 @@ W. S. Lewellen; D. C. Lewellen; R. I. Sykes · *Journal of the Atmospheric Scien
 [DOI](https://doi.org/10.1175/1520-0469%281997%29054%3C0581%3Alesoat%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2178187579)
 
 OpenAlex metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-8965a0e29e08"></a>
+**1997 · On a class of similarity solutions for flows of the tornado type**
+
+V. V. Sychev et al. (author metadata incomplete) · *zbMATH Open · vol. 32 · no. 3 · pp. 410–419* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/1147461) · [Evidence](https://openalex.org/W7248064624)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-10890bbaddd0"></a>
+**1997 · Simulation of Fire Tornado Formation**
+
+Satoko Komurasaki; Tetuya Kawamura; Kunio Kuwahara et al. (author metadata incomplete) · *APS Division of Fluid Dynamics Meeting Abstracts* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/1997APS..DFD..Ij01K/abstract) · [Evidence](https://openalex.org/W3105909611)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -8238,6 +16488,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-cb04fd193e17"></a>
+**1997 · Turbulization of tornado-like vortices**
+
+B. M. Bubnov et al. (author metadata incomplete) · *zbMATH Open · vol. 352 · no. 6 · pp. 819–821* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://zbmath.org/1564330) · [Evidence](https://openalex.org/W7248145539)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-254e9bf3a8b1"></a>
 **1997 · “Bookend Vortex” Induced Tornadoes along the Natchez Trace**
 
@@ -8249,6 +16510,61 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-558b56e94ee0"></a>
+**1997 · やさしい気象講話(No.34)ノン・ス-パ-セルの竜巻**
+
+小倉 義光 et al. (author metadata incomplete) · *気象 · no. 487 · pp. 15198–15203* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1522543655491413248) · [Evidence](https://openalex.org/W219152488)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-dc30a2a3b39a"></a>
+**1997 · 化隆县“95.9.27龙卷风”成因的初步分析**
+
+焦仕军 et al. (author metadata incomplete) · *青海气象 · no. 3 · pp. 42–44* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W993005663)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-e405582f9937"></a>
+**1996 · 7月5日午後、千葉市周辺で発生した竜巻(速報そのI) : 被害から見た竜巻の特徴と、大気環境の特徴**
+
+鈴木 修; 楠 研一; 牧原 康隆; アホロ 足立; 上清 直隆; 清野 直子; 高野 功; 高山 大; 田中 恵信; 中村 一; 山本 哲 et al. (author metadata incomplete) · *大会講演予講集 · vol. 70 · p. 137* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570291225125488512) · [Evidence](https://openalex.org/W596016295)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-91d97fd0c585"></a>
+**1996 · 7月5日午後、千葉市周辺で発生した竜巻(速報そのII) : レーダーと地上気象観測データから見た、竜巻親雲の特徴**
+
+鈴木 修; 佐藤 芳昭 et al. (author metadata incomplete) · *大会講演予講集 · vol. 70 · p. 299* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1570291225126393216) · [Evidence](https://openalex.org/W627680394)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2e3a299c4e73"></a>
+**1996 · A mesoscale analysis of extratropical cyclone-associated tornado outbreak in Kyushu Island on 28 November 1991**
+
+斉藤 昭 et al. (author metadata incomplete) · *CiNii Research · vol. 80 · pp. 1–17* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520572360174090880) · [Evidence](https://openalex.org/W436527806)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ee90b9342610"></a>
 **1996 · A tornadic thunderstorm in northwest Tasmania: 22 November 1992**
 
@@ -8257,6 +16573,17 @@ Paul Fox-Hughes; John Bally · *Australian Meteorological Magazine* · `journal`
 [DOI](https://doi.org/10.1071/es96019) · [Evidence](https://api.crossref.org/works/10.1071%2Fes96019)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2bdc6875d954"></a>
+**1996 · Analysis of the 17-18 April 1995 Oklahoma severe storms: Evolving signatures of tornado-producing radar echoes [presentation]**
+
+Harvey Bryan; S. Forbes; Matt L. Pearce; Steven G. Hoffert et al. (author metadata incomplete) · *University Corporation for Atmospheric Research* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://opensky.ucar.edu/islandora/object/conference:1791) · [Evidence](https://openalex.org/W2610707036)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -8315,6 +16642,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c20f568bbf73"></a>
+**1996 · ON ENVIRONMENTAL CONDITIONS OF THE GENESIS OF TORNADO IN THE ZHUJIANG RIVER DELTA IN SPRING**
+
+王沛霖 et al. (author metadata incomplete) · *热带气象学报：英文版 · no. 1 · pp. 98–103* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W1001334662)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-a91aec91e5d0"></a>
+**1996 · Tornadoes in the districts of Jamalpur and Tangail in Bangladesh**
+
+Thomas W. Schmidlin; Yuichi Ono et al. (author metadata incomplete) · *Digital Commons - University of South Florida (University of South Florida)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.usf.edu/fmhi_pub/76) · [Evidence](https://openalex.org/W1518586797)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-39185b63eb05"></a>
+**1995 · Estudio del tornado de Sigüenza. Análisis de los ingredientes para la formación de tormentas severas**
+
+Francisco Martín León; Lucía de Esteban Jódar; Ricardo Riosalido Alonso et al. (author metadata incomplete) · *Agencia Estatal de Meteorología* · `journal` · `direct` · `bibliographic`
+
+[Open PDF](https://repositorio.aemet.es/bitstream/20.500.11765/5092/1/Stap25.pdf) · [Evidence](https://openalex.org/W2762140008)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-8ec156ca4265"></a>
 **1995 · Fallout of Debris from Tornadic Thunderstorms: A Historical Perspective and Two Examples from VORTEX**
 
@@ -8334,6 +16694,17 @@ Lewis D. Grasso; William R. Cotton · *Journal of the Atmospheric Sciences* · `
 [DOI](https://doi.org/10.1175/1520-0469%281995%29052%3C1192%3Ansoatv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281995%29052%3C1192%3Ansoatv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-73bed94066e0"></a>
+**1995 · Numerical simulation studies of the mesoscale environment conducive to the Raleigh Tornado**
+
+Michael L. Kaplan; Rodney F. Gonski et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/7291) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7291/noaa_7291_DS1.pdf) · [Evidence](https://openalex.org/W2786754459)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -8379,6 +16750,39 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-2bf58533cdb5"></a>
+**1995 · The 10 February 1994 Oroville tornado, a case study**
+
+Mike Staudenmaier et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/14484) · [Open PDF](https://repository.library.noaa.gov/view/noaa/14484/noaa_14484_DS1.pdf) · [Evidence](https://openalex.org/W2796524500)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-29a0a03f0da8"></a>
+**1995 · The Numerical Simulation of Non-Supercell Tornadogenesis**
+
+Bruce Donald Lee · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/21887) · [Evidence](https://openalex.org/W41644336)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-83c64a5a0f38"></a>
+**1995 · The synoptic characteristics of the 4 November 1992 tornado outbreak in North Carolina : a low-top, weak-reflectivity severe weather episode**
+
+Neil A. Stuart et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6695) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6695/noaa_6695_DS1.pdf) · [Evidence](https://openalex.org/W2794886170)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b77ea2691c41"></a>
 **1995 · Tornado-like Vortexgenesis in a Simplified Numerical Model**
 
@@ -8420,6 +16824,17 @@ David A. J. Seargent · *Weatherwise* · `journal` · `direct` · `bibliographic
 [DOI](https://doi.org/10.1080/00431672.1994.9930296) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1994.9930296)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-9d0dc915d067"></a>
+**1994 · Numerical Simulation of the Genesis of Tornado - Vortices**
+
+Robert J. Trapp · *NASA ADS* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1994PhDT........30T/abstract) · [Evidence](https://openalex.org/W3158967082)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -8500,6 +16915,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-456446981035"></a>
+**1994 · The role of jet streaks in the tornadic development of November 16, 1989 over the northeast United States**
+
+Nemeth, Joseph S., Jr; Kevin J. Farina et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6818) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6818/noaa_6818_DS1.pdf) · [Evidence](https://openalex.org/W2803715658)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-06263b653443"></a>
 **1994 · The Role of Midtropospheric Winds in the Evolution and Maintenance of Low-Level Mesocyclones**
 
@@ -8508,6 +16934,50 @@ Harold E. Brooks; Charles A. Doswell III; Robert B. Wilhelmson · *Monthly Weath
 [DOI](https://doi.org/10.1175/1520-0493%281994%29122%3C0126%3Atromwi%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281994%29122%3C0126%3Atromwi%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b44331bd3c0a"></a>
+**1993 · 13p-ZA-3 竜巻とその親雲の構造と力学**
+
+新野 宏 et al. (author metadata incomplete) · *日本物理学会講演概要集. 秋の分科会 · vol. 1993 · no. 4 · pp. 93–94* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://cir.nii.ac.jp/crid/1390001206161996032) · [Evidence](https://openalex.org/W155842948)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-1a6cd240fa20"></a>
+**1993 · A case study of the 22 November 1992 Ohio Valley tornado outbreak**
+
+Kevin Tungesvick; Erik Pytlak et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6836) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6836/noaa_6836_DS1.pdf) · [Evidence](https://openalex.org/W2803495743)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-14733c7dd0f6"></a>
+**1993 · a Laboratory Investigation of the Dynamics of Tornado-Like Vortices Using a Laser Doppler Velocimeter**
+
+Donald E. Lund · *Purdue e-Pubs (Purdue University System)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://docs.lib.purdue.edu/dissertations/AAI9334390) · [Evidence](https://openalex.org/W3012319381)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-02b6b73e5fd6"></a>
+**1993 · A Mesoscale Analysis of Typhoon 8513 Tornado Outbreak of 30 August 1985**
+
+Akira Saito et al. (author metadata incomplete) · *CiNii Research · no. 73 · pp. 1–16* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520290885160863744) · [Evidence](https://openalex.org/W652135806)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -8530,6 +17000,17 @@ Karl A. Jungbluth · *Weather and Forecasting* · `journal` · `direct` · `bibl
 [DOI](https://doi.org/10.1175/1520-0434%281993%29008%3C0440%3Abcwmta%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0434%281993%29008%3C0440%3Abcwmta%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b2712b054663"></a>
+**1993 · Dynamics of Tornado-Like Vortices**
+
+Litao Deng · *NASA ADS* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1993PhDT........68D/abstract) · [Evidence](https://openalex.org/W3049913666)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -8610,6 +17091,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-3685522719b0"></a>
+**1993 · On the Origins of Low-Level Tornadic Circulations Within the Remnants of Hurricane Andrews**
+
+Steven T. Fiorino · *Defense Technical Information Center (DTIC) · DTIC ADA275373* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://archive.org/details/DTIC_ADA275373) · [Open PDF](https://archive.org/download/DTIC_ADA275373/DTIC_ADA275373.pdf) · [Evidence](https://openalex.org/W338758271)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2752b2f086fb"></a>
+**1993 · The February 21, 1993 tornadoes of East Tennessee**
+
+K.E. Fricke; F.C. Kornegay et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc1401367/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc1401367/m2/1/high_res_d/10191452.pdf) · [Evidence](https://openalex.org/W1515186511)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-d9afe02119c7"></a>
 **1993 · Tornado spin-up beneath a convective cell: Required basic structure of the near-field boundary layer winds**
 
@@ -8665,6 +17168,72 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d2d30ad48484"></a>
+**1993 · “7．14”龙卷风的机制初探**
+
+陆海席 et al. (author metadata incomplete) · *内蒙古气象 · no. 5 · pp. 21–23* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W2269169584)
+
+Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-abeacb8c5f2c"></a>
+**1993 · シンポジウム「竜巻の機構について」 竜巻とその親雲の力学**
+
+新野宏 et al. (author metadata incomplete) · *大気電気研究 · no. 42 · pp. 14–19* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902114636399644) · [Evidence](https://openalex.org/W3210760678)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-eabed108ad3d"></a>
+**1992 · 1992年7月9日札幌で発生した竜巻 (I) 被害からみた竜巻の規模**
+
+菊地理; 菊地勝弘; 上田博; 遊馬芳雄; 高橋暢宏; 木下温 et al. (author metadata incomplete) · *日本気象学会大会講演予稿集 · no. 62 · p. 250* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902086393002747) · [Evidence](https://openalex.org/W3174045832)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-d1b5ce0ee856"></a>
+**1992 · A Modeling Study of the Mesocyclone**
+
+Paul R. Desrochers et al. (author metadata incomplete) · *Defense Technical Information Center (DTIC) · PL-TR-92-2330 · Environmental Research Papers 1113 · DTIC ADA274889* · `report` · `context` · `bibliographic`
+
+[Primary source](https://archive.org/details/DTIC_ADA274889) · [Open PDF](https://archive.org/download/DTIC_ADA274889/DTIC_ADA274889.pdf) · [Evidence](https://citeseerx.ist.psu.edu/document?doi=1b4c050310e0c8b6c88db3e33007ff1f59530bf0&repid=rep1&type=pdf) · [Evidence](https://openalex.org/W242703688)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-4481e5dc94f8"></a>
+**1992 · A tornado-like Chaplygin vortex**
+
+A. G. Iarmitskii et al. (author metadata incomplete) · *NASA ADS · vol. 4 · pp. 52–59* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1992RoIMZ...4...52I/abstract) · [Evidence](https://openalex.org/W3182484447)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-ffc8cf35c1ea"></a>
+**1992 · An Analysis of the Tornado-Producing Raleigh Thunderstorm of November 28, 1988**
+
+Carl S. Funk · *Defense Technical Information Center · DTIC ADA254384* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://archive.org/details/DTIC_ADA254384) · [Open PDF](https://archive.org/download/DTIC_ADA254384/DTIC_ADA254384.pdf) · [Evidence](https://openalex.org/W279247347)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f19b453f1afe"></a>
 **1992 · Analog of the shallow-water vortex equation for hollow and tornado-like vortices. Height of a steady tornado-like vortex**
 
@@ -8709,6 +17278,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-d9b47fab5a1f"></a>
+**1992 · Informe sobre tornado en Juan Díaz**
+
+María Victoria Arosemena et al. (author metadata incomplete) · *Biblioteca Virtual en Salud · Desastres · Documento 2819* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://desastres.unanleon.edu.ni/pdf/2005/junio/pdf/spa/doc2819/doc2819.htm) · [Evidence](https://openalex.org/W2464794509)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-6c5e5720f78b"></a>
 **1992 · Letzmann and Koschmieder's “Guidelines for Research on Funnels, Tornadoes, Waterspouts and Whirlwinds”**
 
@@ -8731,6 +17311,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-0a4c1412e5bd"></a>
+**1992 · Waterspouts on Lake Erie : another twist**
+
+Michael T. Eckert; Anton F. Kapela et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/6907) · [Open PDF](https://repository.library.noaa.gov/view/noaa/6907/noaa_6907_DS1.pdf) · [Evidence](https://openalex.org/W2789599989)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d675b48af5a7"></a>
+**1991 · 1990年6月16日東京都田無市を襲った竜巻 | 文献情報 | J-GLOBAL 科学技術総合リンクセンター**
+
+奥田ゆずる; 高瀬邦夫 et al. (author metadata incomplete) · *J-GLOBAL · vol. 22 · pp. 11–33* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902012566612380) · [Evidence](https://openalex.org/W3007079991)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e57c7ac8593c"></a>
 **1991 · A Great Salt Lake Waterspout**
 
@@ -8739,6 +17341,50 @@ Joanne Simpson; G. Roff; B. R. Morton; K. Labas; G. Dietachmayer; M. McCumber; R
 [DOI](https://doi.org/10.1175/1520-0493-119-12-2740.1) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493-119-12-2740.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-99deeea9a463"></a>
+**1991 · Mesoanalysis of Tornado and Tornado-Producing Environments on Kyushu Island,Japan during the Passage of Typhoon 8509 Lee**
+
+Akira Saito et al. (author metadata incomplete) · *CiNii Research · no. 70 · pp. 17–33* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520572360111553664) · [Evidence](https://openalex.org/W409412344)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0f2d09be2fae"></a>
+**1991 · Northern Hemisphere storms: Cyclones, typhoons, and tornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Wind Research Laboratory · Research Paper 231* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/262032) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2790495091)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bad77b4eb697"></a>
+**1991 · The dynamics of tornadoes and waterspouts**
+
+Niels Woetmann Nielsen et al. (author metadata incomplete) · *Research at the University of Copenhagen (University of Copenhagen) · pp. 125–142* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://researchprofiles.ku.dk/da/publications/3eb3cfc0-74d1-11db-bee9-02004c4f4f50) · [Evidence](https://openalex.org/W7135942873)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-7b13e2545f9e"></a>
+**1991 · Tornadoer (3): Tornadoens synoptiske og mesoskala omgivelser**
+
+Niels Woetmann Nielsen et al. (author metadata incomplete) · *Research at the University of Copenhagen (University of Copenhagen) · pp. 36–45* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://researchprofiles.ku.dk/da/publications/3eabe080-74d1-11db-bee9-02004c4f4f50) · [Evidence](https://openalex.org/W7135869170)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -8753,12 +17399,23 @@ Technical or historical communication. Consult primary studies for performance c
 
 ---
 
+<a id="ref-1e879e6ef4b8"></a>
+**1990 · A numerical simulation of a tornado-scale vortex in a three-dimensional cloud model**
+
+Louis J. Wicker · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/23060) · [Evidence](https://openalex.org/W41076900)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-15421bfa35dc"></a>
 **1990 · A unified theory of formation of downbursts and tornadoes**
 
 C.T. Hsu; E. Uzal · *Journal of Wind Engineering and Industrial Aerodynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/0167-6105%2890%2990297-p) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2890%2990297-p)
+[DOI](https://doi.org/10.1016/0167-6105%2890%2990297-p) · [Evidence](https://doi.org/10.1016/0167-6105%2890%2990359-k) · [Evidence](https://api.crossref.org/works/10.1016%2F0167-6105%2890%2990297-p)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -8808,6 +17465,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b9064777bcbe"></a>
+**1990 · Tornadoes of fire at Williamsonville, Wisconsin, October 8, 1871**
+
+Joseph M. Moran; E. Lee Somerville et al. (author metadata incomplete) · *Transactions of the Wisconsin Academy of Sciences, Arts, and Letters · vol. 78* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://digicoll.library.wisc.edu/cgi-bin/WI/WI-idx?type=div&did=WI.WT1990.JMMORAN&isize=text) · [Evidence](https://openalex.org/W1480121840)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ae5fe39b1e3b"></a>
 **1990 · Waterspouts in the Gulf of Carpentaria**
 
@@ -8816,6 +17484,17 @@ G.D. Hess; K.T. Spillane · *Australian Meteorological Magazine* · `journal` ·
 [DOI](https://doi.org/10.1071/es90021) · [Evidence](https://api.crossref.org/works/10.1071%2Fes90021)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-cab7976e4fac"></a>
+**1990 · “9.6”北票龙卷考察散记**
+
+于万军; 赵卫星; 赵义宾 et al. (author metadata incomplete) · *Journal of Meteorology and Environment · no. 1 · pp. 44–45* · `journal` · `direct` · `bibliographic`
+
+[Bibliographic index](https://openalex.org/W1217223755)
+
+Index entry only. A working publication page was not confirmed.
 
 ---
 
@@ -8830,6 +17509,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-bd94516524c2"></a>
+**1989 · A LABORATORY INVESTIGATION OF CHARACTERISTICS OF TORNADO-LIKE VORTICES OVER VARIOUS ROUGH SURFACES**
+
+Nobutaka Monji; Wang Yunkuan · *Acta Meteorologica Sinica (English edition) · vol. 3 · no. 4* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://pubs-en.cstam.org.cn/data/article/qxxbywb/preview/pdf/19890408.pdf) · [Evidence](https://pubs.cstam.org.cn/article/doi/10.11676/qxxb1989.005) · [Evidence](https://openalex.org/W1042091510)
+
+The 1989 English article in volume 3 has a corresponding Chinese article in volume 47. The Chinese DOI is retained only as supporting evidence.
+
+---
+
 <a id="ref-133c382d85ca"></a>
 **1989 · An elementary model of a tornado**
 
@@ -8838,6 +17528,28 @@ Kern E. Kenyon; Douglas C. Kenyon · *Geophysical Research Letters* · `journal`
 [DOI](https://doi.org/10.1029/gl016i011p01281) · [Evidence](https://api.crossref.org/works/10.1029%2Fgl016i011p01281)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-12b124aad880"></a>
+**1989 · Experimental model of tornados**
+
+V. F. Tarasov; V. G. Makarenko et al. (author metadata incomplete) · *Soviet Physics Doklady · vol. 34 · p. 199* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1989SPhD...34..199T/abstract) · [Evidence](https://openalex.org/W3040725476)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-2be30e09fad3"></a>
+**1989 · Initiation and Propagation of Thunderstorm Mesocyclones**
+
+Rodger A. Brown · *Doctoral dissertation (NASA ADS)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1989PhDT.......104B/abstract) · [Evidence](https://openalex.org/W3041728285)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -8861,12 +17573,34 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-135659f81fa6"></a>
+**1989 · THE MIDDLESBORO, KENTUCKY TORNADO OF 1988**
+
+Jeffrey A. Johnson et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/26796) · [Open PDF](https://repository.library.noaa.gov/view/noaa/26796/noaa_26796_DS1.pdf) · [Evidence](https://openalex.org/W3121268244)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f4161259584b"></a>
+**1989 · The role of "boundaries" and horizontal convective rolls in the initiation of thunderstorms and tornadoes [presentation]**
+
+D. Tuttle; Brant Foote; William H. Wilson; K. J. Mueller; Andrew Crook; Christoph Fankhauser; Gary S. Wade et al. (author metadata incomplete) · *University Corporation for Atmospheric Research* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://opensky.ucar.edu/islandora/object/conference:2023) · [Evidence](https://openalex.org/W2591426630)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-b3bd304ca0cb"></a>
 **1988 · A comparative study of atmospheric and laboratory-analogue numerical tornado-vortex models**
 
 PETER AC HOWELLS; RICHARD ROTUNNO; ROGER K SMITH · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1256/smsqj.48112) · [Evidence](https://api.crossref.org/works/10.1256%2Fsmsqj.48112) · [Evidence](https://doi.org/10.1002/qj.49711448113)
+[DOI](https://doi.org/10.1256/smsqj.48112) · [Evidence](https://doi.org/10.1002/qj.49711448113) · [Evidence](https://openalex.org/W2035794982) · [Evidence](https://api.crossref.org/works/10.1256%2Fsmsqj.48112)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -8916,6 +17650,28 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-25dddef00b8c"></a>
+**1988 · Teton-Yellowstone Tornado of July 21, 1987**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Wind Research Laboratory · Research Paper 226* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/262026) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2792623867)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-737ebc3021ea"></a>
+**1988 · The Lubbock tornado: an elevated mixed layer case study**
+
+Terrance James Clark · *ThinkTech (Texas Tech University)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2346/17064) · [Evidence](https://openalex.org/W2755242672)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-482ab919f52e"></a>
 **1988 · The Tornado Hazard in Canada**
 
@@ -8938,6 +17694,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1b1dae4f2681"></a>
+**1988 · Un résultat d'unicité des solutions de Navier-Stokes modélisant une tornade**
+
+Joël Chaskalovic et al. (author metadata incomplete) · *zbMATH Open · vol. 307 · no. 18 · pp. 923–926* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://zbmath.org/4088166) · [Evidence](https://openalex.org/W7249164617)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-df95b5a62b4c"></a>
 **1987 · A tornado in a soda bottle and angular momentum in the Washbasin**
 
@@ -8957,6 +17724,17 @@ Lans P. Rothfusz · *Journal of Atmospheric and Oceanic Technology* · `journal`
 [DOI](https://doi.org/10.1175/1520-0426%281987%29004%3C0582%3Aavmtft%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0426%281987%29004%3C0582%3Aavmtft%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-218d4fc70001"></a>
+**1987 · An overview of the June 7, 1984 Iowa tornado outbreak**
+
+Charles H. Myers et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/7134) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7134/noaa_7134_DS1.pdf) · [Evidence](https://openalex.org/W2740010844)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9026,6 +17804,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-3acd51eb5afb"></a>
+**1986 · A LABORATORY INVESTIGATION OF TWO-CELLED VORTEX FLOWS (TORNADOES)**
+
+Randal L. Pauley · *Purdue e-Pubs (Purdue University System)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://docs.lib.purdue.edu/dissertations/AAI8622206) · [Evidence](https://openalex.org/W3019640665)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-af51e142dd36"></a>
 **1986 · A Mesocyclone and Tornado-like Vortex Generated by the Tilting of Horizontal Vorticity: Preliminary Results of a Laboratory Simulation**
 
@@ -9059,6 +17848,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b963b28b3025"></a>
+**1986 · El tornado del roque, cuba**
+
+Arnaldo P. Alfonso et al. (author metadata incomplete) · *Ciencias de la tierra y del espacio · no. 12 · pp. 101–110* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://repositorio.geotech.cu/jspui/bitstream/1234/2747/1/El%20tornado%20del%20Roque%2c%20Cuba.pdf) · [Evidence](https://openalex.org/W966051113)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ab87e6d14dbb"></a>
 **1986 · Observations and Mechanisms of GATE Waterspouts**
 
@@ -9078,6 +17878,17 @@ Wendell A. Nuss · *Monthly Weather Review* · `journal` · `direct` · `bibliog
 [DOI](https://doi.org/10.1175/1520-0493%281986%29114%3C0233%3Aooamt%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281986%29114%3C0233%3Aooamt%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-161755184f8a"></a>
+**1986 · Surface Wind Fields in the Vicinity of Meso-Convective Storms as Derived from Radar Observations: Non-Tornadic Storms**
+
+Joel David Bonewitz · *OakTrust (Texas A&M University Libraries)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://oaktrust.library.tamu.edu/items/078b9869-e9af-4171-97eb-e6c6fa6a7a64/request-a-copy?bitstream=36ae2546-e34b-4864-aecc-ea6cd64dafa6) · [Evidence](https://openalex.org/W1640023043)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9136,6 +17947,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-c7fa2b989483"></a>
+**1985 · Investigations of severe/tornadic thunderstorm development and evolution based on satellite and AVE/SESAME/VAS data**
+
+Thomas H. Vonder Haar; James F. W. Purdom et al. (author metadata incomplete) · *NASA STI Repository (National Aeronautics and Space Administration)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2060/19850005115) · [Evidence](https://openalex.org/W1516112517)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-aced496c2350"></a>
 **1985 · Linear Dynamics of the Multiple-Vortex Phenomenon in Tornadoes**
 
@@ -9189,6 +18011,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ff28cf1d9f83"></a>
+**1984 · An Analysis of the 28 March 1984 Tornado Outbreak in the Carolinas**
+
+Timothy Klingler; Andrew R. Smith et al. (author metadata incomplete) · *Proceedings of the Indiana Academy of Science · vol. 94 · pp. 555–564* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://journals.iupui.edu/index.php/ias/article/download/8398/8366) · [Evidence](https://openalex.org/W2183566548)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a77663029409"></a>
 **1984 · Canadian tornadoes, 1950–1979**
 
@@ -9219,6 +18052,17 @@ D. O. Staley; R. L. Gall · *Journal of the Atmospheric Sciences* · `journal` �
 [DOI](https://doi.org/10.1175/1520-0469%281984%29041%3C0422%3Ahiosei%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281984%29041%3C0422%3Ahiosei%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-a0fa2891cd19"></a>
+**1984 · Influence of basement friction on the structure of a tornado-like vortex**
+
+V. V. Nikulin et al. (author metadata incomplete) · *zbMATH Open · vol. 65 · pp. 92–109* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://zbmath.org/3943334) · [Evidence](https://openalex.org/W7248951883)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9253,6 +18097,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-11e3ce2a9457"></a>
+**1984 · Tornado-Flowの応用を目的とした理論解析とそれに基づく自然界のTornadoの考察 気体物理学,液体力学,化学工学,気象学等の学問分野への提言 VII**
+
+堀井清之; 村田としあき; 宝田正昭; 丸井智敬 et al. (author metadata incomplete) · *化学装置 · vol. 26 · no. 5 · pp. 116–121* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=200902087237032454) · [Evidence](https://openalex.org/W3115939176)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-9f91529e3e07"></a>
 **1984 · Vertical Vorticity Generation and Mesocyclone Sustenance in Tornadic Thunderstorms: The Observational Evidence**
 
@@ -9272,6 +18127,17 @@ Robert L. Gall · *Journal of the Atmospheric Sciences* · `journal` · `direct`
 [DOI](https://doi.org/10.1175/1520-0469%281983%29040%3C2010%3Aalaotm%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281983%29040%3C2010%3Aalaotm%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a8379dcb04a0"></a>
+**1983 · A NUMERICAL INVESTIGATION OF THE FORMATION OF SECONDARY VORTICES IN LABORATORY-SIMULATED TORNADOES**
+
+R. L. Walko · *UA Campus Repository (The University of Arizona)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10150/187270) · [Open PDF](https://repository.arizona.edu/bitstreams/f9481414-5c73-40ca-8308-7654f60fa591/download) · [Evidence](https://openalex.org/W1665068896)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9297,6 +18163,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-72df42dd3337"></a>
+**1983 · A Tornado at Hay in the sixteenth century**
+
+G.L. Fairs. et al. (author metadata incomplete) · *Brycheiniog · p. 68* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://welshjournals.llgc.org.uk/browse/viewpage/llgc-id:1380216/llgc-id:1383844/llgc-id:1383914/getText) · [Evidence](https://openalex.org/W2271985736)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-b836d251931f"></a>
 **1983 · Numerical simulations of tornado-like vortices. Part 1: Vortex evolution**
 
@@ -9305,6 +18182,17 @@ Peter Howells; Roger K. Smith · *Geophysical & Astrophysical Fluid Dynamics* ·
 [DOI](https://doi.org/10.1080/03091928308210129) · [Evidence](https://api.crossref.org/works/10.1080%2F03091928308210129)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-609037c5f5dc"></a>
+**1983 · Relationships Between Thunderstorm Mesoscale Circulation and Tornadogenesis**
+
+Edward A. Brandes · *SHAREOK (University of Oklahoma; University of Central Oklahoma)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/5145) · [Evidence](https://openalex.org/W3004960512)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9341,6 +18229,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-af3479254845"></a>
+**1982 · a Numerical Study on the Evolution of Tornadoes**
+
+Fred Proctor · *OakTrust (Texas A&M University Libraries)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1969.1/DISSERTATIONS-516019) · [Evidence](https://openalex.org/W3080906117)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-7ef76a699070"></a>
 **1982 · A tornado over Orissa in April 1978**
 
@@ -9352,6 +18251,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5e5e00b05811"></a>
+**1982 · Ageostrophic winds and vertical motion fields accompanying upper level jet streak propagation during the Red River Valley tornado outbreak**
+
+J. T. Moore; M. F. Squires et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ntrs.nasa.gov/citations/19830049369) · [Evidence](https://openalex.org/W821760241)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-71d400658843"></a>
 **1982 · Cumulus Rotation: Model and Observations of a Waterspout-bearing Cloud System**
 
@@ -9360,6 +18270,17 @@ J. Simpson · *Intense Atmospheric Vortices* · `chapter` · `direct` · `biblio
 [DOI](https://doi.org/10.1007/978-3-642-81866-0_13) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-642-81866-0_13)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-dfad3071f3b6"></a>
+**1982 · Development of subsynoptic and mesoscale cyclones in a tornado outbreak, The**
+
+Joe Rogash et al. (author metadata incomplete) · *Digital Collections of Colorado (Colorado State University)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10217/258) · [Open PDF](https://mountainscholar.org/bitstreams/6c8dae37-017a-4bdd-90f3-fc6c4c19d88d/download) · [Evidence](https://openalex.org/W2891417892)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -9423,7 +18344,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 D.W. Pepper · *Science of The Total Environment* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/0048-9697%2882%2990131-0) · [Evidence](https://api.crossref.org/works/10.1016%2F0048-9697%2882%2990131-0)
+[DOI](https://doi.org/10.1016/0048-9697%2882%2990131-0) · [Evidence](https://doi.org/10.1016/s0166-1116%2808%2971001-x) · [Evidence](https://openalex.org/W4238626917) · [Evidence](https://api.crossref.org/works/10.1016%2F0048-9697%2882%2990131-0)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -9473,6 +18394,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-99dffe6c29c5"></a>
+**1982 · The 1979 tornado outbreak and Manson [Iowa] storm: an example of tornadoes approaching from the northwest**
+
+John L. Stanford et al. (author metadata incomplete) · *UNI ScholarWorks (University of Northern Iowa)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://scholarworks.uni.edu/pias/vol89/iss3/6) · [Evidence](https://openalex.org/W2772939441)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-e65c0573d248"></a>
+**1982 · Tornado mechanism**
+
+S. A. Colgate et al. (author metadata incomplete) · *University of North Texas Digital Library (University of North Texas)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://digital.library.unt.edu/ark:/67531/metadc1085038/) · [Open PDF](https://digital.library.unt.edu/ark:/67531/metadc1085038/m2/1/high_res_d/5685058.pdf) · [Evidence](https://www.osti.gov/biblio/5685058) · [Evidence](https://openalex.org/W7139516525) · [Evidence](https://openalex.org/W7134555452)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-7b806c9d05ce"></a>
 **1982 · Unusual Flow-Visualization in a South Florida Tornado**
 
@@ -9492,6 +18435,17 @@ David K. Hoadley · *Bulletin of the American Meteorological Society* · `journa
 [DOI](https://doi.org/10.1175/1520-0477-62.4.498) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477-62.4.498)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-ac4eb2f4c222"></a>
+**1981 · De tornado van 1 Augustus 1674 : een brief van Margarita van Vechoven (1696)**
+
+Alfred M.M. Dekker et al. (author metadata incomplete) · *Utrecht University Repository (Utrecht University) · vol. 54 · no. 4* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://dspace.library.uu.nl/handle/1874/287161) · [Evidence](https://openalex.org/W189801954)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -9525,6 +18479,17 @@ Alec H. Paul · *Atmosphere-Ocean* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1080/07055900.1981.9649101) · [Evidence](https://api.crossref.org/works/10.1080%2F07055900.1981.9649101)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-e93199c4037e"></a>
+**1981 · The Kalamazoo tornado of May 13, 1980**
+
+K.C. Mehta; James R. McDonald; Richard D. Marshall; James J. Abernethy; Daryl W. Boggs et al. (author metadata incomplete) · *No source information available* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://scholars.ttu.edu/en/publications/the-kalamazoo-tornado-of-may-13-1980-2) · [Evidence](https://openalex.org/W3193978489)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9636,6 +18601,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-bac2303b5efd"></a>
+**1980 · Het middenschip van de Dom vernietigd door een tornado? : de stormramp van 1 augustus 1674, meteorologisch verklaard**
+
+J.F. den Tonkelaar et al. (author metadata incomplete) · *Utrecht University Repository (Utrecht University) · pp. 95–109* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://dspace.library.uu.nl/handle/1874/214636) · [Evidence](https://openalex.org/W144119035)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-d43eca23d947"></a>
 **1980 · Hydro- and thermodynamics of tornadoes and oceanic waterspouts**
 
@@ -9655,6 +18631,17 @@ V. V. Nikulin · *Journal of Applied Mechanics and Technical Physics* · `journa
 [DOI](https://doi.org/10.1007/bf00910141) · [Evidence](https://api.crossref.org/works/10.1007%2Fbf00910141)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-817dcf258883"></a>
+**1980 · Numeric and fluid dynamic representation of tornadic double vortex thunderstorms**
+
+J. R. Connell; E. J. Marquart; W. Frost; W. Boaz et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ntrs.nasa.gov/citations/19840017149) · [Evidence](https://openalex.org/W766050616)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9691,6 +18678,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-14f41fcde982"></a>
+**1980 · 可視化によるTornado-Like Vortex Coreの観察**
+
+中村 功; 仲間 昇 et al. (author metadata incomplete) · *琉球大学理学部紀要 · no. 29 · pp. 39–47* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520009410180837504) · [Evidence](https://openalex.org/W580720040)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-519521955ea7"></a>
 **1979 · A Mini-Tornado in California**
 
@@ -9707,7 +18705,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 R. K. Smith; L. M. Leslie · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/qj.49710544308) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49710544308)
+[DOI](https://doi.org/10.1002/qj.49710544308) · [Evidence](https://doi.org/10.1256/smsqj.44307) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49710544308)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -9797,6 +18795,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-abc04139596a"></a>
+**1979 · Laboratory simulation of steady tornadic wind loads on structures**
+
+M C Jischke; B D Light et al. (author metadata incomplete) · *OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.osti.gov/biblio/5750517) · [Evidence](https://openalex.org/W107711366)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a626bf21f083"></a>
 **1979 · LIFE CYCLE OF A TORNADO**
 
@@ -9808,6 +18817,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1bcb8af2894a"></a>
+**1979 · Observations of Relationships between Tornado Structure, Underlying Surface, and Tornado Appearance**
+
+Gregory S. Forbes et al. (author metadata incomplete) · *11th Conference on Severe Local Storms (American Meteorological Society) · pp. 351–356* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261974) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2935843321)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-3d31d280bc50"></a>
 **1979 · POINT DELUGE AND TORNADO AT OXFORD, MAY 1682**
 
@@ -9816,6 +18836,17 @@ G. T. Meaden · *Weather* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1002/j.1477-8696.1979.tb03467.x) · [Evidence](https://api.crossref.org/works/10.1002%2Fj.1477-8696.1979.tb03467.x)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-2a3f02ee8093"></a>
+**1979 · Preliminary Report of the Bossier City Tornado of December 3, 1978**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 169* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261972) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2789137916)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -9916,6 +18947,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-dc4119e67d00"></a>
+**1978 · ON TORNADO FUNNELS**
+
+Martin C. Jischke; M. Parang et al. (author metadata incomplete) · *Proceedings of the Oklahoma Academy of Science · vol. 58 · pp. 81–87* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ojs.library.okstate.edu/osu/index.php/OAS/article/view/5104) · [Open PDF](https://ojs.library.okstate.edu/osu/index.php/OAS/article/download/5104/4773) · [Evidence](https://openalex.org/W2185231919)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-290bcfa733fe"></a>
 **1978 · The Effect of Vertical Stability on Tornadogenesis**
 
@@ -9980,6 +19022,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-b475512c2c5a"></a>
+**1977 · AN INVESTIGATION OF MULTIPLE VORTEX PHENOMENA IN TORNADO-LIKE FLOWS**
+
+John T. Snow · *Purdue e-Pubs (Purdue University System)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://docs.lib.purdue.edu/dissertations/AAI7803287) · [Evidence](https://openalex.org/W3019515425)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-2443f0e3a36d"></a>
 **1977 · Anticyclonic Tornadoes**
 
@@ -10002,6 +19055,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-fdd3f29ea7e9"></a>
+**1977 · Great Bend tornadoes of August 30, 1974**
+
+T. A. Umenhofer; T. T. Fujita; R. Dundas et al. (author metadata incomplete) · *Conference on Severe Local Storms* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/citations/19780056243) · [Evidence](https://hdl.handle.net/10605/261955) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2793434929) · [Evidence](https://openalex.org/W116848054)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-824046d843dd"></a>
 **1977 · Hawaiian Waterspouts and Tornadoes**
 
@@ -10013,6 +19077,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-9d3d96d2fd52"></a>
+**1977 · Mesocyclone evolution and tornado generation within the Harrah, Oklahoma storm**
+
+Edward A. Brandes et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/17633) · [Open PDF](https://repository.library.noaa.gov/view/noaa/17633/noaa_17633_DS1.pdf) · [Evidence](https://openalex.org/W2937023382)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-074e1aa4fce5"></a>
+**1977 · The Properties of a Vortex-Stabilized Discharge in the Current Range of 3 TO 300 Amperes and AN Estimation of the Ability of Electrical Discharges to Power Tornadoes**
+
+David C. Watkins · *Doctoral dissertation (NASA ADS)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1977PhDT........92W/abstract) · [Evidence](https://openalex.org/W3009752533)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6ad55b2d2d20"></a>
 **1977 · Tornado Vortex Simulation at Purdue University**
 
@@ -10021,6 +19107,17 @@ C. R. Church; J. T. Snow; E. M. Agee · *Bulletin of the American Meteorological
 [DOI](https://doi.org/10.1175/1520-0477%281977%29058%3C0900%3Atvsapu%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0477%281977%29058%3C0900%3Atvsapu%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-117f37b4a77f"></a>
+**1977 · Towards a theory of stochastic vorticity-augmentation**
+
+V. C. Liu · *Nature · vol. 266 · pp. 825–826* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ntrs.nasa.gov/citations/19770049252) · [DOI](https://doi.org/10.1038/266825a0) · [Evidence](https://ntrs.nasa.gov/search.jsp?R=19770049252) · [Evidence](https://www.nature.com/articles/266825a0) · [Evidence](https://openalex.org/W997621324)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10068,6 +19165,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ed10dde77602"></a>
+**1976 · Cloud interaction and the formation of the 15 June 1973 tornado in the FACE mesonetwork**
+
+Ronald L. Holle; Michael W. Maier et al. (author metadata incomplete) · *University of Michigan Library Repository* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2027/uiug.30112104115925) · [Evidence](https://openalex.org/W3205580398)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-721b8de61d9b"></a>
 **1976 · Effect of a Precipitation-Driven Downdraft on a Rotating Wind Field: A Possible Trigger Mechanism for Tornadoes?**
 
@@ -10076,6 +19184,17 @@ Robert E. Eskridge; Phanindramohan Das · *Journal of the Atmospheric Sciences* 
 [DOI](https://doi.org/10.1175/1520-0469%281976%29033%3C0070%3Aeoapdd%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281976%29033%3C0070%3Aeoapdd%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0cc3de07e176"></a>
+**1976 · Feeder Clouds Associated with Tornado Producing Mesocyclone of March 26, 1976**
+
+Edward W. Pearl et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 143* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261950) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2790728854)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10134,6 +19253,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-9a4445ac79ef"></a>
+**1976 · Nonsteady Laboratory Simulation of Atmospheric Vortices: Inertial Oscillations and Tornado Skip**
+
+Jack A. C. Kaiser et al. (author metadata incomplete) · *Naval Research Lab. Report* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1976nrl..reptR....K/abstract) · [Evidence](https://openalex.org/W1932802337)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-97967f8f6b6d"></a>
+**1976 · Old and New Concept of Tornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *American Society of Civil Engineers Annual Convention and Exposition · Preprint 2784* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261948) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W3184358786)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1289dc62e557"></a>
+**1976 · Photogrammetric Analysis of Tornadoes F. History of Suction Vortices**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *Proceedings of the Symposium on Tornadoes, Assessment of Knowledge and Implications for Man · pp. 53–57* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/262139) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2793071206)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-d344d355ad0e"></a>
 **1976 · SIGHTING OF WATERSPOUTS**
 
@@ -10145,6 +19297,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-a983095c0850"></a>
+**1976 · Solutions to a Turbulent Two-Cell Buoyancy Driven Tornado Vortex Model**
+
+William M. Kendall · *NASA ADS* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1976PhDT.......108K/abstract) · [Evidence](https://openalex.org/W3118829414)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e9a4623e878b"></a>
+**1976 · The Gothenburg Tornado Family of June 18, 1975**
+
+Gregory S. Forbes; Thomas A. Umenhofer et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 132* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261933) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2950666578)
+
+Citation checked against the National Wind Institute bibliography and the archive record.
+
+---
+
 <a id="ref-561de9b8578a"></a>
 **1976 · The Synoptic and Physical Character of Oklahoma Tornadoes**
 
@@ -10153,6 +19327,17 @@ Charles Notis; John L. Stanford · *Monthly Weather Review* · `journal` · `dir
 [DOI](https://doi.org/10.1175/1520-0493%281976%29104%3C0397%3Atsapco%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281976%29104%3C0397%3Atsapco%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-07d61eb57c58"></a>
+**1976 · The Union City, Oklahoma tornado of 24 May 1973**
+
+Rodger A. Brown et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/17631) · [Open PDF](https://repository.library.noaa.gov/view/noaa/17631/noaa_17631_DS1.pdf) · [Evidence](https://openalex.org/W2920862536)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10233,6 +19418,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-c13d7a8e8949"></a>
+**1976 · Tornadoes and other atmospheric vortices**
+
+R. G. Deissler et al. (author metadata incomplete) · *Natl. Heat Transfer Conf.* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://hdl.handle.net/2060/19760023670) · [Evidence](https://openalex.org/W792841263)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-1967441d3a38"></a>
 **1976 · WATERSPOUTS IN THE ENGLISH CHANNEL**
 
@@ -10244,12 +19440,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1cb7f5e25792"></a>
+**1976 · 大火災に伴う竜巻**
+
+相馬 清二 et al. (author metadata incomplete) · *大震時における都市防災に関する研究（追報） · no. 31 · pp. 39–56* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://nied-repo.bosai.go.jp/records/2510) · [Open PDF](https://nied-repo.bosai.go.jp/record/2510/files/3734_22_1.pdf) · [Evidence](https://openalex.org/W7144856468)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-cccd9eba81cd"></a>
 **1975 · A numerical study of boundary effects on concentrated vortices with application to tornadoes and waterspouts**
 
 L. Bode; L. M. Leslie; R. K. Smith · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/qj.49710142813) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49710142813)
+[DOI](https://doi.org/10.1002/qj.49710142813) · [Evidence](https://doi.org/10.1256/smsqj.42812) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.49710142813)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -10299,6 +19506,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-fbd760bcdb97"></a>
+**1975 · Fluid dynamics of a tornado-like vortex flow**
+
+M. Parang · *SHAREOK (University of Oklahoma; University of Central Oklahoma)* · `thesis` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/4042) · [Evidence](https://openalex.org/W3023349871)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-52d5a98e4f4d"></a>
 **1975 · Mini tornado**
 
@@ -10307,6 +19525,17 @@ N M Clarke · *Physics Bulletin · vol. 26 · no. 9 · p. 383* · `journal` · `
 [DOI](https://doi.org/10.1088/0031-9112/26/9/005) · [Evidence](https://iopscience.iop.org/article/10.1088/0031-9112/26/9/005)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-96016e4c9c7b"></a>
+**1975 · New evidence from April 3-4, 1974 Tornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 127* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261928) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2793518552)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10321,6 +19550,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-a8ce78d2d927"></a>
+**1975 · The Idea Corner: A Tornado Generator**
+
+John Alusik et al. (author metadata incomplete) · *Science Activities* · `report` · `context` · `bibliographic`
+
+[Primary source](https://eric.ed.gov/?id=EJ109947) · [Evidence](https://openalex.org/W93231961)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-df5457ad5604"></a>
 **1975 · The Xenia Tornado—At Its Beginning**
 
@@ -10329,6 +19569,17 @@ Virginia J. Bigler · *Weatherwise · vol. 28 · no. 2 · pp. 78–79* · `journ
 [DOI](https://doi.org/10.1080/00431672.1975.9931741)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-980feaaa4bd2"></a>
+**1975 · Tornado outbreak of April 3-4, 1974 : synoptic analysis**
+
+Lee R. Hoxit et al. (author metadata incomplete) · *National Oceanic and Atmospheric Administration (NOAA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://repository.library.noaa.gov/view/noaa/18850) · [Evidence](https://openalex.org/W2923889669)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10373,6 +19624,28 @@ George Haber · *The Sciences · vol. 15 · no. 6 · pp. 15–17* · `journal` �
 [DOI](https://doi.org/10.1002/j.2326-1951.1975.tb01463.x)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-344364f3139e"></a>
+**1974 · A Laboratory Experiment on Composite Tornado-like Vortices Formed by the Interaction of Horizontal Shear and Vertical Instability**
+
+Takeshi Yamazaki et al. (author metadata incomplete) · *Journal of the Faculty of Science, Hokkaido University. Series 7, Geophysics · vol. 4 · no. 2 · pp. 59–68* · `journal` · `context` · `bibliographic`
+
+[Primary source](https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/8692/1/4%282%29_p59-68.pdf) · [Open PDF](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/8692/4(2)_p59-68.pdf) · [Evidence](https://openalex.org/W2101990620)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0ae37a707bf1"></a>
+**1974 · A Preliminary Report on Unique Hail and Tornadic Storm Observations in Central Illinois and Eastern Indiana on 3 April 1974**
+
+Stanley A. Changnon; Gary L. Achtemeier; Ronald C. Grosh; Eugene A. Mueller; Edward J. Silha; Neil G. Towery; Griffith M. Morgan et al. (author metadata incomplete) · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/55661) · [Evidence](https://openalex.org/W2567390706)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10506,6 +19779,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-79deea709204"></a>
+**1974 · TORNADO OR DUST DEVIL: THE ENIGMA OF DESERT WHIRLWINDS**
+
+Sherwood B. Idso; Briant A. Kimball et al. (author metadata incomplete) · *American Scientist · vol. 62 · no. 5 · pp. 530–541* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1974AmSci..62..530I/abstract) · [Evidence](https://openalex.org/W3120414157)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-e489c0bbd0b7"></a>
+**1974 · 大火災に伴う竜巻 被服廠跡に生じた竜巻の研究(防災対策資料)**
+
+相馬 清二 et al. (author metadata incomplete) · *火災 · vol. 24 · no. 2 · pp. 119–129* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520853833606020480) · [Evidence](https://openalex.org/W604832804)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a86df7ed5735"></a>
 **1973 · A TORNADO IN SOUTH YORKSHIRE AND OTHER TORNADOES IN BRITAIN**
 
@@ -10539,6 +19834,28 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-8f9efbcf2b28"></a>
+**1973 · Joliet Tornado of April 6, 1972**
+
+Edward W. Pearl et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 112* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261903) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2733831968)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-1cd0eb9839b3"></a>
+**1973 · Proposed Mechanism of Tornado Formation from Rotating Thunderstorm**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *8th Conference on Severe Local Storms (American Meteorological Society) · pp. 191–196* · `conference` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261902) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2620562100)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-552be049905e"></a>
 **1973 · SIMULTANEOUS OBSERVATION OF TORNADO, WATERSPOUT AND FUNNEL CLOUD**
 
@@ -10558,6 +19875,17 @@ Joseph H. Golden · *Weatherwise* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1080/00431672.1973.9931643) · [Evidence](https://api.crossref.org/works/10.1080%2F00431672.1973.9931643)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-61f0a79ba8a6"></a>
+**1973 · Study of tornado proximity data and an observationally derived model of tornado genesis, A**
+
+Robert A. Maddox; William M. Gray et al. (author metadata incomplete) · *Digital Collections of Colorado (Colorado State University)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10217/239) · [Open PDF](https://mountainscholar.org/bitstreams/654fc2c6-b0ce-4e4c-9b01-6fc9c12f1560/download) · [Evidence](https://openalex.org/W2890367889)
+
+Repository or technical item. Publication format and peer review may be unspecified.
 
 ---
 
@@ -10583,6 +19911,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-fc194c02f418"></a>
+**1973 · The Life Cycle of the Florida Keys Waterspout as the Result of Five Interacting Scales of Motion**
+
+Joseph H. Golden et al. (author metadata incomplete) · *Florida State University* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://purl.flvc.org/fsu/lib/digcoll/etd/2987339) · [Evidence](https://ui.adsabs.harvard.edu/abs/1973PhDT........44G/abstract) · [Evidence](https://openalex.org/W2989718132) · [Evidence](https://openalex.org/W7111824979)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-a2f38128475b"></a>
 **1973 · The Portland-Vancouver Tornado on 5 April 1972**
 
@@ -10591,6 +19930,28 @@ David D. Porter · *Weatherwise · vol. 26 · no. 4 · pp. 175–181* · `journa
 [DOI](https://doi.org/10.1080/00431672.1973.9931656)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-983124ed5df7"></a>
+**1973 · Violent Vortex-Tornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *Kagaku no Jikken · vol. 24 · no. 5 · pp. 395–401* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/262130) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita03.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2795083684)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-099a8fe96f66"></a>
+**1973 · 大火災に伴う竜巻 被服廠跡に生じた竜巻の発生機構に関する研究 (〔日本火災学会〕48年度秋季研究協議会予講)**
+
+相馬 清二 et al. (author metadata incomplete) · *火災 · vol. 23 · no. 4 · pp. 232–233* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cir.nii.ac.jp/crid/1520572358750187520) · [Evidence](https://openalex.org/W604344450)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10613,6 +19974,17 @@ JACK R. COOLEY · *Monthly Weather Review* · `journal` · `direct` · `bibliogr
 [DOI](https://doi.org/10.1175/1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281972%29100%3C0317%3Admaiwa%3E2.3.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-634cc28050da"></a>
+**1972 · Elementary considerations of the fluid mechanics of tornadoes and hurricanes**
+
+S.S. Penner et al. (author metadata incomplete) · *J-GLOBAL · vol. 17 · pp. 351–362* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=201602009106869990) · [Evidence](https://openalex.org/W3204581615)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -10702,6 +20074,39 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-b29a813808bc"></a>
+**1971 · Heavy rain, hail, and tornadoes on 15 May 1968**
+
+Stanley A. Changnon; John Wilson et al. (author metadata incomplete) · *Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2142/102008) · [Evidence](https://openalex.org/W2926267127)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-6c55b08d2808"></a>
+**1971 · O the Dynamic Structure of a Tornado Vortex Near the Ground**
+
+James Frederick Shunk · *Doctoral dissertation (NASA ADS)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1971PhDT........78S/abstract) · [Evidence](https://openalex.org/W3013852357)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-0a58ba72478f"></a>
+**1971 · Proposed Mechanism of Suction Accompanied by Tornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 102* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261891) · [Evidence](https://hdl.handle.net/10605/294441) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W3089200738) · [Evidence](https://openalex.org/W2621140129)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ddde3853b029"></a>
 **1971 · TORNADOES IN SOUTH‐EAST ENGLAND, 25 JANUARY 1971**
 
@@ -10735,6 +20140,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-bc914f29d9be"></a>
+**1970 · An equation for vortex motion including effects of buoyancy and sources with applications to tornadoes**
+
+Robert C. Costen et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2060/19700032427) · [Evidence](https://openalex.org/W794092038)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-7550ebd22e38"></a>
 **1970 · ANTICYCLONIC ROTATION OF TORNADOES QUERIED**
 
@@ -10760,9 +20176,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-061505d331a8"></a>
 **1970 · Estimation of Maximum Wind Speeds in Tornadoes**
 
-PAUL DERGARABEDIAN; FRANCIS FENDELL · *Tellus* · `journal` · `direct` · `bibliographic`
+Paul Dergarabedian; Francis Fendell · *Tellus · vol. 22 · no. 5 · pp. 511–516* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1111/j.2153-3490.1970.tb00513.x) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.2153-3490.1970.tb00513.x)
+[DOI](https://doi.org/10.3402/tellusa.v22i5.10245) · [Evidence](https://openalex.org/W4232722310) · [Evidence](https://doi.org/10.1111/j.2153-3490.1970.tb00517.x) · [Evidence](https://openalex.org/W4245546761) · [Evidence](https://tellusjournal.org/articles/10.3402/tellusa.v22i5.10245) · [Evidence](https://doi.org/10.1111/j.2153-3490.1970.tb00513.x) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.2153-3490.1970.tb00513.x)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -10823,6 +20239,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-6ebae4cc732a"></a>
+**1970 · Topographic influence on tornado tracks and frequencies in Wisconsin and Arkansas**
+
+Robert G. Gallimore; H. Lettau et al. (author metadata incomplete) · *Transactions of the Wisconsin Academy of Sciences, Arts, and Letters* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://digicoll.library.wisc.edu/cgi-bin/WI/WI-idx?type=article&did=WI.WT1970.RGGALIMORE&id=WI.WT1970&isize=text) · [Evidence](https://openalex.org/W123074208)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-f912cef8ed96"></a>
 **1970 · Tornadoes**
 
@@ -10867,6 +20294,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5460add0e453"></a>
+**1969 · On the electrical nature of waterspouts**
+
+V. J. Rossow et al. (author metadata incomplete) · *THUNDERSTORMS AND THUNDERSTORM PHENOMENA, AMERICAN METEOROLOGICAL SOCIETY, CONFERENCE ON SEVERE LOCAL STORMS, 6TH* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/citations/19700042466) · [Evidence](https://openalex.org/W223582670)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-2b43fb5fda89"></a>
+**1969 · On the motion of tornadic vortices**
+
+R. C. Costen et al. (author metadata incomplete) · *AMERICAN GEOPHYSICAL UNION, NATIONAL FALL MEETING* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ntrs.nasa.gov/citations/19700068431) · [Evidence](https://openalex.org/W608036946)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-1de6e4e33206"></a>
 **1969 · PICTURE OF THE MONTH: Early Summer Tornado Situation**
 
@@ -10883,9 +20332,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 S. W. CHI; S. J. YING; C. C. CHANG · *Tellus* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1111/j.2153-3490.1969.tb00477.x) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.2153-3490.1969.tb00477.x) · [Evidence](https://doi.org/10.3402/tellusa.v21i5.10120)
+[DOI](https://doi.org/10.1111/j.2153-3490.1969.tb00477.x) · [Evidence](https://doi.org/10.3402/tellusa.v21i5.10120) · [Evidence](https://openalex.org/W1995436321) · [Evidence](https://api.crossref.org/works/10.1111%2Fj.2153-3490.1969.tb00477.x)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-7edf10b21323"></a>
+**1968 · A Mesometeorological Study of a Subtropical Mesocyclone**
+
+Hideroshi Arakawa; Kazuo Watanabe; Kiyoshi Tsuchiya; T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 68* · `report` · `context` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261851) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W3145673933)
+
+TTU National Wind Institute bibliography places this study in SMRP no. 68 (May 1968). The archive entry lists no. 67 (1967).
 
 ---
 
@@ -10974,6 +20434,17 @@ L. Dean Bark · *Weatherwise · vol. 20 · no. 2 · pp. 62–71* · `journal` ·
 [DOI](https://doi.org/10.1080/00431672.1967.9941090)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-bbd82efcaee4"></a>
+**1967 · A study of an electrostatic-motor drive for tornado vortices.**
+
+V. J. Rossow et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ntrs.nasa.gov/citations/19670046654) · [Evidence](https://openalex.org/W782497755)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -11098,6 +20569,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-8b57251e0ecd"></a>
+**1966 · On the origin of circulation for tornado formation.**
+
+V. J. Rossow et al. (author metadata incomplete) · *NASA Technical Reports Server (NASA)* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://ntrs.nasa.gov/citations/19670035949) · [Evidence](https://openalex.org/W1514682324)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-0daad5124600"></a>
 **1966 · The constraints imposed on tornado-like vortices by the top and bottom boundary conditions**
 
@@ -11186,6 +20668,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-f46dbc5418bb"></a>
+**1965 · A dynamical analysis of the Dallas tornado of 2 April 1957**
+
+James Frederick Shunk · *OakTrust (Texas A&M University Libraries)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/1969.1/ETD-TAMU-1965-THESIS-S562) · [Evidence](https://openalex.org/W2284864841)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-c25f51995d1e"></a>
+**1965 · Causes and behavior of a tornadic fire-whirlwind**
+
+Arthur R. Pirsko; Leo M. Sergius; Carl W. Hickerson · *USDA Forest Service · PSW-61* · `report` · `context` · `bibliographic`
+
+[Primary source](https://research.fs.usda.gov/treesearch/42171) · [Open PDF](https://research.fs.usda.gov/download/treesearch/42171.pdf) · [Evidence](https://openalex.org/W3019614900)
+
+Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
 <a id="ref-32dde4773e31"></a>
 **1965 · HURRICANE-INDUCED TORNADOES AND THEIR DISTRIBUTION**
 
@@ -11230,6 +20734,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-803e89339e26"></a>
+**1965 · The Illinois Tornadoes of 17 and 22 April 1963**
+
+Joseph Richard Goldman et al. (author metadata incomplete) · *University of Chicago, Satellite and Mesometeorology Research Project · SMRP Research Paper 39* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/261813) · [Evidence](https://hdl.handle.net/10605/261817) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2792156844) · [Evidence](https://openalex.org/W2884647513)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-75cc79fd23f3"></a>
 **1965 · The Palm Sunday Tornadoes of 1965**
 
@@ -11252,6 +20767,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c0fdaec04576"></a>
+**1965 · THE SHELL STRUCTURE OF THE VISIBLE TORNADO VORTEX**
+
+James C. Devine · *Defense Technical Information Center* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://apps.dtic.mil/sti/pdfs/AD0618549.pdf) · [Evidence](https://openalex.org/W3083389402)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-ea2a861dd8bd"></a>
 **1965 · The tornado at Tarnagulla, Victoria - September 1964**
 
@@ -11271,6 +20797,17 @@ R.R. Brook · *Australian Meteorological Magazine* · `journal` · `direct` · `
 [DOI](https://doi.org/10.1071/es65020) · [Evidence](https://api.crossref.org/works/10.1071%2Fes65020)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-a9493194e300"></a>
+**1965 · Variations of Tornadoes and Mesotornadoes**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *Southwest Collection, Texas Tech University* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/294442) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2944629043)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -11329,6 +20866,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c0729996a7ac"></a>
+**1963 · Aerodynamic and Electrodynamic Processes in Tornadoes**
+
+Eugene M. Wilkins · *SHAREOK (University of Oklahoma; University of Central Oklahoma)* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/11244/1621) · [Evidence](https://openalex.org/W3127823529)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="browning1963"></a>
 ### 1963 · Airflow and Structure of a Tornadic Storm
 
@@ -11346,6 +20894,17 @@ Reconstructs airflow and storm structure to connect the parent thunderstorm with
 [DOI](https://doi.org/10.1175/1520-0469%281963%29020%3C0533%3Aaasoat%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281963%29020%3C0533%3Aaasoat%3E2.0.co%3B2)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-5d4e0bde03b3"></a>
+**1963 · Report on a tornado at Malta, 14 October, 1960**
+
+Trevor Kirk; Dan Dean et al. (author metadata incomplete) · *HMSO eBooks* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://www.um.edu.mt/library/oar/handle/123456789/3403) · [Evidence](https://openalex.org/W2519512904)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -11368,6 +20927,17 @@ J. S. Turner; D. K. Lilly · *Journal of the Atmospheric Sciences* · `journal` 
 [DOI](https://doi.org/10.1175/1520-0469%281963%29020%3C0468%3Atcwtv%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0469%281963%29020%3C0468%3Atcwtv%3E2.0.co%3B2)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-2969aef73d3d"></a>
+**1963 · THE TORNADO**
+
+R. G. Veryard · *Weather · vol. 18 · no. 1 · pp. 3–4* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1963.tb05134.x) · [Evidence](https://openalex.org/W4239674463)
+
+R. G. Veryard in Weather volume 18, a different issue and page range from the 1946 item. The extent of textual overlap is unresolved.
 
 ---
 
@@ -11448,6 +21018,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-b99c5e3e3b48"></a>
+**1961 · "Report on the Chicago Tornado of March 4, 1961" by Brown, R.A. and Fujita, T., Research Paper #1, 1961**
+
+Tetsuya Theodore. Fujita; R. A. Brown et al. (author metadata incomplete) · *University of Michigan Library Repository* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2027/uiug.30112077634365) · [Evidence](https://openalex.org/W2791032391)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-8cd10eeb497a"></a>
 **1961 · A premonsoon thunderstorm with tornadic characteristics at Calcutta**
 
@@ -11500,6 +21081,17 @@ FRANK B. DINWIDDIE · *Monthly Weather Review* · `journal` · `direct` · `bibl
 [DOI](https://doi.org/10.1175/1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281961%29089%3C0020%3Awntnnh%3E2.0.co%3B2)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-83a5f741d988"></a>
+**1960 · A Detailed Analysis of the Fargo Tornadoes of June 20, 1957**
+
+T. Theodore Fujita et al. (author metadata incomplete) · *U.S. Weather Bureau · Research Paper 42* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/10605/262102) · [Evidence](https://hdl.handle.net/10605/262088) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W3183725670) · [Evidence](https://library.oarcloud.noaa.gov/noaa_documents.lib/NOAA_historic_documents/WB/Research_papers/WB_Research_Paper_42.pdf) · [Evidence](https://openalex.org/W2791690308)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -11871,7 +21463,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 R.W. Neathery · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/0016-0032%2857%2990120-5) · [Evidence](https://api.crossref.org/works/10.1016%2F0016-0032%2857%2990120-5)
+[DOI](https://doi.org/10.1016/0016-0032%2857%2990120-5) · [Evidence](https://ueaeprints.uea.ac.uk/id/eprint/78612/) · [Evidence](https://openalex.org/W3135935835) · [Evidence](https://api.crossref.org/works/10.1016%2F0016-0032%2857%2990120-5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -12097,6 +21689,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-c5f095b3bdbb"></a>
+**1954 · The Waco tornado of May 11, 1953**
+
+J. Robert. Stinson et al. (author metadata incomplete) · *University of Michigan Library Repository* · `report` · `direct` · `bibliographic`
+
+[Primary source](https://hdl.handle.net/2027/uiug.30112113025453) · [Evidence](https://openalex.org/W7204320337)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-e3160db5cbfa"></a>
 **1954 · TORNADO–PRESSURE JUMP LINE SITUATION OF MARCH 18, 1954**
 
@@ -12306,6 +21909,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-37f4b1000742"></a>
+**1951 · 安倍川(靜岡)川口に発生した竜巻について**
+
+上坂 太郎 et al. (author metadata incomplete) · *日本航海学会誌 · vol. 4 · no. 4 · pp. 141–144* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/naid/110006445450) · [Evidence](https://openalex.org/W391444505)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-6c2a79ad4f05"></a>
 **1950 · A DECEMBER STORM ACCOMPANIED BY TORNADOES**
 
@@ -12438,6 +22052,17 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-7c624ac1494b"></a>
+**1946 · THE TORNADO**
+
+R. G. Veryard · *Weather · vol. 1 · no. 3 · pp. 89–91* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/j.1477-8696.1946.tb00043.x) · [Evidence](https://openalex.org/W4232014661)
+
+A Weather contribution by R. G. Veryard in volume 1, separate from earlier works named The Tornado.
+
+---
+
 <a id="ref-988d61c20895"></a>
 **1946 · WATERSPOUTS IN THE NORTH SEA**
 
@@ -12454,7 +22079,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 Markus Båth · *Geografiska Annaler* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1080/20014422.1945.11880744) · [Evidence](https://api.crossref.org/works/10.1080%2F20014422.1945.11880744)
+[DOI](https://doi.org/10.1080/20014422.1945.11880744) · [Evidence](https://doi.org/10.2307/520070) · [Evidence](https://api.crossref.org/works/10.1080%2F20014422.1945.11880744)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -13087,6 +22712,17 @@ OpenAlex metadata. Historical record. Journals of the period also carried short 
 
 ---
 
+<a id="ref-92b3260a7d77"></a>
+**1927 · On Tornadoes.**
+
+Author not identified in available metadata · *Canadian Medical Association Journal · vol. 17 · no. 12 · p. 1515* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://pmc.ncbi.nlm.nih.gov/articles/PMC407745/) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/20316631/) · [Evidence](https://openalex.org/W4298272158)
+
+The available metadata does not establish a byline.
+
+---
+
 <a id="ref-ab2e08867d47"></a>
 **1927 · Our Worst Storm, the Tornado**
 
@@ -13271,6 +22907,17 @@ CLARENCE J. ROOT · *Monthly Weather Review* · `journal` · `direct` · `biblio
 [DOI](https://doi.org/10.1175/1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281926%2954%3C58%3Asot%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-c0bd02111b39"></a>
+**1926 · The Murphysboro Tornado**
+
+W. O. Blanchard et al. (author metadata incomplete) · *The Scientific monthly/Scientific monthly · vol. 23 · no. 5 · pp. 434–446* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1926SciMo..23..434B/abstract) · [Evidence](https://openalex.org/W3083445712)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -14187,6 +23834,17 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-5d3191762747"></a>
+**1917 · Brief Notes on the New Castle Tornado**
+
+Carleton Beals et al. (author metadata incomplete) · *Proceedings of the Indiana Academy of Science · vol. 27 · pp. 219–220* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://journals.iupui.edu/index.php/ias/article/download/13305/13342) · [Evidence](https://openalex.org/W2208050055)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-5d4359aa8b35"></a>
 **1917 · THE TORNADOES AND WINDSTORMS OF MAY 25–JUNE 6, 1917**
 
@@ -14286,6 +23944,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-59a1b15e2c64"></a>
+**1914 · A Tornado at Watertown, South Dakota, June 23, 1914**
+
+J. Gladden Hutton et al. (author metadata incomplete) · *Proceedings of the Indiana Academy of Science · vol. 24 · pp. 471–484* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://journals.iupui.edu/index.php/ias/article/download/14354/14435) · [Evidence](https://openalex.org/W2154935960)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-692d8d9836ca"></a>
 **1913 · IOWA-NEBRASKA TORNADOES OF MARCH 23, 1913**
 
@@ -14294,6 +23963,17 @@ G. A. LOVELAND · *Monthly Weather Review* · `journal` · `direct` · `bibliogr
 [DOI](https://doi.org/10.1175/1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281913%2941%3C566%3Aitom%3E2.0.co%3B2)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-80a4829d1967"></a>
+**1913 · The Omaha Tornado**
+
+William F. Rigge · *The Creighton Chronicle · vol. 4 · no. 7* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://cdr.creighton.edu/items/33e52de9-e15d-4508-ad12-7833130c15c0) · [Open PDF](https://cdr.creighton.edu/bitstreams/7a84bf8e-c6a2-44cc-b265-17798119ac8a/download) · [Evidence](https://openalex.org/W2901007390)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -14456,7 +24136,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 J. M. SHERIER · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1988784949)
+[DOI](https://doi.org/10.1175/1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://doi.org/10.1175/1520-0493-39.11.1683) · [Evidence](https://api.crossref.org/works/10.1175%2F1520-0493%281911%2939%3C1683%3Atndion%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1988784949)
 
 Crossref + OpenAlex metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -15397,14 +25077,36 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-a2024d3b640d"></a>
+**1896 · A "Tornado" in Rush County, Indiana, August 1, 1896**
+
+W. P. Shannon et al. (author metadata incomplete) · *Proceedings of the Indiana Academy of Science · vol. 6 · pp. 65–67* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://journals.iupui.edu/index.php/ias/article/download/13072/13108) · [Evidence](https://openalex.org/W2294072065)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-bd90853bfce4"></a>
 **1896 · Experiment illustrating the formation of the Tornado cloud**
 
 W. H. Dines · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/qj.4970229707) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.4970229707)
+[DOI](https://doi.org/10.1002/qj.4970229707) · [Evidence](https://doi.org/10.1002/j.1477-8696.1954.tb01811.x) · [Evidence](https://openalex.org/W2128735461) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.4970229707)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-f91bfc7ae660"></a>
+**1896 · Le tornado d'Asnières**
+
+Maurice Farman et al. (author metadata incomplete) · *BSBA · vol. 2 · pp. 202–207* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1896BSBA....2..202F/abstract) · [Evidence](https://openalex.org/W3000494639)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -15523,7 +25225,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 H. M. Stanley · *Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1126/science.ns-20.499.124) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-20.499.124)
+[DOI](https://doi.org/10.1126/science.ns-20.499.124) · [Evidence](https://doi.org/10.1126/science.ns-20.499.124.a) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/17744452/) · [Evidence](https://openalex.org/W2079114159) · [Evidence](https://doi.org/10.1126/science.ns-20.499.124-a) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-20.499.124)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -15559,6 +25261,17 @@ H. A. Hazen · *Science* · `journal` · `direct` · `bibliographic`
 [DOI](https://doi.org/10.1126/science.ns-17.434.304) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-17.434.304)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-60fc127af505"></a>
+**1891 · Le Tornado du 18 Aout 1890 en Bretagne**
+
+Camille Flammarion; Guillaume Jeannel et al. (author metadata incomplete) · *L'Astronomie · vol. 10 · pp. 173–180* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1891LAstr..10..173F/abstract) · [Evidence](https://openalex.org/W3048215299)
+
+Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
@@ -15705,14 +25418,36 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-f1a5e0e34fa6"></a>
+**1889 · Ferrel's convectional theory of tornadoes**
+
+William Morris Davis; Charles Emerson Curry et al. (author metadata incomplete) · *American Meteorological Society eBooks* · `book` · `direct` · `bibliographic`
+
+[Primary source](https://ci.nii.ac.jp/ncid/BA80213811) · [Evidence](https://openalex.org/W629506546)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-c9ba46932088"></a>
 **1889 · Something About Tornadoes**
 
-J. P. Finley · *Science* · `journal` · `direct` · `bibliographic`
+J. P. Finley · *Science · vol. ns-13 · no. 313 · p. 83* · `journal` · `direct` · `bibliographic`
 
 [DOI](https://doi.org/10.1126/science.ns-13.313.83) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-13.313.83)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-dd0fc803e75b"></a>
+**1889 · Something About Tornadoes**
+
+J. P. Finley · *Science · vol. ns-13 · no. 314 · pp. 105–108* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-13.314.105) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/17790070/) · [Evidence](https://openalex.org/W3200662791)
+
+A second numbered issue of Science with separate pages by Finley. Retain this installment with its own citation.
 
 ---
 
@@ -15776,7 +25511,7 @@ No reliable author byline in the available metadata.
 
 E. B. Garriatt · *Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1126/science.ns-10.233.48.a) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-10.233.48.a)
+[DOI](https://doi.org/10.1126/science.ns-10.233.48.a) · [Evidence](https://doi.org/10.1126/science.ns-10.233.48) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-10.233.48.a)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -15787,7 +25522,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 W. W. Anderson · *Science · vol. ns-10 · no. 256 · pp. 323–324* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1126/science.ns-10.256.323.b) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-10.256.323.b)
+[DOI](https://doi.org/10.1126/science.ns-10.256.323.b) · [Evidence](https://doi.org/10.1126/science.ns-10.256.323-a) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-10.256.323.b)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -15818,11 +25553,22 @@ Metadata and topic checked. Results and code execution remain unverified.
 <a id="ref-2bdb28f01df7"></a>
 **1886 · A Tornado Brood in Hampshire county, Mass**
 
-H. W. Parker · *Science* · `journal` · `direct` · `bibliographic`
+H. W. Parker · *Science · vol. ns-7 · no. 157 · pp. 118–119* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1126/science.ns-7.157.118-b) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-7.157.118-b)
+[DOI](https://doi.org/10.1126/science.ns-7.157.118-b) · [Evidence](https://doi.org/10.1126/science.ns-7.157.118.b) · [Evidence](https://openalex.org/W4236010943) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-7.157.118-b)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-e7c2b2204227"></a>
+**1886 · A Tornado Brood in Hampshire County, Mass.**
+
+H. W. P. · *Science · vol. ns-7 · no. 161 · p. 220* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1126/science.ns-7.161.220-c) · [Evidence](https://doi.org/10.1126/science.ns-7.161.220.c) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/17817330/) · [Evidence](https://openalex.org/W2028610153)
+
+H. W. P. in Science issue 161, p. 220. The initial account is in issue 157, pp. 118–119.
 
 ---
 
@@ -15837,12 +25583,23 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-eb89ad3c899d"></a>
+**1886 · An Account of the Tornado Which Visited Saint Cloud, Minnesota, April 14, 1886**
+
+C. W. Hall et al. (author metadata incomplete) · *Journal of the Minnesota Academy of Science · vol. 3 · no. 1 · pp. 155–160* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.morris.umn.edu/cgi/viewcontent.cgi?article=1097&context=jmas) · [Evidence](https://openalex.org/W3199879504)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-0986c81ea132"></a>
 **1886 · Festoon Clouds of a Tornado**
 
 H. W. P. · *Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1126/science.ns-7.157.124-c) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-7.157.124-c)
+[DOI](https://doi.org/10.1126/science.ns-7.157.124-c) · [Evidence](https://doi.org/10.1126/science.ns-7.157.124.c) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/17816354/) · [Evidence](https://openalex.org/W2054974137) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-7.157.124-c)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -15870,6 +25627,17 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 ---
 
+<a id="ref-99180ffa7901"></a>
+**1885 · Le Tornado de l'Orne**
+
+Eugene Vimont et al. (author metadata incomplete) · *L'Astronomie · vol. 4 · pp. 147–152* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://ui.adsabs.harvard.edu/abs/1885LAstr...4..147V/abstract) · [Evidence](https://openalex.org/W3157364829)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-36a471c209ac"></a>
 **1885 · The Recent Tornadoes**
 
@@ -15886,7 +25654,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 James MacFarlane · *Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1126/science.ns-3.59.346-b) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-3.59.346-b)
+[DOI](https://doi.org/10.1126/science.ns-3.59.346-b) · [Evidence](https://doi.org/10.1126/science.ns-3.59.346.b) · [Evidence](https://openalex.org/W4241954711) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-3.59.346-b)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -16244,6 +26012,17 @@ No reliable author byline in the available metadata.
 
 ---
 
+<a id="ref-3c08699270d2"></a>
+**1877 · Tornadoes and Cyclones**
+
+T. L. Rosser et al. (author metadata incomplete) · *Journal of the Minnesota Academy of Science · vol. 1 · no. 4 · pp. 309–314* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://digitalcommons.morris.umn.edu/cgi/viewcontent.cgi?article=1026&context=jmas) · [Evidence](https://openalex.org/W3208829011)
+
+Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
 <a id="ref-60e206faa5d3"></a>
 **1876 · The Recent Tornado**
 
@@ -16436,7 +26215,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 A.D. Bache · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/s0016-0032%2841%2990863-3) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2841%2990863-3)
+[DOI](https://doi.org/10.1016/s0016-0032%2841%2990863-3) · [Evidence](https://doi.org/10.1016/s0016-0032%2841%2990944-4) · [Evidence](https://openalex.org/W4246706780) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2841%2990863-3)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -16447,7 +26226,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 W.C. Redfield · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/s0016-0032%2841%2990899-2) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2841%2990899-2) · [Evidence](https://doi.org/10.1080/14786444108650237)
+[DOI](https://doi.org/10.1016/s0016-0032%2841%2990899-2) · [Evidence](https://doi.org/10.1016/s0016-0032%2841%2991065-7) · [Evidence](https://openalex.org/W4232224036) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2841%2990899-2) · [Evidence](https://doi.org/10.1080/14786444108650237)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 
@@ -16461,6 +26240,17 @@ H. Tooley · *Journal of the Franklin Institute* · `journal` · `direct` · `bi
 [DOI](https://doi.org/10.1016/s0016-0032%2840%2991328-x) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2840%2991328-x)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
+
+---
+
+<a id="ref-57e126567fea"></a>
+**1840 · The Natchez Tornado**
+
+Author not identified in available metadata · *The Western Journal of Medicine and Surgery · vol. 2 · no. 1 · pp. 74–78* · `journal` · `direct` · `bibliographic`
+
+[Primary source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10351857/) · [Evidence](https://pubmed.ncbi.nlm.nih.gov/38207422/) · [Evidence](https://openalex.org/W4390792560)
+
+The available metadata does not establish a byline. The July 1840 account on pages 74–78. The September announcement is a separate item.
 
 ---
 
@@ -16491,7 +26281,7 @@ Crossref metadata. Historical record. Journals of the period also carried short 
 
 R. Hare · *Journal of the Franklin Institute · vol. 24 · no. 1 · pp. 56–60* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/s0016-0032%2837%2991506-0) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2837%2991506-0)
+[DOI](https://doi.org/10.1016/s0016-0032%2837%2991506-0) · [Evidence](https://doi.org/10.2307/1004958) · [Evidence](https://openalex.org/W2502335277) · [Evidence](https://api.crossref.org/works/10.1016%2Fs0016-0032%2837%2991506-0)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 

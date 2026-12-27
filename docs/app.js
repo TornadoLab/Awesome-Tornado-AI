@@ -5,8 +5,10 @@
   const $ = id => document.getElementById(id);
   const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const byId = new Map(papers.map(p => [p.id, p]));
+  const exactIds = new Set(papers.map(p=>p.id.toLowerCase()));
   const categoryNames = new Map(categories.map(c => [c.id, c.name]));
-  const state = {q:'', category:'', scope:'', year:'', status:'', curation:'', sort:'newest', code:false, recent:false, pdf:false, saved:false, route:'', limit:12};
+  const editions = [...new Set(papers.map(p=>p.added_in).filter(Boolean))].sort((a,b)=>b.localeCompare(a,'en',{numeric:true}));
+  const state = {q:'', category:'', scope:'', year:'', status:'', curation:'', edition:'', sort:'newest', code:false,github:false, recent:false, pdf:false, saved:false, route:'', limit:12};
   const storageKey = 'tornadolab-reading-list-v1';
   let saved = new Set();
   let toastTimer;
@@ -19,6 +21,9 @@
     try {return decodeURIComponent(u);} catch (_) {return u;}
   };
   const byline = p => p.authors.length ? p.authors.join('; ') + (p.authors_complete?'':' et al. — author metadata incomplete') : 'Author not identified in available metadata';
+  const isGitHub = p => p.code_url?.startsWith('https://github.com/');
+  const statusLabel = p => ({abstract:'Meeting abstract / presentation', conference:'Conference paper'}[p.publication_status] || p.publication_status);
+  const linkLabel = p => p.open_pdf_url===p.url ? 'Open PDF' : p.index_only ? 'Index' : p.publication_status==='abstract' ? 'Abstract' : p.publication_status==='thesis' ? 'Thesis' : p.publication_status==='book' ? 'Book' : p.publication_status==='report' ? 'Report' : 'Paper';
   const venueLine = p => [p.venue,p.citation_locator].filter(Boolean).join(' · ');
   const plainSearch = p => [p.id,p.title,...p.authors,p.venue,p.doi,p.arxiv,p.url,p.code_url,p.citation_locator,p.caveat,...p.sources,...p.sources.map(decodeSource),p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
   const searchIndex = new Map(papers.map(p => [p.id,plainSearch(p)]));
@@ -30,9 +35,9 @@
   }
   function syncHash() {
     const params = new URLSearchParams();
-    for (const key of ['q','category','scope','year','status','curation','route']) if (state[key]) params.set(key,state[key]);
+    for (const key of ['q','category','scope','year','status','curation','edition','route']) if (state[key]) params.set(key,state[key]);
     if (state.sort !== 'newest') params.set('sort',state.sort);
-    for (const key of ['code','recent','pdf']) if (state[key]) params.set(key,'1');
+    for (const key of ['code','github','recent','pdf']) if (state[key]) params.set(key,'1');
     if (state.saved) params.set('saved','1');
     try { history.replaceState(null,'',location.pathname + location.search + '#collection' + (params.size ? '?' + params.toString() : '')); }
     catch (_) { /* file:// history policy varies between browsers. */ }
@@ -41,20 +46,21 @@
     const query = location.hash.split('?')[1];
     if (!query) return;
     const params = new URLSearchParams(query);
-    for (const key of ['q','category','scope','year','status','curation','route']) state[key] = params.get(key) || '';
-    for (const key of ['code','saved','recent','pdf']) state[key] = params.get(key) === '1';
+    for (const key of ['q','category','scope','year','status','curation','edition','route']) state[key] = params.get(key) || '';
+    for (const key of ['code','github','saved','recent','pdf']) state[key] = params.get(key) === '1';
     state.sort = ['newest','oldest','title'].includes(params.get('sort')) ? params.get('sort') : 'newest';
     if (!categories.some(c => c.id === state.category)) state.category = '';
     if (!routes.some(r => r.id === state.route)) state.route = '';
     if (!['','direct','context','transfer'].includes(state.scope)) state.scope = '';
     if (!['','annotated','bibliographic'].includes(state.curation)) state.curation = '';
     if (![...$('status').options].some(option=>option.value===state.status)) state.status = '';
+    if (state.recent || ![...editions,'earlier'].includes(state.edition)) state.edition = '';
     if (!papers.some(p => String(p.year) === state.year)) state.year = '';
   }
   function syncControls() {
     $('search').value = state.q;
-    for (const key of ['scope','year','status','curation','sort']) $(key).value = state[key];
-    for (const key of ['code','recent','pdf']) $(key+'-only').checked = state[key];
+    for (const key of ['scope','year','status','curation','edition','sort']) $(key).value = state[key];
+    for (const key of ['code','github','recent','pdf']) $(key+'-only').checked = state[key];
     $('saved-toggle').setAttribute('aria-pressed',String(state.saved));
     $('saved-count').textContent = saved.size;
   }
@@ -67,22 +73,25 @@
     const credit = p.title_disambiguation || !p.authors.length ? shortAuthor+' · '+venueLine(p) : shortAuthor;
     return `<article class="paper-card" data-id="${p.id}">
       <button class="save-button ${saved.has(p.id)?'saved':''}" data-save="${p.id}" aria-pressed="${saved.has(p.id)}" aria-label="${saved.has(p.id)?'Remove from':'Add to'} reading list: ${escape(p.title)}">${saved.has(p.id)?'★':'☆'}</button>
-      <div class="paper-meta"><span class="year">${p.year}</span><span>/</span><span>${escape(p.publication_status.toUpperCase())}</span><span>· ${escape(p.record_type.toUpperCase())}</span>${p.code_url?'<span>· CODE</span>':''}${p.open_pdf_url?'<span>· PDF</span>':''}</div>
+      <div class="paper-meta"><span class="year">${p.year}</span><span>/</span><span>${escape(statusLabel(p).toUpperCase())}</span><span>· ${escape(p.record_type.toUpperCase())}</span>${p.code_url?'<span>· CODE</span>':''}${p.open_pdf_url?'<span>· PDF</span>':''}</div>
       <h3><button data-open="${p.id}">${escape(p.title)}</button></h3>
       <p class="paper-author">${escape(credit)} · ${escape(categoryNames.get(p.category))}</p>
       <p class="paper-summary">${escape(p.summary)}</p>
-      <div class="paper-bottom"><span class="scope"><b class="dot ${p.scope}"></b>${p.scope}</span><div class="paper-links"><button class="text-button" data-open="${p.id}">Details</button>${p.open_pdf_url?`<a href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer" aria-label="Open PDF: ${escape(p.title)}">PDF ↗</a>`:''}${p.code_url?`<a href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">Code ↗</a>`:''}<a href="${escape(p.url)}" target="_blank" rel="noopener noreferrer" aria-label="Primary source: ${escape(p.title)}">Paper ↗</a></div></div>
+      <div class="paper-bottom"><span class="scope"><b class="dot ${p.scope}"></b>${p.scope}</span><div class="paper-links"><button class="text-button" data-open="${p.id}">Details</button>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer" aria-label="Open PDF: ${escape(p.title)}">PDF ↗</a>`:''}${p.code_url?`<a href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">${isGitHub(p)?'GitHub':'Code'} ↗</a>`:''}<a href="${escape(p.url)}" target="_blank" rel="noopener noreferrer" aria-label="${linkLabel(p)}: ${escape(p.title)}">${linkLabel(p)} ↗</a></div></div>
     </article>`;
   }
   function render(updateHash=true) {
     const tokens = state.q.toLowerCase().trim().split(/\s+/).filter(Boolean);
     const route = routes.find(r=>r.id===state.route);
-    filtered = papers.filter(p => tokens.every(t=>searchIndex.get(p.id).includes(t)) &&
+    const exactId = tokens.length===1 && exactIds.has(tokens[0]) ? tokens[0] : '';
+    filtered = papers.filter(p => (exactId ? p.id.toLowerCase()===exactId : tokens.every(t=>searchIndex.get(p.id).includes(t))) &&
       (!state.category || p.category===state.category) && (!state.scope || p.scope===state.scope) &&
-      (!state.year || String(p.year)===state.year) && (!state.status || p.publication_status===state.status) &&
+      (!state.year || String(p.year)===state.year) && (!state.status || (state.status==='nonabstract' ? p.publication_status!=='abstract' : p.publication_status===state.status)) &&
       (!state.curation || p.record_type===state.curation) &&
+      (!state.edition || (state.edition==='earlier' ? !p.added_in : p.added_in===state.edition)) &&
       (!state.recent || p.added_in===config.edition) && (!state.pdf || p.open_pdf_url) &&
-      (!state.code || p.code_url) && (!state.saved || saved.has(p.id)) && (!route || route.papers.includes(p.id)));
+      (!state.code || p.code_url) && (!state.github || isGitHub(p)) &&
+      (!state.saved || saved.has(p.id)) && (!route || route.papers.includes(p.id)));
     filtered.sort((a,b) => state.sort==='title' ? a.title.localeCompare(b.title) :
       (state.sort==='oldest' ? a.year-b.year : b.year-a.year) ||
       Number(b.record_type==='annotated')-Number(a.record_type==='annotated') || a.title.localeCompare(b.title));
@@ -98,7 +107,7 @@
     if (updateHash) syncHash();
   }
   function reset() {
-    Object.assign(state,{q:'',category:'',scope:'',year:'',status:'',curation:'',sort:'newest',code:false,recent:false,pdf:false,saved:false,route:'',limit:12});
+    Object.assign(state,{q:'',category:'',scope:'',year:'',status:'',curation:'',edition:'',sort:'newest',code:false,github:false,recent:false,pdf:false,saved:false,route:'',limit:12});
     render();
   }
   function savePaper(id) {
@@ -111,7 +120,7 @@
   function openPaper(id) {
     const p = byId.get(id); if (!p) return;
     $('dialog-body').innerHTML = `
-      <div class="dialog-meta">${p.year} / ${escape(p.publication_status.toUpperCase())} / ${escape(p.scope.toUpperCase())} / ${escape(p.record_type.toUpperCase())}</div>
+      <div class="dialog-meta">${p.year} / ${escape(statusLabel(p).toUpperCase())} / ${escape(p.scope.toUpperCase())} / ${escape(p.record_type.toUpperCase())}</div>
       <h2 class="dialog-title" id="dialog-title">${escape(p.title)}</h2>
       <p class="dialog-authors">${escape(byline(p))}<br>${escape(venueLine(p))}</p>
       <p class="dialog-abstract">${escape(p.summary)}</p><p class="dialog-zh" lang="zh-CN">${escape(p.summary_zh)}</p>
@@ -119,7 +128,7 @@
       <p class="caution">${escape(p.caveat)}</p>
       ${p.code_url?'':'<p class="provenance">Code repository: not verified in this snapshot. This does not mean no code exists.</p>'}
       <p class="provenance">Verification: ${escape(p.verification.level)} · checked ${escape(p.verification.checked_on)} · independently reproduced: ${p.verification.reproduced?'yes':'no'}${p.preprint_year?` · initial preprint ${p.preprint_year}`:''}.</p>
-      <div class="dialog-links"><a class="button primary" href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">Primary source ↗</a>${p.open_pdf_url?`<a class="button ghost" href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>`:''}${p.materials_url?`<a class="button ghost" href="${escape(p.materials_url)}" target="_blank" rel="noopener noreferrer">Research materials ↗</a>`:''}${p.code_url?`<a class="button ghost" href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">Author-linked code ↗</a>`:''}<button class="button ghost" data-copy="${p.id}">Copy BibTeX</button><button class="button ghost" data-save="${p.id}">Toggle reading list ☆</button></div>
+      <div class="dialog-links"><a class="button primary" href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">${p.open_pdf_url===p.url?'Open PDF':p.index_only?'Bibliographic index':p.publication_status==='abstract'?'Meeting record':'Primary source'} ↗</a>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a class="button ghost" href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>`:''}${p.materials_url?`<a class="button ghost" href="${escape(p.materials_url)}" target="_blank" rel="noopener noreferrer">${p.publication_status==='abstract'?'Presentation materials':'Research materials'} ↗</a>`:''}${p.code_url?`<a class="button ghost" href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">Author-linked code ↗</a>`:''}${p.related_code_url?`<a class="button ghost" href="${escape(p.related_code_url)}" target="_blank" rel="noopener noreferrer">Related software ↗</a>`:''}<button class="button ghost" data-copy="${p.id}">Copy BibTeX</button><button class="button ghost" data-save="${p.id}">Toggle reading list ☆</button></div>
       <details><summary class="dialog-bibsummary">Inspect bibliographic metadata</summary><pre class="bib-box">${escape(p.bibtex)}</pre></details>
       <p class="provenance">Sources, versions and related material</p><div class="source-list">${p.sources.map((u,i)=>`<p><a href="${escape(u)}" target="_blank" rel="noopener noreferrer">${i+1}. ${escape(u)} ↗</a></p>`).join('')}</div>`;
     if (!$('paper-dialog').open) $('paper-dialog').showModal();
@@ -142,8 +151,8 @@
     const route=event.target.closest('[data-route]'); if(route){reset();state.route=route.dataset.route;render();$('collection').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}
   });
   $('search').addEventListener('input',e=>{state.q=e.target.value;state.limit=12;render();});
-  for(const key of ['scope','year','status','curation','sort']) $(key).addEventListener('change',e=>{state[key]=e.target.value;state.limit=12;render();});
-  for (const key of ['code','recent','pdf']) $(key+'-only').addEventListener('change',e=>{state[key]=e.target.checked;state.limit=12;render();});
+  for(const key of ['scope','year','status','curation','edition','sort']) $(key).addEventListener('change',e=>{state[key]=e.target.value;if (key==='edition' && state.edition) state.recent=false;state.limit=12;render();});
+  for (const key of ['code','github','recent','pdf']) $(key+'-only').addEventListener('change',e=>{state[key]=e.target.checked;if (key==='recent' && state.recent) state.edition='';state.limit=12;render();});
   $('saved-toggle').addEventListener('click',()=>{state.saved=!state.saved;state.limit=12;render();});
   $('clear-filters').addEventListener('click',reset);
   $('load-more').addEventListener('click',()=>{state.limit+=12;render(false);});
@@ -166,7 +175,9 @@
   $('stat-categories').textContent=categories.length;
   $('stat-years').textContent=`${Math.min(...papers.map(p=>p.year))}—${Math.max(...papers.map(p=>p.year))}`;
   $('stat-date').textContent=config.snapshot_date;
-  $('curation-counts').textContent=`${papers.filter(p=>p.record_type==='annotated').length} annotated papers · ${papers.filter(p=>p.record_type==='bibliographic').length} bibliographic records · ${papers.filter(p=>p.code_url).length} with code · ${papers.filter(p=>p.open_pdf_url).length} open PDFs`;
+  $('curation-counts').textContent=`${papers.filter(p=>p.record_type==='annotated').length} annotated papers · ${papers.filter(p=>p.record_type==='bibliographic').length} bibliographic records · ${papers.filter(p=>p.publication_status==='abstract').length} meeting abstracts or presentations · ${papers.filter(p=>p.code_url).length} with code (${papers.filter(isGitHub).length} on GitHub) · ${papers.filter(p=>p.open_pdf_url).length} open PDFs`;
+  for (const edition of editions) $('edition').add(new Option('Version '+edition,edition));
+  if (papers.some(p=>!p.added_in)) $('edition').add(new Option('Earlier entries','earlier'));
   $('year').innerHTML+=[...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a).map(y=>`<option value="${y}">${y}</option>`).join('');
   $('route-cards').innerHTML=routes.map(r=>`<button class="route-card" data-route="${r.id}"><small>${escape(r.level)}</small><span class="route-arrow" aria-hidden="true">↗</span><h3>${escape(r.name)}</h3><p>${escape(r.description)}</p></button>`).join('');
   restoreFilters();

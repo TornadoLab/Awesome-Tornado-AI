@@ -1,6 +1,6 @@
 # Transferable weather AI
 
-可迁移的天气 AI 方法 · 6 records · snapshot 2026-12-26
+可迁移的天气 AI 方法 · 6 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 

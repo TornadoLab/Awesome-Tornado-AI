@@ -54,6 +54,12 @@ class CatalogTests(unittest.TestCase):
         self.assertNotRegex(target,r'[<>()]')
     def test_csv_formula_escape(self):
         p=copy.deepcopy(self.data[0][0]);p['title']='=1+1';self.assertIn("'=1+1",csv_text([p]))
+    def test_exact_identifier_takes_precedence_over_prefix(self):
+        papers=self.data[0]
+        for key in ('sandmael2023','sandmael2023hwt'):
+            self.assertEqual([p['id'] for p in filter_papers(papers,key.upper())],[key])
+        self.assertGreaterEqual(len(filter_papers(papers,'sandmael202')),2)
+
     def test_identifier_search(self):
         papers=self.data[0]
         for key in ('doi','arxiv','code_url'):
@@ -123,7 +129,8 @@ class CatalogTests(unittest.TestCase):
         self.assertIn('Author not identified', bibtex(p))
         row = next(csv.DictReader(csv_text([p]).splitlines()))
         self.assertEqual(row['authors'], '')
-        for invalid in [dict(p, authors_complete=True),dict(p, doi=None)]:
+        for invalid in [dict(p, authors_complete=True),
+                        dict(p, doi=None, sources=['https://example.org/item'], citation_locator='p. 7')]:
             self.assertTrue(any('missing byline' in e for e in validate([invalid], categories, config, [])))
 
     def test_same_title_requires_disambiguation(self):
@@ -136,6 +143,28 @@ class CatalogTests(unittest.TestCase):
         unreviewed = [dict(first),dict(second)]
         unreviewed[1].pop('title_disambiguation',None)
         self.assertTrue(any('duplicate title' in e for e in validate(unreviewed,categories,config,[])))
+
+    def index_at_release(self, audit):
+        folder = ROOT/'data'/'curation'
+        # Compare the archived CSV against the links in force when it was issued.
+        index = {p['id']:dict(p) for p in self.data[0]}
+        reports = [json.loads(path.read_text(encoding='utf-8')) for path in folder.glob('*-search.json')]
+        releases = {item['edition']:item for item in reports if 'edition' in item}
+        edition = self.data[2]['edition']
+        while edition != audit['edition']:
+            change = releases.pop(edition)
+            edition = change['previous_edition']
+            for diff in change['link_changes']:
+                p = index[diff['catalog_id']]
+                field = diff['field']
+                self.assertEqual(p.get(field), diff['new'])
+                if diff['old'] is None and field not in {'url','code_url'}:
+                    p.pop(field)
+                else:
+                    p[field] = diff['old']
+            index = {k:p for k,p in index.items() if p.get('added_in') != change['edition']}
+        self.assertEqual(len(index),audit['records'])
+        return index
 
     def test_closed_deferred_queue(self):
         folder = ROOT/'data'/'curation'
@@ -150,7 +179,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(digest,audit['screening']['input_sha256_lf'])
         self.assertEqual(len(deferred),1742)
         self.assertCountEqual(deferred.keys(),[r['source_key'] for r in rows])
-        index = {p['id']:p for p in self.data[0]}
+        index = self.index_at_release(audit)
         added = [r['catalog_id'] for r in rows if r['decision']=='added']
         self.assertCountEqual(added,[k for k,p in index.items() if p.get('added_in')==audit['edition']])
         self.assertEqual(len(added),len(set(added)))
@@ -174,6 +203,88 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(audit['open_pdfs']['total'],sum('open_pdf_url' in p for p in index.values()))
         self.assertEqual(audit['repository_search']['github_paper_links'],sum((p['code_url'] or '').startswith('https://github.com/') for p in index.values()))
         self.assertEqual([p['id']for p in filter_papers(self.data[0],query='10.13016/m2gglo-btj5')],['ref-553de903cc66'])
+
+    def test_withheld_and_no_doi_inputs_reconcile(self):
+        folder = ROOT/'data'/'curation'
+        audit = json.loads((folder/'2026-12-27-search.json').read_text(encoding='utf-8'))
+        scope = audit['screening']
+        for file, field in [('input','input_sha256_lf'),('without_doi','without_doi_sha256_lf'),('manifest','sha256_lf')]:
+            content = (folder/scope[file]).read_bytes().replace(b'\r\n', b'\n')
+            self.assertEqual(hashlib.sha256(content).hexdigest(),scope[field])
+        with (folder/scope['input']).open(encoding='utf-8', newline='') as f:
+            held = {r['source_key']:r for r in csv.DictReader(f) if r['decision']=='withheld'}
+        no_doi = (folder/scope['without_doi']).read_text(encoding='utf-8').splitlines()
+        self.assertEqual((len(held),len(no_doi),len(set(no_doi))),(75,4250,4250))
+        self.assertTrue(all(re.fullmatch(r'W\d+',key) for key in no_doi))
+        with (folder/scope['manifest']).open(encoding='utf-8',newline='') as f:
+            rows = list(csv.DictReader(f))
+        self.assertCountEqual([r['source_key'] for r in rows],list(held)+no_doi)
+        self.assertEqual([int(r['number']) for r in rows],list(range(1,4326)))
+        for key, totals in scope['subsets'].items():
+            self.assertEqual(Counter(r['decision'] for r in rows if r['source_type']==key),totals)
+        index = self.index_at_release(audit)
+        self.assertCountEqual([r['catalog_id'] for r in rows if r['decision']=='added'],
+                              [k for k,p in index.items() if p.get('added_in')==audit['edition']])
+        for r in rows:
+            key, pid, decision = r['source_key'],r['catalog_id'],r['decision']
+            self.assertIn(decision,{'added','version','companion','excluded'})
+            self.assertTrue(r['title'] and r['metadata'] and r['reason'] and safe_url(r['source_url']))
+            self.assertFalse(any(v.startswith(('=','+','-','@')) for v in r.values()))
+            self.assertEqual(bool(pid), decision!='excluded')
+            if key in held:
+                self.assertEqual(r['initial_catalog_id'], held[key]['catalog_id'])
+                self.assertEqual(r['initial_reason'], held[key]['reason'])
+                self.assertEqual(r['queries'], held[key]['queries'])
+                self.assertEqual(r['source_url'],doi_url(key))
+            else:
+                self.assertEqual(r['source_url'],'https://openalex.org/'+key)
+            if not pid:
+                continue
+            p = index[pid]
+            self.assertEqual(p['url'],r['catalog_url'])
+            for field in ('code_url','materials_url','open_pdf_url','related_code_url'):
+                self.assertEqual(p.get(field) or '',r[field])
+            if decision=='added':
+                self.assertIn(r['source_url'],p['sources'])
+
+    def test_pdf_evidence_and_materials(self):
+        papers,_,config,_=self.data
+        folder=ROOT/'data'/'curation'
+        audit=json.loads((folder/(config['curation_prefix']+'-search.json')).read_text(encoding='utf-8'))
+        path=folder/audit['open_pdfs']['evidence']
+        self.assertEqual(hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest(),
+                         audit['open_pdfs']['sha256_lf'])
+        with path.open(encoding='utf-8',newline='') as f:
+            checks=list(csv.DictReader(f))
+        expected=[(p['id'],field,p[field]) for p in papers if p.get('added_in')==audit['edition']
+                  for field in ('open_pdf_url','materials_url') if p.get(field)]
+        expected.extend((d['catalog_id'],d['field'],d['new']) for d in audit['link_changes']
+                        if d['new'] and d['field'] in ('open_pdf_url','materials_url'))
+        self.assertCountEqual([(r['catalog_id'],r['field'],r['url']) for r in checks],expected)
+        for r in checks:
+            self.assertRegex(r['sha256'],r'^[0-9a-f]{64}$')
+            self.assertGreater(int(r['pages']),0)
+            self.assertTrue(safe_url(r['url']))
+        self.assertCountEqual([(m['catalog_id'],m['url']) for m in audit['materials_checks']],
+                              [(p['id'],p['materials_url']) for p in papers if p.get('materials_url')])
+
+    def test_publication_formats_and_software_attribution(self):
+        papers,categories,config,_=self.data
+        report=ROOT/'data'/'curation'/(config['curation_prefix']+'-search.json')
+        audit=json.loads(report.read_text(encoding='utf-8'))
+        stats=json.loads((ROOT/'data'/'stats.json').read_text(encoding='utf-8'))
+        self.assertEqual(stats['index_only'],sum(bool(p.get('index_only')) for p in papers))
+        self.assertEqual(stats['related_software_links'],len(audit['related_software_checks']))
+        self.assertCountEqual([(r['catalog_id'],r['url'])for r in audit['related_software_checks']],
+                              [(p['id'],p['related_code_url'])for p in papers if p.get('related_code_url')])
+        self.assertTrue(all(p['code_url']!=p['related_code_url'] for p in papers if p.get('related_code_url')))
+        self.assertFalse(any(p.get('open_pdf_url') for p in papers if p['publication_status']=='abstract'))
+        book=next(p for p in papers if p['publication_status']=='book')
+        self.assertTrue(bibtex(book).startswith('@book{'))
+        item=next(p for p in papers if p['publication_status']=='abstract' and p.get('materials_url'))
+        self.assertIn('Conference abstract or presentation',bibtex(item))
+        invalid=dict(item,open_pdf_url=item['materials_url'])
+        self.assertTrue(any('full paper PDF' in e for e in validate([invalid],categories,config,[])))
 
     def test_access_and_repository_counts(self):
         papers,_,config,_ = self.data

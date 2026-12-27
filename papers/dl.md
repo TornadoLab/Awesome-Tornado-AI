@@ -1,6 +1,6 @@
 # Deep tornado detection & prediction
 
-深度学习检测与发生预测 · 25 records · snapshot 2026-12-26
+深度学习检测与发生预测 · 30 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -19,6 +19,26 @@ Combines an analytical tornado representation with a physics-informed graph mode
 - **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
 
 [DOI](https://doi.org/10.1016/j.awe.2026.100101) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2026.100101)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-32227e0d95b2"></a>
+### 2026 · A Longitudinal Deep Learning-GIS Framework for Tracking Post-Tornado Housing Recovery From Street-View Imagery
+
+Tuan Quoc Tran · *Texas A&M University* · **thesis** · `direct` · `annotated`
+
+The thesis proposes repeated street-level observations to follow changes in housing after a tornado. It connects image analysis to spatial monitoring of rebuilding.
+
+论文把不同时期的街景影像与住宅位置关联，结合深度学习和地理信息系统追踪龙卷灾后住房修复进度。
+
+- **Method / input:** Longitudinal image analysis with deep learning and geographic information systems / Street-view imagery linked to residential locations.
+- **Target & horizon:** Tracking housing recovery following tornado damage.
+- **Reading caution:** The related tornadoNET project covers an overlapping task. Its coverage of the full thesis workflow is unconfirmed. Related software is linked separately from the work’s own code.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://oaktrust.library.tamu.edu/items/bf97ad2f-6b16-4ec4-9617-994dcd5f0e94) · [Related software](https://github.com/tuan-tran-24/tornadoNET) · [Evidence](https://hdl.handle.net/1969.1/1612486) · [Evidence](https://openalex.org/W7236521683)
 
 Code availability: not verified in this snapshot.
 
@@ -372,6 +392,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-816662d05ede"></a>
+**2019 · Deep learning of Tornado Disaster Scenes using Unmanned-Aerial-Vehicle (UAV) Images**
+
+Z. Chen; Priyanka Sharma; Elaina J. Sutley et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2019* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2019AGUFMNH13C0824C/abstract) · [Evidence](https://openalex.org/W3158117571)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-8763d1a7a16f"></a>
 **2019 · Performance Benchmarking of Data Augmentation and Deep Learning for Tornado Prediction**
 
@@ -380,6 +411,28 @@ Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *2019 IEEE International 
 [DOI](https://doi.org/10.1109/bigdata47090.2019.9006531) · [Evidence](https://api.crossref.org/works/10.1109%2Fbigdata47090.2019.9006531)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-323179788d6d"></a>
+**2019 · Tornado Damage Detection Utilizing Unpiloted Autonomous Systems, Structure from Motion, and Deep Neural Networks**
+
+Z. Chen; M. Wagner; Robert K. Doe; Jnaneshwar Das et al. (author metadata incomplete) · *AGU Fall Meeting Abstracts · vol. 2019* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://ui.adsabs.harvard.edu/abs/2019AGUFMNH33B..15C/abstract) · [Evidence](https://openalex.org/W3137108458)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-f003f3c45234"></a>
+**2019 · Volumetric Detection of Tornadic Vortices Associated with Typhoon Nanmadol (2017) Using PAWR and Deep Learning**
+
+Toru Adachi; Naoki Ishitsu; Kenichi Kusunoki; Hanako Inoue; Ken‐ichiro Arai; Chusei Fujiwara; Hiroto Suzuki et al. (author metadata incomplete) · *Japan Geoscience Union Meeting 2019 · AAS02-11* · `abstract` · `direct` · `bibliographic`
+
+[Meeting record](https://www.jpgu.org/meeting_e2019/SessionList_en/detail/A-AS02.html) · [Evidence](https://openalex.org/W3175722958)
+
+Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -411,3 +464,14 @@ Susumu SHIRAYAMA; Ryo SHIBATA · *The Proceedings of The Computational Mechanics
 [DOI](https://doi.org/10.1299/jsmecmd.2016.29.4_213) · [Open PDF](https://www.jstage.jst.go.jp/article/jsmecmd/2016.29/0/2016.29_4_213/_pdf) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmecmd.2016.29.4_213)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-45541200123c"></a>
+**2011 · A Neural Network Approach to Tornado Forecasting in North Alabama and Southern Middle Tennessee**
+
+Sandra G. LaCorte · *University of Alabama in Huntsville* · `thesis` · `direct` · `bibliographic`
+
+[Primary source](https://louis.uah.edu/uah-theses/576/) · [Evidence](https://openalex.org/W2549868995)
+
+Bibliographic metadata only. No independent assessment of methods or results.

@@ -1,6 +1,6 @@
 # Curation and search protocol
 
-**Edition 0.4.0 · 2026-12-26**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.5.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
 
 ## Sources and retrieval
 
@@ -29,9 +29,17 @@ For edition 0.4.0, select only `decision=deferred` from the original ledger. Kee
 | `companion` | Material such as a correction, companion document or research highlight. Point to the underlying work and retain both sources. |
 | `excluded` | Record the reason in the ledger. Examples include nonmeteorological homonyms, reviews of books and standalone datasets. Related resources can still be useful in [RESOURCES](../RESOURCES.md). |
 
-Screen with titles, publication details, original scripts and available source metadata. Use abstracts, issue tables, author pages and full-text excerpts for ambiguity or to support specific annotations. For generic historical titles such as *Tornadoes*, retain distinct accounts only when a source, date, byline, volume or page separates them. Set `title_disambiguation` on each matching record. Preserve a missing byline as an empty list with `authors_complete: false` only when a DOI, source and verifiable citation identify the work. Omit the author field from BibTeX in that case. Do not infer the author from a neighboring article.
+Screen with titles, publication details, original scripts and available source metadata. Use abstracts, issue tables, author pages and full-text excerpts for ambiguity or to support specific annotations. For generic historical titles such as *Tornadoes*, retain distinct accounts only when a source, date, byline, volume or page separates them. Set `title_disambiguation` on each matching record. Preserve a missing byline as an empty list with `authors_complete: false` only when the source is identifiable via DOI, PubMed, PMC or a documented CNKI ID with an index record. Omit the author field from BibTeX in that case. Do not infer the author from a neighboring article.
 
 For a broken DOI, keep its index key in the ledger and caveat, link a working journal or institutional record and leave an unregistered DOI out of the citation field. If the DOI is registered but the destination file has disappeared, use a metadata page with an explicit access caveat. The [manifest](../data/curation/2026-12-26-r2-search.json) records the exceptions.
+
+### Recovering withheld and non-DOI records
+
+Edition 0.5.0 checks the 75 withheld keys against the [original ledger](../data/curation/2026-12-26-screen.csv). It also checks the [list of 4,250 unique OpenAlex IDs](../data/curation/2026-12-26-openalex-no-doi.txt) recovered from the original search. A missing DOI at discovery describes the input. It does not prevent us linking a verified DOI later. The [decisions](../data/curation/2026-12-27-screen.csv) preserve the input identifier, title, search, evidence types, result and destination. A companion points to its associated work and remains outside the single-work count.
+
+Check author lists, publication type and year against meeting pages, journal issues and repository files. A meeting abstract, poster or presentation belongs under `abstract`. Reserve `conference` for proceedings contributions. An edited volume uses `book` and an individually identified contribution uses `chapter`. A conference study and a later article may both remain when their records describe distinct scientific contributions. Alternate catalog records for the same paper share one destination.
+
+For a record lacking a working source page use its stable index link and set `index_only` when the fallback is OpenAlex. The [audit](../data/curation/2026-12-27-search.json) records the search and the limits on link verification. The [PDF ledger](../data/curation/2026-12-27-pdf-checks.csv) gives a document fingerprint, page count and origin for new file links. Keep conference slides and supplemental PDFs under `materials_url`. Use `related_code_url` for a relevant dependency or a separate implementation whose correspondence to the work is uncertain. Neither field contributes to the paper-code total.
 
 ## Identity, time and relevance
 

@@ -1,15 +1,15 @@
 # Coverage and remaining work / 覆盖与待办
 
-The 2026-12-26 collection spans 15 directions, including early observations, physics, traditional radar detection, rating, forecasting, ML, multimodal methods, engineering and social consequences. A large entry count does not establish exhaustive or balanced coverage. The following gaps concern this collection, not an absence of research in these fields.
+The 2026-12-27 collection spans 15 directions, including early observations, physics, traditional radar detection, rating, forecasting, ML, multimodal methods, engineering and social consequences. A large entry count does not establish exhaustive or balanced coverage. The following gaps concern this collection, not an absence of research in these fields.
 
 | Priority | Remaining work | Completion evidence |
 |---|---|---|
-| P0 | Read and annotate the 4,500 bibliography-only entries | Source-backed method/input/target/limitations notes; upgrade `record_type` only when completed. |
-| P0 | Expand beyond capped retrieval | Extend capped secondary queries and review the 4,250 OpenAlex records lacking a DOI for stable institutional links. Keep dated decisions. |
+| P0 | Read and annotate bibliography-only entries | Source-backed method/input/target/limitations notes; upgrade `record_type` only when completed. |
+| P0 | Expand beyond capped retrieval | Extend capped secondary searches. The [non-DOI and withheld pass](../data/curation/2026-12-27-screen.csv) covers the original files, subject to those query limits. |
 | P0 | Chinese-language and other national literature | Search original journals plus CNKI/Wanfang and institutional collections where accessible; retain original titles and resolve English/Chinese duplicate versions. |
 | P0 | Books, theses, conference proceedings and reports | Expand beyond the selected chapters, theses and NOAA reports. Verify editions and check for related journal versions. |
-| P0 | Review the 75 separately withheld identifiers | Keep the [original ledger](../data/curation/2026-12-26-screen.csv) intact. The [follow-up decisions](../data/curation/2026-12-26-r2-screen.csv) resolve all 1,742 deferred identifiers, including the 81 carried from September. |
-| P0 | Check missing bylines and unavailable destinations | Compare original scans and issue contents for 193 additions lacking a confirmed byline. Recheck the DOI and NIST exceptions in the [manifest](../data/curation/2026-12-26-r2-search.json). |
+| P0 | Check exclusions for missing literature | Audit ambiguous language, document type and false-negative filters. The [1,742 deferred records](../data/curation/2026-12-26-r2-screen.csv) and the [75 withheld plus 4,250 OpenAlex records](../data/curation/2026-12-27-screen.csv) have separate ledgers. |
+| P0 | Check missing bylines and unavailable destinations | Check scans and issue tables for unresolved bylines. Replace OpenAlex fallback pages with durable primary links as they become available. Recheck the DOI and NIST exceptions in the [manifest](../data/curation/2026-12-26-r2-search.json). |
 | P0 | Continue code discovery | Check each relevant paper's code/data statement and authors' project pages; distinguish complete training releases, inference tools and third-party implementations. |
 | P1 | Audit early authorship and duplicate versions | Resolve the 1884 Science author initial and similarly titled historical items; inspect the related 2014/2015 fire-vortex presentations. |
 | P1 | Balance storm families and countries | Track supercell, QLCS, landspout, waterspout and tropical-cyclone cases by region; do not infer generalization from category membership. |

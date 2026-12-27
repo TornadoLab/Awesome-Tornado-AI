@@ -1,8 +1,29 @@
 # Collection log / 检索与搜集记录
 
+## 2026-12-27 · 0.5.0 · 7,546 records
+
+[第 0.5.0 版新增的 2,754 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.5.0)中，1,028 条是会议摘要、海报或报告。网站可[只看本版其余 1,726 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.5.0&status=nonabstract)。新旧条目共补充 533 个公开 PDF 链接，另核对 84 份配套文件。出现题名、年份或署名冲突时，优先用出版者的卷期和正文核对。
+
+The 0.4.0 queue was already complete. This pass checks two different inputs from the original December retrieval. The 75 keys came from records marked `withheld`. The other 4,250 were the [OpenAlex work IDs](../data/curation/2026-12-26-openalex-no-doi.txt) with no DOI at retrieval, out of 10,792 unique works. Subsequent DOI recovery does not change the original input group.
+
+| Source | Added | Version | Companion | Excluded | Total |
+|---|---:|---:|---:|---:|---:|
+| Withheld DOI | 10 | 60 | 2 | 3 | 75 |
+| OpenAlex without DOI | 2,744 | 95 | 124 | 1,287 | 4,250 |
+| Total | 2,754 | 155 | 126 | 1,290 | 4,325 |
+
+The [decision file](../data/curation/2026-12-27-screen.csv) includes original search keys, source URLs, evidence types, reasons and catalog targets. The [manifest](../data/curation/2026-12-27-search.json) records checksums, metadata counts, changes to existing references and software checks. Screening combined title and publication metadata with targeted review of abstracts, proceedings, issue scans, repository records and papers. No systematic full-text review was performed. The discovery set does not establish exhaustive coverage.
+
+### What changed
+
+- The additions include 588 periodical contributions, 464 conference papers, 347 theses, 306 reports, 11 books, seven chapters, three preprints and 1,028 meeting abstracts or presentations. Of these, 2,574 are direct and 180 provide context. The edition adds 12 bilingual annotations and upgrades four earlier entries with source-based notes.
+- 129 earlier entries received changes. For example, the [Balearic Islands study](../papers/impacts.md#ref-53311bd78af2) uses the publisher's 2025 byline and issue date. A [2009 radar assimilation manuscript](../papers/forecast.md#ref-4b7e141eee99) is filed under its 2011 final title. The record links both versions. Scans of [the 1913 Omaha account](../papers/foundations.md#ref-80a4829d1967) identify the periodical, volume and byline.
+- The [file ledger](../data/curation/2026-12-27-pdf-checks.csv) records page counts and content fingerprints for 513 new and 20 previously indexed works with open PDFs, plus 84 supporting files. It excludes previously linked files. The public catalog contains no mirrored article text.
+- 115 GitHub searches returned 1,205 distinct projects within the search caps. Matching used paper statements, author identities, repository contents and archived files. Newly linked projects include [kinetic energy](../papers/climatology.md#ref-62898fd489ac), [fatality tables and graphs](../papers/social.md#ref-f50f2c5292af), [compound hazard counts](../papers/climatology.md#ref-851fcc1ccd83) and [partial TDAM software](../papers/impacts.md#ref-93ddf8ce59e6). The [power analysis](../papers/climatology.md#ref-b087bf74adc0) links the release that identifies the paper and keeps both projects cited in the article. The TDAM project contains geospatial input utilities and a prediction stub. A missing project and a README-only release remain outside the code count.
+
 ## 2026-12-26 · 0.4.0 · 4,792 records
 
-本轮逐一核对上轮暂缓的 1,742 个标识符，新增 [1,021 条文献](../papers/NEW_PAPERS.csv)，合并 63 个重复版本，将 34 份配套资料关联到原文，排除 624 条。另修订旧库 664 条，移除两篇与气象龙卷无关的同名作品。现有 4,792 条，其中 4,637 条直接研究龙卷，144 条提供相关背景，11 条介绍可迁移方法。为新增的 91 条补写了中英文方法说明，全库共 292 条有注释，4,500 条为书目记录。另有 75 个在上轮标为 `withheld` 的标识符，未计入这批 `deferred` 候选。
+本轮逐一核对上轮暂缓的 1,742 个标识符，新增 [1,021 条文献](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/NEW_PAPERS.csv)，合并 63 个重复版本，将 34 份配套资料关联到原文，排除 624 条。另修订旧库 664 条，移除两篇与气象龙卷无关的同名作品。现有 4,792 条，其中 4,637 条直接研究龙卷，144 条提供相关背景，11 条介绍可迁移方法。为新增的 91 条补写了中英文方法说明，全库共 292 条有注释，4,500 条为书目记录。另有 75 个在上轮标为 `withheld` 的标识符，未计入这批 `deferred` 候选。
 
 The [original ledger](../data/curation/2026-12-26-screen.csv) is unchanged. The [follow-up ledger](../data/curation/2026-12-26-r2-screen.csv) maps every deferred identifier, including 81 carried forward from September, to one decision. The [manifest](../data/curation/2026-12-26-r2-search.json) stores the input hash, original reasons, links, searches, changes to earlier records and access exceptions. Filtering by `decision` reproduces this breakdown.
 
@@ -30,7 +51,7 @@ Metadata sources overlap. Of the 1,742 identifiers, 1,598 had Crossref metadata,
 
 ### Paper and software matches
 
-The [39 new links](../papers/NEW_CODE_LINKS.csv) comprise 29 GitHub matches across 24 additional repositories, nine archived software releases and one GitLab project. Of these, 38 links enrich earlier records. The new GitLab link is on the [TwisterForge author's site](https://jiongchen.github.io/). We could not inspect its source tree. We found no verified primary GitHub software release for the 1,021 additions in the searches recorded here. The author-cited TorU repository returned 404 and stays outside the count.
+The [39 new links](https://github.com/TornadoLab/Awesome-Tornado-AI/blob/b4d33b02aea4b20bb7238bee6d56fc4d78163983/papers/NEW_CODE_LINKS.csv) comprise 29 GitHub matches across 24 additional repositories, nine archived software releases and one GitLab project. Of these, 38 links enrich earlier records. The new GitLab link is on the [TwisterForge author's site](https://jiongchen.github.io/). We could not inspect its source tree. We found no verified primary GitHub software release for the 1,021 additions in the searches recorded here. The author-cited TorU repository returned 404 and stays outside the count.
 
 Across 189 GitHub searches, up to 100 results per query returned 2,013 unique public repository names. Another 34 DataCite queries returned 145 distinct records. The [code index](../papers/CODE_INDEX.md) gives the scope of each release and lists ten materials links separately. It includes 73 paper links to 68 GitHub repositories, one GitLab link, nine archived releases and one Code Ocean capsule. Multiple survey papers share one repository with separate folders. No software was run to reproduce the studies.
 

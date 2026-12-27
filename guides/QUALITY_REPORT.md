@@ -1,8 +1,22 @@
-# Delivery checks · 2026-12-26
+# Delivery checks · 2026-12-27
 
 The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
 
-## Edition 0.4.0
+## Edition 0.5.0
+
+| Check | Observed result |
+|---|---|
+| Coverage | 7,546 entries across 15 categories. 7,210 direct, 325 context and 11 transferable. 4,769 DOI fields and 70 arXiv IDs can overlap. |
+| Queue | The [screening ledger](../data/curation/2026-12-27-screen.csv) accounts for all 75 withheld and 4,250 non-DOI inputs exactly once. 2,754 additions, 155 alternate versions, 126 companions and 1,290 exclusions. No retirements. |
+| Evidence | 308 annotated and 7,238 bibliographic records. 216 bylines could not be established, including 23 among the additions. 95 primary URLs point to OpenAlex as an explicit fallback. |
+| Formats | 1,028 meeting abstracts or presentations are labeled separately. The website can exclude these and filter additions by edition. |
+| Files | 1,244 open document links. The [file checks](../data/curation/2026-12-27-pdf-checks.csv) cover the 533 newly linked manuscripts and 84 supporting PDFs. Other links may be access-controlled or move over time. |
+| Software | 88 paper-code matches, including 77 links to 71 distinct GitHub projects. 94 materials links and four related software links are counted separately. The [manifest](../data/curation/2026-12-27-search.json) describes release scope and missing files. |
+| Tests | Windows ran 48 unit tests with one symlink test skipped. Browser checks covered edition filters, exact identifiers, paper and code links, PDF duplication, meeting records, export, offline access, motion and 320 px through desktop layouts. |
+
+The tests compare each previous ledger with the links valid at the time of that release. A later DOI correction or additional PDF therefore leaves the older evidence intact.
+
+## Archived checks · 0.4.0 · 2026-12-26
 
 | Check | Observed result |
 |---|---|

@@ -4,9 +4,9 @@
 <p align="center"><strong>A living research atlas for understanding, detecting, rating and anticipating tornadoes.</strong><br>Physics → Radar → Statistics → Deep Learning → Multimodal Reasoning</p>
 <p align="center"><a href="https://tornadolab.github.io/Awesome-Tornado-AI/">Live website</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="papers/README.md">Paper atlas</a> · <a href="guides/READING_ROUTES.md">Reading routes</a> · <a href="RESOURCES.md">Data & tools</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 
-> **4792 source-linked records · 15 directions · 1786–2026 · checked 2026-12-26**
+> **7546 source-linked records · 15 directions · 1786–2026 · checked 2026-12-27**
 >
-> **292 annotated entries · 4500 bibliography-only entries · 84 entries with code links.** 4637 tornado-specific records, 144 severe-storm/operational-context records and 11 transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
+> **308 annotated entries · 7238 bibliography-only entries · 88 entries with code links.** 7210 tornado-specific records, 325 severe-storm/operational-context records and 11 transferable weather-AI records. Retrieval is broad but not exhaustive. Metadata checking does not mean full-text review or independent experimental reproduction.
 
 ## Enter the observatory
 
@@ -23,11 +23,13 @@ The site is published on **GitHub Pages**, with HTTPS enforced, from the `main` 
 
 The vortex rotates, sways and carries drifting particles. The site has a pause/play control and pauses artwork when offscreen. Reduced-motion visitors start with paused artwork and can choose **Play tornado**. The SVG banner also contains animation; hosts that suppress SVG motion show its static fallback.
 
-**Edition 0.4.0** · All 1,742 deferred candidates have decisions. We added [1021 entries](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?recent=1) and retired two unrelated items from the previous 3773. [New entries (CSV)](papers/NEW_PAPERS.csv) · [Decisions and reasons](data/curation/2026-12-26-r2-screen.csv) · [Coverage and limits](guides/COLLECTION_LOG.md)
+**Edition 0.5.0** · The [screening ledger](data/curation/2026-12-27-screen.csv) covers 75 withheld identifiers and 4,250 OpenAlex works retrieved without a DOI. From those we [added 2754 records](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.5.0), matched 155 versions, linked 126 companions and excluded 1,290. [Download additions](papers/NEW_PAPERS.csv) · [Earlier 1,742 decisions](data/curation/2026-12-26-r2-screen.csv) · [Search log](guides/COLLECTION_LOG.md)
 
-Across the collection, [711 entries link to open PDFs](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1) including preprints. Of the [84 entries with code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1), 73 point to 68 distinct GitHub repositories. [39 newly matched releases (CSV)](papers/NEW_CODE_LINKS.csv) cover new and previous entries. [Related materials](papers/CODE_INDEX.md) are listed separately for 10 entries.
+**What you can open** · [1244 open PDFs](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?pdf=1) include preprints. Among [88 records with author-linked code](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?code=1), [77 link to GitHub](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?github=1) across 71 distinct repositories. [5 new or revised code links](papers/NEW_CODE_LINKS.csv) · [94 supporting materials and 4 related software links](papers/CODE_INDEX.md)
 
-**From this update** · Start with [radar signatures in two typhoons](papers/radar.md#ref-8c74a92f7874) and [wind measurements in 73 tornadoes](papers/rating.md#ref-a6503c678f78). Compare [high-resolution ensemble forecasts for Tsukuba](papers/forecast.md#ref-1132aff6d48e) with [machine learning using environmental soundings](papers/ml.md#ref-e5858abe368e). See [how emergency managers interpret tornado watch probabilities](papers/social.md#ref-de83c9914468).
+The collection includes [1028 meeting abstracts or presentations](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=abstract). You can [exclude them](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?status=nonabstract). For 95 entries the main link opens an OpenAlex index record because a working publication page could not be confirmed.
+
+**Reading path** · Trace the shift from [real-time Doppler display warnings](papers/radar.md#ref-63d40075c7bd) to [neuro-fuzzy detection](papers/ml.md#ref-8bde6cc15414) and [random forests for WSR-88D](papers/ml.md#ref-c49f7dc93f22). Compare [path-based intensity classification](papers/ml.md#ref-29471c0875ed) with [satellite damage mapping](papers/impacts.md#ref-53311bd78af2) and [street-view recovery tracking](papers/dl.md#ref-32227e0d95b2).
 
 **Related reading** · Compare [NOAA's TDA parameter study](papers/radar.md#mccrone2026tda) with [random forests for China's radar network](papers/ml.md#zeng2023tdarf). Explore [MRMS and EF rating groups](papers/rating.md#cui2026mrms) and [Tornado4D laboratory vortex reconstruction](papers/sensing.md#zhu2026tornado4d). A [case study of Pangu, FengWu and FuXi](papers/evaluation.md#luo2026env) evaluates 24–168 h forecasts of environmental parameters. Those horizons should not be interpreted as warning lead times for individual tornadoes.
 
@@ -37,21 +39,21 @@ Try [early observations](papers/foundations.md#perkins1786), [NOAA’s revised d
 
 | # | Research direction | Records |
 |---|---|---:|
-| 01 | [Foundations & dynamics](papers/foundations.md) | 1462 |
-| 02 | [Climatology & environments](papers/climatology.md) | 774 |
-| 03 | [Radar signatures & tracking](papers/radar.md) | 300 |
-| 04 | [Intensity & damage-based rating](papers/rating.md) | 74 |
-| 05 | [Statistical & classical ML](papers/ml.md) | 55 |
-| 06 | [Deep tornado detection & prediction](papers/dl.md) | 25 |
-| 07 | [Probabilistic guidance & operations](papers/forecast.md) | 263 |
-| 08 | [Datasets & benchmarks](papers/data.md) | 33 |
+| 01 | [Foundations & dynamics](papers/foundations.md) | 2352 |
+| 02 | [Climatology & environments](papers/climatology.md) | 1036 |
+| 03 | [Radar signatures & tracking](papers/radar.md) | 644 |
+| 04 | [Intensity & damage-based rating](papers/rating.md) | 149 |
+| 05 | [Statistical & classical ML](papers/ml.md) | 77 |
+| 06 | [Deep tornado detection & prediction](papers/dl.md) | 30 |
+| 07 | [Probabilistic guidance & operations](papers/forecast.md) | 464 |
+| 08 | [Datasets & benchmarks](papers/data.md) | 53 |
 | 09 | [Multimodal reasoning & agents](papers/agents.md) | 7 |
-| 10 | [Damage recognition & impacts](papers/impacts.md) | 263 |
-| 11 | [Novel sensing & observation](papers/sensing.md) | 206 |
-| 12 | [Evaluation, uncertainty & reviews](papers/evaluation.md) | 128 |
+| 10 | [Damage recognition & impacts](papers/impacts.md) | 414 |
+| 11 | [Novel sensing & observation](papers/sensing.md) | 368 |
+| 12 | [Evaluation, uncertainty & reviews](papers/evaluation.md) | 185 |
 | 13 | [Transferable weather AI](papers/transfer.md) | 6 |
-| 14 | [Wind engineering & structural resilience](papers/engineering.md) | 648 |
-| 15 | [Warnings, health & social response](papers/social.md) | 548 |
+| 14 | [Wind engineering & structural resilience](papers/engineering.md) | 900 |
+| 15 | [Warnings, health & social response](papers/social.md) | 861 |
 
 The scope deliberately includes non-AI foundations. A stronger network does not remove the need to understand a tornado vortex signature, debris signature, damage label, sampling limitation or causal forecast horizon.
 

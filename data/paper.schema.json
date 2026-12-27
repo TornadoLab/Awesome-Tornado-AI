@@ -136,7 +136,9 @@
         "preprint",
         "report",
         "chapter",
-        "thesis"
+        "thesis",
+        "abstract",
+        "book"
       ]
     },
     "category": {
@@ -184,6 +186,16 @@
       "type": "string",
       "format": "uri",
       "pattern": "^https://"
+    },
+    "related_code_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://",
+      "description": "A related implementation or dependency. Excluded from author-linked code counts."
+    },
+    "index_only": {
+      "type": "boolean",
+      "description": "The primary link is a bibliographic index, not a confirmed publication page."
     }
   },
   "allOf": [
@@ -199,10 +211,58 @@
         "properties": {
           "authors_complete": {
             "const": false
-          },
-          "doi": {
-            "type": "string"
           }
+        },
+        "anyOf": [
+          {
+            "properties": {
+              "doi": {
+                "type": "string"
+              }
+            }
+          },
+          {
+            "properties": {
+              "sources": {
+                "contains": {
+                  "type": "string",
+                  "pattern": "^https://(pubmed\\.ncbi\\.nlm\\.nih\\.gov/[0-9]+|pmc\\.ncbi\\.nlm\\.nih\\.gov/articles/PMC[0-9]+)/?$"
+                }
+              }
+            }
+          },
+          {
+            "required": [
+              "citation_locator"
+            ],
+            "properties": {
+              "citation_locator": {
+                "pattern": "CNKI [A-Z]+[0-9]+$"
+              },
+              "sources": {
+                "contains": {
+                  "type": "string",
+                  "pattern": "^https://openalex\\.org/W[0-9]+$"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "publication_status": {
+            "const": "abstract"
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "required": [
+            "open_pdf_url"
+          ]
         }
       }
     }
