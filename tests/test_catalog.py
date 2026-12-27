@@ -18,7 +18,9 @@ sys.path.insert(0,str(ROOT/'tools'))
 from catalog import load, validate, bibtex, bib_escape, safe_url, csv_text, filter_papers, normalized_title, doi_url
 from build import outputs, md
 from standalone import render as standalone
-from discover_arxiv import parse_feed
+from discover_arxiv import parse_feed, known_identifiers
+from screening import review_signals
+from catalog import load_resources
 from install_into_repo import install, plan
 
 class CatalogTests(unittest.TestCase):
@@ -247,6 +249,102 @@ class CatalogTests(unittest.TestCase):
             if decision=='added':
                 self.assertIn(r['source_url'],p['sources'])
 
+    def test_second_review_reconciles_all_screened_out_records(self):
+        folder = ROOT/'data'/'curation'
+        audit = json.loads((folder/'2026-12-27-r2-search.json').read_text(encoding='utf-8'))
+        scope = audit['screening']
+        self.assertEqual(scope['input_selection'],'screened_out')
+        for path,digest in [('input','input_sha256_lf'),('manifest','sha256_lf')]:
+            data=(folder/scope[path]).read_bytes().replace(b'\r\n',b'\n')
+            self.assertEqual(hashlib.sha256(data).hexdigest(),scope[digest])
+        with (folder/scope['input']).open(encoding='utf-8',newline='') as f:
+            original={r['source_key']:r for r in csv.DictReader(f) if r['decision']=='screened_out'}
+        with (folder/scope['manifest']).open(encoding='utf-8',newline='') as f:
+            rows=list(csv.DictReader(f))
+        self.assertEqual(len(original),5064)
+        self.assertCountEqual([r['source_key'] for r in rows],original.keys())
+        self.assertEqual([int(r['number']) for r in rows],list(range(1,len(original)+1)))
+        self.assertEqual(set(scope['subsets']),{r['reason'] for r in original.values()})
+        for reason,totals in scope['subsets'].items():
+            self.assertEqual(Counter(r['decision'] for r in rows if r['initial_reason']==reason),totals)
+        index=self.index_at_release(audit)
+        self.assertCountEqual([r['catalog_id'] for r in rows if r['decision']=='added'],
+                              [k for k,p in index.items() if p.get('added_in')==audit['edition']])
+        for r in rows:
+            key,pid,decision=r['source_key'],r['catalog_id'],r['decision']
+            self.assertIn(decision,{'added','version','companion','excluded'})
+            self.assertEqual(original[key]['queries'],r['queries'])
+            self.assertEqual(original[key]['reason'],r['initial_reason'])
+            self.assertTrue(r['title'] and r['reason'] and r['metadata'] and safe_url(r['source_url']))
+            self.assertFalse(any(v.startswith(('=','+','-','@')) for v in r.values()))
+            self.assertEqual(bool(pid),decision!='excluded')
+            if not pid:continue
+            p=index[pid]
+            self.assertEqual(p['url'],r['catalog_url'])
+            for field in ('code_url','materials_url','open_pdf_url','related_code_url'):
+                self.assertEqual(p.get(field) or '',r[field])
+            if key=='physics/0612216':
+                self.assertEqual(decision,'companion')
+                self.assertNotIn(r['source_url'],p['sources'])
+            else:
+                self.assertIn(r['source_url'],p['sources'])
+
+    def test_repository_copy_does_not_change_journal_authorship_or_date(self):
+        index={p['id']:p for p in self.data[0]}
+        for key,year,pid in [('ward1972',1972,31332),('ref-843363053a36',1986,14121),('ref-669c85cc2239',1994,14477)]:
+            item=index[key]
+            self.assertEqual((item['year'],item['publication_status']),(year,'journal'))
+            if f'/noaa/{pid}/' in item.get('open_pdf_url',''):
+                self.assertEqual(item.get('pdf_version'),'report')
+        names=index['mahalik2019']['authors']
+        self.assertEqual((names[0],names[3]),('Matthew C. Mahalik','Darrel M. Kingfield'))
+
+    def test_resource_links_are_separate_from_bibliography(self):
+        papers=self.data[0]
+        resources=load_resources(papers)['items']
+        folder=ROOT/'data'/'curation'
+        with (ROOT/'papers'/'RESOURCES.csv').open(encoding='utf-8',newline='') as f:
+            rows=list(csv.DictReader(f))
+        self.assertEqual([r['id'] for r in resources],[r['id'] for r in rows])
+        paper_ids={p['id'] for p in papers}
+        self.assertFalse(paper_ids & {r['id'] for r in resources})
+        with (folder/'2026-12-27-r2-screen.csv').open(encoding='utf-8',newline='') as f:
+            source_keys={r['source_key']:r for r in csv.DictReader(f)}
+        report=json.loads((folder/'2026-12-27-r2-search.json').read_text(encoding='utf-8'))
+        checks=report['resources']['source_doi_checks']
+        self.assertTrue(all(c['status']==1 and c['host'] for c in checks))
+        for item,row in zip(resources,rows):
+            self.assertTrue(all(row[k]==v for k,v in item.items()))
+            if 'paper_id' in item:self.assertIn(item['paper_id'],paper_ids)
+            if 'source_key' in item:
+                source=source_keys[item['source_key']]
+                self.assertEqual(source['source_url'],item['url'])
+                self.assertNotEqual(source['decision'],'added')
+        self.assertCountEqual([r['source_key'] for r in resources if r.get('source_key') in source_keys],
+                              [c['doi'] for c in checks])
+        self.assertFalse(any(r['url'].startswith('ftp:') for r in rows))
+
+    def test_publication_alias_and_historical_identifier(self):
+        papers=self.data[0]
+        prior='A Data-Driven Explainable Framework for Diagnosing Cluster Assignments of Right-Moving Tornadic Supercell Soundings'
+        self.assertEqual([p['id'] for p in filter_papers(papers,query=prior)],['ref-53bc5f6eb5b0'])
+        thesis,=filter_papers(papers,query='physics/0610217')
+        self.assertEqual((thesis['year'],thesis['publication_status'],thesis['pdf_version']),(2004,'thesis','arxiv'))
+        book=next(p for p in papers if p.get('editor_byline'))
+        self.assertIn('editor =',bibtex(book))
+        self.assertNotIn('author =',bibtex(book))
+
+    def test_screening_hints_preserve_real_events_and_possible_homonyms(self):
+        for title in ('Tornado of May 3', 'Tornádo1', 'Tornadoes2', '龙卷风', '龍捲風', '竜巻', '용오름', 'Смерч', 'Waterspouts'):
+            self.assertIn('title:storm',review_signals(title),title)
+        self.assertNotIn('title:possible-homonym',review_signals('The tornado of 1876'))
+        self.assertIn('title:possible-homonym',review_signals('Abdominal tornado sign'))
+        self.assertNotIn('title:possible-homonym',review_signals('Doppler tornado signatures'))
+        self.assertIn('title:radar-or-rating',review_signals('Doppler tornado signatures'))
+        self.assertIn('abstract:storm',review_signals('Wind loads','A tornadic vortex'))
+        self.assertIn('check-publication-and-versions',review_signals('A warning',source_type='dataset'))
+        self.assertIn('title:possible-homonym',review_signals('Solar tornado observations'))
+
     def test_pdf_evidence_and_materials(self):
         papers,_,config,_=self.data
         folder=ROOT/'data'/'curation'
@@ -357,8 +455,19 @@ class CatalogTests(unittest.TestCase):
     def test_discovery_fixture_deduplicates_known_arxiv(self):
         raw=(ROOT/'tests/fixtures/arxiv.xml').read_bytes();candidates,total=parse_feed(raw,{'2510.03349'},set())
         self.assertEqual(total,2);self.assertEqual(len(candidates),1);self.assertEqual(candidates[0]['arxiv'],'0000.00000');self.assertEqual(candidates[0]['review_status'],'unreviewed')
-    def test_discovery_deduplicates_title(self):
-        raw=(ROOT/'tests/fixtures/arxiv.xml').read_bytes();candidates,_=parse_feed(raw,set(),{normalized_title('AgentCaster: Reasoning-Guided Tornado Forecasting')});self.assertEqual(len(candidates),1)
+    def test_discovery_flags_known_titles_without_dropping_distinct_ids(self):
+        raw=(ROOT/'tests/fixtures/arxiv.xml').read_bytes()
+        candidates,_=parse_feed(raw,set(),{normalized_title('AgentCaster: Reasoning-Guided Tornado Forecasting')})
+        self.assertEqual([c['possible_title_match'] for c in candidates],[True,False])
+        self.assertIn('title:storm',candidates[0]['review_hints'])
+        ids,titles=known_identifiers([dict(title='Final',alternate_titles=['Earlier'],arxiv='2510.03349',
+                                     sources=['https://arxiv.org/abs/physics/0610217v2'])])
+        self.assertEqual(ids,{'2510.03349','physics/0610217'})
+        self.assertIn(normalized_title('Earlier'),titles)
+        raw=raw.replace(b'2510.03349v1',b'physics/0610217v3')
+        self.assertEqual(parse_feed(raw,set(),set())[0][0]['arxiv'],'physics/0610217')
+        self.assertEqual(len(parse_feed(raw,ids,titles)[0]),1)
+        self.assertFalse(parse_feed(raw.replace(b'arxiv.org',b'other.example/arxiv.org'),set(),set())[0])
     def test_discovery_rejects_document_types(self):
         with self.assertRaises(ValueError):parse_feed(b'<!DOCTYPE foo><feed/>',set(),set())
     def test_every_category_populated(self):self.assertTrue(all(any(p['category']==c['id'] for p in self.data[0]) for c in self.data[1]))

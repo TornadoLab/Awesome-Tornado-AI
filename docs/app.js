@@ -1,7 +1,7 @@
 /* Original dependency-free explorer. Data and citations live in data/papers.json. */
 (() => {
   'use strict';
-  const {papers, categories, config, routes} = window.TORNADO_CATALOG;
+  const {papers, categories, config, routes, resources} = window.TORNADO_CATALOG;
   const $ = id => document.getElementById(id);
   const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const byId = new Map(papers.map(p => [p.id, p]));
@@ -20,13 +20,83 @@
   const decodeSource = u => {
     try {return decodeURIComponent(u);} catch (_) {return u;}
   };
-  const byline = p => p.authors.length ? p.authors.join('; ') + (p.authors_complete?'':' et al. — author metadata incomplete') : 'Author not identified in available metadata';
+  const pdfLabel = p => ({arxiv:'arXiv PDF',preprint:'Preprint PDF',proceedings:'Proceedings PDF',manuscript:'Manuscript PDF',report:'Report PDF'}[p.pdf_version] || 'Open PDF');
+  const byline = p => p.authors.length ? p.authors.join('; ') + (p.editor_byline?' (eds.)':'') + (p.authors_complete?'':' et al. — author metadata incomplete') : 'Author not identified in available metadata';
   const isGitHub = p => p.code_url?.startsWith('https://github.com/');
   const statusLabel = p => ({abstract:'Meeting abstract / presentation', conference:'Conference paper'}[p.publication_status] || p.publication_status);
-  const linkLabel = p => p.open_pdf_url===p.url ? 'Open PDF' : p.index_only ? 'Index' : p.publication_status==='abstract' ? 'Abstract' : p.publication_status==='thesis' ? 'Thesis' : p.publication_status==='book' ? 'Book' : p.publication_status==='report' ? 'Report' : 'Paper';
+  const linkLabel = p => p.open_pdf_url===p.url ? pdfLabel(p) : p.index_only ? 'Index' : p.publication_status==='abstract' ? 'Abstract' : p.publication_status==='thesis' ? 'Thesis' : p.publication_status==='book' ? 'Book' : p.publication_status==='report' ? 'Report' : 'Paper';
   const venueLine = p => [p.venue,p.citation_locator].filter(Boolean).join(' · ');
-  const plainSearch = p => [p.id,p.title,...p.authors,p.venue,p.doi,p.arxiv,p.url,p.code_url,p.citation_locator,p.caveat,...p.sources,...p.sources.map(decodeSource),p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
+  const plainSearch = p => [p.id,p.title,...(p.alternate_titles||[]),...p.authors,p.venue,p.doi,p.arxiv,p.pdf_version,p.url,p.code_url,p.citation_locator,p.caveat,...p.sources,...p.sources.map(decodeSource),p.method,p.inputs,p.target_and_horizon,p.summary,p.summary_zh,p.region,categoryNames.get(p.category)].join(' ').toLowerCase();
   const searchIndex = new Map(papers.map(p => [p.id,plainSearch(p)]));
+  // A release can have its own DOI, be linked to a paper, or stand on its own.
+  // This separate view never changes the publication count or BibTeX export.
+  const {items:resourceItems,topics,types} = resources;
+  const releasesByPaper = new Map();
+  const resourceIndex = new Map();
+  const hasRepo = r => !!r.github || r.url.startsWith('https://github.com/');
+  for (const r of resourceItems) {
+    if (r.paper_id) {
+      if (!releasesByPaper.has(r.paper_id)) releasesByPaper.set(r.paper_id,[]);
+      releasesByPaper.get(r.paper_id).push(r);
+    }
+    resourceIndex.set(r.id,[r.title,r.zh,r.url,r.github,r.portal,r.paper_id,byId.get(r.paper_id)?.title,
+      topics[r.topic].name,topics[r.topic].zh,types[r.kind]].join(' ').toLowerCase());
+  }
+  const findResources = tokens => resourceItems.filter(r=>tokens.every(t=>resourceIndex.get(r.id).includes(t)));
+  const resourceLink = (url,label) => url ? `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${escape(label)} ↗</a>` : '';
+  function relatedResources(p) {
+    const matches = releasesByPaper.get(p.id) || [];
+    const relevant = matches.filter(r=>r.url!==p.code_url && r.url!==p.materials_url);
+    if (!relevant.length) return '';
+    return '<div class="resource-ref"><strong>Datasets and supporting releases</strong>' +
+      relevant.map(r=>`<div>${resourceLink(r.url,r.title)}</div>`).join('')+'</div>';
+  }
+  function resourceRow(r) {
+    const name = topics[r.topic].name;
+    const primary = r.url.startsWith('https://github.com/') ? 'GitHub' : r.source_key ? 'DOI' : 'Source';
+    const paper = r.paper_id ? `<button class="text-button" data-open="${r.paper_id}" aria-label="Open paper for ${escape(r.title)}">Paper ↗</button>` : '';
+    return `<article class="resource-item" data-resource="${r.id}">
+      <div><div class="resource-tag">${escape(name)} · ${escape(types[r.kind])}</div>
+      <h3>${escape(r.title)}</h3><p lang="zh-CN">${escape(r.zh)}</p></div>
+      <div class="paper-links">${resourceLink(r.url,primary)}${resourceLink(r.portal,'Source')}${resourceLink(r.github,'GitHub')}${paper}</div></article>`;
+  }
+  for (const [code,t] of Object.entries(topics)) $('resource-topic').add(new Option(t.name,code));
+  for (const [code,label] of Object.entries(types)) $('resource-kind').add(new Option(label,code));
+  let resourceLimit = 6;
+  function showResources(updateURL=false) {
+    const q = $('resource-search').value.trim();
+    const topic = $('resource-topic').value;
+    const kind = $('resource-kind').value;
+    const github = $('resource-github').checked;
+    const linked = $('resource-linked').checked;
+    const result = findResources(q.toLowerCase().split(/\s+/).filter(Boolean)).filter(r=>
+      (!topic || r.topic===topic) && (!kind || r.kind===kind) && (!github || hasRepo(r)) && (!linked || r.paper_id));
+    $('resource-count').textContent=`${result.length} ${result.length===1?'release':'releases'} / ${resourceItems.length} resources`;
+    $('resource-list').innerHTML=result.length ? result.slice(0,resourceLimit).map(resourceRow).join('') :
+      '<div class="empty-state">No matching releases. Try a broader search or reset.</div>';
+    $('resource-more').hidden = resourceLimit>=result.length;
+    if (updateURL) {
+      const params=new URLSearchParams();
+      for (const [key,value] of Object.entries({q,topic,kind,github,linked})) if (value) params.set(key,value===true?'1':value);
+      try {history.replaceState(null,'',location.pathname+location.search+'#resources'+(params.size?'?'+params:''));}
+      catch (_) { /* Local files may restrict history. Filtering still works. */ }
+    }
+  }
+  function selectResources(params) {
+    resourceLimit=6;
+    $('resource-search').value=params.get('q') || '';
+    for (const field of ['topic','kind']) {
+      const el=$('resource-'+field);
+      el.value=params.get(field)||'';
+      if (el.selectedIndex<0) el.selectedIndex=0;
+    }
+    for (const key of ['github','linked']) $('resource-'+key).checked=params.get(key)==='1';
+  }
+  for (const key of ['search','topic','kind','github','linked']) {
+    $('resource-'+key).addEventListener(key==='search'?'input':'change',()=>{resourceLimit=6;showResources(true);});
+  }
+  $('resource-reset').addEventListener('click',()=>{selectResources(new URLSearchParams());showResources(true);});
+  $('resource-more').addEventListener('click',()=>{resourceLimit+=12;showResources();});
   function notify(message) {
     $('toast').textContent = message;
     $('toast').classList.add('visible');
@@ -44,7 +114,7 @@
   }
   function readHash() {
     const query = location.hash.split('?')[1];
-    if (!query) return;
+    if (!query || !location.hash.startsWith('#collection?')) return;
     const params = new URLSearchParams(query);
     for (const key of ['q','category','scope','year','status','curation','edition','route']) state[key] = params.get(key) || '';
     for (const key of ['code','github','saved','recent','pdf']) state[key] = params.get(key) === '1';
@@ -77,7 +147,7 @@
       <h3><button data-open="${p.id}">${escape(p.title)}</button></h3>
       <p class="paper-author">${escape(credit)} · ${escape(categoryNames.get(p.category))}</p>
       <p class="paper-summary">${escape(p.summary)}</p>
-      <div class="paper-bottom"><span class="scope"><b class="dot ${p.scope}"></b>${p.scope}</span><div class="paper-links"><button class="text-button" data-open="${p.id}">Details</button>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer" aria-label="Open PDF: ${escape(p.title)}">PDF ↗</a>`:''}${p.code_url?`<a href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">${isGitHub(p)?'GitHub':'Code'} ↗</a>`:''}<a href="${escape(p.url)}" target="_blank" rel="noopener noreferrer" aria-label="${linkLabel(p)}: ${escape(p.title)}">${linkLabel(p)} ↗</a></div></div>
+      <div class="paper-bottom"><span class="scope"><b class="dot ${p.scope}"></b>${p.scope}</span><div class="paper-links"><button class="text-button" data-open="${p.id}">Details</button>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer" aria-label="${pdfLabel(p)}: ${escape(p.title)}" title="${pdfLabel(p)}">${p.pdf_version?pdfLabel(p):'PDF'} ↗</a>`:''}${p.code_url?`<a href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">${isGitHub(p)?'GitHub':'Code'} ↗</a>`:''}<a href="${escape(p.url)}" target="_blank" rel="noopener noreferrer" aria-label="${linkLabel(p)}: ${escape(p.title)}">${linkLabel(p)} ↗</a></div></div>
     </article>`;
   }
   function render(updateHash=true) {
@@ -102,6 +172,11 @@
     $('load-more').textContent = `More signals (${Math.min(12,Math.max(0,filtered.length-state.limit))}) ↓`;
     $('active-route').hidden = !route;
     $('active-route').textContent = route ? `Reading route: ${route.name} / ${route.name_zh} · route order; other filters still apply` : '';
+    const resourceMatches = tokens.length && !exactId ? findResources(tokens).length : 0;
+    const hint=$('resource-hint');
+    hint.hidden = resourceMatches===0;
+    hint.textContent = resourceMatches ? `See ${resourceMatches} matching ${resourceMatches===1?'resource':'resources'} ↓` : '';
+    hint.href='#resources?'+new URLSearchParams({q:state.q.trim()});
     $('export-bib').disabled = !filtered.length;
     renderCategories(); syncControls();
     if (updateHash) syncHash();
@@ -123,12 +198,14 @@
       <div class="dialog-meta">${p.year} / ${escape(statusLabel(p).toUpperCase())} / ${escape(p.scope.toUpperCase())} / ${escape(p.record_type.toUpperCase())}</div>
       <h2 class="dialog-title" id="dialog-title">${escape(p.title)}</h2>
       <p class="dialog-authors">${escape(byline(p))}<br>${escape(venueLine(p))}</p>
+      ${(p.alternate_titles||[]).map(t=>`<p class="provenance">Also indexed as <i>${escape(t)}</i></p>`).join('')}
       <p class="dialog-abstract">${escape(p.summary)}</p><p class="dialog-zh" lang="zh-CN">${escape(p.summary_zh)}</p>
       <div class="field-grid"><div><strong>Method</strong>${escape(p.method)}</div><div><strong>Inputs</strong>${escape(p.inputs)}</div><div><strong>Target &amp; horizon</strong>${escape(p.target_and_horizon)}</div><div><strong>Research direction / region</strong>${escape(categoryNames.get(p.category))} / ${escape(p.region)}</div></div>
       <p class="caution">${escape(p.caveat)}</p>
       ${p.code_url?'':'<p class="provenance">Code repository: not verified in this snapshot. This does not mean no code exists.</p>'}
       <p class="provenance">Verification: ${escape(p.verification.level)} · checked ${escape(p.verification.checked_on)} · independently reproduced: ${p.verification.reproduced?'yes':'no'}${p.preprint_year?` · initial preprint ${p.preprint_year}`:''}.</p>
-      <div class="dialog-links"><a class="button primary" href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">${p.open_pdf_url===p.url?'Open PDF':p.index_only?'Bibliographic index':p.publication_status==='abstract'?'Meeting record':'Primary source'} ↗</a>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a class="button ghost" href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>`:''}${p.materials_url?`<a class="button ghost" href="${escape(p.materials_url)}" target="_blank" rel="noopener noreferrer">${p.publication_status==='abstract'?'Presentation materials':'Research materials'} ↗</a>`:''}${p.code_url?`<a class="button ghost" href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">Author-linked code ↗</a>`:''}${p.related_code_url?`<a class="button ghost" href="${escape(p.related_code_url)}" target="_blank" rel="noopener noreferrer">Related software ↗</a>`:''}<button class="button ghost" data-copy="${p.id}">Copy BibTeX</button><button class="button ghost" data-save="${p.id}">Toggle reading list ☆</button></div>
+      <div class="dialog-links"><a class="button primary" href="${escape(p.url)}" target="_blank" rel="noopener noreferrer">${p.open_pdf_url===p.url?pdfLabel(p):p.index_only?'Bibliographic index':p.publication_status==='abstract'?'Meeting record':'Primary source'} ↗</a>${p.open_pdf_url && p.open_pdf_url!==p.url?`<a class="button ghost" href="${escape(p.open_pdf_url)}" target="_blank" rel="noopener noreferrer">${pdfLabel(p)} ↗</a>`:''}${p.materials_url?`<a class="button ghost" href="${escape(p.materials_url)}" target="_blank" rel="noopener noreferrer">${p.publication_status==='abstract'?'Presentation materials':'Research materials'} ↗</a>`:''}${p.code_url?`<a class="button ghost" href="${escape(p.code_url)}" target="_blank" rel="noopener noreferrer">Author-linked code ↗</a>`:''}${p.related_code_url?`<a class="button ghost" href="${escape(p.related_code_url)}" target="_blank" rel="noopener noreferrer">Related software ↗</a>`:''}<button class="button ghost" data-copy="${p.id}">Copy BibTeX</button><button class="button ghost" data-save="${p.id}">Toggle reading list ☆</button></div>
+      ${relatedResources(p)}
       <details><summary class="dialog-bibsummary">Inspect bibliographic metadata</summary><pre class="bib-box">${escape(p.bibtex)}</pre></details>
       <p class="provenance">Sources, versions and related material</p><div class="source-list">${p.sources.map((u,i)=>`<p><a href="${escape(u)}" target="_blank" rel="noopener noreferrer">${i+1}. ${escape(u)} ↗</a></p>`).join('')}</div>`;
     if (!$('paper-dialog').open) $('paper-dialog').showModal();
@@ -166,7 +243,11 @@
     readHash();
     state.limit = 12;
     render(false);
-    if (location.hash.startsWith('#collection?')) {
+    if (location.hash.startsWith('#resources?') || location.hash==='#resources') {
+      selectResources(new URLSearchParams(location.hash.slice('#resources?'.length)));
+      showResources();
+      $('resources').scrollIntoView({behavior:'instant',block:'start'});
+    } else if (location.hash.startsWith('#collection?')) {
       $('collection').scrollIntoView({behavior:'instant',block:'start'});
     }
   }
@@ -180,5 +261,6 @@
   if (papers.some(p=>!p.added_in)) $('edition').add(new Option('Earlier entries','earlier'));
   $('year').innerHTML+=[...new Set(papers.map(p=>p.year))].sort((a,b)=>b-a).map(y=>`<option value="${y}">${y}</option>`).join('');
   $('route-cards').innerHTML=routes.map(r=>`<button class="route-card" data-route="${r.id}"><small>${escape(r.level)}</small><span class="route-arrow" aria-hidden="true">↗</span><h3>${escape(r.name)}</h3><p>${escape(r.description)}</p></button>`).join('');
+  showResources();
   restoreFilters();
 })();

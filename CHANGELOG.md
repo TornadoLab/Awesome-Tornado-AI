@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0 — 2026-12-27
+
+- Reconsidered the [5,064 records excluded during initial screening](data/curation/2026-12-27-r2-screen.csv). Added 475 publications, matched 152 versions and 79 companions, and confirmed 4,358 exclusions. The catalog now holds 8,021 entries.
+- Linked [389 open documents and nine supporting files](data/curation/2026-12-27-r2-pdf-checks.csv). Document labels distinguish known report, manuscript, preprint, proceedings and arXiv copies. Updated bylines and added alternate-title search.
+- Verified 12 additional publication-to-code links. Separated the [95 data, software and archive resources](papers/RESOURCES.md) from publications and connected 41 of them to their corresponding papers.
+- Added resource search, shareable filters, paper-to-resource navigation, resource CSV export and offline support. Discovery now flags possible alternate titles and ambiguous keywords for review.
+
 ## 0.5.0 — 2026-12-27
 
 - Screened [4,325 additional records](data/curation/2026-12-27-screen.csv) from the same discovery snapshot. Added 2,754, linked 155 versions and 126 companions, and excluded 1,290. The collection reached 7,546 entries.

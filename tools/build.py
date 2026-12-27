@@ -5,10 +5,16 @@ import json
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
-from catalog import ROOT, load, validate, bibtex, csv_text, doi_url
+from catalog import ROOT, load, validate, bibtex, csv_text, doi_url, load_resources, resource_csv
+
+def pdf_label(p: dict) -> str:
+    return {'arxiv':'arXiv PDF','preprint':'Preprint PDF','proceedings':'Proceedings PDF',
+            'manuscript':'Manuscript PDF','report':'Report PDF'}.get(p.get('pdf_version'), 'Open PDF')
 
 def md(p: dict) -> str:
     author='; '.join(p['authors'])+(' et al. (author metadata incomplete)' if not p['authors_complete'] else '')
+    if p.get('editor_byline'):
+        author+=' (eds.)'
     if not p['authors']:
         author='Author not identified in available metadata'
     venue=' · '.join(filter(None,[p['venue'], p.get('citation_locator')]))
@@ -20,27 +26,28 @@ def md(p: dict) -> str:
             links.append(f'[{label}]({url})')
             seen.add(url)
     if not p['doi'] or p['url'] != doi_url(p['doi']):
-        link('Open PDF' if p.get('open_pdf_url')==p['url'] else 'Bibliographic index' if p.get('index_only') else 'Meeting record' if p['publication_status']=='abstract' else 'Primary source',p['url'])
+        link(pdf_label(p) if p.get('open_pdf_url')==p['url'] else 'Bibliographic index' if p.get('index_only') else 'Meeting record' if p['publication_status']=='abstract' else 'Primary source',p['url'])
     if p['doi'] and not p['url'].startswith('https://api.crossref.org/works/'):
         link('DOI',doi_url(p['doi']))
     if p['arxiv']:link('arXiv',f"https://arxiv.org/abs/{p['arxiv']}")
     link('Code',p['code_url'])
-    link('Open PDF',p.get('open_pdf_url'))
+    link(pdf_label(p),p.get('open_pdf_url'))
     link('Presentation materials' if p['publication_status']=='abstract' else 'Research materials',p.get('materials_url'))
     link('Related software',p.get('related_code_url'))
     for url in p['sources']:
         link('Evidence',url)
+    alt_titles=''.join('\n\nAlso indexed as *'+t.replace('*',r'\*')+'*' for t in p.get('alternate_titles',[]))
     if p['record_type']=='bibliographic':
         caution=p['caveat']
         return f'''<a id="{p['id']}"></a>
-**{p['year']} · {p['title']}**
+**{p['year']} · {p['title']}**{alt_titles}
 
 {author} · *{venue}* · `{p['publication_status']}` · `{p['scope']}` · `bibliographic`
 
 {' · '.join(links)}
 ''' + (f'\n{caution}\n' if caution else '')
     return f'''<a id="{p['id']}"></a>
-### {p['year']} · {p['title']}
+### {p['year']} · {p['title']}{alt_titles}
 
 {author} · *{venue}* · **{p['publication_status']}** · `{p['scope']}` · `annotated`
 
@@ -58,6 +65,30 @@ def md(p: dict) -> str:
 Code availability: {'author-linked release above' if p['code_url'] else 'not verified in this snapshot'}.
 '''
 
+def resource_markdown(data: dict, papers: dict, site: str) -> str:
+    items=data['items']
+    lines=['# Datasets and software / 数据与工具','',
+           f"[Search {len(items)} resources]({site}#resources) · [CSV](RESOURCES.csv) · [Paper and code index](CODE_INDEX.md)",'',
+           'Entries describe releases, including distinct versions. They are separate from publication totals. '
+           'Follow the provider for access, licensing and changes. A GitHub link can point to data, a demo or a dependency.', '',
+           '这里按用途整理数据、软件、规程和配套资料。不同存档可对应同一项研究。请以来源页面的许可与访问条件为准。','']
+    for key, topic in data['topics'].items():
+        lines += [f"## {topic['name']} / {topic['zh']}",'',
+                  '| Type | Release | 用途与范围 | Links |','|---|---|---|---|']
+        for item in items:
+            if item['topic']!=key: continue
+            title=item['title'].replace('|',r'\|').replace('[',r'\[').replace(']',r'\]')
+            refs=[]
+            if item.get('portal'):refs.append(f"[Source]({item['portal']})")
+            if item.get('github'):refs.append(f"[GitHub]({item['github']})")
+            if item.get('paper_id'):
+                p=papers[item['paper_id']]
+                refs.append(f"[Paper]({p['category']}.md#{p['id']})")
+            note=item['zh'].replace('|',r'\|')
+            lines.append(f"| {data['types'][item['kind']]} | [{title}]({item['url']}) | {note} | {' · '.join(refs) or '—'} |")
+        lines.append('')
+    return '\n'.join(lines)
+
 def outputs(root: Path = ROOT) -> dict[str,str]:
     papers,categories,config,routes=load(root)
     errors=validate(papers,categories,config,routes)
@@ -69,6 +100,7 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
     checks={r['catalog_id']:r for r in report['code_checks']}
     updated_code=set(report.get('updated_code_ids',[]))
     byid={p['id']:p for p in papers}
+    resources=load_resources(papers,root)
     # Keep anchors from earlier editions when the active manifest changes.
     moved={}
     retired={}
@@ -91,13 +123,15 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
     # Keep one record per line so updates remain diffable as the catalog grows.
     def compact(obj):
         return json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-    metadata=compact({'config':config,'categories':categories,'routes':routes})
+    metadata=compact({'config':config,'categories':categories,'routes':routes,'resources':resources})
     records=',\n'.join(compact(dict(p,bibtex=bibtex(p))) for p in ordered)
     payload=metadata[:-1]+',"papers":[\n'+records+'\n]}'
     out={'docs/catalog.js':'// Generated by tools/build.py; edit data/*.json instead.\nwindow.TORNADO_CATALOG = '+payload+';\n',
          'papers/references.bib':'% Generated bibliography. Partial author records explicitly use "and others".\n% For missing bylines, the author field is omitted. Check publisher metadata before manuscript submission.\n\n'+'\n'.join(bibtex(p) for p in ordered),
          'papers/catalog.csv':csv_text(ordered),
-         'papers/NEW_PAPERS.csv':csv_text(latest)}
+         'papers/NEW_PAPERS.csv':csv_text(latest),
+         'papers/RESOURCES.csv':resource_csv(resources),
+         'papers/RESOURCES.md':resource_markdown(resources,byid,config['website_url'])}
     toc='\n'.join(f"- [{c['number']} · {c['name']} ({counts[c['id']]})]({c['id']}.md)" for c in categories)
     for c in categories:
         subset=[p for p in ordered if p['category']==c['id']]
@@ -114,7 +148,7 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
         if notices:
             body+='\n## Previous links / 旧链接\n\n'+'\n\n'.join(notices)+'\n'
         out[f"papers/{c['id']}.md"]=body
-    out['papers/README.md']=f"# The literature atlas\n\n{len(papers)} source-linked records as of {config['snapshot_date']}. {detail['annotated']} annotated entries and {detail['bibliographic']} bibliographic entries awaiting detailed reading. Inclusion does not imply endorsement or reproduction.\n\n`direct`: tornado-specific. `context`: severe-storm or operational context. `transfer`: potentially useful weather AI, not tornado validation.\n\n[Full catalog](ALL_PAPERS.md) · [New records (CSV)](NEW_PAPERS.csv) · [Code index](CODE_INDEX.md) · [BibTeX](references.bib) · [CSV](catalog.csv)\n\n{toc}\n"
+    out['papers/README.md']=f"# The literature atlas\n\n{len(papers)} source-linked records as of {config['snapshot_date']}. {detail['annotated']} annotated entries and {detail['bibliographic']} bibliographic entries awaiting detailed reading. Inclusion does not imply endorsement or reproduction.\n\n`direct`: tornado-specific. `context`: severe-storm or operational context. `transfer`: potentially useful weather AI, not tornado validation.\n\n[Full catalog](ALL_PAPERS.md) · [New records (CSV)](NEW_PAPERS.csv) · [Code index](CODE_INDEX.md) · [Datasets and software](RESOURCES.md) · [BibTeX](references.bib) · [CSV](catalog.csv)\n\n{toc}\n"
     # A lightweight chronological index avoids duplicating the full category files.
     index=['# All papers by year / 分年目录','',
            f"{len(papers)} records · {config['snapshot_date']} · [Search the atlas]({config['website_url']}) · [Latest additions](NEW_PAPERS.csv) · [Topics](README.md) · [Code](CODE_INDEX.md) · [CSV](catalog.csv) · [BibTeX](references.bib)",
@@ -142,7 +176,7 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
         if host=='doi.org':
             label={'10.24433':'Code Ocean','10.5281':'Zenodo','10.26208':'Penn State','10.6084':'Figshare'}.get(p['code_url'].split('/')[3],label)
         title=p['title'].replace('|','\\|')
-        pdf=f" · [PDF]({p['open_pdf_url']})" if p.get('open_pdf_url') and p['open_pdf_url']!=p['url'] else ''
+        pdf=f" · [{pdf_label(p) if p.get('pdf_version') else 'PDF'}]({p['open_pdf_url']})" if p.get('open_pdf_url') and p['open_pdf_url']!=p['url'] else ''
         check=checks.get(p['id'],{})
         scope=check.get('release_scope','See the archived release for scope.').replace('|','\\|')
         if check.get('evidence'):
@@ -172,11 +206,14 @@ def outputs(root: Path = ROOT) -> dict[str,str]:
     replacements.update({'ABSTRACT_COUNT':str(abstract_count),'INDEX_COUNT':str(index_count),'RELATED_COUNT':str(len(related))})
     replacements.update({'PDF_COUNT':str(pdf_count),'MATERIALS_COUNT':str(len(materials)), 'PREVIOUS_COUNT':str(config['previous_count']), 'CURATION_PREFIX':config['curation_prefix'], 'EDITION':config['edition']})
     replacements.update({'ANNOTATED_COUNT':str(detail['annotated']),'BIBLIOGRAPHIC_COUNT':str(detail['bibliographic']),'CODE_COUNT':str(sum(bool(p['code_url']) for p in papers)),'ADDED_COUNT':str(len(latest)),'NEW_CODE_COUNT':str(len(updated_code)),'GITHUB_COUNT':str(len(github_links)),'GITHUB_REPOS':str(len(github_repos)),'WEBSITE_URL':config['website_url']})
+    decisions=report['screening']['decisions']
+    replacements.update({k.upper()+'_COUNT':str(decisions[k]) for k in ('version','companion','excluded')})
+    replacements.update({'REVIEW_COUNT':str(report['screening']['candidates']),'RESOURCE_COUNT':str(len(resources['items']))})
     for name in ['README.md','README.zh-CN.md']:
         text=(root/'templates'/name).read_text(encoding='utf-8')
         for key,value in replacements.items():text=text.replace('{{'+key+'}}',value)
         out[name]=text
-    out['data/stats.json']=json.dumps({'records':len(papers),'categories':len(categories),'by_scope':dict(sorted(scopes.items())),'by_category':dict(sorted(counts.items())),'by_record_type':dict(sorted(detail.items())),'by_status':dict(sorted(Counter(p['publication_status'] for p in papers).items())),'doi_links':sum(bool(p['doi']) for p in papers),'arxiv_links':sum(bool(p['arxiv']) for p in papers),'github_links':len(github_links),'github_repositories':len(github_repos),'edition':config['edition'],'new_records':len(latest),'new_code_links':len(updated_code),'code_links':sum(bool(p['code_url']) for p in papers),'open_pdf_links':pdf_count,'materials_links':len(materials),'related_software_links':len(related),'index_only':index_count,'snapshot':config['snapshot_date']},indent=2,ensure_ascii=False)+'\n'
+    out['data/stats.json']=json.dumps({'records':len(papers),'categories':len(categories),'by_scope':dict(sorted(scopes.items())),'by_category':dict(sorted(counts.items())),'by_record_type':dict(sorted(detail.items())),'by_status':dict(sorted(Counter(p['publication_status'] for p in papers).items())),'doi_links':sum(bool(p['doi']) for p in papers),'arxiv_links':sum(bool(p['arxiv']) for p in papers),'github_links':len(github_links),'github_repositories':len(github_repos),'edition':config['edition'],'new_records':len(latest),'new_code_links':len(updated_code),'code_links':sum(bool(p['code_url']) for p in papers),'open_pdf_links':pdf_count,'pdf_versions':dict(sorted(Counter(p['pdf_version']for p in papers if p.get('pdf_version')).items())),'resources':len(resources['items']),'resources_with_paper':sum('paper_id'in r for r in resources['items']),'materials_links':len(materials),'related_software_links':len(related),'index_only':index_count,'snapshot':config['snapshot_date']},indent=2,ensure_ascii=False)+'\n'
     # Keep one canonical SVG; inline it so motion controls work offline and over HTTP.
     page=(root/'templates/index.html').read_text(encoding='utf-8')
     out['docs/index.html']=page.replace('{{EDITION}}',config['edition']).replace('{{CURATION_PREFIX}}',config['curation_prefix']).replace('{{STORM_SVG}}',(root/'docs/storm.svg').read_text(encoding='utf-8').strip())

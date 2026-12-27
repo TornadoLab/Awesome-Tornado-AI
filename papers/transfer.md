@@ -16,9 +16,9 @@ An adaptable foundation-model design to consider for transfer research.
 - **Method / input:** Earth-system foundation model; Aurora / Diverse Earth-system data.
 - **Target & horizon:** Multiple Earth-system forecast tasks.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://www.nature.com/articles/s41586-025-09005-y) · [DOI](https://doi.org/10.1038/s41586-025-09005-y) · [arXiv](https://arxiv.org/abs/2405.13063) · [Code](https://github.com/microsoft/aurora) · [Open PDF](https://arxiv.org/pdf/2405.13063) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41586-025-09005-y)
+[Primary source](https://www.nature.com/articles/s41586-025-09005-y) · [DOI](https://doi.org/10.1038/s41586-025-09005-y) · [arXiv](https://arxiv.org/abs/2405.13063) · [Code](https://github.com/microsoft/aurora) · [arXiv PDF](https://arxiv.org/pdf/2405.13063) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41586-025-09005-y)
 
 Code availability: author-linked release above.
 
@@ -36,9 +36,9 @@ Predicts atmospheric fields with a three-dimensional neural network. Later studi
 - **Method / input:** Pangu-Weather 3D Earth-specific transformer / Gridded upper-air and surface atmospheric fields.
 - **Target & horizon:** Global medium-range weather forecasts.
 - **Reading caution:** The original global model does not establish tornado occurrence skill. See the separate tornado-environment evaluations. The official repository distributes inference code, model links and pseudocode. Check the training and usage limitations.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1038/s41586-023-06185-3) · [arXiv](https://arxiv.org/abs/2211.02556) · [Code](https://github.com/198808xc/Pangu-Weather) · [Open PDF](https://arxiv.org/pdf/2211.02556) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41586-023-06185-3) · [Evidence](https://www.nature.com/articles/s41586-023-06185-3)
+[DOI](https://doi.org/10.1038/s41586-023-06185-3) · [arXiv](https://arxiv.org/abs/2211.02556) · [Code](https://github.com/198808xc/Pangu-Weather) · [arXiv PDF](https://arxiv.org/pdf/2211.02556) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41586-023-06185-3) · [Evidence](https://www.nature.com/articles/s41586-023-06185-3)
 
 Code availability: author-linked release above.
 
@@ -56,9 +56,9 @@ Read for variable-aware pretraining and adaptation across datasets.
 - **Method / input:** Transformer foundation model / Heterogeneous weather/climate variables.
 - **Target & horizon:** General weather and climate transfer.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://proceedings.mlr.press/v202/nguyen23a.html) · [arXiv](https://arxiv.org/abs/2301.10343) · [Code](https://github.com/microsoft/ClimaX) · [Open PDF](https://arxiv.org/pdf/2301.10343)
+[Primary source](https://proceedings.mlr.press/v202/nguyen23a.html) · [arXiv](https://arxiv.org/abs/2301.10343) · [Code](https://github.com/microsoft/ClimaX) · [arXiv PDF](https://arxiv.org/pdf/2301.10343)
 
 Code availability: author-linked release above.
 
@@ -76,9 +76,9 @@ A graph-based Earth-system modeling reference, not a resolved tornado model.
 - **Method / input:** Graph neural network; GraphCast / Global reanalysis.
 - **Target & horizon:** Medium-range global weather.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The original author-linked GraphCast repository now redirects to google-deepmind/weathernext; select the GraphCast implementation/version within that evolving project. The original GraphCast repository now redirects to WeatherNext, which includes GraphCast.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://www.science.org/doi/10.1126/science.adi2336) · [DOI](https://doi.org/10.1126/science.adi2336) · [arXiv](https://arxiv.org/abs/2212.12794) · [Code](https://github.com/google-deepmind/weathernext) · [Open PDF](https://arxiv.org/pdf/2212.12794) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.adi2336) · [Evidence](https://github.com/google-deepmind/graphcast)
+[Primary source](https://www.science.org/doi/10.1126/science.adi2336) · [DOI](https://doi.org/10.1126/science.adi2336) · [arXiv](https://arxiv.org/abs/2212.12794) · [Code](https://github.com/google-deepmind/weathernext) · [arXiv PDF](https://arxiv.org/pdf/2212.12794) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.adi2336) · [Evidence](https://github.com/google-deepmind/graphcast)
 
 Code availability: author-linked release above.
 
@@ -116,8 +116,8 @@ A transferable generative forecasting and human-evaluation reference.
 - **Method / input:** Deep generative radar nowcasting / Weather radar.
 - **Target & horizon:** Precipitation nowcasting.
 - **Reading caution:** Precipitation-field skill is not tornado-event skill. The linked release supplies pretrained generative models; existence of this repository is not a verification of a complete reproducible training pipeline. The project moved to the google-deepmind organization.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://www.nature.com/articles/s41586-021-03854-z) · [DOI](https://doi.org/10.1038/s41586-021-03854-z) · [Code](https://github.com/google-deepmind/deepmind-research/tree/master/nowcasting) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41586-021-03854-z) · [Evidence](https://github.com/deepmind/deepmind-research/tree/master/nowcasting)
+[Primary source](https://www.nature.com/articles/s41586-021-03854-z) · [DOI](https://doi.org/10.1038/s41586-021-03854-z) · [arXiv](https://arxiv.org/abs/2104.00954) · [Code](https://github.com/google-deepmind/deepmind-research/tree/master/nowcasting) · [arXiv PDF](https://arxiv.org/pdf/2104.00954) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41586-021-03854-z) · [Evidence](https://github.com/deepmind/deepmind-research/tree/master/nowcasting)
 
 Code availability: author-linked release above.

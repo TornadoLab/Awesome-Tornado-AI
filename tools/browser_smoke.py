@@ -13,7 +13,7 @@ from pathlib import Path
 import threading
 
 from playwright.sync_api import sync_playwright
-from catalog import ROOT, load, safe_url
+from catalog import ROOT, load, load_resources, safe_url
 from standalone import render
 
 
@@ -56,6 +56,7 @@ def main() -> None:
         parser.error('--url must be an HTTPS URL without embedded credentials')
     args.output.mkdir(parents=True, exist_ok=True)
     papers, _, config, routes = load()
+    resources = load_resources(papers)['items']
     total = len(papers)
     checks, errors, failed_requests = [], [], []
 
@@ -86,7 +87,8 @@ def main() -> None:
             observe(page)
             response = page.goto(origin, wait_until='networkidle')
             assert response and response.ok, f'Page load failed: {origin}'
-            assert page.locator('#stat-count').inner_text() == str(total)
+            count_text=page.locator('#stat-count').inner_text()
+            assert count_text == str(total),(count_text,total,errors,failed_requests)
             assert page.locator('.paper-card').count() == min(12, total)
             record('HTTP(S) desktop render with catalog-derived counts')
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
@@ -292,7 +294,7 @@ def main() -> None:
             assert page.evaluate("[...document.querySelectorAll('.paper-card')].every(e=>[...e.querySelectorAll('.paper-links a')].some(a=>a.getAttribute('href')===TORNADO_CATALOG.papers.find(p=>p.id===e.dataset.id).open_pdf_url))")
             assert with_pdf and page.locator('#result-count').inner_text().startswith(f'{len(with_pdf)} ')
             page.locator('#papers [data-open]').first.click()
-            assert page.locator('#paper-dialog a').filter(has_text='Open PDF').count()==1
+            assert page.locator('.dialog-links a').filter(has_text='PDF').count()==1
             page.locator('#close-dialog').click()
             page.locator('#clear-filters').click()
             assert not page.locator('#pdf-only').is_checked() and not page.locator('#recent-only').is_checked()
@@ -306,7 +308,7 @@ def main() -> None:
             page.locator('#papers [data-open]').first.click()
             links = page.locator('.dialog-links a')
             assert links.evaluate_all('(ls,url)=>ls.filter(a=>a.getAttribute("href")===url).length',only_pdf['url'])==1
-            assert links.filter(has_text='Open PDF').count()==1
+            assert links.filter(has_text='PDF').count()==1
             page.locator('#close-dialog').click()
             page.locator('#clear-filters').click()
             record('One PDF action when the paper link is itself the document')
@@ -457,6 +459,57 @@ def main() -> None:
             assert bp.locator('#saved-count').inner_text() == '1'
             record('Blocked storage retains a working session reading list')
 
+            bp.locator('#clear-filters').click()
+            original = 'A Data-Driven Explainable Framework for Diagnosing Cluster Assignments of Right-Moving Tornadic Supercell Soundings'
+            bp.locator('#search').fill(original)
+            assert bp.locator('.paper-card').get_attribute('data-id')=='ref-53bc5f6eb5b0'
+            bp.locator('#papers [data-open]').first.click()
+            assert original in bp.locator('#dialog-body').inner_text()
+            bp.locator('#close-dialog').click()
+            bp.locator('#search').fill('physics/0610217')
+            assert bp.locator('.paper-card').get_attribute('data-id')=='ref-b8f157906bdf'
+            bp.locator('#papers [data-open]').first.click()
+            assert bp.locator('.dialog-links a').filter(has_text='arXiv PDF').count()==1
+            bp.locator('#close-dialog').click()
+            record('Search resolves alternate titles and legacy arXiv deposits with PDF version labels')
+            bp.locator('#search').fill('DeepTornado')
+            bp.locator('#resource-hint').click()
+            bp.wait_for_function("document.getElementById('resource-search').value === 'DeepTornado'")
+            assert bp.locator('[data-resource="source-3791"] a').first.get_attribute('href')=='https://doi.org/10.57760/sciencedb.j00264.00015'
+            bp.reload(wait_until='networkidle')
+            assert bp.locator('#resource-search').input_value()=='DeepTornado'
+            assert bp.locator('[data-resource="source-3791"]').is_visible()
+            bp.locator('#resource-reset').click()
+            assert bp.locator('#resource-count').inner_text().startswith(f'{len(resources)} ')
+            bp.locator('#resource-more').click()
+            assert bp.locator('.resource-item').count()==min(len(resources),18)
+            record('Resource search hint, bookmarked query and progressive loading')
+            bp.locator('#resource-topic').select_option('radar')
+            bp.locator('#resource-kind').select_option('dataset')
+            bp.locator('#resource-linked').check()
+            bp.locator('#resource-github').check()
+            wanted=[r['id'] for r in resources if r['topic']=='radar' and r['kind']=='dataset'
+                    and r.get('paper_id') and (r.get('github') or r['url'].startswith('https://github.com/'))]
+            bp.reload(wait_until='networkidle')
+            assert wanted and bp.locator('#resource-count').inner_text().startswith(f'{len(wanted)} ')
+            assert bp.locator('.resource-item').evaluate_all('(rows)=>rows.map(r=>r.dataset.resource)')==wanted[:6]
+            bp.locator('#resource-reset').click()
+            bp.locator('#resource-search').fill('10.5281/zenodo.5122518')
+            bp.locator('[data-resource="source-3805"] [data-open]').click()
+            assert bp.locator('#paper-dialog').is_visible()
+            assert bp.locator('.resource-ref a[href="https://doi.org/10.5281/zenodo.5122518"]').count()==1
+            bp.locator('#close-dialog').click()
+            bp.locator('#resource-reset').click()
+            bp.locator('#resources').evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
+            bp.screenshot(path=str(args.output/'resources.png'))
+            record('Combined resource filters, reload and two-way paper links')
+            mp.locator('#resources').evaluate("e=>e.scrollIntoView({block:'start',behavior:'instant'})")
+            mp.screenshot(path=str(args.output/'mobile-resources.png'))
+            mp.locator('#resource-search').fill('雷达')
+            assert mp.locator('.resource-item').count()>0
+            assert mp.evaluate('document.documentElement.scrollWidth <= innerWidth')
+            record('Chinese resource search without overflow at 320 px')
+
             offline = browser.new_context(reduced_motion='reduce')
             op = offline.new_page()
             observe(op)
@@ -466,6 +519,8 @@ def main() -> None:
             assert op.locator('#stat-count').inner_text() == str(total)
             op.locator('#search').fill('Stout')
             assert op.locator('.paper-card').count() >= 1
+            op.locator('#resource-search').fill('DeepTornado')
+            assert op.locator('[data-resource="source-3791"]').is_visible()
             assert not [u for u in requests if u.startswith(('http:', 'https:'))]
             record('Standalone HTML renders and searches without external requests')
             assert not errors, errors

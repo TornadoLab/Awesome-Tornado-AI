@@ -2,7 +2,20 @@
 
 The current [source data](../data/papers.json) generate the website, reference lists, indexes and both READMEs. The [search log](COLLECTION_LOG.md) explains which sources were covered. Commit-specific CI and Pages results are available in [GitHub Actions](https://github.com/TornadoLab/Awesome-Tornado-AI/actions).
 
-## Edition 0.5.0
+## Edition 0.6.0
+
+| Check | Observed result |
+|---|---|
+| Coverage | 8,021 distinct primary URLs in 15 categories. 7,604 direct studies, 406 context entries and 11 transferable methods. 5,225 DOI fields and 139 arXiv IDs can overlap. |
+| Decisions | The [second review](../data/curation/2026-12-27-r2-screen.csv) matches the 5,064 original `screened_out` keys exactly. 475 additions, 152 versions, 79 companions and 4,358 exclusions. |
+| Evidence | 337 annotated and 7,684 bibliographic records. 314 additions had abstract metadata. Byline unavailable for 225 records and primary links limited to index entries for 95. |
+| Formats | The 1,110 meeting abstracts or presentations include 82 in this edition. The remaining 393 additions include 231 journal contributions. |
+| Documents | 1,633 distinct open PDF URLs. [File checks](../data/curation/2026-12-27-r2-pdf-checks.csv) cover 136 additions, 253 older records and nine supporting PDFs. The 1970 Ward memorandum is labeled as a report under the 1972 journal citation. |
+| Code | 100 paper-code matches, including 86 links to 80 distinct GitHub repositories. The [manifest](../data/curation/2026-12-27-r2-search.json) records evidence separately for 103 supporting materials and 11 related tools. |
+| Resources | 95 resources outside the publication count. 41 reference a paper. 81 source DOIs were checked against the DOI Handle service. A DOI registration alone does not establish file access. |
+| Tests | The build checked 30 generated files. Windows ran 53 unit tests with one platform skip. Browser tests include offline navigation, resource filters, cross-links, CSV and BibTeX, narrow layouts, and tornado motion. |
+
+## Archived checks · 0.5.0 · 2026-12-27
 
 | Check | Observed result |
 |---|---|

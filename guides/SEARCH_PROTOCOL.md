@@ -1,6 +1,6 @@
 # Curation and search protocol
 
-**Edition 0.5.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
+**Edition 0.6.0 · 2026-12-27**. A broad source-linked research atlas, with explicit bibliographic and annotated stages. This is not a PRISMA review or an exhaustive bibliography.
 
 ## Sources and retrieval
 
@@ -39,7 +39,11 @@ Edition 0.5.0 checks the 75 withheld keys against the [original ledger](../data/
 
 Check author lists, publication type and year against meeting pages, journal issues and repository files. A meeting abstract, poster or presentation belongs under `abstract`. Reserve `conference` for proceedings contributions. An edited volume uses `book` and an individually identified contribution uses `chapter`. A conference study and a later article may both remain when their records describe distinct scientific contributions. Alternate catalog records for the same paper share one destination.
 
-For a record lacking a working source page use its stable index link and set `index_only` when the fallback is OpenAlex. The [audit](../data/curation/2026-12-27-search.json) records the search and the limits on link verification. The [PDF ledger](../data/curation/2026-12-27-pdf-checks.csv) gives a document fingerprint, page count and origin for new file links. Keep conference slides and supplemental PDFs under `materials_url`. Use `related_code_url` for a relevant dependency or a separate implementation whose correspondence to the work is uncertain. Neither field contributes to the paper-code total.
+Edition 0.6.0 rechecks every one of the 5,064 `screened_out` rows in the original file. The [second review](../data/curation/2026-12-27-r2-screen.csv) preserves each original key and rule, then records a new decision with its sources. The word “sign” in a clinical report, a tornado signature, an event dated in the title and a metaphor require different judgments. Neither a failed keyword match nor a broad publication type establishes irrelevance. Separately citable research letters and replies may enter the catalog. Correction notices are normally linked to the corrected work.
+
+[Data, software and other releases](../papers/RESOURCES.md) have their own index. Match each release to a paper only when the evidence supports it. A NOAA report, an article describing a dataset and an archive containing that dataset can have three different identifiers. Treat a DOI registration as an identifier check. Check download conditions and version before using a file.
+
+For a record lacking a working source page use its stable index link and set `index_only` when the fallback is OpenAlex. The [audit](../data/curation/2026-12-27-r2-search.json) records the search and the limits on link verification. The [PDF ledger](../data/curation/2026-12-27-r2-pdf-checks.csv) gives a document fingerprint, page count and origin for new file links. Keep conference slides and supplemental PDFs under `materials_url`. Use `related_code_url` for a relevant dependency or a separate implementation whose correspondence to the work is uncertain. Neither field contributes to the paper-code total.
 
 ## Identity, time and relevance
 
@@ -67,7 +71,7 @@ Every accepted record needs an HTTPS publication, institutional or bibliographic
 
 Count GitHub links by catalog record, then group by case-insensitive owner and repository name for the unique count. For a shared repository, link the paper-specific directory where possible. Keep a separate `materials_url` for data, documents or non-executable supporting material. Put upstream dependencies and related implementations in the sources or resources. Give repository and archive searches, the evidence URL, availability caveats and release scope in the manifest.
 
-Reserve `open_pdf_url` for public direct PDF links to a matching publication or preprint. Confirm the PDF signature and match by source identifier and title or the author or institution's document listing. Inspect ambiguous files for a cover, summary, abstract, or appendix. Such files can serve as supporting sources. The public PDF filter should return the paper itself. A link is not a grant to redistribute the text.
+Reserve `open_pdf_url` for public direct PDF links to a matching publication or preprint. Confirm the PDF signature and match by source identifier and title or the author or institution's document listing. Inspect ambiguous files for a cover, summary, abstract, or appendix. Such files can serve as supporting sources. The public PDF filter should return the paper itself. Use `pdf_version` for known differences between the public document and the primary citation. An arXiv copy, accepted manuscript or conference version may differ from the journal article. A link is not a grant to redistribute the text.
 
 Missing `code_url` means **not verified in this snapshot**. It does not mean unavailable. URL syntax checks are not live availability tests; HTTP 403/429 can be access restrictions. A reachable URL is not evidence that the reported scientific result is correct.
 
@@ -79,4 +83,4 @@ Missing `code_url` means **not verified in this snapshot**. It does not mean una
 4. Add scope, primary links, verified code provenance, limitations and checked date. Keep maximum-case lead time distinct from typical operational performance.
 5. Validate, regenerate and review the catalog, exports and site before committing.
 
-The optional arXiv scout generates a review queue only. It neither covers all databases nor silently promotes candidates. Full search logs and pending queues should remain available for the next editorial pass.
+The optional arXiv scout generates a review queue. It recognizes both numeric and historical subject-prefixed identifiers and compares them with the catalog and its source links. It tags a reused title as `possible_title_match` so a reviewer can compare authors and dates. The `review_hints` field distinguishes title and abstract matches, possible homonyms and version checks. It does not decide admission. Keep the search logs and decisions for subsequent review.

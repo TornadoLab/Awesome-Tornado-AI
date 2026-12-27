@@ -1,6 +1,6 @@
 # Novel sensing & observation
 
-新型观测与传感 · 368 records · snapshot 2026-12-27
+新型观测与传感 · 397 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -16,9 +16,9 @@ An exploratory sensing direction far outside the conventional radar-only toolbox
 - **Method / input:** Experimental muon sensing / Atmospheric muon measurements.
 - **Target & horizon:** Storm-related particle observations.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2601.20182) · [Open PDF](https://arxiv.org/pdf/2601.20182)
+[Primary source](https://arxiv.org/abs/2601.20182) · [Preprint PDF](https://arxiv.org/pdf/2601.20182)
 
 Code availability: not verified in this snapshot.
 
@@ -41,6 +41,28 @@ Compares registered and fused imagery using principal components to delineate af
 [DOI](https://doi.org/10.5281/zenodo.22982960) · [Open PDF](https://zenodo.org/records/22982961/files/Leal2026.pdf) · [Evidence](https://openalex.org/W7214484027)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-7c2370c8330b"></a>
+**2026 · Directional Differential Spectral Analysis of Infrasound from Tornado-Producing Storms**
+
+Real J. KC; Trevor C. Wilson; Brian R. Elbing · *ESS Open Archive* · `preprint` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.22541/essoar.15013751/v1) · [Evidence](https://openalex.org/W7250217205)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
+
+---
+
+<a id="ref-54ed62b879ff"></a>
+**2026 · Estimation on Tornadoes Occurred in Shizuoka Prefecture, Japan, on September 5, 2025, based on Power-cut Information and Bayesian Updating using Damage Survey Data**
+
+Kazuyoshi Nishijima; Takashi Takeuchi · *SSRN* · `preprint` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2139/ssrn.7012718) · [Evidence](https://openalex.org/W7171685944)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
 
 ---
 
@@ -99,6 +121,26 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1fd0452b5eb9"></a>
+### 2026 · Sealing Every Step: A Pre-Registered Search for GOES-16 Lightning Precursors of Tornado Touchdown, and a Positive Control the Instrument Did Not Pass
+
+Masanori Watabe; Kurado (Claude Opus 5.5) · *Zenodo* · **preprint** · `direct` · `annotated`
+
+The authors test whether lightning geometry changes near tornado touchdown. They report failed precursor tests and separate later storm-level detection experiments from the problem of timing touchdown.
+
+作者检验龙卷接地前后闪电的空间排列是否发生变化。文中保留了未通过检验的前兆假设，并把后续的风暴级探测与接地时刻判断分开评价。
+
+- **Method / input:** Preregistered signal tests and positive controls / GOES-16 Geostationary Lightning Mapper observations and tornado touchdown times.
+- **Target & horizon:** Lightning patterns around touchdown and storm-level detection.
+- **Reading caution:** Zenodo preprint v1.2.0. The credit line includes an AI research partner. The scripts are in the versioned archive. Storm detection alone does not establish useful warning lead time.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.5281/zenodo.23438990) · [Code](https://zenodo.org/records/23656529) · [Preprint PDF](https://zenodo.org/records/23656529/files/Bridge_Paper_Lightning_Precursor_Audit_v1.2.0.pdf) · [Related software](https://github.com/watabe-masanori/cds-polytope) · [Evidence](https://zenodo.org/doi/10.5281/zenodo.23438990) · [Evidence](https://openalex.org/W7222799182)
+
+Code availability: author-linked release above.
+
+---
+
 <a id="ref-29dd9c0d7a6b"></a>
 **2026 · Seismic Observations from Two Long-Track EF4 Tornadoes in the Central United States**
 
@@ -122,9 +164,9 @@ Tornado4D 从单侧稀疏视频重建实验室烟雾涡旋，用装置几何和�
 - **Method / input:** Physics-guided 4D Gaussian reconstruction / Sparse one-sided video, enclosure geometry and airflow priors.
 - **Target & horizon:** Time-varying laboratory vortex appearance from held-out views.
 - **Reading caution:** Held-out camera views test visual reconstruction. Inferring atmospheric wind speed would need independent physical measurements.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2611.31435) · [Open PDF](https://arxiv.org/pdf/2611.31435)
+[Primary source](https://arxiv.org/abs/2611.31435) · [Preprint PDF](https://arxiv.org/pdf/2611.31435)
 
 Code availability: not verified in this snapshot.
 
@@ -174,12 +216,23 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-ff3ef9cdbe3c"></a>
+**2025 · Automated Satellite Detection of Tornado Forest Damage in Canada**
+
+Daniel Butt; Lesley Elliot; David Sills; Gregory Kopp; Mark Daley · *European Conference on Severe Storms · ECSS2025-186* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-186) · [Evidence](https://openalex.org/W4413132267)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-dfc9875893a4"></a>
 **2025 · Effect of tornadic supercell thunderstorms on the atmospheric muon flux**
 
 William Luszczak; Leigh Orf · *Physical Review D* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1103/physrevd.111.023018) · [arXiv](https://arxiv.org/abs/2405.19311) · [Open PDF](https://arxiv.org/pdf/2405.19311) · [Evidence](https://api.crossref.org/works/10.1103%2Fphysrevd.111.023018)
+[DOI](https://doi.org/10.1103/physrevd.111.023018) · [arXiv](https://arxiv.org/abs/2405.19311) · [arXiv PDF](https://arxiv.org/pdf/2405.19311) · [Evidence](https://api.crossref.org/works/10.1103%2Fphysrevd.111.023018)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -193,6 +246,19 @@ Facundo Gorr; Juan Pablo Zbrun Luoni; Facundo Martins Meira et al. (author metad
 [Primary source](https://sedici.unlp.edu.ar/handle/10915/194003) · [Open PDF](https://sedici.unlp.edu.ar/bitstream/handle/10915/194003/Documento_completo.pdf?sequence=1) · [Evidence](https://openalex.org/W7160567441)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-86c45c6fd0cc"></a>
+**2025 · Evaluating the Feasibility of Using Nighttime Light Imagery to Detect Tornado-Induced Power Outages**
+
+Also indexed as *Using Nighttime Light Satellite Imagery to Identify Power Outages and Affected Communities After the 2021 Western Kentucky Tornado Disaster*
+
+Martin Appiah; Shenyue Jia; Myles Fankhauser · *ESS Open Archive* · `preprint` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.22541/essoar.176617300.03193634/v1) · [Evidence](https://doi.org/10.22541/essoar.174346924.42605280/v1) · [Evidence](https://openalex.org/W4409016338) · [Evidence](https://openalex.org/W4417511094)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
 
 ---
 
@@ -224,6 +290,17 @@ Fourier spectra of thermal fluctuations distinguish a rotating plume from a comp
 [DOI](https://doi.org/10.56820/conferencearticle_685d0824e826e2.27702846)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-9ec3602e2287"></a>
+**2025 · The Low-level Internal Flow of Tornadoes (LIFT) Experiment: Observations from the 2024 and 2025 Campaigns**
+
+Christopher Weiss; Ethan Steward; Michael Coniglio; Erik Rasmussen · *European Conference on Severe Storms · ECSS2025-67* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-67) · [Evidence](https://openalex.org/W4413131591)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -291,6 +368,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-5da7663fb283"></a>
+**2024 · Discussion of infrasonic detection of tornadoes in the Southeastern United States**
+
+Roger M. Waxler; Garth Frazier; Carrick Talmadge; Claus Hetzer; Hank Buchanan; Bin Liang; Naveen Thirunilath; Chip Audette; Islam Hamama · *The Journal of the Acoustical Society of America · vol. 155 · no. 3_Supplement · p. A202* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1121/10.0027308) · [Evidence](https://openalex.org/W4400288536)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-3ae8c29d1e12"></a>
 **2024 · Infrasonic detection and monitoring of active tornadoes**
 
@@ -299,6 +387,17 @@ Roger WAXLER; Garth FRAZIER; Carrick TALMADGE; Bin LIANG; Hank BUCHANAN; Claus H
 [DOI](https://doi.org/10.3397/in_2024_3396) · [Evidence](https://api.crossref.org/works/10.3397%2Fin_2024_3396)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f8cefb37b2a3"></a>
+**2024 · INVESTIGATION OF FLUCTUATIONS IN THE INTENSITY OF A LASER BEAM CROSSING SMALL-SCALE MODELS OF A FIRE TORNADO**
+
+М.В. Шерстобитов; Р.Ш. Цвык; А.М. Шерстобитов · *XXX Юбилейный Международный симпозиум Оптика атмосферы и океана. Физика атмосферы · pp. 384–388* · `conference` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.56820/oao30b27) · [Evidence](https://openalex.org/W4405370246)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -437,6 +536,17 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-eb04908b0b96"></a>
+**2023 · Brief communication: Soil moisture observations reconcile the discrepancy in detecting tornado early-stage track during the 24–25 March 2023 Mississippi outbreak**
+
+Jingyu Wang; Xianfeng Wang; Edward Park; Yun Lin · *Natural Hazards and Earth System Sciences Discussions* · `preprint` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/nhess-2023-100) · [Preprint PDF](https://nhess.copernicus.org/preprints/nhess-2023-100/nhess-2023-100.pdf) · [Evidence](https://nhess.copernicus.org/preprints/nhess-2023-100/) · [Evidence](https://openalex.org/W4385424072)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
+
+---
+
 <a id="ref-2499b7df524c"></a>
 ### 2023 · Decoding the hidden sounds from Tornadoes
 
@@ -454,6 +564,17 @@ Compares laboratory sound generation with field measurements to investigate whic
 [DOI](https://doi.org/10.1121/10.0023490) · [Evidence](https://pubs.aip.org/jasa/article/154/4_supplement/A269/2924437/Decoding-the-hidden-sounds-from-Tornadoes)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-fe6bf992ea53"></a>
+**2023 · Estimation of the average density of air in a model fire tornado based on laser transmission data**
+
+Dmitrii A. Marakasov; Ruvim S. Tsvyk; Mikhail V. Sherstobitov; Andrei N. Shesternin · *29th International Symposium on Atmospheric and Ocean Optics: Atmospheric Physics · p. 81* · `conference` · `context` · `bibliographic`
+
+[DOI](https://doi.org/10.1117/12.2689348) · [Evidence](https://openalex.org/W4387698177)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -539,7 +660,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Rubayet Bin Mostafiz; Robert V. Rohli; Carol J. Friedland; Melanie Gall; Nazla Bushra · *Frontiers in Environmental Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3389/fenvs.2022.919782) · [Open PDF](https://www.frontiersin.org/articles/10.3389/fenvs.2022.919782/pdf) · [Evidence](https://api.crossref.org/works/10.3389%2Ffenvs.2022.919782)
+[DOI](https://doi.org/10.3389/fenvs.2022.919782) · [Open PDF](https://www.frontiersin.org/articles/10.3389/fenvs.2022.919782/pdf) · [Evidence](https://doi.org/10.1002/essoar.10511931.2) · [Evidence](https://api.crossref.org/works/10.3389%2Ffenvs.2022.919782)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -561,7 +682,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Brandon C. White; Brian R. Elbing; Imraan A. Faruque · *Atmospheric Measurement Techniques* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/amt-15-2923-2022) · [Open PDF](https://repository.library.noaa.gov/view/noaa/58423/noaa_58423_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Famt-15-2923-2022)
+[DOI](https://doi.org/10.5194/amt-15-2923-2022) · [Open PDF](https://repository.library.noaa.gov/view/noaa/58423/noaa_58423_DS1.pdf) · [Evidence](https://doi.org/10.5194/amt-2021-155) · [Evidence](https://amt.copernicus.org/articles/15/2923/2022/amt-15-2923-2022-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Famt-15-2923-2022)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -653,6 +774,19 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-77625e63207c"></a>
+**2021 · Frugal Learning for Interactive Satellite Image Change Detection**
+
+Also indexed as *Active learning for interactive satellite image change detection*
+
+Hichem Sahbi; Sebastien Deschamps; Andrei Stoian · *2021 IEEE International Geoscience and Remote Sensing Symposium IGARSS · pp. 2811–2814* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/igarss47720.2021.9553385) · [arXiv](https://arxiv.org/abs/2110.04250) · [arXiv PDF](https://arxiv.org/pdf/2110.04250) · [Evidence](https://api.crossref.org/works/10.1109%2Figarss47720.2021.9553385)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-9e824e6c27b8"></a>
 **2021 · In Situ Observations of the 21 April 2007 Tulia, Texas Tornado**
 
@@ -714,6 +848,28 @@ Reports follow-up flight tests and integration issues involving the launcher, en
 [DOI](https://doi.org/10.2514/6.2020-2629)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-bc1fa49054ce"></a>
+**2020 · Developing a Wide-Angle Velocity Probe for Characterizing Tornado Wind Field**
+
+Sameh Elgamal · *Ryerson University* · `thesis` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.32920/23542032.v1) · [Open PDF](https://ndownloader.figshare.com/files/41295612) · [Evidence](https://doi.org/10.32920/23542032) · [Evidence](https://openalex.org/W4381189279)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-126467bf1f68"></a>
+**2020 · Field observation of tornadic supercells by multiple autonomous fixed‐wing unmanned aircraft**
+
+Eric W. Frew; Brian Argrow; Steve Borenstein; Sara Swenson; C. Alexander Hirst; Henno Havenga; Adam Houston · *Journal of Field Robotics · vol. 37 · no. 6 · pp. 1077–1093* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/rob.21947) · [Evidence](https://openalex.org/W3008437647)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -788,7 +944,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Mateusz Taszarek; John T. Allen; Pieter Groenemeijer; Roger Edwards; Harold E. Brooks; Vanna Chmielewski; Sven-Erik Enno · *Journal of Climate* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jcli-d-20-0345.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjcli-d-20-0345.1)
+[DOI](https://doi.org/10.1175/jcli-d-20-0345.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31692/noaa_31692_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31692) · [Evidence](https://api.crossref.org/works/10.1175%2Fjcli-d-20-0345.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -799,7 +955,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Mateusz Taszarek; John T. Allen; Tomáš Púčik; Kimberly A. Hoogewind; Harold E. Brooks · *Journal of Climate* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jcli-d-20-0346.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjcli-d-20-0346.1)
+[DOI](https://doi.org/10.1175/jcli-d-20-0346.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31691/noaa_31691_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31691) · [Evidence](https://api.crossref.org/works/10.1175%2Fjcli-d-20-0346.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -813,6 +969,17 @@ Brandon White; C Petrin; Imraan Faruque; Brian R. Elbing et al. (author metadata
 [Meeting record](https://meetings-archive.aps.org/dfd/2020/h09/5/) · [Evidence](https://openalex.org/W3138004219)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-795c08794811"></a>
+**2020 · The Silent Sounds of Tornadoes and Their Potential Fluid Mechanism**
+
+Brian Elbing; Christopher Petrin · *ESS Open Archive* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/essoar.10504829.1) · [Evidence](https://openalex.org/W3197608908)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -850,9 +1017,9 @@ Describes the design of an unmanned aircraft for hostile weather. The design goa
 - **Method / input:** Delta-wing aircraft design / Design requirements for high winds and rain.
 - **Target & horizon:** A research platform for instrument delivery near tornadoes.
 - **Reading caution:** Metadata and topic checked. Results and code execution remain unverified.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.2514/6.2019-3136) · [Open PDF](https://openresearch.okstate.edu/server/api/core/bitstreams/8c75b4b0-80d5-480e-a1ab-c7c5e0aa9c7e/content)
+[DOI](https://doi.org/10.2514/6.2019-3136) · [Open PDF](https://openresearch.okstate.edu/server/api/core/bitstreams/8c75b4b0-80d5-480e-a1ab-c7c5e0aa9c7e/content) · [Evidence](https://doi.org/10.2514/6.2019-3136.c1)
 
 Code availability: not verified in this snapshot.
 
@@ -956,9 +1123,9 @@ Characterizes acoustic signals associated with a tornado-producing storm while e
 - **Method / input:** Infrasound field measurement / Microphone-array observations near a tornado-producing storm.
 - **Target & horizon:** Characterization of storm-related infrasound.
 - **Reading caution:** A storm-associated acoustic signal is not automatically a unique tornado signature. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1121/1.5124486) · [arXiv](https://arxiv.org/abs/1809.00038) · [Open PDF](https://arxiv.org/pdf/1809.00038) · [Evidence](https://api.crossref.org/works/10.1121%2F1.5124486)
+[DOI](https://doi.org/10.1121/1.5124486) · [arXiv](https://arxiv.org/abs/1809.00038) · [arXiv PDF](https://arxiv.org/pdf/1809.00038) · [Evidence](https://api.crossref.org/works/10.1121%2F1.5124486)
 
 Code availability: not verified in this snapshot.
 
@@ -1013,7 +1180,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 G. R. Marion; R. J. Trapp; S. W. Nesbitt · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2019gl084099) · [Evidence](https://api.crossref.org/works/10.1029%2F2019gl084099)
+[DOI](https://doi.org/10.1029/2019gl084099) · [Open PDF](https://repository.library.noaa.gov/view/noaa/59752/noaa_59752_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/59752) · [Evidence](https://api.crossref.org/works/10.1029%2F2019gl084099)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1321,6 +1488,28 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 ---
 
+<a id="ref-3d5cd940ed4d"></a>
+**2017 · Small Unmanned Aircraft System (sUAS) measurements during the 2017 Verifications of the Origins of Rotation in Tornadoes Experiment Southeast (VORTEX-SE)**
+
+E. J. Dumas; T. R. Lee; M. Buban; B. Baker · *NOAA Technical Memorandum OAR ARL-274* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7289/v5/tm-oar-arl-274) · [Open PDF](https://repository.library.noaa.gov/view/noaa/16950/noaa_16950_DS1.pdf) · [Evidence](https://openalex.org/W2725180220)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-0be23d9a8b76"></a>
+**2017 · Spot the Difference: Tornado Visualizations**
+
+G. Foss; A. McGovern; C. K. Potvin; B. Dahl; G. Abram; A. Bowen; N. Hulkoti; A. Kaul; N. Sehy · *Practice and Experience in Advanced Research Computing · pp. 1–3* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1145/3093338.3104163) · [Evidence](https://openalex.org/W2730315588)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-8407f51be5be"></a>
 **2017 · Tornado & its Shape, Size, Rotation, Sound & Seismology**
 
@@ -1418,6 +1607,17 @@ Followed the supplementary notes to the original article by C. Talmadge and R. W
 
 ---
 
+<a id="ref-14b0bcb80162"></a>
+**2016 · Small Unmanned Aircraft System (sUAS) measurements during the 2016 Verifications of the Origins of Rotation in Tornadoes Experiment Southeast (VORTEX-SE)**
+
+E. J. Dumas; T. R. Lee; M. Buban; B. Baker · *NOAA Technical Memorandum OAR ARL-273* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.7289/v5/tm-oar-arl-273) · [Open PDF](https://repository.library.noaa.gov/view/noaa/12030/noaa_12030_DS1.pdf) · [Evidence](https://openalex.org/W2915353024)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-cb84bcd1b2fb"></a>
 **2016 · TED: The Tornado Environment Display, An Online Visualization Tool Utilizing Storm Chaser Imagery To Inform Severe Storm Research**
 
@@ -1489,7 +1689,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 António M. Lopes; J.A. Tenreiro Machado · *PLOS ONE* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1371/journal.pone.0120260) · [Evidence](https://api.crossref.org/works/10.1371%2Fjournal.pone.0120260) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366018/)
+[DOI](https://doi.org/10.1371/journal.pone.0120260) · [Evidence](https://doi.org/10.1371/journal.pone.0133106) · [Evidence](https://api.crossref.org/works/10.1371%2Fjournal.pone.0120260) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC4366018/)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2032,6 +2232,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-40e1f5383556"></a>
+**2012 · Spatial video data collection in a post-disaster landscape: The Tuscaloosa Tornado of April 27th 2011**
+
+Andrew Curtis; Jacqueline W. Mills · *Applied Geography · vol. 32 · no. 2 · pp. 393–400* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1016/j.apgeog.2011.06.002) · [Evidence](https://openalex.org/W2069479236)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="atkins2012"></a>
 ### 2012 · The LaGrange Tornado during VORTEX2. Part II: Photogrammetric Analysis of the Tornado Combined with Dual-Doppler Radar Data
 
@@ -2171,6 +2382,17 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 ---
 
+<a id="ref-77e6652df1c4"></a>
+**2011 · Spectrum of infrasound radiation from supercell storms**
+
+Mariam Akhalkatsi; Grigol Gogoberidze · *Quarterly Journal of the Royal Meteorological Society · vol. 137 · no. 654 · pp. 229–235* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/qj.734) · [arXiv](https://arxiv.org/abs/1010.5127) · [arXiv PDF](https://arxiv.org/pdf/1010.5127) · [Evidence](https://openalex.org/W2144039852)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-59d5afcd4b78"></a>
 **2011 · Surface Analysis near and within the Tipton, Kansas, Tornado on 29 May 2008**
 
@@ -2179,6 +2401,17 @@ Bruce D. Lee; Catherine A. Finley; Timothy M. Samaras · *Monthly Weather Review
 [DOI](https://doi.org/10.1175/2010mwr3454.1) · [Evidence](https://api.crossref.org/works/10.1175%2F2010mwr3454.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4b47f3cc7ee1"></a>
+**2011 · The tempest unmanned aircraft system for in situ observations of tornadic supercells: Design and VORTEX2 flight results**
+
+Jack S. Elston; Jason Roadman; Maciej Stachura; Brian Argrow; Adam Houston; Eric Frew · *Journal of Field Robotics · vol. 28 · no. 4 · pp. 461–483* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/rob.20394) · [Evidence](https://openalex.org/W2121338560)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2223,6 +2456,17 @@ Jason Naylor; M. S. Gilmore; R. Edwards; R. L. Thompson · *25th Conference on S
 [Primary source](https://ams.confex.com/ams/25SLS/webprogram/Paper176278.html) · [Open PDF](https://studio.m-anage.com/ams/pdfpapers/176278.pdf) · [Evidence](https://openalex.org/W2883937861)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-d8599b06df37"></a>
+**2010 · Design and validation of a system for targeted observations of tornadic supercells using unmanned aircraft**
+
+J Elston; B Argrow; A Houston; E Frew · *2010 IEEE/RSJ International Conference on Intelligent Robots and Systems · pp. 101–106* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1109/iros.2010.5649940) · [Evidence](https://openalex.org/W1985505806)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2326,7 +2570,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 M. Akhalkatsi; G. Gogoberidze · *Quarterly Journal of the Royal Meteorological Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/qj.421) · [Open PDF](https://arxiv.org/pdf/0811.4560) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.421)
+[DOI](https://doi.org/10.1002/qj.421) · [arXiv](https://arxiv.org/abs/0811.4560) · [arXiv PDF](https://arxiv.org/pdf/0811.4560) · [Evidence](https://api.crossref.org/works/10.1002%2Fqj.421)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2428,6 +2672,17 @@ Christopher D. Karstens; Timothy M. Samaras; Anthony Laubach; Bruce D. Lee; Cath
 [Open PDF](https://ams.confex.com/ams/pdfpapers/141974.pdf) · [Evidence](https://openalex.org/W2141913503)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-9b4e0bcb3f16"></a>
+**2008 · Unmanned Aircraft Guidance for Penetration of Pre-Tornadic Storms**
+
+Jack Elston; Eric Frew · *AIAA Guidance, Navigation and Control Conference and Exhibit* · `conference` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.2514/6.2008-6513) · [Evidence](https://openalex.org/W3175304136)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2833,6 +3088,17 @@ Wendy L. Seaman et al. (author metadata incomplete) · *Air Force Institute of T
 [Primary source](https://scholar.afit.edu/cgi/viewcontent.cgi?article=5692&context=etd) · [Evidence](https://openalex.org/W16816031)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-f067375d896a"></a>
+**2000 · Lightning activity within a tornadic thunderstorm observed by the optical transient detector (OTD)**
+
+D. E. Buechler; K. T. Driscoll; S. J. Goodman; H. J. Christian · *Geophysical Research Letters · vol. 27 · no. 15 · pp. 2253–2256* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1029/2000gl011579) · [Evidence](https://openalex.org/W1966813341)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3281,7 +3547,7 @@ Technical or historical communication. Consult primary studies for performance c
 
 Toshio Harimaya; Syunzo Adachi · *Journal of the Meteorological Society of Japan. Ser. II* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.2151/jmsj1965.59.3_431) · [Evidence](https://api.crossref.org/works/10.2151%2Fjmsj1965.59.3_431)
+[DOI](https://doi.org/10.2151/jmsj1965.59.3_431) · [Open PDF](https://www.jstage.jst.go.jp/article/jmsj1965/59/3/59_3_431/_pdf) · [Evidence](https://api.crossref.org/works/10.2151%2Fjmsj1965.59.3_431)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -3452,6 +3718,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-d4baf6b4cb05"></a>
+**1978 · Jet Aircraft Flying Through a Denver Tornado?**
+
+Joseph H. Golden · *Monthly Weather Review · vol. 106 · no. 4 · pp. 574–578* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281978%29106%3C0574%3Ajaftad%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2002912717)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-90520a231c9b"></a>
 **1978 · Microprocessors as a tool in determining correlation between sferics and tornado genesis. [Sferics = atmospheric electromagnetic radiation in the kilohertz to UHF range]**
 
@@ -3471,6 +3748,17 @@ B Fattahi; C T Hsu · *Journal of Physics E: Scientific Instruments · vol. 10 �
 [DOI](https://doi.org/10.1088/0022-3735/10/1/018) · [Evidence](https://iopscience.iop.org/article/10.1088/0022-3735/10/1/018)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-fe44fe156208"></a>
+**1977 · Photogrammetric Velocities for the Great Bend, Kansas, Tornado of 30 August 1974: Accelerations and Asymmetries**
+
+J. H. Golden; D. Purcell · *Monthly Weather Review · vol. 105 · no. 4 · pp. 485–492* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281977%29105%3C0485%3Apvftgb%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2179009153)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3515,6 +3803,17 @@ L. D. Davisson et al. (author metadata incomplete) · *NASA STI Repository (Nati
 [Primary source](https://hdl.handle.net/2060/19770026798) · [Evidence](https://openalex.org/W793128100)
 
 Repository or technical item. Publication format and peer review may be unspecified.
+
+---
+
+<a id="ref-9b8788daff38"></a>
+**1977 · Waterspout Wind, Temperature and Pressure Structure Deduced from Aircraft Measurements**
+
+Verne H. Leverson; Peter C. Sinclair; Joseph H. Golden · *Monthly Weather Review · vol. 105 · no. 6 · pp. 725–733* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281977%29105%3C0725%3Awwtaps%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2034630271)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -3664,9 +3963,11 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-aca26e26fd1b"></a>
 **1974 · A Pictorial Description of the Xenia Tornado**
 
+Also indexed as *Pictorial description of the Xenia tornado*
+
 Glen R. Gallaway · *Proceedings of the Human Factors Society Annual Meeting · vol. 18 · no. 3 · p. 324* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1177/154193127401800316)
+[DOI](https://doi.org/10.1177/154193127401800316) · [Evidence](https://doi.org/10.1037/e573632012-017) · [Evidence](https://openalex.org/W4252987650)
 
 Metadata and topic checked. Results and code execution remain unverified.
 
@@ -3969,6 +4270,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-94b681667c03"></a>
+**1967 · WEATHER NOTE: AIRCRAFT OBSERVATIONS IN THE IMMEDIATE VICINITY OF TWO WATERSPOUTS**
+
+William L. Woodley; Joseph H. Golden; Bradley C. Halter; James T. Bunting · *Monthly Weather Review · vol. 95 · no. 11 · pp. 799–803* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281967%29095%3C0799%3Aaoitiv%3E2.3.co%3B2) · [Evidence](https://openalex.org/W2005561674)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-227f0020347c"></a>
 **1966 · Early Stage of Tornado Development as Revealed by Satellite Photographs**
 
@@ -4087,6 +4399,17 @@ L. F. HUBERT · *Monthly Weather Review · vol. 90 · p. 525* · `journal` · `d
 [DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0525%3Acotfii%3E2.0.co%3B2)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-8092c4fd7aa0"></a>
+**1962 · FURTHER COMMENTS ON “THE FIRST WATERSPOUT DISCOVERED ON SATELLITE PHOTOGRAPHS”**
+
+L. F. Hubert · *Monthly Weather Review · vol. 90 · no. 12 · p. 526* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281962%29090%3C0526%3Afcotfw%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2072311986)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -4231,6 +4554,17 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 ---
 
+<a id="ref-eee88045a99b"></a>
+**1917 · PHOTOGRAPHS OF THE ANTLER, N. DAK., TORNADO OF AUGUST 20, 1911**
+
+Howard E. Simpson · *Monthly Weather Review · vol. 45 · no. 5 · pp. 237–238* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281917%2945%3C237%3Apotand%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2079521086)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-a37ceb98f671"></a>
 **1899 · SPURIOUS TORNADO PHOTOGRAPHS**
 
@@ -4280,7 +4614,7 @@ Metadata and topic checked. Results and code execution remain unverified.
 
 Hare et al. (author metadata incomplete) · *Journal of the Franklin Institute* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/0016-0032%2852%2990818-1) · [Evidence](https://api.crossref.org/works/10.1016%2F0016-0032%2852%2990818-1)
+[DOI](https://doi.org/10.1016/0016-0032%2852%2990818-1) · [Open PDF](https://archive.org/download/crossref-pre-1909-scholarly-works/10.1016%252F0016-0032%252852%252990780-1.zip/10.1016%252F0016-0032%252852%252990818-1.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2F0016-0032%2852%2990818-1)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 

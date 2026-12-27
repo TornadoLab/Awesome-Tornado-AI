@@ -31,6 +31,7 @@
   ],
   "properties": {
     "arxiv": {
+      "pattern": "^(?:\\d{4}\\.\\d{4,5}|[a-z][a-z0-9-]*(?:\\.[A-Z]{2})?/\\d{7})$",
       "type": [
         "string",
         "null"
@@ -182,6 +183,18 @@
       "format": "uri",
       "pattern": "^https://"
     },
+    "alternate_titles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "editor_byline": {
+      "type": "boolean"
+    },
+    "pdf_version": {
+      "enum": ["arxiv", "preprint", "proceedings", "manuscript", "report"]
+    },
     "open_pdf_url": {
       "type": "string",
       "format": "uri",
@@ -199,6 +212,14 @@
     }
   },
   "allOf": [
+    {
+      "if": { "required": ["pdf_version"] },
+      "then": { "required": ["open_pdf_url"] }
+    },
+    {
+      "if": { "required": ["editor_byline"] },
+      "then": { "properties": { "publication_status": { "const": "book" }, "authors": { "minItems": 1 } } }
+    },
     {
       "if": {
         "properties": {

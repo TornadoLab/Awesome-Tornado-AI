@@ -8,7 +8,10 @@ from catalog import ROOT
 
 def render(root: Path = ROOT) -> str:
     docs=root/'docs';text=(docs/'index.html').read_text(encoding='utf-8')
-    text=text.replace('<link rel="stylesheet" href="style.css">','<style>\n'+(docs/'style.css').read_text(encoding='utf-8')+'\n</style>')
+    css=(docs/'style.css').read_text(encoding='utf-8')
+    text,count=re.subn(r'<link rel="stylesheet" href="style\.css(?:\?[^"]*)?">',lambda _: '<style>\n'+css+'\n</style>',text)
+    if count!=1:
+        raise ValueError(f'Expected one local stylesheet, found {count}')
     favicon=base64.b64encode((docs/'favicon.svg').read_bytes()).decode('ascii')
     text=text.replace('href="favicon.svg"','href="data:image/svg+xml;base64,'+favicon+'"')
     # The website can version asset URLs. Resolve just the local filename

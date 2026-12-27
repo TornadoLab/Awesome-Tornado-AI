@@ -1,6 +1,6 @@
 # Datasets & benchmarks
 
-数据集与基准 · 53 records · snapshot 2026-12-27
+数据集与基准 · 60 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -19,6 +19,26 @@ Introduces a visual benchmark for automating damage classification during post-t
 - **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
 
 [DOI](https://doi.org/10.1061/9780784486443.040) · [Evidence](https://api.crossref.org/works/10.1061%2F9780784486443.040) · [Evidence](https://ascelibrary.org/doi/10.1061/9780784486443.040)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-ea3bec7bd372"></a>
+### 2026 · DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response
+
+Krrish Jain; Muyang Yan; Steven Brewer; Wenshan Wang; Seungchan Kim; Sebastian Scherer · *arXiv* · **preprint** · `context` · `annotated`
+
+DisasterWorld combines simulated damage with different survivor positions. Tornado scenes are part of a benchmark that lets researchers vary hazard type, damage and urban setting separately.
+
+DisasterWorld 把龙卷列为四类模拟灾害之一，在不同城区、破坏程度和幸存者位置下测试多机器人搜救。
+
+- **Method / input:** Simulation benchmark for multi-robot survivor search / Urban and suburban scenes with four hazard types and three damage levels.
+- **Target & horizon:** Search for survivors immediately after an event.
+- **Reading caution:** Preprint. The 120 environments are simulated combinations across hazards. They are not 120 observed tornadoes.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://arxiv.org/abs/2612.06219) · [Preprint PDF](https://arxiv.org/pdf/2612.06219) · [Evidence](https://disasterworld.github.io/)
 
 Code availability: not verified in this snapshot.
 
@@ -47,9 +67,9 @@ Introduces a traffic-object benchmark whose weather taxonomy includes tornado sc
 - **Method / input:** Extreme-weather traffic-object detection benchmark / Real-world traffic images labeled with weather conditions, including tornadoes.
 - **Target & horizon:** Detection of road users and vehicles in adverse-weather imagery.
 - **Reading caution:** Preprint; targets are traffic objects, not tornado boxes, radar signatures or EF intensity labels. Aggregate transfer results are not tornado detection accuracy. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2605.11521) · [Open PDF](https://arxiv.org/pdf/2605.11521)
+[Primary source](https://arxiv.org/abs/2605.11521) · [Preprint PDF](https://arxiv.org/pdf/2605.11521)
 
 Code availability: not verified in this snapshot.
 
@@ -67,11 +87,22 @@ MIT Lincoln Laboratory 的开放雷达数据集与基线；为可复现的龙卷
 - **Method / input:** Dataset and CNN baseline / Full-resolution polarimetric weather radar.
 - **Target & horizon:** Tornado detection benchmark; prediction extensions.
 - **Reading caution:** TorNet belongs to MIT Lincoln Laboratory, not TornadoLab. Six radar fields are six variables, not six independent sensing modalities. The original benchmark baseline is chiefly detection; a forecasting claim needs explicit causal lead-time evaluation.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://journals.ametsoc.org/view/journals/aies/4/1/AIES-D-24-0006.1.xml) · [DOI](https://doi.org/10.1175/AIES-D-24-0006.1) · [arXiv](https://arxiv.org/abs/2401.16437) · [Code](https://github.com/mit-ll/tornet) · [Open PDF](https://arxiv.org/pdf/2401.16437) · [Evidence](https://arxiv.org/html/2401.16437v1) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-24-0006.1)
+[Primary source](https://journals.ametsoc.org/view/journals/aies/4/1/AIES-D-24-0006.1.xml) · [DOI](https://doi.org/10.1175/AIES-D-24-0006.1) · [arXiv](https://arxiv.org/abs/2401.16437) · [Code](https://github.com/mit-ll/tornet) · [arXiv PDF](https://arxiv.org/pdf/2401.16437) · [Evidence](https://arxiv.org/html/2401.16437v1) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-24-0006.1)
 
 Code availability: author-linked release above.
+
+---
+
+<a id="ref-bcc06ac2c35b"></a>
+**2025 · A New Tornado Map for the United Kingdom and Ireland 1054-2025**
+
+Robert Doe; Tornado and Storm Research Organisation (TORRO) · *European Conference on Severe Storms · ECSS2025-113* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-113) · [Evidence](https://openalex.org/W4413246335)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -109,9 +140,29 @@ Presents multiview data from a controlled tornado experiment and demonstrates 3D
 - **Method / input:** Multiview capture and 3D Gaussian splatting / Synchronized views of a small laboratory tornado.
 - **Target & horizon:** Visual structure reconstruction.
 - **Reading caution:** A controlled smoke experiment differs from field observations of condensation and debris.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2506.18677) · [Open PDF](https://arxiv.org/pdf/2506.18677)
+[Primary source](https://arxiv.org/abs/2506.18677) · [Preprint PDF](https://arxiv.org/pdf/2506.18677)
+
+Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-97fa9cee4821"></a>
+### 2024 · CRASAR-U-DROIDs: A Large Scale Benchmark Dataset for Building Alignment and Damage Assessment in Georectified sUAS Imagery
+
+Thomas Manzini; Priyankari Perali; Raisa Karnik; Robin Murphy · *arXiv* · **preprint** · `context` · `annotated`
+
+The benchmark pairs building polygons and damage categories with alignment adjustments. Its Mayfield tornado imagery permits a tornado-specific subset alongside imagery from nine other disasters.
+
+研究为无人机正射镶嵌影像提供建筑轮廓、灾损类别和位置校正标注。梅菲尔德龙卷是十次灾害之一，可单独用于检验建筑对齐与灾损识别。
+
+- **Method / input:** Geospatial alignment and building damage benchmarking / 52 drone orthomosaics from ten disasters, including the Mayfield tornado.
+- **Target & horizon:** Post-event alignment of building polygons and damage labels.
+- **Reading caution:** Preprint. The 52 image mosaics describe the complete multi-hazard dataset. The linked dataset has separate access terms.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://arxiv.org/abs/2407.17673) · [Preprint PDF](https://arxiv.org/pdf/2407.17673) · [Evidence](https://huggingface.co/datasets/CRASAR/CRASAR-U-DROIDs) · [Evidence](https://huggingface.co/datasets/CRASAR/CRASAR-U-DROIDs/tree/ae3e394cf0377e6e2ccd8fcef64dbdaffd766434)
 
 Code availability: not verified in this snapshot.
 
@@ -125,6 +176,17 @@ Genshen Fang; Yi Zhang; Jinxin Cao; Weichiang Pang; Jin Wang; Shuyang Cao; Yaoju
 [DOI](https://doi.org/10.1016/j.awe.2024.100019) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2024.100019)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-f1f1a12bdaaf"></a>
+**2024 · Project Severe Weather Archive of the Philippines(SWAP) Part 1: Establishing a Baseline Climatology for Severe Weather across the Philippine Archipelago**
+
+Generich H. Capuli · *Annals of Geophysics · vol. 67 · no. 5 · p. GC553* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.4401/ag-9151) · [arXiv](https://arxiv.org/abs/2409.03211) · [Open PDF](https://www.annalsofgeophysics.eu/index.php/annals/article/download/9151/7749/35233) · [Evidence](https://openalex.org/W4404999493)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -160,9 +222,29 @@ Read for metric design, baselines and reproducible forecast comparison.
 - **Method / input:** Multi-metric forecast benchmark / Global forecasts and reference fields.
 - **Target & horizon:** Medium-range global forecasting evaluation.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023MS004019) · [DOI](https://doi.org/10.1029/2023MS004019) · [arXiv](https://arxiv.org/abs/2308.15560) · [Code](https://github.com/google-research/weatherbench2) · [Open PDF](https://arxiv.org/pdf/2308.15560) · [Evidence](https://api.crossref.org/works/10.1029%2F2023ms004019)
+[Primary source](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023MS004019) · [DOI](https://doi.org/10.1029/2023MS004019) · [arXiv](https://arxiv.org/abs/2308.15560) · [Code](https://github.com/google-research/weatherbench2) · [arXiv PDF](https://arxiv.org/pdf/2308.15560) · [Evidence](https://api.crossref.org/works/10.1029%2F2023ms004019)
+
+Code availability: author-linked release above.
+
+---
+
+<a id="ref-30125d1a71eb"></a>
+### 2023 · Incidents1M: a large-scale dataset of images with natural disasters, damage, and incidents
+
+Ethan Weber; Dim P. Papadopoulos; Agata Lapedriza; Ferda Ofli; Muhammad Imran; Antonio Torralba · *IEEE Transactions on Pattern Analysis and Machine Intelligence · vol. 45 · no. 4 · pp. 4768–4781* · **journal** · `context` · `annotated`
+
+Incidents1M offers a broad visual recognition benchmark for disasters and their surroundings. The project repository links the extended dataset study as well as the earlier conference work.
+
+Incidents1M 收集了 977,088 张图片，提供 43 种事件和 49 种场景标签，可用于研究灾害影像分类和场景信息对识别的影响。
+
+- **Method / input:** Multilabel image recognition / 977,088 images annotated across 43 incident and 49 place categories.
+- **Target & horizon:** Recognition of incidents and scenes in images.
+- **Reading caution:** A multi-hazard visual dataset. Overall image scores do not measure tornado-specific warning skill.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1109/tpami.2022.3191996) · [arXiv](https://arxiv.org/abs/2201.04236) · [Code](https://github.com/ethanweber/IncidentsDataset) · [arXiv PDF](https://arxiv.org/pdf/2201.04236)
 
 Code availability: author-linked release above.
 
@@ -187,6 +269,17 @@ The Northern Tornadoes Project · *Western University* · `report` · `direct` �
 [DOI](https://doi.org/10.5206/ntpr2312) · [Open PDF](https://uwo.scholaris.ca/bitstreams/24747f66-697b-4a8d-bf15-112b8f0daf64/download) · [Evidence](https://uwo.scholaris.ca/items/0481512c-cbc3-41db-8892-45baed0213c2)
 
 Metadata and topic checked. Results and code execution remain unverified.
+
+---
+
+<a id="ref-dd5a8090361a"></a>
+**2023 · The Northern Tornadoes Project – Shifting the Post-Event Paradigm in Canada**
+
+David Sills; Gregory Kopp · *European Conference on Severe Storms · ECSS2023-32* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-32) · [Evidence](https://openalex.org/W4323043439)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -245,6 +338,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-3577d431d5d5"></a>
+**2020 · Natural Hazards Twitter Dataset**
+
+Lingyu Meng; Zhijie Sasha Dong · *arXiv* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/2004.14456) · [Preprint PDF](https://arxiv.org/pdf/2004.14456) · [Evidence](https://github.com/Dong-UTIL/Natural-Hazards-Twitter-Dataset)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
+
+---
+
 <a id="ref-e4fcb3a00509"></a>
 **2020 · The Northern Tornadoes Project - Mapping Canada's Tornadoes, Lightning Talk (7 min)**
 
@@ -268,9 +372,9 @@ A benchmark-design reference, not a tornado dataset.
 - **Method / input:** Benchmark design / Global reanalysis fields.
 - **Target & horizon:** Global weather forecasting evaluation.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1029/2020MS002203) · [arXiv](https://arxiv.org/abs/2002.00469) · [Code](https://github.com/pangeo-data/WeatherBench) · [Open PDF](https://arxiv.org/pdf/2002.00469) · [Evidence](https://arxiv.org/html/2401.16437v1)
+[DOI](https://doi.org/10.1029/2020MS002203) · [arXiv](https://arxiv.org/abs/2002.00469) · [Code](https://github.com/pangeo-data/WeatherBench) · [arXiv PDF](https://arxiv.org/pdf/2002.00469) · [Evidence](https://arxiv.org/html/2401.16437v1)
 
 Code availability: author-linked release above.
 
@@ -281,7 +385,7 @@ Code availability: author-linked release above.
 
 Corey K. Potvin; Chris Broyles; Patrick S. Skinner; Harold E. Brooks; Erik Rasmussen · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-18-0137.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0137.1)
+[DOI](https://doi.org/10.1175/waf-d-18-0137.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25686/noaa_25686_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25686) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0137.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 

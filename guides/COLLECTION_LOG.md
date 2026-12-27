@@ -1,5 +1,29 @@
 # Collection log / 检索与搜集记录
 
+## 2026-12-27 · 0.6.0 · 8,021 records
+
+[本轮新增 475 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.6.0)，其中 394 条直接研究龙卷，81 条提供背景。可[排除会议摘要和展示材料](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.6.0&status=nonabstract)查看其余 393 条。[数据和工具](https://tornadolab.github.io/Awesome-Tornado-AI/#resources)单列，点击关联文献即可打开对应论文。
+
+Rechecked all 5,064 keys originally marked `screened_out` in the [10,652-record search](../data/curation/2026-12-26-screen.csv). The [ledger](../data/curation/2026-12-27-r2-screen.csv) keeps the initial reason alongside the new decision and evidence type. This completes the separate reviews of the three initial groups alongside the [1,742 deferred records](../data/curation/2026-12-26-r2-screen.csv) and the [75 withheld records](../data/curation/2026-12-27-screen.csv). Each of the latter ledgers retains the original snapshot.
+
+| Initial reason | Reviewed | Added | Version | Companion | Excluded |
+|---|---:|---:|---:|---:|---:|
+| no title signal | 3,599 | 24 | 0 | 0 | 3,575 |
+| notice, comment or update | 76 | 51 | 4 | 15 | 6 |
+| other publication type | 626 | 198 | 117 | 62 | 249 |
+| other usage | 321 | 122 | 8 | 0 | 191 |
+| outside selected arXiv subset | 212 | 54 | 16 | 1 | 141 |
+| previous excluded | 92 | 5 | 1 | 0 | 86 |
+| previous merged_duplicate | 1 | 0 | 1 | 0 | 0 |
+| scope, document type or edition | 137 | 21 | 5 | 1 | 110 |
+| **Total** | **5,064** | **475** | **152** | **79** | **4,358** |
+
+A broad exclusion by publication type missed archival observations, conference contributions, preprints and edited works. The second review also recovered papers in which a place name, a technical term or a different tornado-related meaning had triggered a keyword exclusion. The discovery tool now retains ambiguous titles and flags them for inspection. A shared title alone cannot establish that two works are the same.
+
+The [evidence manifest](../data/curation/2026-12-27-r2-search.json) includes 123 title queries and 76 GitHub repository searches returning 423 distinct public projects. The 12 new code matches comprise eight new papers and four earlier entries. For instance, the [outbreak study](https://jds-online.org/journal/JDS/article/1356/info) identifies a [repository containing Tornado.R](https://github.com/adhi1000/discrete_extremes). A repository with only a readme was retained as supporting material.
+
+The [document ledger](../data/curation/2026-12-27-r2-pdf-checks.csv) includes 196 files hosted by the NOAA Institutional Repository. Author names were corrected from the [Mahalik et al. paper](https://repository.library.noaa.gov/view/noaa/25111). The [Ward memorandum](https://repository.library.noaa.gov/view/noaa/31332) predates the journal article. Document labels identify earlier versions when established. No PDF is redistributed.
+
 ## 2026-12-27 · 0.5.0 · 7,546 records
 
 [第 0.5.0 版新增的 2,754 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.5.0)中，1,028 条是会议摘要、海报或报告。网站可[只看本版其余 1,726 条](https://tornadolab.github.io/Awesome-Tornado-AI/#collection?edition=0.5.0&status=nonabstract)。新旧条目共补充 533 个公开 PDF 链接，另核对 84 份配套文件。出现题名、年份或署名冲突时，优先用出版者的卷期和正文核对。

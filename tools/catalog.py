@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
+ARXIV_ID = re.compile(r'(?:\d{4}\.\d{4,5}|[a-z][a-z0-9-]*(?:\.[A-Z]{2})?/\d{7})')
 STATUSES = {'journal', 'conference', 'preprint', 'report', 'chapter', 'thesis', 'abstract', 'book'}
 SCOPES = {'direct', 'context', 'transfer'}
 RECORD_TYPES = {'annotated', 'bibliographic'}
@@ -119,6 +120,16 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
                 errors.append(f'{name}: invalid {field}')
         if 'added_in' in p and not re.fullmatch(r'\d+\.\d+\.\d+', str(p['added_in'])):
             errors.append(f'{name}: invalid edition')
+        if 'alternate_titles' in p:
+            aliases=p['alternate_titles']
+            if (not isinstance(aliases,list) or not aliases or
+                    any(not isinstance(t,str) or not t.strip() for t in aliases) or
+                    len({normalized_title(t) for t in [p['title'],*aliases]})!=len(aliases)+1):
+                errors.append(f'{name}: invalid or duplicate alternate title')
+        if 'pdf_version' in p and (not p.get('open_pdf_url') or p['pdf_version'] not in ('arxiv','preprint','proceedings','manuscript','report')):
+            errors.append(f'{name}: pdf_version needs a document and a supported version')
+        if 'editor_byline' in p and (type(p['editor_byline']) is not bool or p['publication_status']!='book' or not p['authors']):
+            errors.append(f'{name}: editor_byline needs named book editors')
         for field in ('open_pdf_url', 'materials_url', 'related_code_url'):
             if field in p and (not safe_url(p[field]) or not isinstance(p['sources'], list) or p[field] not in p['sources']):
                 errors.append(f'{name}: {field} requires an HTTPS source')
@@ -140,7 +151,7 @@ def validate(papers: list[dict], categories: list[dict], config: dict,
             errors.append(f'{name}: require HTTPS provenance URLs')
         if p['doi'] is not None and not re.fullmatch(r'10\.\d{4,9}/\S+',p['doi'],flags=re.I):
             errors.append(f'{name}: invalid DOI')
-        if p['arxiv'] is not None and not re.fullmatch(r'\d{4}\.\d{4,5}',p['arxiv']):
+        if p['arxiv'] is not None and not ARXIV_ID.fullmatch(p['arxiv']):
             errors.append(f'{name}: invalid arXiv ID')
         if p['preprint_year'] is not None and (not isinstance(p['preprint_year'],int) or not 1800 <= p['preprint_year'] <= p['year']):
             errors.append(f'{name}: invalid preprint year')
@@ -187,7 +198,7 @@ def bibtex(p: dict) -> str:
     kind={'journal':'article','conference':'inproceedings','report':'techreport','chapter':'incollection','book':'book'}.get(p['publication_status'],'misc')
     fields={'title':bib_escape(p['title'])}
     if p['authors']:
-        fields['author']=' and '.join(bib_escape(a) for a in p['authors'])+(' and others' if not p['authors_complete'] else '')
+        fields['editor' if p.get('editor_byline') else 'author']=' and '.join(bib_escape(a) for a in p['authors'])+(' and others' if not p['authors_complete'] else '')
     fields['year']=str(p['year'])
     if p.get('citation_locator'):
         for item in p['citation_locator'].split(' · '):
@@ -209,13 +220,49 @@ def bibtex(p: dict) -> str:
         fields['note']='Partial author metadata; verify the full author list at the primary source before manuscript submission'
     return '@'+kind+'{'+p['id']+',\n'+',\n'.join(f'  {k} = {{{v}}}' for k,v in fields.items())+'\n}\n'
 
+def load_resources(papers: list[dict], root: Path = ROOT) -> dict:
+    """Load the separate release directory. A dataset never increments the paper count."""
+    data = json.loads((root/'data'/'resources.json').read_text(encoding='utf-8'))
+    ids = {p['id'] for p in papers}
+    keys, destinations = set(), set()
+    for item in data['items']:
+        key = item['id']
+        if not re.fullmatch('[a-z0-9-]+', key) or key in keys or item['url'] in destinations:
+            raise ValueError(f'{key}: duplicate resource or invalid ID')
+        if item['kind'] not in data['types'] or item['topic'] not in data['topics']:
+            raise ValueError(f'{key}: invalid resource type or topic')
+        if not item['title'].strip() or not item['zh'].strip():
+            raise ValueError(f'{key}: missing resource name or description')
+        if 'paper_id' in item and item['paper_id'] not in ids:
+            raise ValueError(f'{key}: unknown resource paper')
+        for field in ('url', 'portal', 'github'):
+            if field in item and not safe_url(item[field]):
+                raise ValueError(f'{key}: resource requires a public HTTPS URL')
+        if 'github' in item and not re.fullmatch(r'https://github\.com/[\w.-]+/[\w.-]+',item['github']):
+            raise ValueError(f'{key}: expected GitHub repository')
+        if item.get('source_key') and item['url'] != doi_url(item['source_key']):
+            raise ValueError(f'{key}: unexpected DOI URL')
+        keys.add(key)
+        destinations.add(item['url'])
+    return data
+
+def resource_csv(data: dict) -> str:
+    buf = io.StringIO(newline='')
+    writer = csv.DictWriter(buf, fieldnames=['id','topic','kind','title','zh','url','portal',
+                                            'github','paper_id','source_key'], lineterminator='\n')
+    writer.writeheader()
+    for item in data['items']:
+        writer.writerow({k:"'"+s if s.startswith(('=','+','-','@','\t','\r')) else s for k,s in item.items()})
+    return buf.getvalue()
+
 def csv_text(papers: list[dict]) -> str:
     buf=io.StringIO(newline='')
-    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat','related_code_url','index_only']
+    fields=['id','year','title','authors','authors_complete','venue','publication_status','category','scope','record_type','method','inputs','target_and_horizon','summary','summary_zh','region','doi','arxiv','url','code_url','checked_on','citation_locator','open_pdf_url','materials_url','added_in','title_disambiguation','caveat','related_code_url','index_only','pdf_version','editor_byline','alternate_titles']
     out=csv.DictWriter(buf,fieldnames=fields,lineterminator='\n');out.writeheader()
     for p in papers:
         row={k:p.get(k,'') for k in fields}
         row['authors']='; '.join(p['authors'])+(' et al. [incomplete metadata]' if p['authors'] and not p['authors_complete'] else '')
+        row['alternate_titles']=' | '.join(p.get('alternate_titles',[]))
         row['checked_on']=p['verification']['checked_on']
         for k,v in row.items():
             if isinstance(v,str) and v.startswith(('=','+','-','@')):row[k]="'"+v
@@ -225,7 +272,7 @@ def csv_text(papers: list[dict]) -> str:
 def filter_papers(papers: list[dict], query: str = '', category: str = '', scope: str = '') -> list[dict]:
     tokens=query.casefold().split()
     exact_id = tokens[0] if len(tokens)==1 and any(p['id'].casefold()==tokens[0] for p in papers) else None
-    fields=['title','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id','doi','arxiv','url','code_url','citation_locator','caveat','sources','related_code_url']
+    fields=['title','alternate_titles','authors','summary','summary_zh','method','inputs','target_and_horizon','venue','region','id','doi','arxiv','pdf_version','url','code_url','citation_locator','caveat','sources','related_code_url']
     def matches(p):
         if exact_id and p['id'].casefold()!=exact_id:
             return False

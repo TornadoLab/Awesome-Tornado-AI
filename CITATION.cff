@@ -4,7 +4,7 @@ type: dataset
 title: "Awesome Tornado AI: A Source-Linked Tornado Research Atlas"
 authors:
   - name: "TornadoLab contributors"
-version: "0.5.0"
+version: "0.6.0"
 repository-code: "https://github.com/TornadoLab/Awesome-Tornado-AI"
 license: CC-BY-4.0
 keywords:

@@ -7,7 +7,7 @@
   <meta name="description" content="TornadoLab's living literature atlas: tornado physics, radar detection, intensity, prediction, deep learning and reasoning agents. Searchable, source-linked, open research.">
   <title>Awesome Tornado AI · TornadoLab Research Observatory</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v={{EDITION}}">
 </head>
 <body>
 <a class="skip-link" href="#collection">Skip to the paper collection</a>
@@ -42,7 +42,7 @@
 </section>
 <section id="collection" class="collection-section" aria-labelledby="collection-title">
   <p id="curation-counts" class="section-note"></p>
-  <div class="section-title atlas-title"><div><div class="eyebrow muted">THE LITERATURE ATLAS</div><h2 id="collection-title">Find your next signal.</h2><div class="edition-links" aria-label="Catalog downloads and sources"><a href="https://raw.githubusercontent.com/TornadoLab/Awesome-Tornado-AI/main/papers/NEW_PAPERS.csv" target="_blank" rel="noopener noreferrer">New entries (CSV) ↗</a><a href="https://raw.githubusercontent.com/TornadoLab/Awesome-Tornado-AI/main/data/curation/{{CURATION_PREFIX}}-screen.csv" target="_blank" rel="noopener noreferrer">Screening decisions (CSV) ↗</a><a href="https://github.com/TornadoLab/Awesome-Tornado-AI/blob/main/papers/CODE_INDEX.md" target="_blank" rel="noopener noreferrer">Paper &amp; code index ↗</a></div></div><button id="saved-toggle" class="button ghost" aria-pressed="false">Reading list <span id="saved-count">0</span></button></div>
+  <div class="section-title atlas-title"><div><div class="eyebrow muted">THE LITERATURE ATLAS</div><h2 id="collection-title">Find your next signal.</h2><div class="edition-links" aria-label="Catalog downloads and sources"><a href="https://raw.githubusercontent.com/TornadoLab/Awesome-Tornado-AI/main/papers/NEW_PAPERS.csv" target="_blank" rel="noopener noreferrer">New entries (CSV) ↗</a><a href="https://raw.githubusercontent.com/TornadoLab/Awesome-Tornado-AI/main/data/curation/{{CURATION_PREFIX}}-screen.csv" target="_blank" rel="noopener noreferrer">Screening decisions (CSV) ↗</a><a href="https://github.com/TornadoLab/Awesome-Tornado-AI/blob/main/papers/CODE_INDEX.md" target="_blank" rel="noopener noreferrer">Paper &amp; code index ↗</a><a href="#resources">Datasets &amp; software ↓</a></div></div><button id="saved-toggle" class="button ghost" aria-pressed="false">Reading list <span id="saved-count">0</span></button></div>
   <div class="search-wrap"><span aria-hidden="true">⌕</span><label class="sr-only" for="search">Search the paper collection</label><input id="search" type="search" autocomplete="off" placeholder="Title, DOI, GitHub, 雷达…"><kbd aria-hidden="true">/</kbd></div>
   <div class="atlas-layout">
     <aside class="sidebar" aria-label="Research directions"><h3>RESEARCH DIRECTIONS</h3><div id="category-list"></div><div class="scope-legend"><h3>READ THE SCOPE</h3><p><b class="dot direct"></b><strong>Direct</strong><br>Tornado-specific research.</p><p><b class="dot context"></b><strong>Context</strong><br>Severe-storm science &amp; operations.</p><p><b class="dot transfer"></b><strong>Transfer</strong><br>Weather AI; not tornado validation.</p></div></aside>
@@ -56,12 +56,28 @@
         <label>Order<select id="sort"><option value="newest">Year: newest</option><option value="oldest">Year: oldest</option><option value="title">Title: A–Z</option></select></label>
       </div>
       <div class="result-summary"><span id="result-count" role="status" aria-live="polite"></span><label class="check"><input type="checkbox" id="recent-only"> New this update</label><label class="check"><input type="checkbox" id="code-only"> With code</label><label class="check"><input type="checkbox" id="github-only"> GitHub only</label><label class="check"><input type="checkbox" id="pdf-only"> Open PDF</label><button id="clear-filters" class="text-button">Reset</button><button id="export-bib" class="text-button">Export BibTeX ↓</button></div>
+      <a class="resource-hint" id="resource-hint" href="#resources" hidden></a>
       <div id="active-route" class="active-route" hidden></div>
       <div id="papers" class="paper-grid"></div>
       <div class="load-row"><button class="button ghost" id="load-more">More signals ↓</button></div>
       <div class="evidence-note"><span aria-hidden="true">ⓘ</span><p><strong>Read the entry detail.</strong> Annotated papers describe methods, inputs and targets. Bibliographic records provide source metadata and topic indexing while detailed reading is pending. Open PDFs may link to a preprint. Check Details for related materials and the scope of each code release. Experiments have not been independently reproduced.</p></div>
     </div>
   </div>
+</section>
+<section id="resources" class="resource-section" aria-labelledby="resources-title">
+  <div class="section-title">
+    <div><div class="eyebrow muted">RESEARCH RESOURCES</div><h2 id="resources-title">Datasets &amp; software</h2></div>
+    <div class="edition-links"><a href="https://raw.githubusercontent.com/TornadoLab/Awesome-Tornado-AI/main/papers/RESOURCES.csv" target="_blank" rel="noopener noreferrer">Download CSV ↗</a><a href="#collection">Back to papers ↑</a></div>
+  </div>
+  <p class="section-note">Search releases separately from papers. Some are samples, supporting files or inference tools. Check the source for access and licensing.</p>
+  <div class="resource-controls">
+    <label>Search resources<input id="resource-search" type="search" autocomplete="off" placeholder="DeepTornado, ERA5, 中国…"></label>
+    <label>Research area<select id="resource-topic"><option value="">All areas</option></select></label>
+    <label>Format<select id="resource-kind"><option value="">All formats</option></select></label>
+  </div>
+  <div class="result-summary"><span id="resource-count" role="status" aria-live="polite"></span><label class="check"><input type="checkbox" id="resource-github"> GitHub</label><label class="check"><input type="checkbox" id="resource-linked"> Linked paper</label><button id="resource-reset" class="text-button">Reset</button></div>
+  <div id="resource-list"></div>
+  <div class="load-row"><button id="resource-more" class="button ghost">More resources ↓</button></div>
 </section>
 <section class="contribute-section"><div><div class="eyebrow">THE NEXT SIGNAL COULD BE YOURS</div><h2>Keep the atlas growing.</h2><p>Found a missing classic, a new method or an incorrect citation?<br>Bring the paper. Bring the primary source. Leave the hype behind.</p></div><a class="button primary" href="https://github.com/TornadoLab/Awesome-Tornado-AI/issues/new/choose" target="_blank" rel="noopener noreferrer">Contribute a signal ↗</a></section>
 </main>

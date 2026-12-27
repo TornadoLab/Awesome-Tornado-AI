@@ -1,6 +1,6 @@
 # Probabilistic guidance & operations
 
-概率预报、数值模式与业务应用 · 464 records · snapshot 2026-12-27
+概率预报、数值模式与业务应用 · 485 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -20,7 +20,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Kelsey Malloy; Michael K. Tippett · *Natural Hazards and Earth System Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/nhess-26-433-2026) · [Open PDF](https://nhess.copernicus.org/articles/26/433/2026/nhess-26-433-2026.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-26-433-2026)
+[DOI](https://doi.org/10.5194/nhess-26-433-2026) · [Open PDF](https://nhess.copernicus.org/articles/26/433/2026/nhess-26-433-2026.pdf) · [Evidence](https://doi.org/10.5281/zenodo.15706145) · [Evidence](https://doi.org/10.5194/egusphere-2025-3145) · [Evidence](https://doi.org/10.5281/zenodo.15706144) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-26-433-2026)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -31,7 +31,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Pramodit Adhikari; Milad Roohi; Richard L. Wood; David Roueche · *Natural Hazards Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1061/nhrefo.nheng-2605) · [Open PDF](https://eartharxiv.org/repository/object/14033/download/24605/) · [Evidence](https://openalex.org/W7169849243)
+[DOI](https://doi.org/10.1061/nhrefo.nheng-2605) · [Preprint PDF](https://eartharxiv.org/repository/object/14033/download/24605/) · [Evidence](https://doi.org/10.31223/x5vz16) · [Evidence](https://eartharxiv.org/repository/view/14033/) · [Evidence](https://openalex.org/W7169849243)
 
 OpenAlex metadata. Study design, results and code execution remain unverified. The PDF is a manuscript version. Consult the journal DOI for the version of record.
 
@@ -49,9 +49,9 @@ Reconstructs four Italian waterspout environments and tests whether a localized 
 - **Method / input:** High-resolution numerical case studies and SST sensitivity experiments / Limited-area weather model, event reports and coastal sea-surface-temperature perturbations.
 - **Target & horizon:** Waterspout environments and sensitivity to industrial warm-water discharge.
 - **Reading caution:** Case-specific environmental responses do not constitute direct resolution of every waterspout or a general industrial causal attribution. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.3390/atmos17040345) · [arXiv](https://arxiv.org/abs/2603.24233) · [Open PDF](https://arxiv.org/pdf/2603.24233) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos17040345)
+[DOI](https://doi.org/10.3390/atmos17040345) · [arXiv](https://arxiv.org/abs/2603.24233) · [arXiv PDF](https://arxiv.org/pdf/2603.24233) · [Evidence](https://doi.org/10.5194/ems2025-653) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos17040345)
 
 Code availability: not verified in this snapshot.
 
@@ -80,9 +80,9 @@ Extends machine-learning postprocessing across the watch-to-warning forecasting 
 - **Method / input:** Histogram gradient boosting; U-Net / WoFS ensemble predictions.
 - **Target & horizon:** 2–6 h severe-weather probabilities.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The authors link this training code for the WoFS-ML-Severe watch-to-warning guidance. Check target definitions before deriving tornado-specific lead times.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/html/2603.20250) · [arXiv](https://arxiv.org/abs/2603.20250) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-w2w) · [Open PDF](https://arxiv.org/pdf/2603.20250)
+[Primary source](https://arxiv.org/html/2603.20250) · [arXiv](https://arxiv.org/abs/2603.20250) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-w2w) · [Preprint PDF](https://arxiv.org/pdf/2603.20250)
 
 Code availability: author-linked release above.
 
@@ -122,11 +122,22 @@ A September 2026 preprint on probabilistic reflectivity evolution in tornadic st
 - **Method / input:** Probabilistic U-Net; explainability / MRMS reflectivity and HRRR.
 - **Target & horizon:** 30-min reflectivity evolution following tornadogenesis.
 - **Reading caution:** Predicts reflectivity after tornadogenesis. It must not be described as demonstrating 30-minute tornado-onset warning lead time. HTML record dated 28 September 2026; metadata only, no reproduction. The paper cites erickson-wx/TorU for training and preprocessing. GitHub returned HTTP 404 during review. No public release could be confirmed.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/html/2609.35675v1) · [arXiv](https://arxiv.org/abs/2609.35675) · [Open PDF](https://arxiv.org/pdf/2609.35675)
+[Primary source](https://arxiv.org/html/2609.35675v1) · [arXiv](https://arxiv.org/abs/2609.35675) · [Preprint PDF](https://arxiv.org/pdf/2609.35675)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-bece0965cdda"></a>
+**2026 · FCLT Tornado Precursor Index Validation**
+
+Abby Davis · *Open Science Framework* · `report` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.17605/osf.io/xfe69) · [Open PDF](https://osf.io/download/nh98p/) · [Evidence](https://doi.org/10.17605/osf.io/gdc7k) · [Evidence](https://osf.io/xfe69/) · [Evidence](https://openalex.org/W7172025451)
+
+A preregistered protocol for a precursor test. The file does not establish predictive accuracy.
 
 ---
 
@@ -135,7 +146,7 @@ Code availability: not verified in this snapshot.
 
 Kelsey C. Britt; Patrick S. Skinner; Matthew C. Brown; Pamela L. Heinselman; Adam J. Clark · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-25-0092.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-25-0092.1)
+[DOI](https://doi.org/10.1175/waf-d-25-0092.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75596/noaa_75596_DS1.pdf) · [Related software](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-monte-python) · [Evidence](https://repository.library.noaa.gov/view/noaa/75596) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-25-0092.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -164,9 +175,9 @@ Extends the repository to regional learned emulators relevant to storm evolution
 - **Method / input:** ResNet; graph model; diffusion ensembles / HRRR and large-scale forecast states.
 - **Target & horizon:** Regional convection-allowing weather emulation.
 - **Reading caution:** Regional weather emulation does not establish tornado-event prediction skill. Linked NOAA repository documents a live inference pipeline; this catalog does not certify a complete training reproduction. Metadata/abstract-level review only.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://journals.ametsoc.org/view/journals/aies/aop/AIES-D-25-0061.1/AIES-D-25-0061.1.xml) · [DOI](https://doi.org/10.1175/AIES-D-25-0061.1) · [arXiv](https://arxiv.org/abs/2507.05658) · [Code](https://github.com/NOAA-GSL/HRRRCast-live) · [Open PDF](https://arxiv.org/pdf/2507.05658)
+[Primary source](https://journals.ametsoc.org/view/journals/aies/aop/AIES-D-25-0061.1/AIES-D-25-0061.1.xml) · [DOI](https://doi.org/10.1175/AIES-D-25-0061.1) · [arXiv](https://arxiv.org/abs/2507.05658) · [Code](https://github.com/NOAA-GSL/HRRRCast-live) · [arXiv PDF](https://arxiv.org/pdf/2507.05658)
 
 Code availability: author-linked release above.
 
@@ -241,7 +252,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Matthew Graber; Zhuo Wang; Robert J. Trapp · *Weather and Climate Dynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/wcd-7-1349-2026) · [Code](https://github.com/Matt0604/Springtime-Prediction-Manuscript) · [Open PDF](https://wcd.copernicus.org/articles/7/1349/2026/wcd-7-1349-2026.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-7-1349-2026)
+[DOI](https://doi.org/10.5194/wcd-7-1349-2026) · [Code](https://github.com/Matt0604/Springtime-Prediction-Manuscript) · [Open PDF](https://wcd.copernicus.org/articles/7/1349/2026/wcd-7-1349-2026.pdf) · [Evidence](https://doi.org/10.5194/egusphere-2026-536-supplement) · [Evidence](https://doi.org/10.5194/egusphere-2026-536) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-7-1349-2026)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. Seasonal prediction notebooks, cross-validation and error analysis.
 
@@ -252,20 +263,40 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Kai-Chih Tseng; Nathaniel C. Johnson; Andrew T. Wittenberg; Thomas L. Delworth; Hos-may Lopez; Dongmin Kim; Arun Kumar; Hui Wang; Feiyu Lu; William Cooke; Anthony J. Rosati; Liping Zhang; Colleen McHugh; Xiaosong Yang; Matthew Harrison; Fanrong Zeng; Hiroyuki Murakami; Mitchell Bushuk; Liwei Jia · *npj Climate and Atmospheric Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1038/s41612-026-01542-1) · [Code](https://github.com/kuiper2000/tornado_forecast_2022) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76757/noaa_76757_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-026-01542-1) · [Evidence](https://doi.org/10.5281/zenodo.6999423) · [Evidence](https://www.nature.com/articles/s41612-026-01542-1_reference.pdf)
+[DOI](https://doi.org/10.1038/s41612-026-01542-1) · [Code](https://github.com/kuiper2000/tornado_forecast_2022) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76757/noaa_76757_DS1.pdf) · [Evidence](https://github.com/kuiper2000/seasonal_tornado_forecast_demo) · [Evidence](https://doi.org/10.5281/zenodo.20110306) · [Evidence](https://api.crossref.org/works/10.1038%2Fs41612-026-01542-1) · [Evidence](https://doi.org/10.5281/zenodo.6999423) · [Evidence](https://www.nature.com/articles/s41612-026-01542-1_reference.pdf)
 
 Crossref metadata. Study design, results and code execution remain unverified. Notebook and download script for the postprocessed data cited in the paper (Zenodo v1.0.1). This link covers data access only.
 
 ---
 
+<a id="ref-3f67f4fc492c"></a>
+**2026 · Sub-seasonal predictability of winter tornado regimes in Europe captured through disruptions to the stratospheric polar vortex**
+
+Matthieu Lacroix; Flavio Tiago Couto; Yanni Gunnell · *Research Square* · `preprint` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.21203/rs.3.rs-10271149/v1) · [Preprint PDF](https://www.researchsquare.com/article/rs-10271149/v1.pdf) · [Evidence](https://www.researchsquare.com/article/rs-10271149/v1) · [Evidence](https://openalex.org/W7222441170)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
+
+---
+
 <a id="ref-51cd017faf89"></a>
-**2026 · Using Ensemble Sensitivity to Diagnose Environmental Modulation of Mesocyclone Intensity in the Warn-on-Forecast System**
+### 2026 · Using Ensemble Sensitivity to Diagnose Environmental Modulation of Mesocyclone Intensity in the Warn-on-Forecast System
 
-William L. Faletti; Christopher C. Weiss; Patrick S. Skinner; Brian C. Ancell · *Monthly Weather Review* · `journal` · `context` · `bibliographic`
+William L. Faletti; Christopher C. Weiss; Patrick S. Skinner; Brian C. Ancell · *Monthly Weather Review* · **journal** · `context` · `annotated`
 
-[DOI](https://doi.org/10.1175/mwr-d-25-0123.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-25-0123.1)
+The study examines how differences between ensemble members affect the predicted strength of individual mesocyclones. Boundary-layer schemes can shift those relationships. Analysis and plotting code is linked.
 
-Crossref metadata. Study design, results and code execution remain unverified.
+研究用集合敏感性分析追踪中气旋强度预报的不确定性。作者以未来 30 至 90 分钟的上升气流螺旋度表征旋转强度，并检验边界层方案对结果的影响。
+
+- **Method / input:** Storm-relative ensemble sensitivity analysis / Warn-on-Forecast ensemble fields and boundary-layer schemes.
+- **Target & horizon:** Forecast mesocyclone strength at 30–90 minutes, represented by updraft helicity.
+- **Reading caution:** Updraft helicity is a model proxy for rotation. This experiment does not directly verify tornado occurrence at the surface.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-25-0123.1) · [Code](https://github.com/falettiwx/WoFS-ESA-Manuscript-Code) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75746/noaa_75746_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75746) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-25-0123.1)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -285,9 +316,31 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Jerod W. Kaufman; David A. Rahn; Patrick C. Burke; Montgomery L. Flora; Corey K. Potvin; David B. Mechem · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-25-0016.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-25-0016.1)
+[DOI](https://doi.org/10.1175/waf-d-25-0016.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/75404/noaa_75404_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/75404) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-25-0016.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-0c3faae09877"></a>
+**2025 · A Constraint-Convergent Framework for Tornado Formation (the ARCH Equation)**
+
+Tahir Rahman · *EarthArXiv (California Digital Library)* · `preprint` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.31223/x5gh9b) · [Preprint PDF](https://eartharxiv.org/repository/object/9663/download/17980/) · [Evidence](https://eartharxiv.org/repository/view/9663/) · [Evidence](https://openalex.org/W4412438323)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
+
+---
+
+<a id="ref-e12c0e67d090"></a>
+**2025 · A Statistical Model to Forecast Tornadoes and Reconstruct Their Climatology and Trends Globally**
+
+Francesco Battaglioli; Pieter Groenemeijer; Mateusz Taszarek; Tomáš Púčik · *European Conference on Severe Storms · ECSS2025-16* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-16) · [Evidence](https://openalex.org/W4413246560)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -318,9 +371,31 @@ Repository or technical item. Publication format and peer review may be unspecif
 
 Kelsey Malloy; Michael K. Tippett · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-24-0138.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0138.1)
+[DOI](https://doi.org/10.1175/waf-d-24-0138.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/70616/noaa_70616_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/70616) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-24-0138.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-bebba1420e00"></a>
+**2025 · Ingredient-Based Analysis and Simulation of Violent European F4/F5 Tornadoes between 1965 and 197**
+
+Jerome Schyns; Lisa Schielicke; Christoph Gatzen · *European Conference on Severe Storms · ECSS2025-129* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-129) · [Evidence](https://openalex.org/W4413131670)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-f3b3130b5c6d"></a>
+**2025 · Tornadic Event in Portugal in March 2024: Synoptic environment and Forecasting**
+
+Pedro M. Sousa; Paulo Pinto · *European Conference on Severe Storms · ECSS2025-267* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-267) · [Evidence](https://openalex.org/W4413246064)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -358,9 +433,9 @@ A regional storm-evolution modeling route relevant to future hazard systems.
 - **Method / input:** Learned thunderstorm emulator / Convection-allowing model states.
 - **Target & horizon:** Thunderstorm evolution at watch-to-warning scales.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL112383) · [DOI](https://doi.org/10.1029/2024GL112383) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-cast)
+[Primary source](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2024GL112383) · [DOI](https://doi.org/10.1029/2024GL112383) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-cast) · [Open PDF](https://repository.library.noaa.gov/view/noaa/74767/noaa_74767_DS1.pdf)
 
 Code availability: author-linked release above.
 
@@ -404,7 +479,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Omer Kutay Mihliardic; Sevinc Asilhan Sirdas; Serkan Kaya · *Natural Hazards* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s11069-023-06326-x) · [Open PDF](https://www.researchsquare.com/article/rs-2605597/latest.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-023-06326-x)
+[DOI](https://doi.org/10.1007/s11069-023-06326-x) · [Preprint PDF](https://www.researchsquare.com/article/rs-2605597/latest.pdf) · [Evidence](https://doi.org/10.21203/rs.3.rs-2605597/v1) · [Evidence](https://www.researchsquare.com/article/rs-2605597/v1) · [Evidence](https://api.crossref.org/works/10.1007%2Fs11069-023-06326-x)
 
 Crossref metadata. Study design, results and code execution remain unverified. The PDF is a manuscript version. Consult the journal DOI for the version of record.
 
@@ -527,6 +602,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-1e0c336242a7"></a>
+**2024 · Testing the skill of an analytical expression for the probability of occurrence of tornadoes**
+
+Piero Lionello; Aqsa Muhammadi · *EGU General Assembly · EGU24-12741* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/egusphere-egu24-12741) · [Evidence](https://openalex.org/W4392602587)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-be356a2e5950"></a>
 **2023 · A Multivariate Additive Inflation Approach to Improve Storm‐Scale Ensemble‐Based Data Assimilation and Forecasts: Methodology and Experiment With a Tornadic Supercell**
 
@@ -550,9 +636,9 @@ Extends the map to medium-range hazard guidance rather than only near-storm dete
 - **Method / input:** Random forest / GEFSv12 reforecasts and reports.
 - **Target & horizon:** Days 4–8 severe-weather probabilities.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/53429) · [DOI](https://doi.org/10.1175/WAF-D-22-0143.1) · [Open PDF](https://arxiv.org/pdf/2208.02383)
+[Primary source](https://repository.library.noaa.gov/view/noaa/53429) · [DOI](https://doi.org/10.1175/WAF-D-22-0143.1) · [arXiv PDF](https://arxiv.org/pdf/2208.02383)
 
 Code availability: not verified in this snapshot.
 
@@ -563,7 +649,7 @@ Code availability: not verified in this snapshot.
 
 Taylor A. DeWinter-Maciag; Renee A. McPherson · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-22-0133.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0133.1)
+[DOI](https://doi.org/10.1175/wcas-d-22-0133.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60148/noaa_60148_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60148) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0133.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -577,6 +663,17 @@ Qin Xu; Kang Nai; Li Wei; Nathan Snook; Yunheng Wang; Ming Xue · *Weather and F
 [DOI](https://doi.org/10.1175/waf-d-22-0126.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/50489/noaa_50489_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-22-0126.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-4c8f9d8d25a4"></a>
+**2023 · Empirical Relationship between U.S. Tornado Outbreak Probabilities and the Large-scale Environment**
+
+Kelsey Malloy; Michael Tippett · *European Conference on Severe Storms · ECSS2023-57* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-57) · [Evidence](https://openalex.org/W4323046313)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -602,6 +699,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-f71b9971d3dd"></a>
+**2023 · Identifying predictors of large hail, severe convective wind gusts, and tornadoes across Europe and North America: towards the development of global convective hazard models.**
+
+Francesco Battaglioli; Tomas Pucik; Pieter Groenemeijer; Mateusz Taszarek · *European Conference on Severe Storms · ECSS2023-128* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-128) · [Evidence](https://openalex.org/W4323043473)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-57cf158c1cd6"></a>
 **2023 · Intended Response to Tornado Watches among Tennessee Residents**
 
@@ -621,6 +729,17 @@ Alexander Ugarov · *Weather, Climate, and Society* · `journal` · `direct` · 
 [DOI](https://doi.org/10.1175/wcas-d-22-0139.1) · [Code](https://github.com/AlUgarov/Benefits_ProbWarnings) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54920/noaa_54920_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-22-0139.1)
 
 Crossref metadata. Study design, results and code execution remain unverified. Analysis code and anonymized inputs for the probabilistic warning study.
+
+---
+
+<a id="ref-7f547e6ce5f3"></a>
+**2023 · On the Use of Helicity in Tornado Forecasting**
+
+Robert Davies-Jones · *European Conference on Severe Storms · ECSS2023-44* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-44) · [Evidence](https://openalex.org/W4323046168)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -646,6 +765,28 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-274a60b32855"></a>
+**2023 · Tornadic, hail and wind storms in Central Europe – when to expect what: a case study of the severe weather outbreak on 20 May 2022**
+
+Marcus Beyer; Kathrin Wapler · *European Conference on Severe Storms · ECSS2023-127* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-127) · [Evidence](https://openalex.org/W4323046204)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-26e42935b46e"></a>
+**2023 · Tornado in Czech Republic – An ICON-RUC case study**
+
+Sven Ulbrich; Philipp Zschenderlein; Martin Rempel; Alberto de Lozar; Tomas Pucik; Ulrich Blahak · *European Conference on Severe Storms · ECSS2023-138* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-138) · [Evidence](https://openalex.org/W4323046117)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-c583b96e7b30"></a>
 **2023 · Waterspout Outbreak Environments and Forecasting in Greece**
 
@@ -654,6 +795,17 @@ Michalis V. Sioutas; Wade M. Szilagyi; Maria M. Christodoulou; Eleni A. Chatzi �
 [DOI](https://doi.org/10.3390/environsciproc2023026126) · [Evidence](https://api.crossref.org/works/10.3390%2Fenvironsciproc2023026126)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-b2c6559263c1"></a>
+**2022 · A modelling hindcast of four waterspouts along the Tuscany coast with sensitivity tests to SST anomalies**
+
+Valerio Capecchi; Alberto Ortolani; Bernardo Gozzini · *Plinius Conference on Mediterranean Risks · Plinius17-46* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/egusphere-plinius17-46) · [Evidence](https://openalex.org/W4284682000)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -693,9 +845,11 @@ Crossref metadata. Study design, results and code execution remain unverified.
 <a id="ref-5a187e4f94fc"></a>
 **2022 · Predictability of a tornado environment index from El Niño–Southern Oscillation (ENSO) and the Arctic Oscillation**
 
+Also indexed as *Predictability of a tornado environment index from ENSO and the Arctic Oscillation*
+
 Michael K. Tippett; Chiara Lepore; Michelle L. L’Heureux · *Weather and Climate Dynamics* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/wcd-3-1063-2022) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-3-1063-2022)
+[DOI](https://doi.org/10.5194/wcd-3-1063-2022) · [Open PDF](https://wcd.copernicus.org/articles/3/1063/2022/wcd-3-1063-2022.pdf) · [Evidence](https://doi.org/10.5194/wcd-2022-25-supplement) · [Evidence](https://doi.org/10.5194/wcd-2022-25) · [Evidence](https://wcd.copernicus.org/articles/3/1063/2022/wcd-3-1063-2022-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Fwcd-3-1063-2022)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -706,7 +860,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Christine C. Fortuin; Cristian R. Montes; James T. Vogt; Kamal J. K. Gandhi · *Landscape Ecology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/s10980-022-01451-7) · [Open PDF](https://www.researchsquare.com/article/rs-1171624/latest.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10980-022-01451-7)
+[DOI](https://doi.org/10.1007/s10980-022-01451-7) · [Preprint PDF](https://www.researchsquare.com/article/rs-1171624/latest.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2Fs10980-022-01451-7)
 
 Crossref metadata. Study design, results and code execution remain unverified. The PDF is a manuscript version. Consult the journal DOI for the version of record.
 
@@ -717,7 +871,7 @@ Crossref metadata. Study design, results and code execution remain unverified. T
 
 Thomas J. Galarneau; Louis J. Wicker; Kent H. Knopfmeier; William J. S. Miller; Patrick S. Skinner; Katie A. Wilson · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-21-0160.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0160.1)
+[DOI](https://doi.org/10.1175/waf-d-21-0160.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/41935/noaa_41935_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/41935) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0160.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -728,7 +882,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Laura Morgan Fischer; Ginger Orton; Jeannette Sutton; Madison Wallace · *Journal of Applied Communications* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.4148/1051-0834.2440) · [Evidence](https://api.crossref.org/works/10.4148%2F1051-0834.2440)
+[DOI](https://doi.org/10.4148/1051-0834.2440) · [Open PDF](https://repository.library.noaa.gov/view/noaa/73143/noaa_73143_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/73143) · [Evidence](https://api.crossref.org/works/10.4148%2F1051-0834.2440)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -739,7 +893,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Christopher A. Kerr; Frank Alsheimer · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-21-0185.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0185.1)
+[DOI](https://doi.org/10.1175/waf-d-21-0185.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/44330/noaa_44330_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/44330) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0185.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -827,7 +981,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Rong Kong; Ming Xue; Chengsi Liu; Youngsun Jung · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0053.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0053.1)
+[DOI](https://doi.org/10.1175/mwr-d-20-0053.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31910/noaa_31910_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31910) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0053.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -866,6 +1020,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-85ae29dcf4e0"></a>
+**2021 · Study of strong tornadoes in Central Europe: Various aspects of Forecasting and Nowcasting**
+
+Kathrin Wapler; Marcus Beyer · *EMS Annual Meeting · EMS2021-124* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ems2021-124) · [Evidence](https://openalex.org/W4253893654)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-60b43841dda4"></a>
 **2021 · The damaging tornado in Luxembourg on 9 August 2019: towards better operational forecasts**
 
@@ -893,7 +1058,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 John R. Lawson; Corey K. Potvin; Patrick S. Skinner; Anthony E. Reinhart · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-20-0281.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0281.1)
+[DOI](https://doi.org/10.1175/mwr-d-20-0281.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31676/noaa_31676_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31676) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-20-0281.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -922,9 +1087,9 @@ Links numerical ensembles, machine learning and calibrated hazard probabilities.
 - **Method / input:** Calibrated ML postprocessing / WoFS convection-allowing ensemble.
 - **Target & horizon:** Short-range severe-weather guidance.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited. The NSSL product repository cites the study. The current pipeline may differ from the research configuration.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://repository.library.noaa.gov/view/noaa/31660) · [DOI](https://doi.org/10.1175/MWR-D-20-0194.1) · [arXiv](https://arxiv.org/abs/2012.00679) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-severe) · [Open PDF](https://arxiv.org/pdf/2012.00679)
+[Primary source](https://repository.library.noaa.gov/view/noaa/31660) · [DOI](https://doi.org/10.1175/MWR-D-20-0194.1) · [arXiv](https://arxiv.org/abs/2012.00679) · [Code](https://github.com/NOAA-National-Severe-Storms-Laboratory/frdd-wofs-ml-severe) · [arXiv PDF](https://arxiv.org/pdf/2012.00679)
 
 Code availability: author-linked release above.
 
@@ -957,9 +1122,20 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jen Henderson; Erik R. Nielsen; Gregory R. Herman; Russ S. Schumacher · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-19-0216.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0216.1)
+[DOI](https://doi.org/10.1175/waf-d-19-0216.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/31989/noaa_31989_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/31989) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0216.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-9ae60670df56"></a>
+**2020 · A probability model of three potential precursors during tornado occurrences: the Italian case.**
+
+Roberto Ingrosso; Piero Lionello; Mario Marcello Miglietta; Gianfausto Salvadori · *EGU General Assembly · EGU2020-5474* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/egusphere-egu2020-5474) · [Evidence](https://openalex.org/W3096470582)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -1012,7 +1188,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Douglas E. Miller; Zhuo Wang; Robert J. Trapp; Daniel S. Harnos · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2020gl087253) · [Evidence](https://api.crossref.org/works/10.1029%2F2020gl087253)
+[DOI](https://doi.org/10.1029/2020gl087253) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54094/noaa_54094_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54094) · [Evidence](https://api.crossref.org/works/10.1029%2F2020gl087253)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1219,7 +1395,7 @@ Repository manuscript. No peer-reviewed edition verified. The repository attribu
 
 Alexandra K. Anderson-Frey; Yvette P. Richardson; Andrew R. Dean; Richard L. Thompson; Bryan T. Smith · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-18-0211.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0211.1)
+[DOI](https://doi.org/10.1175/waf-d-18-0211.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52469/noaa_52469_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52469) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0211.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1272,7 +1448,7 @@ Code availability: not verified in this snapshot.
 
 Ryan C. Bunker; Ariel E. Cohen; John A. Hart; Alan E. Gerard; Kim E. Klockow-McClain; David P. Nowicki · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-18-0162.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0162.1)
+[DOI](https://doi.org/10.1175/waf-d-18-0162.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25665/noaa_25665_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25665) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0162.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1283,7 +1459,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Jayme E. Walters; Lisa Reyes Mason; Kelsey N. Ellis · *International Journal of Disaster Risk Reduction* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1016/j.ijdrr.2018.12.007) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2018.12.007)
+[DOI](https://doi.org/10.1016/j.ijdrr.2018.12.007) · [Manuscript PDF](https://repository.library.noaa.gov/view/noaa/49521/noaa_49521_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/49521) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.ijdrr.2018.12.007)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1316,7 +1492,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Brooke Fisher Liu; Michael Egnoto; JungKyu Rhys Lim · *Weather, Climate, and Society* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/wcas-d-17-0080.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-17-0080.1) · [Evidence](https://doi.org/10.1029/2019eo123717) · [Evidence](https://eos.org/articles/tornado-warnings-dont-adequately-prepare-mobile-home-residents)
+[DOI](https://doi.org/10.1175/wcas-d-17-0080.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52389/noaa_52389_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52389) · [Evidence](https://api.crossref.org/works/10.1175%2Fwcas-d-17-0080.1) · [Evidence](https://doi.org/10.1029/2019eo123717) · [Evidence](https://eos.org/articles/tornado-warnings-dont-adequately-prepare-mobile-home-residents)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1327,7 +1503,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Junjun Hu; Nusrat Yussouf; David D. Turner; Thomas A. Jones; Xuguang Wang · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-18-0200.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0200.1)
+[DOI](https://doi.org/10.1175/waf-d-18-0200.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25546/noaa_25546_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25546) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0200.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1360,7 +1536,7 @@ OpenAlex metadata. Study design, results and code execution remain unverified.
 
 Andrew Mercer; Alyssa Bates · *Atmosphere* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.3390/atmos10010016) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10010016)
+[DOI](https://doi.org/10.3390/atmos10010016) · [Open PDF](https://repository.library.noaa.gov/view/noaa/25684/noaa_25684_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/25684) · [Evidence](https://api.crossref.org/works/10.3390%2Fatmos10010016)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1371,7 +1547,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Ryan A. Sobash; Craig S. Schwartz; Glen S. Romine; Morris L. Weisman · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-19-0044.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0044.1)
+[DOI](https://doi.org/10.1175/waf-d-19-0044.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60444/noaa_60444_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60444) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0044.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1448,7 +1624,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Nathan Snook; Ming Xue; Youngsun Jung · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-18-0236.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0236.1)
+[DOI](https://doi.org/10.1175/mwr-d-18-0236.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48418/noaa_48418_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/48418) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-18-0236.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1554,7 +1730,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Burkely T. Gallo; Adam J. Clark; Bryan T. Smith; Richard L. Thompson; Israel Jirak; Scott R. Dembek · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-17-0132.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0132.1)
+[DOI](https://doi.org/10.1175/waf-d-17-0132.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48337/noaa_48337_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/48337) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0132.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1565,7 +1741,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Chiara Lepore; Michael K. Tippett; John T. Allen · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-18-0054.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0054.1)
+[DOI](https://doi.org/10.1175/waf-d-18-0054.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/28284/noaa_28284_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/28284) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-18-0054.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1590,6 +1766,26 @@ Kayleen Torres · *98th American Meteorological Society Annual Meeting* · `abst
 [Meeting record](https://ams.confex.com/ams/98Annual/webprogram/Paper338575.html) · [Evidence](https://openalex.org/W2786894079)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-dd5bf710792d"></a>
+### 2018 · Important Factors for Tornadogenesis as Revealed by High-Resolution Ensemble Forecasts of the Tsukuba Supercell Tornado of 6 May 2012 in Japan
+
+Sho Yokota; Hiroshi Niino; Hiromu Seko; Masaru Kunii; Hiroshi Yamauchi · *Monthly Weather Review · vol. 146 · no. 4 · pp. 1109–1132* · **journal** · `direct` · `annotated`
+
+The ensemble lets the authors compare strong and weak simulated vortices during the same storm. They examine the role of a low-level mesocyclone and near-surface humidity in lifting and stretching rotation.
+
+研究针对筑波同一场风暴开展 33 个成员的集合模拟，水平网格间距为 50 米。作者对比不同成员中的涡旋强度，分析低层中气旋和近地面湿度如何影响上升运动与涡度拉伸。
+
+- **Method / input:** Ensemble numerical simulation and circulation budgets / 33 model runs for the 6 May 2012 Tsukuba storm on a 50 m horizontal grid.
+- **Target & horizon:** Environmental controls on modeled tornado formation.
+- **Reading caution:** All ensemble members represent one storm. They cannot be counted as independent tornado events.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1175/mwr-d-17-0254.1) · [Evidence](https://openalex.org/W2789299727)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1653,7 +1849,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Cory F. Baggett; Kyle M. Nardi; Samuel J. Childs; Samantha N. Zito; Elizabeth A. Barnes; Eric D. Maloney · *Journal of Geophysical Research: Atmospheres* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2018jd029059) · [Evidence](https://api.crossref.org/works/10.1029%2F2018jd029059)
+[DOI](https://doi.org/10.1029/2018jd029059) · [Open PDF](https://repository.library.noaa.gov/view/noaa/36792/noaa_36792_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/36792) · [Evidence](https://api.crossref.org/works/10.1029%2F2018jd029059)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1825,7 +2021,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Timothy A. Supinie; Nusrat Yussouf; Youngsun Jung; Ming Xue; Jing Cheng; Shizhang Wang · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-16-0159.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-16-0159.1)
+[DOI](https://doi.org/10.1175/waf-d-16-0159.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32315/noaa_32315_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32315) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-16-0159.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1880,7 +2076,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Chiara Lepore; Michael K. Tippett; John T. Allen · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1002/2017gl074781) · [Evidence](https://api.crossref.org/works/10.1002%2F2017gl074781)
+[DOI](https://doi.org/10.1002/2017gl074781) · [Open PDF](https://repository.library.noaa.gov/view/noaa/28434/noaa_28434_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/28434) · [Evidence](https://api.crossref.org/works/10.1002%2F2017gl074781)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -1968,7 +2164,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Derek R. Stratman; Keith A. Brewster · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-16-0282.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0282.1)
+[DOI](https://doi.org/10.1175/mwr-d-16-0282.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/48439/noaa_48439_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/48439) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-16-0282.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2004,6 +2200,17 @@ Hassan Masoomi; John W. van de Lindt · *Sustainable and Resilient Infrastructur
 [DOI](https://doi.org/10.1080/23789689.2017.1345254) · [Evidence](https://api.crossref.org/works/10.1080%2F23789689.2017.1345254)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-c581bcf9cdb1"></a>
+**2017 · Toward Predicting US Tornadoes in the Late 21st Century**
+
+Adam J. Clark · *Geophysical Monograph Series · pp. 361–369* · `chapter` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1002/9781119068020.ch22) · [Evidence](https://openalex.org/W2705641128)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -2045,7 +2252,7 @@ Index entry only. A working publication page was not confirmed.
 
 Justin Gibbs · *Journal of Operational Meteorology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.15191/nwajom.2016.0413) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2016.0413)
+[DOI](https://doi.org/10.15191/nwajom.2016.0413) · [Open PDF](https://repository.library.noaa.gov/view/noaa/16157/noaa_16157_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/16157) · [Evidence](https://api.crossref.org/works/10.15191%2Fnwajom.2016.0413)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2195,9 +2402,9 @@ Constructs tornado probabilities from convection-permitting ensembles using simu
 - **Method / input:** Convection-permitting ensemble postprocessing / Simulated updraft helicity and environmental fields.
 - **Target & horizon:** Daily probabilistic tornado guidance.
 - **Reading caution:** Updraft helicity is a proxy for storm rotation, not a resolved tornado. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/waf-d-15-0134.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0134.1)
+[DOI](https://doi.org/10.1175/waf-d-15-0134.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32150/noaa_32150_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32150) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0134.1)
 
 Code availability: not verified in this snapshot.
 
@@ -2307,7 +2514,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Nusrat Yussouf; John S. Kain; Adam J. Clark · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-15-0160.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0160.1)
+[DOI](https://doi.org/10.1175/waf-d-15-0160.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32158/noaa_32158_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32158) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0160.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2450,7 +2657,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Qin Xu; Li Wei; Kang Nai · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-15-0046.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0046.1)
+[DOI](https://doi.org/10.1175/waf-d-15-0046.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/32134/noaa_32134_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/32134) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-15-0046.1)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -2813,7 +3020,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Shoji KAWASAKI; Masaaki KOYAMA; Shunsuke FUKAMI; Chisa KOBAYASHI · *The Journal of The Institute of Electrical Engineers of Japan* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1541/ieejjournal.134.604) · [Evidence](https://api.crossref.org/works/10.1541%2Fieejjournal.134.604)
+[DOI](https://doi.org/10.1541/ieejjournal.134.604) · [Open PDF](https://www.jstage.jst.go.jp/article/ieejjournal/134/9/134_604/_pdf) · [Evidence](https://api.crossref.org/works/10.1541%2Fieejjournal.134.604)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -3573,6 +3780,17 @@ Yong Huang et al. (author metadata incomplete) · *Keji daobao · CNKI KJDB20110
 [Bibliographic index](https://openalex.org/W2386782506)
 
 Index entry only. A working publication page was not confirmed.
+
+---
+
+<a id="ref-75073f899660"></a>
+**2011 · Potential of 4d-VAR for exigent forecasting of severe weather**
+
+Ross N. Hoffman; John M. Henderson; Thomas Nehrkorn · *arXiv* · `preprint` · `context` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/1102.2846) · [Preprint PDF](https://arxiv.org/pdf/1102.2846)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
 
 ---
 
@@ -4736,6 +4954,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-d2dfab5a072f"></a>
+**1999 · The Golden Anniversary Celebration of the First Tornado Forecast**
+
+G. K. Grice; R. J. Trapp; S. F. Corfidi; R. Davies-Jones; C. C. Buonanno; J. P. Craven; K. K. Droegemeier; C. Duchon; J. V. Houghton; R. A. Prentice; G. Romine; K. Schlachter; K. K. Wagner · *Bulletin of the American Meteorological Society · vol. 80 · no. 7 · pp. 1341–1348* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0477%281999%29080%3C1341%3Atgacot%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2173657686)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-808b57dc9187"></a>
 **1999 · The Notion of “Best Predictors”: An Application to Tornado Prediction**
 
@@ -4917,7 +5146,7 @@ Bibliographic metadata only. No independent assessment of methods or results.
 
 Tokunosuke FUJITANI; Hiroshi NIINO · *Wind Engineers, JAWE* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5359/jawe.1991.49_41) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.1991.49_41)
+[DOI](https://doi.org/10.5359/jawe.1991.49_41) · [Open PDF](https://www.jstage.jst.go.jp/article/jawe1982/1991/49/1991_49_41/_pdf) · [Evidence](https://api.crossref.org/works/10.5359%2Fjawe.1991.49_41)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -4931,6 +5160,17 @@ Gary Woodall et al. (author metadata incomplete) · *National Oceanic and Atmosp
 [Primary source](https://repository.library.noaa.gov/view/noaa/7309) · [Open PDF](https://repository.library.noaa.gov/view/noaa/7309/noaa_7309_DS1.pdf) · [Evidence](https://openalex.org/W2800181249)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-8a8a87b8b5e6"></a>
+**1989 · Comments on “A Decision Tree Method of Forecasting Thunderstorms and Tornadoes”**
+
+Tage Andersson · *Weather and Forecasting · vol. 4 · no. 1 · p. 90* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0434%281989%29004%3C0090%3Acodtmo%3E2.0.co%3B2) · [Evidence](https://openalex.org/W1984112420)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -5052,6 +5292,17 @@ Alfred Addison Thresher · *Calhoun: The Naval Postgraduate School Institutional
 [Primary source](https://hdl.handle.net/10945/15664) · [Evidence](https://openalex.org/W833229912)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-55546c723023"></a>
+**1968 · OBJECTIVE ANALYSIS OF ENVIRONMENTAL CONDITIONS ASSOCIATED WITH SEVERE THUNDERSTORMS AND TORNADOES**
+
+R. M. Endlich; R. L. Mancuso · *Monthly Weather Review · vol. 96 · no. 6 · pp. 342–350* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281968%29096%3C0342%3Aoaoeca%3E2.0.co%3B2) · [Evidence](https://openalex.org/W2086829014)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -5276,13 +5527,22 @@ No reliable author byline in the available metadata.
 ---
 
 <a id="ref-1b400f3fa29a"></a>
-**1884 · Tornado Predictions**
+### 1884 · Tornado Predictions
 
-G. et al. (author metadata incomplete) · *Science* · `journal` · `direct` · `bibliographic`
+G. et al. (author metadata incomplete) · *Science* · **journal** · `direct` · `annotated`
 
-[DOI](https://doi.org/10.1126/science.ns-4.80.126) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-4.80.126)
+An 1884 letter questions a reported success rate of 96–98%. Non-tornado days dominate the table, so a high overall percentage gives little information about detection of actual tornadoes.
 
-Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. The deposited author is only G.; the full identity is unresolved. This Science item must not be attributed to John P. Finley without source evidence.
+这封 1884 年的读者来信质疑了 96% 至 98% 的预报正确率。表中大部分是无龙卷日，整体正确率很高也可能漏报许多真正的龙卷。
+
+- **Method / input:** Reassessment of forecast verification tables / Published counts for tornado and non-tornado days.
+- **Target & horizon:** Historical verification of categorical tornado predictions.
+- **Reading caution:** Historical correspondence. The reported percentage is overall verification, not probability of detection. The letter is signed with an initial.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1126/science.ns-4.80.126) · [Open PDF](https://archive.org/download/crossref-pre-1909-scholarly-works/10.1126%252Fscience.ns-3.65.549.zip/10.1126%252Fscience.ns-4.80.126.pdf) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-4.80.126)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -5291,7 +5551,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Edward S. Holden · *Science* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1126/science.ns-2.37.521) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.37.521)
+[DOI](https://doi.org/10.1126/science.ns-2.37.521) · [Open PDF](https://archive.org/download/crossref-pre-1909-scholarly-works/10.1126%252Fscience.ns-22.565.297.zip/10.1126%252Fscience.ns-2.37.521.pdf) · [Evidence](https://api.crossref.org/works/10.1126%2Fscience.ns-2.37.521)
 
 Crossref metadata. Historical record. Journals of the period also carried short observations and correspondence.
 

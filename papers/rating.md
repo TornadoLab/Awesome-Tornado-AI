@@ -1,6 +1,6 @@
 # Intensity & damage-based rating
 
-强度估计与灾损分级 · 149 records · snapshot 2026-12-27
+强度估计与灾损分级 · 161 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -27,11 +27,22 @@ Matches simulated debris landing patterns to observations after the 2011 Joplin 
 - **Method / input:** Inverse debris-trajectory modeling / 17 mapped roof-panel endpoints and 82 possible release sites.
 - **Target & horizon:** Forensic constraints on near-surface wind.
 - **Reading caution:** Several wind fields can fit the same debris pattern. Release assumptions and aerodynamic parameters affect the inference.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2611.34957) · [Open PDF](https://arxiv.org/pdf/2611.34957)
+[Primary source](https://arxiv.org/abs/2611.34957) · [Preprint PDF](https://arxiv.org/pdf/2611.34957)
 
 Code availability: not verified in this snapshot.
+
+---
+
+<a id="ref-3dfc0d8c5dc6"></a>
+**2026 · Damage assessment of severe wind events using mobile field mapping and remote sensing: A case study of the Hažlín tornado, Slovakia**
+
+Tomáš Fedor; Michaela Nováková; Katarína Onačillová · *EGU General Assembly · EGU26-11984* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/egusphere-egu26-11984) · [Evidence](https://openalex.org/W7135171778)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -49,6 +60,8 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="cui2026mrms"></a>
 ### 2026 · Developing an Object‐Based Climatology of Tornadic Storms Over the United States Using Machine Learning and Radar Reanalysis
 
+Also indexed as *Developing a Tornado Climatology Using a Large Radar Dataset and Machine Learning*
+
 Wenjun Cui; Kiel L. Ortega; Skylar S. Williams · *Journal of Geophysical Research: Machine Learning and Computation* · **journal** · `direct` · `annotated`
 
 First identifies tornadic storm clusters. A second classifier compares different ways of grouping Enhanced Fujita damage ratings for climatology.
@@ -58,9 +71,9 @@ First identifies tornadic storm clusters. A second classifier compares different
 - **Method / input:** Two-stage CatBoost and random forest comparison / 2005–2011 MRMS reanalysis storm clusters, radar and near-storm predictors.
 - **Target & horizon:** Tornadic-cluster detection followed by 2-, 3- or 6-class EF severity estimation.
 - **Reading caution:** The labels and cluster units belong to a retrospective climatology. Operational lead time requires a separate test.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1029/2026jh001490) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76713/noaa_76713_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1029%2F2026jh001490)
+[DOI](https://doi.org/10.1029/2026jh001490) · [Open PDF](https://repository.library.noaa.gov/view/noaa/76713/noaa_76713_DS1.pdf) · [Evidence](https://doi.org/10.22541/essoar.173161752.25549117/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2026jh001490)
 
 Code availability: not verified in this snapshot.
 
@@ -100,9 +113,9 @@ Combines multiple observations to revisit the intensity assigned to a Brazilian 
 - **Method / input:** Retrospective intensity reassessment / Radar, satellite, surface records and eyewitness video.
 - **Target & horizon:** Rating of the January 2025 Piracicaba tornado.
 - **Reading caution:** Repository manuscript. No peer-reviewed edition verified.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.5281/zenodo.23231398) · [Open PDF](https://zenodo.org/records/23231399/files/Reclassification%20of%20the%20Piracicaba%20Tornado%20%28Santos,%202026%29.pdf) · [Evidence](https://openalex.org/W7221043153)
+[DOI](https://doi.org/10.5281/zenodo.23231398) · [Preprint PDF](https://zenodo.org/records/23231399/files/Reclassification%20of%20the%20Piracicaba%20Tornado%20%28Santos,%202026%29.pdf) · [Evidence](https://openalex.org/W7221043153)
 
 Code availability: not verified in this snapshot.
 
@@ -150,6 +163,28 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-76974a70207a"></a>
+**2025 · Advancing Forensic Engineering Analyses of Tornadoes with Survivor’s First-Hand Accounts**
+
+Daphne LaDue; David Roueche; Frank Lombardo; Lara Mayeux · *European Conference on Severe Storms · ECSS2025-46* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-46) · [Evidence](https://openalex.org/W4413246428)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-42baba42edb6"></a>
+**2025 · Assessing tornadoes and downbursts in Catalonia: field surveys and operational insights**
+
+Oriol Rodriguez; Santi Segalà; Nicolau Pineda; Ferran Fabró; Roger Vendrell · *European Conference on Severe Storms · ECSS2025-107* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-107) · [Evidence](https://openalex.org/W4413246243)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-386b8a1ba313"></a>
 **2025 · Avaliação de danos de tornados ocorridos no estado do Paraná utilizando a Escala Fujita Melhorada**
 
@@ -158,6 +193,28 @@ Thiago Mej · *LA Referencia (Red Federada de Repositorios Institucionales de Pu
 [Primary source](https://tede2.uepg.br/jspui/handle/prefix/4548) · [Evidence](https://openalex.org/W7240142174)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-cb5bcb4385b3"></a>
+**2025 · Comments on "The strongest winds in tornadoes are very near the ground"**
+
+David Nolan · *E-Journal of Severe Storms Meteorology · vol. 20 · no. 1* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.55599/ejssm.v20i1.97) · [Open PDF](https://ejssm.com/ojs/index.php/site/article/download/97/94) · [Evidence](https://openalex.org/W4410581112)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
+<a id="ref-88cedc9f6e2f"></a>
+**2025 · Major tornadoes in the Netherlands: Reconstruction and re-rating using the International Fujita scale**
+
+Pieter Groenemeijer; Rob Groenland; Bogdan Antonescu; Michou Baart de la Faille; Rutger Boonstra; Alois M. Holzer; Thilo Kühne; Igor Laskowski; Tomas Pucik; Gerard van der Schrier; Gabriel Strommer; Tanja Renko; Bram van 't Veen · *European Conference on Severe Storms · ECSS2025-292* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2025-292) · [Evidence](https://openalex.org/W4413136200)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -184,9 +241,9 @@ Compares statistical and tree-based classifiers for potential tornado damage int
 - **Method / input:** Comparison of nine ML classifiers / Pretornadic mesocyclone attributes and environmental analyses.
 - **Target & horizon:** Significant versus nonsignificant damage, conditional on tornadogenesis; radar about 30 min before onset.
 - **Reading caution:** Conditioning on tornadogenesis differs from forecasting whether a tornado will occur. Metadata/abstract-level review; experiments not independently reproduced. The release contains example model and pipeline notebooks. It covers only part of the study.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/aies-d-23-0113.1) · [Code](https://github.com/michaelsessa/Machine_Learning_tor_int) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0113.1)
+[DOI](https://doi.org/10.1175/aies-d-23-0113.1) · [Code](https://github.com/michaelsessa/Machine_Learning_tor_int) · [Open PDF](https://repository.library.noaa.gov/view/noaa/71978/noaa_71978_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/71978) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0113.1)
 
 Code availability: author-linked release above.
 
@@ -197,7 +254,7 @@ Code availability: author-linked release above.
 
 Anthony W. Lyza; Matthew D. Flournoy; A. Addison Alford · *Monthly Weather Review* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/mwr-d-23-0242.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0242.1)
+[DOI](https://doi.org/10.1175/mwr-d-23-0242.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/67933/noaa_67933_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/67933) · [Evidence](https://api.crossref.org/works/10.1175%2Fmwr-d-23-0242.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -211,6 +268,17 @@ Qin Xu; Kang Nai; Li Wei; Nathan Snook; Yunheng Wang; Ming Xue · *Remote Sensin
 [DOI](https://doi.org/10.3390/rs16244628) · [Evidence](https://api.crossref.org/works/10.3390%2Frs16244628)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-bb4cbf2ceeef"></a>
+**2024 · Revisiting a 24-year database of tornado damage paths using the new International Fujita (IF) scale**
+
+Oriol Rodríguez; Joan Bech; Salvador Castán · *EMS Annual Meeting · EMS2024-599* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ems2024-599) · [Evidence](https://openalex.org/W4400364639)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
 
 ---
 
@@ -236,6 +304,17 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 ---
 
+<a id="ref-976af71c216f"></a>
+**2023 · Damage survey, environment and storm-scale evolution of the giant hail and F4 tornado producing supercell on 24 June 2021**
+
+Tomas Pucik; Pieter Groenemeijer; Miroslav Singer; David Ryva; Miloslav Stanek; Georg Pistotnik; Rainer Kaltenberger; Alois Holzer · *European Conference on Severe Storms · ECSS2023-143* · `abstract` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.5194/ecss2023-143) · [Evidence](https://openalex.org/W4323043489)
+
+Meeting abstract, poster or presentation. A full proceedings paper was not established.
+
+---
+
 <a id="ref-4d06b6be2f37"></a>
 **2023 · Environmental and Radar-Derived Predictors of Tornado Intensity within Ongoing Convective Storms**
 
@@ -250,9 +329,11 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-feddb4b476d8"></a>
 **2023 · The Impact of Human‐Induced Climate Change on Future Tornado Intensity as Revealed Through Multi‐Scale Modeling**
 
+Also indexed as *The impact of human-induced climate change on potential tornado intensity as revealed through multi-scale modeling*
+
 Matthew J. Woods; Robert J. Trapp; Holly M. Mallinson · *Geophysical Research Letters* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2023gl104796) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63578/noaa_63578_DS1.pdf) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl104796)
+[DOI](https://doi.org/10.1029/2023gl104796) · [Open PDF](https://repository.library.noaa.gov/view/noaa/63578/noaa_63578_DS1.pdf) · [Evidence](https://doi.org/10.22541/essoar.168626398.81098928/v1) · [Evidence](https://doi.org/10.22541/essoar.167397443.39838795/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2023gl104796)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -278,12 +359,23 @@ Code availability: not verified in this snapshot.
 
 ---
 
+<a id="ref-37ee57c0f668"></a>
+**2021 · A Derivation of the power Dissipation Index Using Peak Virtual Power**
+
+Clive Neal-Sturgess · *arXiv* · `preprint` · `direct` · `bibliographic`
+
+[Primary source](https://arxiv.org/abs/2101.03373) · [Preprint PDF](https://arxiv.org/pdf/2101.03373)
+
+Preprint. Check for later revisions and independent evidence before citing the results.
+
+---
+
 <a id="ref-0c65f16054b8"></a>
 **2021 · Changes in Tornado Climatology Accompanying the Enhanced Fujita Scale**
 
 Roger Edwards; Harold E. Brooks; Hannah Cohn · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jamc-d-21-0058.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-21-0058.1)
+[DOI](https://doi.org/10.1175/jamc-d-21-0058.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/39126/noaa_39126_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/39126) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-21-0058.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -312,9 +404,9 @@ Read the observational comparison together with its 2025 correction.
 - **Method / input:** Mobile Doppler observations / Doppler-on-Wheels and damage ratings.
 - **Target & horizon:** Observed wind versus damage-based estimates.
 - **Reading caution:** A 2025 correction changes a formula for the unobserved wind component: https://doi.org/10.1073/pnas.2525962122. Read the corrected article before using quantitative results.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://www.pnas.org/doi/10.1073/pnas.2021535118) · [DOI](https://doi.org/10.1073/pnas.2021535118) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519134/) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8040662/)
+[Primary source](https://www.pnas.org/doi/10.1073/pnas.2021535118) · [DOI](https://doi.org/10.1073/pnas.2021535118) · [Evidence](https://doi.org/10.1073/pnas.2525962122) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC12519134/) · [Evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC8040662/)
 
 Code availability: not verified in this snapshot.
 
@@ -345,7 +437,7 @@ Code availability: not verified in this snapshot.
 
 Michael F. Sessa; Robert J. Trapp · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-19-0099.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0099.1)
+[DOI](https://doi.org/10.1175/waf-d-19-0099.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60448/noaa_60448_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60448) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0099.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -367,7 +459,7 @@ Thesis record with environmental analysis. The published Weather and Forecasting
 
 Bryan T. Smith; Richard L. Thompson; Douglas A. Speheger; Andrew R. Dean; Christopher D. Karstens; Alexandra K. Anderson-Frey · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-20-0010.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0010.1)
+[DOI](https://doi.org/10.1175/waf-d-20-0010.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54712/noaa_54712_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54712) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0010.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -378,7 +470,7 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 Bryan T. Smith; Richard L. Thompson; Douglas A. Speheger; Andrew R. Dean; Christopher D. Karstens; Alexandra K. Anderson-Frey · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-20-0011.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0011.1)
+[DOI](https://doi.org/10.1175/waf-d-20-0011.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/54713/noaa_54713_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/54713) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-20-0011.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -400,7 +492,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 James B. Elsner; Zoe Schroder · *Journal of Applied Meteorology and Climatology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/jamc-d-19-0178.1) · [Code](https://github.com/jelsner/EF-dist) · [Open PDF](https://eartharxiv.org/repository/object/782/download/1727/) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-19-0178.1) · [Evidence](https://journals.ametsoc.org/view/journals/apme/58/12/jamc-d-19-0178.1.xml)
+[DOI](https://doi.org/10.1175/jamc-d-19-0178.1) · [Code](https://github.com/jelsner/EF-dist) · [Preprint PDF](https://eartharxiv.org/repository/object/782/download/1727/) · [Evidence](https://doi.org/10.31223/osf.io/k9wv6) · [Evidence](https://eartharxiv.org/repository/view/782/) · [Evidence](https://api.crossref.org/works/10.1175%2Fjamc-d-19-0178.1) · [Evidence](https://journals.ametsoc.org/view/journals/apme/58/12/jamc-d-19-0178.1.xml)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry. R Markdown analysis for the cumulative logistic rating model. The PDF is a manuscript version. Consult the journal DOI for the version of record.
 
@@ -409,9 +501,11 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 <a id="ref-1b26f7877e1b"></a>
 **2018 · A forensic re-analysis of one of the deadliest European tornadoes**
 
+Also indexed as *Re-Analysis of one of the deadliest Tornadoes in European History and its implications*
+
 Alois M. Holzer; Thomas M. E. Schreiner; Tomáš Púčik · *Natural Hazards and Earth System Sciences* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.5194/nhess-18-1555-2018) · [Open PDF](https://nhess.copernicus.org/articles/18/1555/2018/nhess-18-1555-2018.pdf) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-18-1555-2018)
+[DOI](https://doi.org/10.5194/nhess-18-1555-2018) · [Open PDF](https://nhess.copernicus.org/articles/18/1555/2018/nhess-18-1555-2018.pdf) · [Evidence](https://doi.org/10.5194/nhess-2017-314-supplement) · [Evidence](https://doi.org/10.5194/nhess-2017-314) · [Evidence](https://nhess.copernicus.org/articles/18/1555/2018/nhess-18-1555-2018-discussion.html) · [Evidence](https://api.crossref.org/works/10.5194%2Fnhess-18-1555-2018)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -524,6 +618,17 @@ Angela Rose Burke; R. Wade · *97th American Meteorological Society Annual Meeti
 [Meeting record](https://ams.confex.com/ams/97Annual/webprogram/Paper317017.html) · [Evidence](https://openalex.org/W2797562458)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-9e6312ebe558"></a>
+**2017 · Assessment of wind speeds based on damage observations from the Angus (Ontario) Tornado of 17 June 2014**
+
+Gregory A. Kopp; Emilio Hong; Eri Gavanski; Derek Stedman; David M.L. Sills · *Canadian Journal of Civil Engineering · vol. 44 · no. 1 · pp. 37–47* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1139/cjce-2016-0232) · [Open PDF](https://pure-oai.bham.ac.uk/ws/files/94163501/Kopp_et_al_Assessment_of_wind_speeds_based_on_damage_observations_Canadian_Journal_of_Civil_Engineering_2016.pdf) · [Evidence](https://openalex.org/W2555026989)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 
@@ -758,6 +863,17 @@ Bibliographic identity and topical relevance reviewed from the cited publisher-d
 
 ---
 
+<a id="ref-28c1c05e8288"></a>
+**2015 · Automated Tornado Damage Assessment and Wind Speed Estimation Based on Terrestrial Laser Scanning**
+
+Alireza G. Kashani; Patrick S. Crawford; Sufal K. Biswas; Andrew J. Graettinger; David Grau · *Journal of Computing in Civil Engineering · vol. 29 · no. 3 · p. 04014051* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1061/%28asce%29cp.1943-5487.0000389) · [Evidence](https://openalex.org/W2013842914)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
+
+---
+
 <a id="ref-377d6352f6b2"></a>
 **2015 · Correlation of Tornado Intensity with Dual-Polarization Radar Information**
 
@@ -858,7 +974,7 @@ Code availability: not verified in this snapshot.
 
 Yuzuru Eguchi; Soichiro Sugimoto; Yasuo Hattori; Hiromaru Hirakuchi · *The Proceedings of the National Symposium on Power and Energy Systems* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1299/jsmepes.2014.19.243) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmepes.2014.19.243)
+[DOI](https://doi.org/10.1299/jsmepes.2014.19.243) · [Open PDF](https://www.jstage.jst.go.jp/article/jsmepes/2014.19/0/2014.19_243/_pdf) · [Evidence](https://api.crossref.org/works/10.1299%2Fjsmepes.2014.19.243)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -883,6 +999,26 @@ Kensuke Takase; Kazuhiro Otsubo; Junji Maeda et al. (author metadata incomplete)
 [Primary source](https://ci.nii.ac.jp/naid/110009817488/en/) · [Evidence](https://openalex.org/W289731420)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-495c80f1b609"></a>
+### 2014 · Estimation of near surface wind speeds in strongly rotating flows
+
+Sean Crowell; Luther White; Louis Wicker · *Applied Mathematics and Computation · vol. 235 · pp. 201–211* · **journal** · `direct` · `annotated`
+
+The authors use a tangential wind profile to constrain radial and vertical wind estimates. This addresses the difficulty of observing very low-level tornado winds with a radar beam that passes above the surface.
+
+作者把多普勒雷达推导的切向风廓线与动量、质量守恒约束结合，估计难以直接观测的近地层径向风和垂直风。
+
+- **Method / input:** Constrained retrieval using an axisymmetric vortex model / Doppler-derived tangential winds, momentum balance and mass continuity.
+- **Target & horizon:** Inference of near-surface winds below well-sampled radar heights.
+- **Reading caution:** The steady, axisymmetric assumptions limit application to rapidly evolving or multiple-vortex tornadoes.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1016/j.amc.2014.01.010) · [arXiv](https://arxiv.org/abs/1302.5953) · [arXiv PDF](https://arxiv.org/pdf/1302.5953) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.amc.2014.01.010)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -1700,6 +1836,17 @@ T. Theodore Fujita et al. (author metadata incomplete) · *University of Chicago
 [Primary source](https://swco-ir.tdl.org/swco-ir/handle/10605/261887) · [Evidence](https://hdl.handle.net/10605/261888) · [Evidence](https://www.depts.ttu.edu/nwi/Pubs/FScale/Fujita01.php) · [Evidence](https://txarchives.org/ttusw/finding_aids/00271) · [Evidence](https://openalex.org/W2621069809) · [Evidence](https://openalex.org/W2620733263)
 
 Bibliographic metadata only. No independent assessment of methods or results.
+
+---
+
+<a id="ref-bd5173bf6d98"></a>
+**1971 · A METHOD FOR RAPID ESTIMATION OF MAXIMUM TANGENTIAL WIND SPEED IN TORNADOES**
+
+Paul Dergarabedian; Francis Fendell · *Monthly Weather Review · vol. 99 · no. 2 · pp. 143–145* · `journal` · `direct` · `bibliographic`
+
+[DOI](https://doi.org/10.1175/1520-0493%281971%29099%3C0143%3Aamfreo%3E2.3.co%3B2) · [Evidence](https://openalex.org/W2153663545)
+
+Bibliographic metadata only. Methods and results have not been independently evaluated.
 
 ---
 

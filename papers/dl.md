@@ -1,6 +1,6 @@
 # Deep tornado detection & prediction
 
-深度学习检测与发生预测 · 30 records · snapshot 2026-12-27
+深度学习检测与发生预测 · 31 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -16,9 +16,9 @@ Combines an analytical tornado representation with a physics-informed graph mode
 - **Method / input:** Physics-informed graph neural network / Analytical vortex representation and high-fidelity wind-field information.
 - **Target & horizon:** Tornado wind-field modeling.
 - **Reading caution:** Wind-field reconstruction or emulation is distinct from predicting tornado onset. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1016/j.awe.2026.100101) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2026.100101)
+[DOI](https://doi.org/10.1016/j.awe.2026.100101) · [Open PDF](https://espace2.etsmtl.ca/id/eprint/33743/1/Snaiki-R-2026-33743.pdf) · [Evidence](https://api.crossref.org/works/10.1016%2Fj.awe.2026.100101)
 
 Code availability: not verified in this snapshot.
 
@@ -72,6 +72,26 @@ Jinyang Xie; Kanghui Zhou; Lei Han; Xuming Zhang; Yongguang Zheng · *IEEE Trans
 [DOI](https://doi.org/10.1109/tgrs.2026.3705532) · [Evidence](https://api.crossref.org/works/10.1109%2Ftgrs.2026.3705532)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
+
+---
+
+<a id="ref-09399cb25200"></a>
+### 2026 · Recurrent Convolutional Neural Networks Applied to Tornado Case Study Using Radar Images
+
+Fabricio Harter; Leonardo Calvetti; Elcio Shiguemori; Felipe Rossatto; Rogerio Saldanha; Felipe de Souza · *SSRN* · **preprint** · `context` · `annotated`
+
+The study examines a tornadic storm in southern Brazil. It compares predicted radar images with observations using image similarity, error metrics and visual inspection.
+
+作者用巴西南部的雷达图像预测伴随龙卷的风暴如何移动、增强或减弱，最长预报时效为三小时。评价以雷达图像误差和结构相似性为主。
+
+- **Method / input:** PredRNN++ recurrent convolutional prediction / Brazilian INPE radar images.
+- **Target & horizon:** Storm reflectivity, movement and intensity up to three hours ahead.
+- **Reading caution:** Preprint. A three-hour radar image forecast does not demonstrate a three-hour tornado warning.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.2139/ssrn.6504571) · [Evidence](https://openalex.org/W7147322618)
+
+Code availability: not verified in this snapshot.
 
 ---
 
@@ -167,9 +187,9 @@ A hybrid sequence-model entry whose temporal protocol deserves careful reading.
 - **Method / input:** Kalman; CNN; BiLSTM; attention / MRMS radar-derived inputs.
 - **Target & horizon:** Tornado prediction; inspect causal horizon.
 - **Reading caution:** Bibliographic/abstract-level seed annotation; full-text methods, splits and performance have not been independently audited.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1177/18724981251331366) · [arXiv](https://arxiv.org/abs/2408.02751) · [Open PDF](https://arxiv.org/pdf/2408.02751) · [Evidence](https://api.crossref.org/works/10.1177%2F18724981251331366)
+[DOI](https://doi.org/10.1177/18724981251331366) · [arXiv](https://arxiv.org/abs/2408.02751) · [arXiv PDF](https://arxiv.org/pdf/2408.02751) · [Evidence](https://api.crossref.org/works/10.1177%2F18724981251331366)
 
 Code availability: not verified in this snapshot.
 
@@ -251,7 +271,7 @@ Code availability: not verified in this snapshot.
 
 Cameron C. Lee; Omon A. Obarein; Erik Tyler Smith · *Journal of Geophysical Research: Machine Learning and Computation* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1029/2025jh000629) · [Evidence](https://api.crossref.org/works/10.1029%2F2025jh000629)
+[DOI](https://doi.org/10.1029/2025jh000629) · [Evidence](https://doi.org/10.22541/essoar.173924124.40379196/v1) · [Evidence](https://api.crossref.org/works/10.1029%2F2025jh000629)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -280,9 +300,9 @@ Generates alternative forecast fields from a deterministic model and feeds them 
 - **Method / input:** Conditional generative adversarial network and convolutional postprocessing / HRRR model forecasts and SPC storm reports.
 - **Target & horizon:** Tornado, hail and wind probabilities from 1–24 h forecast inputs.
 - **Reading caution:** Scores depend on the report definition and the forecast window. Check tornado results separately. The research repository covers the ensemble and severe-weather postprocessing study.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/aies-d-23-0094.1) · [arXiv](https://arxiv.org/abs/2310.06045) · [Code](https://github.com/yingkaisha/AIES_23_0094) · [Open PDF](https://arxiv.org/pdf/2310.06045) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0094.1)
+[DOI](https://doi.org/10.1175/aies-d-23-0094.1) · [arXiv](https://arxiv.org/abs/2310.06045) · [Code](https://github.com/yingkaisha/AIES_23_0094) · [arXiv PDF](https://arxiv.org/pdf/2310.06045) · [Evidence](https://api.crossref.org/works/10.1175%2Faies-d-23-0094.1)
 
 Code availability: author-linked release above.
 
@@ -300,9 +320,9 @@ Jointly learns tornado identification and count estimation with attention-based 
 - **Method / input:** Multi-task identification network (MTI-Net) / Doppler weather-radar data.
 - **Target & horizon:** Tornado detection and count estimation.
 - **Reading caution:** Detection, count estimation and forecast lead time are distinct tasks. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1029/2024gl108809) · [Evidence](https://api.crossref.org/works/10.1029%2F2024gl108809)
+[DOI](https://doi.org/10.1029/2024gl108809) · [Evidence](https://doi.org/10.5194/egusphere-egu24-1754) · [Evidence](https://api.crossref.org/works/10.1029%2F2024gl108809)
 
 Code availability: not verified in this snapshot.
 
@@ -346,9 +366,9 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Carlos A. Barajas; Matthias K. Gobbert; Jianwu Wang · *Transactions on Computational Science and Computational Intelligence* · `chapter` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1007/978-3-030-71704-9_25) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-71704-9_25) · [Evidence](https://doi.org/10.13016/m2gglo-btj5) · [Evidence](https://userpages.umbc.edu/~gobbert/papers/Barajas_ICDATA2020_Appendices.pdf)
+[DOI](https://doi.org/10.1007/978-3-030-71704-9_25) · [Research materials](https://userpages.umbc.edu/~gobbert/papers/Barajas_ICDATA2020_Appendices.pdf) · [Evidence](https://api.crossref.org/works/10.1007%2F978-3-030-71704-9_25) · [Evidence](https://doi.org/10.13016/m2gglo-btj5)
 
-Crossref metadata. Study design, results and code execution remain unverified.
+The linked UMBC technical report HPCF–2020–19 contains related work and implementation details. The chapter is the publication of record. No paper-specific code was confirmed.
 
 ---
 

@@ -12,7 +12,7 @@ Set `record_type` to `annotated` only when an original task/method annotation is
 
 Use `abstract` for a meeting abstract or presentation, `conference` for a proceedings paper and `book` for a whole volume. Keep slides, posters and data in `materials_url`. Store dependencies and related implementations under `related_code_url` and explain their scope.
 
-Include the primary URL and each verified code, PDF or materials link in `sources`. Check the author, title, publication and release contents before pairing a repository. A README alone or a dataset belongs with supporting materials. Record a PDF only when it corresponds to the paper or a confirmed version. Use `added_in` for new records and document changes, moved categories and removals separately in the edition manifest. Check the study question when assigning a topic. For example, "environmental" and "experimental" do not indicate mental health.
+Include the primary URL and each verified code, PDF or materials link in `sources`. Check the author, title, publication and release contents before pairing a repository. A README alone or a dataset belongs with supporting materials. Record a PDF only when it corresponds to the paper or a confirmed version. Use `pdf_version` for identified preprints, arXiv copies, manuscripts or proceedings. Retain superseded titles in `alternate_titles` for search, including only titles confirmed to belong to the same work. Supply `editor_byline` only for a book with named editors. Use `added_in` for new records and document changes, moved categories and removals separately in the edition manifest. Check the study question when assigning a topic. For example, "environmental" and "experimental" do not indicate mental health.
 
 New contributions should supply full author lists where available. If no byline can be established, a record identifiable through a DOI, PubMed, PMC or a documented CNKI ID with an index record can keep an empty author list and `authors_complete: false`. Never fill a byline from a guess. Records with `authors_complete: false` are explicit metadata debt; they are not examples of manuscript-ready citations. The broader bibliography follows publisher-deposited lists, which may still contain errors or abbreviated names. Raise `verification.level` only with supporting evidence as defined in [the search protocol](guides/SEARCH_PROTOCOL.md).
 
@@ -27,6 +27,10 @@ node --check docs/app.js
 ```
 
 Include the generated diffs in the PR. Explain why the paper belongs, which primary source was checked, what changed, and whether the update affects a reading route. The add-paper and correction issue forms are available when you are not editing JSON directly.
+
+## Research resources
+
+Add data, software, supporting files and protocols to `data/resources.json`. Choose a topic and kind, a stable public page and a short Chinese description. Record a verified `paper_id` when the publication or repository documents the association. For a DOI drawn from screening, preserve its `source_key`. Use the release landing page instead of any temporary, signed or credential-bearing URL. Data links and external tools alone do not qualify as paper-specific code.
 
 ## Scientific interpretation
 

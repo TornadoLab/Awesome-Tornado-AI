@@ -1,6 +1,6 @@
 # Statistical & classical ML
 
-统计学习与传统机器学习 · 77 records · snapshot 2026-12-27
+统计学习与传统机器学习 · 80 records · snapshot 2026-12-27
 
 [Back to the catalog](README.md) · [Scope and evaluation](../guides/TASKS.md)
 
@@ -127,6 +127,26 @@ Ramazan Özgenç; Ömer Ekmekcioğlu; Ali Deniz · *Stochastic Environmental Res
 [DOI](https://doi.org/10.1007/s00477-025-02975-5) · [Evidence](https://api.crossref.org/works/10.1007%2Fs00477-025-02975-5)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-38e22c90a79e"></a>
+### 2024 · Event detection from novel data sources: Leveraging satellite imagery alongside GPS traces
+
+Ekin Ugurel; Steffen Coenen; Minda Zhou Chen; Cynthia Chen · *arXiv* · **preprint** · `direct` · `annotated`
+
+The paper tests the proposed detector on an EF1 tornado near Muskogee, Oklahoma. The authors compare unusual local visit patterns with changes in imagery before and after the storm.
+
+论文用俄克拉何马州马斯科吉附近的一次 EF1 龙卷检验方法，对比事发前后的卫星图像与 GPS 轨迹反映的人流异常。
+
+- **Method / input:** Joint analysis of mobility anomalies and satellite image changes / Geolocated GPS traces and satellite imagery.
+- **Target & horizon:** Retrospective event detection around 15 May 2020.
+- **Reading caution:** Preprint. A post-event response in mobility data cannot establish advance warning skill.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Primary source](https://arxiv.org/abs/2401.10890) · [Code](https://github.com/ekinugurel/SatMobFusion) · [Preprint PDF](https://arxiv.org/pdf/2401.10890)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -286,9 +306,9 @@ Explores whether widely collected meteorological inputs carry useful information
 - **Method / input:** Supervised multi-day prediction / Meteorological records linked to historical tornado cases.
 - **Target & horizon:** Tornado occurrence at lead times up to five days.
 - **Reading caution:** Check sampling, time splits and probability calibration. A maximum reported probability is not an accuracy score. The authors provide code linked to their multi-day study.
-- **Provenance:** metadata checked 2026-12-26; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[Primary source](https://arxiv.org/abs/2208.05855) · [Code](https://github.com/davide-coccomini/Predicting-Tornadoes-days-ahead-with-Machine-Learning) · [Open PDF](https://arxiv.org/pdf/2208.05855)
+[Primary source](https://arxiv.org/abs/2208.05855) · [Code](https://github.com/davide-coccomini/Predicting-Tornadoes-days-ahead-with-Machine-Learning) · [Preprint PDF](https://arxiv.org/pdf/2208.05855)
 
 Code availability: author-linked release above.
 
@@ -306,9 +326,9 @@ Compares classifiers using reanalysis proximity profiles to distinguish signific
 - **Method / input:** Environmental ML classification / ERA5 profiles near tornado and hail reports.
 - **Target & horizon:** Severe versus significant-severe event classification.
 - **Reading caution:** Event-conditioned reanalysis classification differs from prospective warning with operational inputs. Metadata/abstract-level review; experiments not independently reproduced.
-- **Provenance:** metadata checked 2026-09-29; independently reproduced: false.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
 
-[DOI](https://doi.org/10.1175/waf-d-21-0056.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0056.1)
+[DOI](https://doi.org/10.1175/waf-d-21-0056.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/69375/noaa_69375_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/69375) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-21-0056.1)
 
 Code availability: not verified in this snapshot.
 
@@ -350,7 +370,7 @@ Code availability: not verified in this snapshot.
 
 Dylan Steinkruger; Paul Markowski; George Young · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-19-0249.1) · [Code](https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0249.1) · [Evidence](https://doi.org/10.26208/my3d-x576)
+[DOI](https://doi.org/10.1175/waf-d-19-0249.1) · [Code](https://www.datacommons.psu.edu/commonswizard/MetadataDisplay.aspx?Dataset=6249) · [Open PDF](https://repository.library.noaa.gov/view/noaa/60478/noaa_60478_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/60478) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-19-0249.1) · [Evidence](https://doi.org/10.26208/my3d-x576)
 
 Crossref metadata. Study design, results and code execution remain unverified. Penn State Data Commons deposit of CM1 simulations and Python scripts for automated warnings on simulated storms.
 
@@ -361,7 +381,7 @@ Crossref metadata. Study design, results and code execution remain unverified. P
 
 Fuad Aleskerov; Sergey Demin; Michael B. Richman; Sergey Shvydun; Theodore B. Trafalis; Vyacheslav Yakuba · *International Journal of Information Technology & Decision Making* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1142/s0219622020500261) · [arXiv](https://arxiv.org/abs/1806.05857) · [Open PDF](https://arxiv.org/pdf/1806.05857) · [Evidence](https://api.crossref.org/works/10.1142%2Fs0219622020500261)
+[DOI](https://doi.org/10.1142/s0219622020500261) · [arXiv](https://arxiv.org/abs/1806.05857) · [arXiv PDF](https://arxiv.org/pdf/1806.05857) · [Evidence](https://doi.org/10.2139/ssrn.3196968) · [Evidence](https://api.crossref.org/works/10.1142%2Fs0219622020500261)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -375,6 +395,26 @@ Michael F. Sessa; Robert J. Trapp et al. (author metadata incomplete) · *AGU Fa
 [Meeting record](https://ui.adsabs.harvard.edu/abs/2020AGUFMA122.0005S/abstract) · [Evidence](https://openalex.org/W3199449294)
 
 Meeting abstract or presentation. A full proceedings paper was not established.
+
+---
+
+<a id="ref-a03d70ecd379"></a>
+### 2020 · Unsupervised Severe Weather Detection Via Joint Representation Learning Over Textual and Weather Data
+
+Athanasios Davvetas; Iraklis A. Klampanos · *Workshops of the 11th EETN Conference on Artificial Intelligence (SETN), CEUR Workshop Proceedings · vol. 2844 · pp. 83–87* · **conference** · `direct` · `annotated`
+
+The authors augment weather features with text before clustering. Tornado outbreaks are one of three evaluation cases alongside floods and windstorms, which makes this an early multimodal comparison.
+
+作者先联合学习文本与天气观测的特征，再用聚类识别强天气。论文把龙卷暴发、洪水和风暴大风作为三个案例，可用于考察早期多模态方法。
+
+- **Method / input:** Unsupervised clustering in a jointly learned feature space / Textual information and weather observations.
+- **Target & horizon:** Retrospective detection of three kinds of severe weather.
+- **Reading caution:** Workshop paper. Three case studies provide limited evidence for generalization or event-level warning skill.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[Open PDF](https://ceur-ws.org/Vol-2844/ainst7.pdf) · [arXiv](https://arxiv.org/abs/2005.07243) · [Code](https://github.com/davidath/severe-weather-detect) · [Evidence](https://github.com/davidath/severe-weather-dataset) · [Evidence](https://ceur-ws.org/Vol-2844/)
+
+Code availability: author-linked release above.
 
 ---
 
@@ -467,7 +507,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 W Wanayumini; O S Sitompul; M Zarlis; Saib Suwilo; A M H Pardede · *International Journal of Engineering & Technology* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.14419/ijet.v7i4.15.25254) · [Evidence](https://repository.una.ac.id/122/) · [Evidence](https://openalex.org/W3164159526) · [Evidence](https://api.crossref.org/works/10.14419%2Fijet.v7i4.15.25254)
+[DOI](https://doi.org/10.14419/ijet.v7i4.15.25254) · [Evidence](https://doi.org/10.31224/osf.io/g7vkb) · [Evidence](https://repository.una.ac.id/122/) · [Evidence](https://openalex.org/W3164159526) · [Evidence](https://api.crossref.org/works/10.14419%2Fijet.v7i4.15.25254)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -531,7 +571,7 @@ Meeting abstract or presentation. A full proceedings paper was not established.
 
 Ariel E. Cohen; Joel B. Cohen; Richard L. Thompson; Bryan T. Smith · *Weather and Forecasting* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1175/waf-d-17-0170.1) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0170.1)
+[DOI](https://doi.org/10.1175/waf-d-17-0170.1) · [Open PDF](https://repository.library.noaa.gov/view/noaa/52892/noaa_52892_DS1.pdf) · [Evidence](https://repository.library.noaa.gov/view/noaa/52892) · [Evidence](https://api.crossref.org/works/10.1175%2Fwaf-d-17-0170.1)
 
 Bibliographic identity and topical relevance reviewed from the cited publisher-deposited Crossref record. Methods, input data, forecast horizon, results and full text have not been extracted or independently verified. Code availability has not been established for this entry.
 
@@ -666,7 +706,7 @@ Identifier from source metadata without a confirmed usable target: 10.1007/978-3
 
 Guglielmo D’Amico; Raimondo Manca; Chiara Corini; Filippo Petroni; Flavio Prattico · *Geomatics, Natural Hazards and Risk* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1080/19475705.2015.1124462) · [arXiv](https://arxiv.org/abs/1503.05127) · [Open PDF](https://arxiv.org/pdf/1503.05127) · [Evidence](https://api.crossref.org/works/10.1080%2F19475705.2015.1124462)
+[DOI](https://doi.org/10.1080/19475705.2015.1124462) · [arXiv](https://arxiv.org/abs/1503.05127) · [arXiv PDF](https://arxiv.org/pdf/1503.05127) · [Evidence](https://api.crossref.org/works/10.1080%2F19475705.2015.1124462)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -677,7 +717,7 @@ Crossref metadata. Study design, results and code execution remain unverified.
 
 Vincent Y.S. Cheng; George B. Arhonditsis; David M.L. Sills; William A. Gough; Heather Auld · *Nature Communications* · `journal` · `direct` · `bibliographic`
 
-[DOI](https://doi.org/10.1038/ncomms7599) · [Evidence](https://api.crossref.org/works/10.1038%2Fncomms7599)
+[DOI](https://doi.org/10.1038/ncomms7599) · [Evidence](https://doi.org/10.1038/ncomms8457) · [Evidence](https://api.crossref.org/works/10.1038%2Fncomms7599)
 
 Crossref metadata. Study design, results and code execution remain unverified.
 
@@ -1047,6 +1087,26 @@ Christopher K. Wikle; Christopher J. Anderson · *Journal of Geophysical Researc
 [DOI](https://doi.org/10.1029/2002jd002806) · [Evidence](https://api.crossref.org/works/10.1029%2F2002jd002806)
 
 Crossref metadata. Study design, results and code execution remain unverified.
+
+---
+
+<a id="ref-49c504bf3cb0"></a>
+### 2003 · Data Mining Techniques for Pattern Recognition: Tornado Signatures in Doppler Weather Radar Data
+
+Theodore B. Trafalis; Anderson White · *International Journal of Smart Engineering System Design · vol. 5 · no. 4 · pp. 347–359* · **journal** · `direct` · `annotated`
+
+This 2003 study treats tornado signature identification as a pattern recognition problem. It offers a historical reference for comparing early data-mining approaches with later radar image classifiers.
+
+这项 2003 年的研究把多普勒雷达中的龙卷特征识别表述为模式识别问题，可用于追溯雷达资料挖掘与后来图像分类方法的联系。
+
+- **Method / input:** Data mining and pattern recognition / Doppler weather radar data.
+- **Target & horizon:** Recognition of tornado signatures in radar observations.
+- **Reading caution:** Bibliographic scope verified. Training samples, alarm thresholds and event-level scores still need source review.
+- **Provenance:** metadata checked 2026-12-27; independently reproduced: false.
+
+[DOI](https://doi.org/10.1080/10255810390224107) · [Evidence](https://openalex.org/W2061701890)
+
+Code availability: not verified in this snapshot.
 
 ---
 

@@ -11,10 +11,24 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 from pathlib import Path
-from catalog import ROOT, load, normalized_title
+from catalog import ARXIV_ID, ROOT, load, normalized_title
+from screening import review_signals
 
 ATOM={'a':'http://www.w3.org/2005/Atom','o':'http://a9.com/-/spec/opensearch/1.1/'}
 ENDPOINT='https://export.arxiv.org/api/query'
+
+ENTRY_ID = re.compile(r'https?://(?:www\.)?arxiv\.org/abs/('+ARXIV_ID.pattern+r')(?:v\d+)?')
+
+def known_identifiers(papers: list[dict]) -> tuple[set[str],set[str]]:
+    """Include alternate deposits and pre-publication titles in the review history."""
+    ids = {p['arxiv'] for p in papers if p.get('arxiv')}
+    titles = set()
+    for paper in papers:
+        for url in paper.get('sources', []):
+            if match := ENTRY_ID.fullmatch(url):
+                ids.add(match.group(1))
+        titles.update(normalized_title(t) for t in [paper['title'], *paper.get('alternate_titles', [])])
+    return ids, titles
 
 def parse_feed(raw: bytes, known_ids: set[str], known_titles: set[str]) -> tuple[list[dict],int]:
     if len(raw)>4_000_000 or b'<!DOCTYPE' in raw.upper():
@@ -26,23 +40,34 @@ def parse_feed(raw: bytes, known_ids: set[str], known_titles: set[str]) -> tuple
         entry_id=entry.findtext('a:id','',ATOM)
         if '/api/errors' in entry_id:
             raise ValueError('arXiv API error: '+entry.findtext('a:summary','unknown',ATOM))
-        match=re.search(r'/abs/([^/]+?)(?:v\d+)?$',entry_id)
+        match=ENTRY_ID.fullmatch(entry_id)
         if not match:continue
         arxiv=match.group(1)
         title=' '.join(entry.findtext('a:title','',ATOM).split())
         normalized=normalized_title(title)
-        if arxiv in seen or normalized in titles:continue
+        if arxiv in seen:continue
+        title_match=normalized in titles
         seen.add(arxiv);titles.add(normalized)
         candidates.append({'arxiv':arxiv,'title':title,
           'authors':[' '.join(x.findtext('a:name','',ATOM).split()) for x in entry.findall('a:author',ATOM)],
           'first_submitted':entry.findtext('a:published','',ATOM),
           'updated':entry.findtext('a:updated','',ATOM),
           'url':'https://arxiv.org/abs/'+arxiv,'review_status':'unreviewed',
+          'possible_title_match':title_match,
+          'review_hints':review_signals(title,entry.findtext('a:summary','',ATOM),'arxiv'),
           'required_review':['Confirm tornado relevance and scope','Check publication and corrections','Verify title, complete authors and original sources','Read task, inputs and horizon','Write original annotations; do not copy abstracts']})
     return candidates,total
 
+def discovery_query(since: date, until: date) -> str:
+    """Keep true case titles, hazard terms and indirect terminology in the review queue."""
+    terms=('tornado','tornadoes','tornadic','tornadogenesis','waterspout','waterspouts',
+           'landspout','landspouts','mesocyclone','mesocyclones','mesovortex','mesovortices','"hook echo"','"tornado detection"','"tornado warning"',
+           '"debris signature"','"tornado vortex signature"','"tornado damage"')
+    search=' OR '.join(field+':'+term for term in terms for field in ('ti','abs'))
+    return f'({search}) AND submittedDate:[{since:%Y%m%d}0000 TO {until:%Y%m%d}2359]'
+
 def request_feed(url: str) -> bytes:
-    request=urllib.request.Request(url,headers={'User-Agent':'Awesome-Tornado-AI/0.1 (research bibliography; https://github.com/TornadoLab/Awesome-Tornado-AI)','Accept':'application/atom+xml'})
+    request=urllib.request.Request(url,headers={'User-Agent':'Awesome-Tornado-AI/0.6 (research bibliography; https://github.com/TornadoLab/Awesome-Tornado-AI)','Accept':'application/atom+xml'})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(request,timeout=20) as response:
@@ -66,11 +91,11 @@ def main() -> int:
         since,until=date.fromisoformat(args.since),date.fromisoformat(args.until)
         if since>until:raise ValueError('--since must not be after --until')
         if not 1<=args.max_results<=200:raise ValueError('--max-results must be 1..200; split large searches into date windows')
-        query=f'(ti:tornado OR abs:tornado OR ti:tornadic OR abs:tornadic) AND submittedDate:[{since:%Y%m%d}0000 TO {until:%Y%m%d}2359]'
+        query=discovery_query(since,until)
         url=ENDPOINT+'?'+urllib.parse.urlencode({'search_query':query,'start':0,'max_results':args.max_results,'sortBy':'submittedDate','sortOrder':'descending'})
         papers,*_=load()
         raw=args.fixture.read_bytes() if args.fixture else request_feed(url)
-        candidates,total=parse_feed(raw,{p['arxiv'] for p in papers if p['arxiv']},{normalized_title(p['title']) for p in papers})
+        candidates,total=parse_feed(raw,*known_identifiers(papers))
         payload={'mode':'offline_fixture' if args.fixture else 'arxiv_api','query':query,'query_url':url,
                  'since':str(since),'until':str(until),'total_api_results':total,
                  'requested_limit':args.max_results,'possibly_truncated':total>args.max_results,
